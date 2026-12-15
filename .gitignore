@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.chroma/
+.cache/
+data/processed/
+eval/results/
+
+# deployment: never commit secrets or local backups
+.streamlit/secrets.toml
+backup_before_redesign/
+backup_before_deploy/

@@ -1,0 +1,1797 @@
+{
+ "doc_id": "researchgate_terms",
+ "title": "researchgate_terms",
+ "source": "data\\tos_samples\\researchgate_terms.txt",
+ "analysed_at": "2026-12-12 19:17",
+ "settings": {
+  "model": "gemini-3.8-flash",
+  "agents": 3,
+  "retrieval": "hybrid(lexical+gemini), top 10 per category",
+  "chunk_tokens": 150,
+  "overlap": 0.15,
+  "thinking": "default"
+ },
+ "grade": "D",
+ "grade_reason": "The terms are uneven, with important issues. Based on 2 high-risk areas (Jurisdiction, Unilateral termination) and 8 medium-risk areas (Arbitration, Choice of law, Content removal, Contract by using, Limitation of liability, Sharing or selling personal data, Tracking and profiling, Unilateral change).",
+ "points": 23,
+ "category_levels": {
+  "use": "Medium",
+  "ter": "High",
+  "tracking": "Medium",
+  "ltd": "Medium",
+  "cr": "Medium",
+  "content_license": "Low",
+  "data_sharing": "Medium",
+  "ch": "Medium",
+  "law": "Medium",
+  "j": "High",
+  "a": "Medium"
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "Your use of the Service is subject to these Terms, which include the Policies.",
+   "start": 2462,
+   "end": 2540,
+   "page": 2,
+   "section": "Definitions > 1.1 What terms apply",
+   "chunk_id": "researchgate_terms::c0005",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Using the service binds the user to the terms.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The clause states that use of the Service is subject to the Terms, meaning that using the service binds the user to the contract.",
+   "precedents": [
+    {
+     "id": "E89",
+     "text": "In exchange for being enabled to use the Service, you agree to abide by these Terms.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E87",
+     "text": "If you do register for or otherwise use our Service you shall be deemed to confirm your acceptance of the Terms and your agreement to be a party to this binding contract.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "Just by using the website, you agree to follow all of its rules and policies.",
+   "what_it_means": "You do not need to sign a paper. Simply visiting or using the site means you accept all of their legal terms and guidelines.",
+   "what_you_can_do": "Read the rules before you start using the site. If you do not agree with them, stop using the service."
+  },
+  {
+   "id": "F2",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "If you don’t meet our registration criteria at the time of registration, we may reject your registration or terminate your membership if we later learn that you successfully registered without meeting our criteria.",
+   "start": 3629,
+   "end": 3843,
+   "page": 2,
+   "section": "Definitions > 1.2 Who can use the Service",
+   "chunk_id": "researchgate_terms::c0007",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can terminate a membership if registration criteria are not met.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause specifies a particular reason for terminating membership: discovering that the user did not meet the registration criteria.",
+   "precedents": [
+    {
+     "id": "E293",
+     "text": "We may terminate our license to you at any time for any reason.",
+     "expert_level": "High",
+     "company": "Quora"
+    },
+    {
+     "id": "E244",
+     "text": "Both you and LinkedIn may terminate this Contract at any time with notice to the other.",
+     "expert_level": "High",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E288",
+     "text": "We may terminate or suspend your Quora account if you violate any Quora policy or for any other reason.",
+     "expert_level": "High",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "The site can cancel your account if they find out you did not meet their signup requirements.",
+   "what_it_means": "If you signed up but do not actually qualify under their researcher rules, the site can reject your application or close your account later.",
+   "what_you_can_do": "Check the signup rules carefully to make sure you qualify as a member before making an account."
+  },
+  {
+   "id": "F3",
+   "category": "tracking",
+   "category_name": "Tracking and profiling",
+   "quote": "To be as helpful as possible, the Service takes into account information about you, including information about your career, skills, experience, affiliations, disciplines, location, research output, network, connections, and your and others’ activities on the Service, to personalize your experience and recommend content, people, entities, opportunities, and information that may be relevant and useful to you.",
+   "start": 4645,
+   "end": 5056,
+   "page": 3,
+   "section": "Definitions > 2.1 Discover and connect with relevant people, entities, and information",
+   "chunk_id": "researchgate_terms::c0009",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The service tracks user activity, professional details, and location to profile and personalize content.",
+   "risk_level": "Medium",
+   "rule_id": "tracking.medium",
+   "rule_text": "Tracking or profiling for ads, with settings or an opt-out.",
+   "reason": "The service profiles user activities, skills, background, and location to personalize content and recommendations.",
+   "precedents": [],
+   "plain_warning": "The site tracks your career info, skills, location, and activity to build a profile about you.",
+   "what_it_means": "The platform collects details about your job, research, and actions on the site. It uses this information to suggest content, people, and opportunities.",
+   "what_you_can_do": "Check your account settings and only share professional details you are comfortable having the platform analyze."
+  },
+  {
+   "id": "F4",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "If you choose to access or use the Service, you do so of your own volition and at your own risk.",
+   "start": 7200,
+   "end": 7296,
+   "page": 4,
+   "section": "Trademarks and",
+   "chunk_id": "researchgate_terms::c0014",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider places the entire risk of accessing or using the service onto the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause states that users access and use the Service 'at your own risk', broadly shifting risk and excluding provider liability.",
+   "precedents": [
+    {
+     "id": "E491",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS ACCESSED AT YOUR OWN DISCRETION AND RISK.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "If anything goes wrong while using the site, you take the full risk yourself.",
+   "what_it_means": "You choose to use this platform at your own risk. The company will not take responsibility if something bad happens while you are using it.",
+   "what_you_can_do": "Keep backups of your research files elsewhere, and do not rely entirely on the website for critical work."
+  },
+  {
+   "id": "F5",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You are responsible for compliance with all applicable local laws, including, if you are in the United States, any applicable export control or foreign assets control regulations, and are solely responsible for any damage or loss to any party resulting from your access to or use of the content.",
+   "start": 7297,
+   "end": 7592,
+   "page": 4,
+   "section": "Trademarks and",
+   "chunk_id": "researchgate_terms::c0014",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider shifts sole responsibility for any loss or damage onto the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause makes the user 'solely responsible for any damage or loss' resulting from access or use, broadly excluding company liability.",
+   "precedents": [
+    {
+     "id": "E103",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS DONE AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER OR OTHER DEVICE OR LOSS OF DATA RESULTING FROM THE DOWNLOAD OR USE OF ANY SUCH MATERIAL.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "You are fully responsible for any legal trouble or damage caused by how you use this site's content.",
+   "what_it_means": "You must follow all local laws. If downloading, sharing, or using content from the platform causes any harm or loss, you have to cover it.",
+   "what_you_can_do": "Make sure you have the right to share or download research materials, especially if your country has strict data rules."
+  },
+  {
+   "id": "F6",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We are not liable for such information (Digital Millennium Copyright Act, 17 U.S.C. section 512; Article 6 of Regulation (EU) 2022/2065).",
+   "start": 8475,
+   "end": 8612,
+   "page": 4,
+   "section": "Trademarks and",
+   "chunk_id": "researchgate_terms::c0016",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes liability for infringing or unlawful user content.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause states 'we are not liable for such information', broadly disclaiming liability for third-party member submissions.",
+   "precedents": [
+    {
+     "id": "E492",
+     "text": "Tinder is not responsible or liable for such third parties' terms or actions.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E439",
+     "text": "Although the information contained on this site is as updated and correct as possible, Terravision may not be held liable for losses or damages, direct or indirect, due to this information.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    }
+   ],
+   "plain_warning": "The platform will not take the blame if other people post harmful, false, or copyrighted content.",
+   "what_it_means": "Other users upload materials to the site. If someone else posts bad or illegal content, the site is not legally responsible for it.",
+   "what_you_can_do": "Double-check any papers or information you download from other users, and report suspicious or stolen files to the site."
+  },
+  {
+   "id": "F7",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "We will, upon obtaining knowledge about or becoming aware of illegal content, act expeditiously to remove or disable access to such content.",
+   "start": 8614,
+   "end": 8754,
+   "page": 4,
+   "section": "Trademarks and",
+   "chunk_id": "researchgate_terms::c0016",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider will remove or disable access to content it identifies as illegal.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "The clause provides that the platform will remove or disable access upon becoming aware of 'illegal content', specifying a clear legal ground for removal.",
+   "precedents": [
+    {
+     "id": "E121",
+     "text": "We can remove or block content that is in breach of these provisions.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    }
+   ],
+   "plain_warning": "The platform will quickly remove or block your posts if it finds out they break the law.",
+   "what_it_means": "If you or anyone else uploads content that violates the law, the company will step in quickly to delete it or block access.",
+   "what_you_can_do": "Only post research, data, and writing that you have full legal permission and rights to share."
+  },
+  {
+   "id": "F8",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "However, you grant us a worldwide, nonexclusive, royalty-free, sub-licensable license to use your Member Submissions (including to host, reproduce, distribute, modify, copy, publicly perform or display, translate, and create derivative works of your Member Submissions for the sole purpose of making available and improving our Service.",
+   "start": 9436,
+   "end": 9772,
+   "page": 5,
+   "section": "Trademarks and > 5 (Community",
+   "chunk_id": "researchgate_terms::c0018",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user grants a broad, worldwide, royalty-free license to use and adapt their submitted content.",
+   "risk_level": "Low",
+   "rule_id": "content_license.low",
+   "rule_text": "A licence limited to running the service.",
+   "reason": "The license granted to the platform is expressly limited 'for the sole purpose of making available and improving our Service.'",
+   "precedents": [],
+   "plain_warning": "The platform can show, copy, and adapt your posts to run and improve its service.",
+   "what_it_means": "You keep ownership of your work, but you give the site permission to host, display, and translate your posts solely to operate and improve the platform.",
+   "what_you_can_do": "Only share work that you are comfortable letting the platform display to others online."
+  },
+  {
+   "id": "F9",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "You also grant Users a worldwide, non-exclusive, royalty-free, nontransferable and non-sublicensable license to access your Member Submissions through the Service and use the Member Submissions solely in connection with using the Service.",
+   "start": 9773,
+   "end": 10011,
+   "page": 5,
+   "section": "Trademarks and > 5 (Community",
+   "chunk_id": "researchgate_terms::c0019",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user grants all other users a license to access and use their submissions.",
+   "risk_level": "Low",
+   "rule_id": "content_license.low",
+   "rule_text": "A licence limited to running the service.",
+   "reason": "The license granted to other users is nontransferable, non-sublicensable, and limited 'solely in connection with using the Service.'",
+   "precedents": [],
+   "plain_warning": "Other members can view and use the work you post on the site.",
+   "what_it_means": "When you upload content, you let other users see and use it, but only through the platform and for using the service.",
+   "what_you_can_do": "Check what you upload and avoid sharing sensitive or unpublished data you want to keep private."
+  },
+  {
+   "id": "F10",
+   "category": "data_sharing",
+   "category_name": "Sharing or selling personal data",
+   "quote": "You understand that, subject to your Privacy Settings, your profile information, account activity, and Member Submissions may be visible to and shared with third parties, including other Members (including recruiters) and/or Visitors, and that we cannot and do not control any such third parties.",
+   "start": 11924,
+   "end": 12220,
+   "page": 6,
+   "section": "Trademarks and > 5 (Community",
+   "chunk_id": "researchgate_terms::c0022",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider shares profile information and activity with third parties, including recruiters.",
+   "risk_level": "Medium",
+   "rule_id": "data_sharing.medium",
+   "rule_text": "Data is shared with partners or affiliates for stated purposes, or with an opt-out.",
+   "reason": "Profile information and activity may be shared with third parties, but this sharing is expressly 'subject to your Privacy Settings.'",
+   "precedents": [],
+   "plain_warning": "Strangers, recruiters, and other users might be able to see your profile details and activity.",
+   "what_it_means": "What you do and share on the site can be seen by outside people and companies, depending on your privacy choices.",
+   "what_you_can_do": "Review your privacy settings today and choose what info recruiters, visitors, and other users can see."
+  },
+  {
+   "id": "F11",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We can also terminate this agreement with notice or without notice for good cause.",
+   "start": 23124,
+   "end": 23206,
+   "page": 10,
+   "section": "Trademarks and > 6. Termination of this agreement",
+   "chunk_id": "researchgate_terms::c0042",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can unilaterally terminate the agreement for good cause.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The platform may terminate the agreement with or without notice, but termination is restricted to 'good cause.'",
+   "precedents": [
+    {
+     "id": "E265",
+     "text": "We may terminate or suspend your access immediately and without notice if we have a good reason, including any violation of our Community Guidelines.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E478",
+     "text": "Tinder may terminate your account at any time without notice if it believes that you have violated this Agreement.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "The site can cancel your agreement and kick you off immediately if you break serious rules.",
+   "what_it_means": "The platform can end your account with or without warning, but they must have a valid, serious reason to do so.",
+   "what_you_can_do": "Follow the community rules closely and keep personal copies of your research files on your own device."
+  },
+  {
+   "id": "F12",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "In the interests of data privacy and security, we may delete your account in accordance with our Privacy Policy.",
+   "start": 23501,
+   "end": 23613,
+   "page": 11,
+   "section": "Trademarks and > 6. Termination of this agreement",
+   "chunk_id": "researchgate_terms::c0042",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider reserves the right to delete accounts under its privacy policy.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause states a specific ground for account deletion, namely 'in the interests of data privacy and security' under the Privacy Policy.",
+   "precedents": [
+    {
+     "id": "E66",
+     "text": "If you have more than one EA Account, depending on the type of violation or misuse, EA may terminate all of your EA Accounts and all related Entitlements.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "The platform might delete your account to protect data privacy and safety.",
+   "what_it_means": "To keep data secure and respect privacy laws, the company may erase your account under the rules of its privacy policy.",
+   "what_you_can_do": "Back up your profile information and research papers so you do not lose important work."
+  },
+  {
+   "id": "F13",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We may terminate this agreement without cause with a notice period of 30 days.",
+   "start": 23615,
+   "end": 23693,
+   "page": 11,
+   "section": "Trademarks and > 6. Termination of this agreement",
+   "chunk_id": "researchgate_terms::c0042",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can terminate the agreement without cause upon 30 days' notice.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause allows termination without cause, but provides a 30-day notice period before the termination takes effect.",
+   "precedents": [
+    {
+     "id": "E341",
+     "text": "(h) on thirty (30) days notice if Skype decides to cease offering the Software to users in your jurisdiction generally.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E339",
+     "text": "(f) in respect of a particular Product, on thirty (30) days notice if Skype decides to cease offering that Product;",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "The company can shut down your account for any reason by giving you 30 days' warning.",
+   "what_it_means": "The site does not need a special reason to end your membership, but they must give you notice 30 days before closing it.",
+   "what_you_can_do": "Save copies of your documents and connections so you can easily move them if you receive a closing notice."
+  },
+  {
+   "id": "F14",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "In the event of termination by ResearchGate, we may either delete your account or disable your access to your account.",
+   "start": 24889,
+   "end": 25007,
+   "page": 11,
+   "section": "Trademarks and > 6. Termination of this agreement",
+   "chunk_id": "researchgate_terms::c0045",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can delete the user's account or block their access upon termination.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause specifies that upon termination for cause, the provider may delete the account or disable access.",
+   "precedents": [
+    {
+     "id": "E125",
+     "text": "If we determine that you have clearly, seriously or repeatedly breached our Terms or Policies, including in particular our Community Standards, we may suspend or permanently disable access to your account.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    }
+   ],
+   "plain_warning": "If the company ends your account, they can block your access or wipe your account completely.",
+   "what_it_means": "When the platform closes your account for breaking rules, they may lock you out or erase your account data completely.",
+   "what_you_can_do": "Keep an offline copy of all your research and contact details so you never lose them."
+  },
+  {
+   "id": "F15",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We can change the Service and these Terms in some circumstances.",
+   "start": 25745,
+   "end": 25809,
+   "page": 11,
+   "section": "Trademarks and > 7. Changes to this agreement",
+   "chunk_id": "researchgate_terms::c0047",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider reserves the right to modify the service and the terms.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause states that the provider can change the Service and Terms in specified circumstances.",
+   "precedents": [
+    {
+     "id": "E160",
+     "text": "We may modify these terms or any additional terms that apply to a Service to, for example, reflect changes to the law or changes to our Services.",
+     "expert_level": "Medium",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "The company can change the website rules and features under certain circumstances.",
+   "what_it_means": "The site can update its terms and how the service works in specific situations, which could change your rights.",
+   "what_you_can_do": "Watch for emails or notices about term updates, and review any changes to make sure you still agree."
+  },
+  {
+   "id": "F16",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We will only change or stop offering any part of the Service for valid reasons, taking into account the reasonable expectations of Users as a whole, and any potential impact on them.",
+   "start": 26381,
+   "end": 26563,
+   "page": 12,
+   "section": "We can modify the Service, for example:",
+   "chunk_id": "researchgate_terms::c0048",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider reserves the right to modify any part of the service.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The provider reserves the right to change or stop offering parts of the service on its own.",
+   "precedents": [
+    {
+     "id": "E444",
+     "text": "The company reserves the right to change them, informing users of the reasons for change as well as any alternative schedules.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E154",
+     "text": "We may add or remove functionalities or features and we may suspend or stop a Service altogether.",
+     "expert_level": "Medium",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "Features you rely on could change or disappear without your consent.",
+   "what_it_means": "ResearchGate can modify or remove parts of the platform whenever they have a valid reason, without asking you first.",
+   "what_you_can_do": "Keep copies of your papers, data, and contact lists on your own computer so you do not lose them."
+  },
+  {
+   "id": "F17",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We will only change or stop offering any part of the Service for valid reasons, taking into account the reasonable expectations of Users as a whole, and any potential impact on them.",
+   "start": 26381,
+   "end": 26563,
+   "page": 12,
+   "section": "We can modify the Service, for example:",
+   "chunk_id": "researchgate_terms::c0048",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider reserves the right to discontinue or stop offering any part of the service.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The service can be stopped unilaterally, and the context specifies notice is only provided 'where appropriate', meaning it can be ended without notice.",
+   "precedents": [
+    {
+     "id": "E232",
+     "text": "We may change or end any Service or modify our prices prospectively.",
+     "expert_level": "High",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "The company can shut down parts of the service at any time without warning you.",
+   "what_it_means": "ResearchGate can completely stop offering tools or services whenever they decide, and they might not give you any notice before doing it.",
+   "what_you_can_do": "Back up your work elsewhere regularly. Never rely solely on this platform to store important academic files."
+  },
+  {
+   "id": "F18",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We may change these Terms from time to time, for example, to clarify the Terms, reflect changes in our Service, and/or reflect changes in the law.",
+   "start": 26662,
+   "end": 26808,
+   "page": 12,
+   "section": "We can modify the Service, for example: > 7.2 Changes to these Terms",
+   "chunk_id": "researchgate_terms::c0049",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider reserves the right to modify the terms at any time.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "'We may change these Terms from time to time' allows the company to unilaterally alter the agreement.",
+   "precedents": [
+    {
+     "id": "E160",
+     "text": "We may modify these terms or any additional terms that apply to a Service to, for example, reflect changes to the law or changes to our Services.",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E49",
+     "text": "We may revise these Terms from time to time to better reflect: (a) changes to the law, (b) new regulatory requirements, or (c) improvements or enhancements made to our Services.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E316",
+     "text": "3.1 Skype may make changes to these Terms from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "The rules you agreed to can change at any time without your direct input.",
+   "what_it_means": "ResearchGate can update these terms whenever they want, such as to clarify policies, add features, or follow new laws.",
+   "what_you_can_do": "Check notifications or emails from ResearchGate carefully when they announce rule changes."
+  },
+  {
+   "id": "F19",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "You will become subject to the new terms if you explicitly agree to them, or if we provide you with notice of the changes.",
+   "start": 26809,
+   "end": 26931,
+   "page": 12,
+   "section": "We can modify the Service, for example: > 7.2 Changes to these Terms",
+   "chunk_id": "researchgate_terms::c0049",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can bind the user to modified terms upon giving notice.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "Users become bound by new terms simply upon ResearchGate providing notice, allowing unilateral changes.",
+   "precedents": [
+    {
+     "id": "E160",
+     "text": "We may modify these terms or any additional terms that apply to a Service to, for example, reflect changes to the law or changes to our Services.",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E319",
+     "text": "You agree to receive such updates from Skype in order to continue using the Skype Software and you agree to accept such Updates subject to these Terms.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "You may be held to new rules simply because the company sent you a notice.",
+   "what_it_means": "Once ResearchGate sends you an update about changing terms, you are bound by them, even if you did not click agree.",
+   "what_you_can_do": "Read any update emails you receive, and stop using the site if you disagree with the changes."
+  },
+  {
+   "id": "F20",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "You can also notify us that you object before the changes take effect, in which case we may terminate our agreement with you and delete your account in accordance with section 6 (Termination of this agreement).",
+   "start": 27466,
+   "end": 27676,
+   "page": 12,
+   "section": "We can modify the Service, for example: > 7.2 Changes to these Terms",
+   "chunk_id": "researchgate_terms::c0050",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider reserves the right to terminate the agreement and delete the user's account if they object to changes.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause specifies a particular reason for terminating the agreement and deleting the account—namely, the user objecting to changes in terms.",
+   "precedents": [
+    {
+     "id": "E223",
+     "text": "Grindr may only terminate Your account if You breach this Agreement or violate the law.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E53",
+     "text": "Your EA Account may be suspended or terminated if someone else uses it to engage in activity that violates this Agreement.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "Your account could be deleted if you say no to rule updates.",
+   "what_it_means": "If ResearchGate changes the terms and you tell them you disagree, they can cancel your membership and erase your account.",
+   "what_you_can_do": "Download your profile info and research before sending a formal objection to any new terms."
+  },
+  {
+   "id": "F21",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We may be liable without limitation for damages resulting from injury to life, limb, or health that occur due to a breach of duty by ResearchGate or one of its legal representatives or vicarious agents.",
+   "start": 29411,
+   "end": 29613,
+   "page": 13,
+   "section": "We can modify the Service, for example: > 8.3 When we may be liable",
+   "chunk_id": "researchgate_terms::c0055",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider defines the scope where liability limitations do not apply.",
+   "risk_level": "Low",
+   "rule_id": "ltd.low",
+   "rule_text": "The clause explicitly keeps the liabilities the law does not allow to be excluded.",
+   "reason": "The clause expressly maintains full liability for injury to life, limb, or health, keeping non-excludable statutory liabilities.",
+   "precedents": [
+    {
+     "id": "E272",
+     "text": "Pinterest isn’t liable for damages that result from a non-material breach of any other applicable duty of care.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E142",
+     "text": "IN NO EVENT WILL GARMIN OR ANY THIRD PARTIES MENTIONED AT THE GARMIN SITES BE LIABLE FOR ANY DAMAGES WHATSOEVER (INCLUDING, BUT NOT LIMITED TO, INCIDENTAL, EXEMPLARY, AND CONSEQUENTIAL DAMAGES, LOST PROFITS, OR DAMAGES RESULTING FROM LOST DATA OR BUSINESS INTERRUPTION) RESULTING FROM THE USE OR INABILITY TO USE THE GARMIN SITES AND THE CONTENT, WHETHER BASED ON WARRANTY, CONTRACT, TORT, OR ANY OTHER LEGAL THEORY, AND WHETHER OR NOT GARMIN IS ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E256",
+     "text": "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF INCIDENTAL, CONSEQUENTIAL, OR SPECIAL DAMAGES, SO THIS EXCLUSION AND LIMITATION MAY NOT APPLY TO YOU.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    }
+   ],
+   "plain_warning": "The company remains legally responsible if their actions cause bodily harm or death.",
+   "what_it_means": "ResearchGate cannot avoid blame if their negligence causes physical injury, sickness, or loss of life.",
+   "what_you_can_do": "No action is needed. This clause keeps your legal right to hold them responsible for physical harm."
+  },
+  {
+   "id": "F22",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We may also be liable without limitation for damages owing to a lack of a characteristic warranted by ResearchGate or due to malicious conduct by ResearchGate.",
+   "start": 29614,
+   "end": 29773,
+   "page": 13,
+   "section": "We can modify the Service, for example: > 8.3 When we may be liable",
+   "chunk_id": "researchgate_terms::c0055",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider defines the scope where liability limitations do not apply.",
+   "risk_level": "Low",
+   "rule_id": "ltd.low",
+   "rule_text": "The clause explicitly keeps the liabilities the law does not allow to be excluded.",
+   "reason": "The clause explicitly confirms liability is not limited for malicious conduct or breach of express warranties.",
+   "precedents": [
+    {
+     "id": "E321",
+     "text": "You will not be entitled to claim damages for such suspension or limitation of the use of any Software, Product or Skype Website.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E256",
+     "text": "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF INCIDENTAL, CONSEQUENTIAL, OR SPECIAL DAMAGES, SO THIS EXCLUSION AND LIMITATION MAY NOT APPLY TO YOU.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E143",
+     "text": "SOME STATES DO NOT ALLOW THE EXCLUSION OR LIMITATION OF INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THE ABOVE LIMITATION OR EXCLUSION MAY NOT APPLY TO YOU, IN WHICH CASE SUCH EXCLUSION OR LIMITATION APPLIES TO THE FULLEST EXTENT ALLOWABLE UNDER THE APPLICABLE LAW.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "The platform cannot avoid blame if they deceive you or act maliciously.",
+   "what_it_means": "ResearchGate remains fully responsible if they intentionally harm you or fail to deliver specific promises they made.",
+   "what_you_can_do": "Keep records of any direct promises or written guarantees the company makes to you."
+  },
+  {
+   "id": "F23",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "In addition, we may be liable without limitation for damages due to intent or gross negligence by ResearchGate or one of its legal representatives or vicarious agents.",
+   "start": 29774,
+   "end": 29941,
+   "page": 13,
+   "section": "We can modify the Service, for example: > 8.3 When we may be liable",
+   "chunk_id": "researchgate_terms::c0055",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider defines the scope where liability limitations do not apply.",
+   "risk_level": "Low",
+   "rule_id": "ltd.low",
+   "rule_text": "The clause explicitly keeps the liabilities the law does not allow to be excluded.",
+   "reason": "The clause explicitly retains full liability for intent or gross negligence.",
+   "precedents": [
+    {
+     "id": "E267",
+     "text": "If you're a consumer in the EEA, we don’t exclude or limit any liability for gross negligence, intent, or death or personal injury caused by our negligence or willful misconduct.",
+     "expert_level": "Low",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E75",
+     "text": "EA DOES NOT LIMIT ITS LIABILITY FOR FRAUD, GROSS NEGLIGENCE, WILFUL MISCONDUCT, OR FOR DEATH OR PERSONAL INJURY.",
+     "expert_level": "Low",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "The platform accepts responsibility if they intentionally or very carelessly harm you.",
+   "what_it_means": "ResearchGate cannot cap their payout if they or their staff cause damage on purpose or show extreme carelessness.",
+   "what_you_can_do": "No action is needed. This standard clause preserves your rights if severe misconduct happens."
+  },
+  {
+   "id": "F24",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Liability under the German Product Liability Act remains unaffected.",
+   "start": 29943,
+   "end": 30011,
+   "page": 13,
+   "section": "We can modify the Service, for example: > 8.3 When we may be liable",
+   "chunk_id": "researchgate_terms::c0055",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider specifies an exception to its liability exclusions.",
+   "risk_level": "Low",
+   "rule_id": "ltd.low",
+   "rule_text": "The clause explicitly keeps the liabilities the law does not allow to be excluded.",
+   "reason": "The clause explicitly states that statutory liability under the German Product Liability Act remains unaffected.",
+   "precedents": [
+    {
+     "id": "E194",
+     "text": "Grindr does not assume any responsibility or liability for the actions, product, and content of all these and any other third parties.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E17",
+     "text": "Booking.com is not responsible for and disclaims any liability in respect of such complaints, claims and (product) liabilities.",
+     "expert_level": "Medium",
+     "company": "Booking"
+    },
+    {
+     "id": "E454",
+     "text": "Provided that the Company does so within a reasonable time, it shall have no other liability as a result of any delay in performing its obligations.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    }
+   ],
+   "plain_warning": "Your protections under standard product safety laws remain in place.",
+   "what_it_means": "The agreement does not remove or reduce any protections you have under German product liability laws.",
+   "what_you_can_do": "No action is needed. This clause protects your statutory rights."
+  },
+  {
+   "id": "F25",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Apart from the cases set out above, our liability shall be limited to typical foreseeable contractual damages in the event of a breach of any of our cardinal contractual duties due to slight negligence.",
+   "start": 30013,
+   "end": 30215,
+   "page": 13,
+   "section": "We can modify the Service, for example: > 8.3 When we may be liable",
+   "chunk_id": "researchgate_terms::c0056",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider caps its liability to foreseeable contractual damages for slight negligence.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Liability for slight negligence is limited to typical foreseeable contractual damages.",
+   "precedents": [
+    {
+     "id": "E271",
+     "text": "Instead, Pinterest’s liability will be limited to foreseeable damages arising due to a breach of material contractual obligations typical for this type of contract.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "If the company makes a minor mistake, you might only get limited compensation.",
+   "what_it_means": "For minor errors that break basic contract duties, ResearchGate will only pay for ordinary, predictable losses, nothing more.",
+   "what_you_can_do": "Do not use the platform for high-risk projects where a system error could cause huge financial loss."
+  },
+  {
+   "id": "F26",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Any other liability on the part of ResearchGate is excluded.",
+   "start": 30441,
+   "end": 30501,
+   "page": 13,
+   "section": "We can modify the Service, for example: > 8.3 When we may be liable",
+   "chunk_id": "researchgate_terms::c0056",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes all other liability.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "All other liability not previously carved out is broadly excluded.",
+   "precedents": [
+    {
+     "id": "E105",
+     "text": "NOTHING IN THESE TERMS OF SERVICE (INCLUDING THE LIMITATION OF LIABILITY PROVISIONS) IS INTENDED TO EXCLUDE OR LIMIT ANY CONDITION, WARRANTY, RIGHT OR LIABILITY WHICH MAY NOT BE LAWFULLY EXCLUDED OR LIMITED.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "You cannot recover money for most types of losses caused by the site.",
+   "what_it_means": "Unless a law strictly forbids it, ResearchGate will not pay for any other losses or damages you experience.",
+   "what_you_can_do": "Keep independent backups of your files so a platform glitch does not harm your work."
+  },
+  {
+   "id": "F27",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "Except as provided below in section 9 (Additional terms for United States residents) with respect to U.S. Users, these Terms shall be governed by the laws of the Federal Republic of Germany, except for its conflicts of laws principles and the CISG (United Nations Convention on the International Sale of Goods).",
+   "start": 31295,
+   "end": 31606,
+   "page": 14,
+   "section": "We can modify the Service, for example: > 8.4 What law applies",
+   "chunk_id": "researchgate_terms::c0058",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider specifies German law as the governing law of the contract.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The agreement selects the laws of Germany, which is a foreign jurisdiction for users living elsewhere.",
+   "precedents": [
+    {
+     "id": "E278",
+     "text": "These Terms shall be governed by the laws of the State of California, without respect to its conflict of laws principles.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E47",
+     "text": "These Terms will be governed by California law except for its conflicts of laws principles.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E107",
+     "text": "If you are a resident of the United States or Canada, these Terms and the relationship between you and Evernote (including any dispute) shall be governed in all respects by the laws of the State of California, United States of America, as they apply to agreements entered into and to be performed entirely within California between California residents, without regard to its conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "German law governs your account unless you live in the United States.",
+   "what_it_means": "Disputes are handled under German rules, which might differ from the legal rights in your home country.",
+   "what_you_can_do": "Be aware that local consumer rules from your home country might not apply if a dispute arises."
+  },
+  {
+   "id": "F28",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "If you are deemed to be a consumer in the sense of Article 6 of EU Regulation 593/2008 and have your habitual residence outside of Germany, provisions which, in the absence of choice, would have been applicable and which cannot, by virtue of law, be derogated from by agreement, shall remain unaffected.",
+   "start": 31608,
+   "end": 31911,
+   "page": 14,
+   "section": "We can modify the Service, for example: > 8.4 What law applies",
+   "chunk_id": "researchgate_terms::c0058",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider clarifies how mandatory consumer choice-of-law rules apply.",
+   "risk_level": "Low",
+   "rule_id": "law.low",
+   "rule_text": "The law of the user's country of residence applies.",
+   "reason": "Mandatory consumer protection laws of the user's country of habitual residence explicitly remain unaffected.",
+   "precedents": [
+    {
+     "id": "E22",
+     "text": "Notwithstanding the foregoing choice of law, a natural person using any of our services for a purpose which can be regarded as being outside their trade or profession (hereinafter also referred to as \"consumer\") can rely on the mandatory provisions of the law of the country where they have their habitual residence (i.e. provisions that, in accordance with the choice-of-law rules of the said country, must apply regardless of this choice-of-law clause; hereinafter: \"Mandatory Provisions\").",
+     "expert_level": "Low",
+     "company": "Booking"
+    },
+    {
+     "id": "E246",
+     "text": "This section shall not deprive you of any mandatory consumer protections under the law of the country to which we direct Services to you, where you have your habitual residence.",
+     "expert_level": "Low",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E215",
+     "text": "As a consumer, You will benefit from any mandatory provisions of the law of the country in which You are a resident.",
+     "expert_level": "Low",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You keep your basic consumer rights if you live in the European Union.",
+   "what_it_means": "Even though German law is used, mandatory consumer protection laws from your own EU country still protect you.",
+   "what_you_can_do": "No action is needed. Your home EU country's consumer laws will continue to protect you."
+  },
+  {
+   "id": "F29",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "Except as provided below in section 9 (Additional terms for United States residents) concerning U.S. Users, the courts of Berlin, Germany shall have sole jurisdiction over any disputes arising out of or in connection with these Terms.",
+   "start": 31949,
+   "end": 32183,
+   "page": 14,
+   "section": "We can modify the Service, for example: > 8.5 Where disputes will be handled",
+   "chunk_id": "researchgate_terms::c0059",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider designates the courts of Berlin, Germany as the exclusive forum for disputes.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "The clause gives exclusive jurisdiction to the courts of Berlin, Germany, requiring foreign users to litigate far from home.",
+   "precedents": [
+    {
+     "id": "E260",
+     "text": "All claims and disputes arising out of the Communications or these Terms shall be brought exclusively in the courts of Santa Clara County, California, and you consent to personal jurisdiction in those courts.",
+     "expert_level": "High",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E279",
+     "text": "If you are not a consumer in the EEA, the exclusive place of jurisdiction for all disputes arising from or in connection with this agreement is San Francisco County, California, or the United States District Court for the Northern District of California and our dispute will be determined under California law.",
+     "expert_level": "High",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E434",
+     "text": "Further, you and Spotify agree to the jurisdiction of the courts listed below to resolve any dispute, claim, or controversy that arises in connection with the Agreements (and any non-contractual disputes/claims arising out of or in connection with them). (",
+     "expert_level": "High",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "You may have to travel to Germany to fight a legal dispute.",
+   "what_it_means": "Unless you live in the US, any court case with ResearchGate must take place in Berlin, Germany.",
+   "what_you_can_do": "Try resolving complaints directly through customer support to avoid expensive travel and foreign legal costs."
+  },
+  {
+   "id": "F30",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "If the User is a merchant, legal person under public law, or special funds under public law, and is either a resident of Germany or resides outside of the European Union (EU), or is resident of another Member State of the EU and is not a consumer in the sense of Article 17 of EU Regulation No. 1215/2012, or has its residence outside of the EU, the courts of Berlin, Germany, shall have sole jurisdiction over any disputes arising out of or in connection with these Terms.",
+   "start": 32451,
+   "end": 32924,
+   "page": 14,
+   "section": "We can modify the Service, for example: > 8.5 Where disputes will be handled",
+   "chunk_id": "researchgate_terms::c0060",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider establishes exclusive jurisdiction in Berlin for non-consumer users.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "The clause establishes sole jurisdiction in the courts of Berlin, Germany for non-consumer users residing outside Berlin or abroad.",
+   "precedents": [
+    {
+     "id": "E260",
+     "text": "All claims and disputes arising out of the Communications or these Terms shall be brought exclusively in the courts of Santa Clara County, California, and you consent to personal jurisdiction in those courts.",
+     "expert_level": "High",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E279",
+     "text": "If you are not a consumer in the EEA, the exclusive place of jurisdiction for all disputes arising from or in connection with this agreement is San Francisco County, California, or the United States District Court for the Northern District of California and our dispute will be determined under California law.",
+     "expert_level": "High",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "Non-consumer users must handle any court cases in Berlin, Germany.",
+   "what_it_means": "If you use the site as a business, organization, or non-consumer, you can only sue or be sued in Berlin courts.",
+   "what_you_can_do": "Check whether your university account classifies you as an individual consumer or an institutional user."
+  },
+  {
+   "id": "F31",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "Statutory provisions regarding exclusive jurisdiction shall remain unaffected.",
+   "start": 32926,
+   "end": 33004,
+   "page": 15,
+   "section": "We can modify the Service, for example: > 8.5 Where disputes will be handled",
+   "chunk_id": "researchgate_terms::c0060",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider clarifies exceptions to the chosen forum clause.",
+   "risk_level": "Medium",
+   "rule_id": "j.medium",
+   "rule_text": "The provider's courts are named but the user may also sue where they live, or the clause is unclear about it.",
+   "reason": "The clause states that statutory provisions regarding exclusive jurisdiction 'shall remain unaffected'. In context with designating Berlin courts, this creates ambiguity or allows statutory exceptions where the user may sue where they live.",
+   "precedents": [
+    {
+     "id": "E309",
+     "text": "that any such party submits to the sole and exclusive jurisdiction of the Courts of the Republic of Ireland and to the application of the law in that jurisdiction (except as otherwise provided by mandatory consumer law provisions), including any party accessing such information or facilities on their own behalf or on behalf of others.",
+     "expert_level": "High",
+     "company": "Ryanair"
+    },
+    {
+     "id": "E435",
+     "text": "In some cases, that jurisdiction will be “exclusive”, meaning that no other countries’ courts can preside over the matter; have jurisdiction; in other cases, the jurisdiction is “non-exclusive”, meaning that other countries’ courts may have jurisdiction as well.",
+     "expert_level": "High",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "You might be able to sue where you live if local laws give you that special right.",
+   "what_it_means": "Even though the rules point to specific courts, mandatory local laws that protect consumers or set court locations still apply over this contract.",
+   "what_you_can_do": "Check your local consumer protection rules or talk to a student legal advisor if you ever need to file a claim."
+  },
+  {
+   "id": "F32",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Notwithstanding anything to the contrary contained herein, our liability to you for any cause whatsoever and regardless of the form of action, will at all times be limited to the amount paid, if any, by you to us for use of the Service over the past twelve (12) months, or one hundred dollars ($100), whichever is greater.",
+   "start": 36316,
+   "end": 36638,
+   "page": 16,
+   "section": "the Service",
+   "chunk_id": "researchgate_terms::c0069",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider places a monetary cap on its liability.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause limits the provider's liability 'for any cause whatsoever and regardless of the form of action' to the amount paid over the past 12 months or $100, capping liability for broad types of claims.",
+   "precedents": [
+    {
+     "id": "E405",
+     "text": "In no event will Snap Group Limited, Snap Inc., or their affiliates’ aggregate liability for all claims relating to the Services exceed the greater of £100 GBP or the amount you paid Snap Group Limited, if any, in the last 12 months.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E200",
+     "text": "IN NO EVENT SHALL GRINDR’S (OR ITS AFFILIATES’, CONTRACTORS’, EMPLOYEES’, AGENTS’, SUPPLIERS’, OR THIRD-PARTY LICENSORS’ OR SUPPLIERS’) TOTAL LIABILITY TO YOU FOR ALL DAMAGES, LOSSES, AND CAUSES OF ACTION ARISING OUT OF OR RELATING TO THIS AGREEMENT OR YOUR USE OF THE GRINDR SERVICES (WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), WARRANTY, OR OTHERWISE) EXCEED THE AMOUNTS PAID BY YOU FOR ACCESSING THE GRINDR SERVICES DURING THE TWELVE (12) MONTHS IMMEDIATELY PRECEDING THE DATE OF YOUR CLAIM OR FIFTY DOLLARS, WHICHEVER IS GREATER.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E157",
+     "text": "To the extent permitted by law, the total liability of Google and its suppliers and distributors for any claims under these terms, including for any implied warranties, is limited to the amount that you paid us to use the Services (or, if we choose, to supplying you with the Services again).",
+     "expert_level": "Medium",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "If the service harms you or loses your work, you can get back at most 100 dollars or what you paid.",
+   "what_it_means": "The company caps the money it owes you for any problem at 100 dollars, or what you paid in the last year, whichever is higher.",
+   "what_you_can_do": "Keep backups of all your research papers and data on your own computer or cloud storage so you do not lose them."
+  },
+  {
+   "id": "F33",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Some laws do not allow the limitation or exclusion of liability, so these limits may not apply to you.",
+   "start": 36639,
+   "end": 36741,
+   "page": 16,
+   "section": "the Service",
+   "chunk_id": "researchgate_terms::c0070",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider explains that limitations of liability may not apply under certain jurisdictions.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The phrase 'these limits may not apply to you' acknowledges that some laws prohibit liability exclusions, but still seeks to limit liability to the extent permitted, leaving the enforceable scope unclear.",
+   "precedents": [
+    {
+     "id": "E143",
+     "text": "SOME STATES DO NOT ALLOW THE EXCLUSION OR LIMITATION OF INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THE ABOVE LIMITATION OR EXCLUSION MAY NOT APPLY TO YOU, IN WHICH CASE SUCH EXCLUSION OR LIMITATION APPLIES TO THE FULLEST EXTENT ALLOWABLE UNDER THE APPLICABLE LAW.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E256",
+     "text": "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF INCIDENTAL, CONSEQUENTIAL, OR SPECIAL DAMAGES, SO THIS EXCLUSION AND LIMITATION MAY NOT APPLY TO YOU.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E495",
+     "text": "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES, SO SOME OR ALL OF THE EXCLUSIONS AND LIMITATIONS IN THIS SECTION MAY NOT APPLY TO YOU.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "The company's spending caps on damages might not apply to you depending on where you live.",
+   "what_it_means": "Some places have consumer protection laws that stop companies from limiting their liability. If your local law forbids these caps, you are protected.",
+   "what_you_can_do": "Check your state or national consumer protection rights if the platform causes you major financial loss."
+  },
+  {
+   "id": "F34",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "However, if you are a resident of the State of New Jersey, these limitations and exclusions do apply to you.",
+   "start": 36742,
+   "end": 36850,
+   "page": 16,
+   "section": "the Service",
+   "chunk_id": "researchgate_terms::c0070",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider enforces the liability limitations specifically against New Jersey residents.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "By stating that limitations and exclusions 'do apply to you' if you reside in New Jersey, the clause enforces broad liability exclusions and monetary caps against those residents.",
+   "precedents": [
+    {
+     "id": "E38",
+     "text": "THESE EXCLUSIONS OR LIMITATIONS WILL APPLY REGARDLESS OF WHETHER OR NOT DROPBOX OR ANY OF ITS AFFILIATES HAS BEEN WARNED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E406",
+     "text": "Some jurisdictions do not allow the exclusion or limitation of certain damages, so some or all of the exclusions and limitations in this section may not apply to you.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E495",
+     "text": "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES, SO SOME OR ALL OF THE EXCLUSIONS AND LIMITATIONS IN THIS SECTION MAY NOT APPLY TO YOU.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "If you live in New Jersey, the strict limits on the company's financial responsibility apply directly to you.",
+   "what_it_means": "The platform explicitly applies all of its damage limits and payout caps to users living in New Jersey, giving you less protection.",
+   "what_you_can_do": "Be aware that you cannot recover large damages if you live in New Jersey, so back up your important materials elsewhere."
+  },
+  {
+   "id": "F35",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "If you have a dispute with one or more Users, you release us (and our affiliates and subsidiaries, and our and their respective officers, directors, employees, and agents) from claims, demands, and damages (actual and consequential) of every kind and nature, known and unknown, arising out of or in any way connected with such disputes.",
+   "start": 36852,
+   "end": 37188,
+   "page": 16,
+   "section": "the Service",
+   "chunk_id": "researchgate_terms::c0070",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user releases the provider from any liability arising out of disputes with other users.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause requires users to release the provider and its affiliates from all claims and damages arising out of disputes with other users, broadly excluding liability relating to third parties.",
+   "precedents": [
+    {
+     "id": "E517",
+     "text": "SUBJECT TO THE FOREGOING, YOU USE THIS WEBSITE AT YOUR OWN RISK AND IN NO EVENT SHALL THE TRIPADVISOR MEDIA GROUP COMPANIES (OR THEIR OFFICERS, DIRECTORS AND AFFILIATES) BE LIABLE FOR ANY DIRECT, INDIRECT, PUNITIVE, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL LOSSSES OR DAMAGES OR ANY LOSS OF INCOME, PROFITS, GOODWILL, DATA, CONTRACTS, USE OF MONEY, OR LOSS OR DAMAGES ARISING FROM OR CONNTECTED IN ANY WAY TO BUSINESS INTERRUPTION OF ANY TYPE ARISING OUT OF, OR IN ANY WAY CONNECTED WITH, YOUR ACCESS TO, DISPLAY OF OR USE OF THIS WEBSITE OR WITH THE DELAY OR INABILITY TO ACCESS, DISPLAY OR USE THIS WEBSITE (INCLUDING, BUT NOT LIMITED TO, YOUR RELIANCE UPON REVIEWS AND OPINIONS APPEARING ON THIS WEBSITE; ANY COMPUTER VIRUSES, INFORMATION, SOFTWARE, LINKED SITES, PRODUCTS, AND SERVICES OBTAINED THROUGH THIS WEBSITE; OR OTHERWISE ARISING OUT OF THE ACCESS TO, DISPLAY OF OR USE OF THIS WEBSITE) WHETHER BASED ON A THEORY OF NEGLIGENCE, CONTRACT, TORT, STRICT LIABILITY, OR OTHERWISE, AND EVEN IF TRIPADVISOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E201",
+     "text": "To the fullest extent permitted by applicable law, You hereby release and forever discharge Us (and Our officers, employees, agents, successors, and assigns) from, and hereby waive and relinquish, each and every past, present and future dispute, claim, controversy, demand, right, obligation, liability, action and cause of action of every kind and nature (including personal injuries, emotional distress, identity theft, death, and property loss and damage), that has arisen or arises directly or indirectly out of, or relates directly or indirectly to, (1) any interactions with, or act or omission of, or User Content provided by, other Grindr Services Users or (2) any third-party site, products, services, and links included on or accessed through the Grindr Service.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You cannot hold the company responsible if you get into a fight or legal problem with another user.",
+   "what_it_means": "If another user harasses you, steals your work, or breaches a deal, you agree not to sue the platform or its staff for it.",
+   "what_you_can_do": "Report bad behavior to platform moderators, but handle serious conflicts directly with the other person."
+  },
+  {
+   "id": "F36",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "In entering into this release, you expressly waive any protections (whether statutory or otherwise) that would otherwise limit the coverage of this release to include only those claims that you may know or suspect to exist in your favor at the time of agreeing to this release.",
+   "start": 37189,
+   "end": 37466,
+   "page": 16,
+   "section": "the Service",
+   "chunk_id": "researchgate_terms::c0071",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user waives legal protections limiting the scope of releases to known claims.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The user expressly waives statutory and other protections that would otherwise limit the release of unknown claims, broadly restricting the provider's liability for unforeseen disputes.",
+   "precedents": [
+    {
+     "id": "E236",
+     "text": "We cannot always prevent this misuse of our Services, and you agree that we are not responsible for any such misuse.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "You give up the right to sue the company for user disputes, even for problems you do not know about yet.",
+   "what_it_means": "Usually, laws protect you from giving up legal claims you do not know about yet. Here, you agree to drop them anyway for user disputes.",
+   "what_you_can_do": "Read dispute policies carefully and address any issues with other members as soon as they happen."
+  },
+  {
+   "id": "F37",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Except as provided in the “Exceptions” section below, if we cannot resolve a Claim informally, any Claim either of us asserts will be resolved only by binding arbitration and not in courts of general jurisdiction.",
+   "start": 39164,
+   "end": 39377,
+   "page": 17,
+   "section": "the Service",
+   "chunk_id": "researchgate_terms::c0074",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider requires disputes to be resolved through binding arbitration instead of courts.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause mandates that unresolved claims must be resolved only by 'binding arbitration and not in courts of general jurisdiction', decided under law.",
+   "precedents": [
+    {
+     "id": "E83",
+     "text": "If you and EA cannot resolve a Dispute informally, you or EA may elect to have the Dispute finally and exclusively resolved by binding arbitration.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E275",
+     "text": "If Pinterest hasn’t been able to resolve the dispute with you informally, we each agree to resolve any claim, dispute, or controversy (excluding claims for injunctive or other equitable relief) arising out of or in connection with or relating to these Terms through binding arbitration or (for qualifying claims) in small claims court.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E116",
+     "text": "Unless you are subject to the Arbitration Agreement set out below, and subject to any applicable laws, if a claim arises between you and Evernote where the total value of such claim is less than US$10,000, the party initiating the claim may elect to have the dispute resolved pursuant to a binding arbitration process that does not require attendance in person.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "You cannot take legal disputes to a standard court; you must use a private decision-maker instead.",
+   "what_it_means": "If you and the company have a serious disagreement you cannot settle, you must hire a private referee called an arbitrator to decide.",
+   "what_you_can_do": "First try solving issues directly with customer support to avoid expensive private dispute proceedings."
+  },
+  {
+   "id": "F38",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "ARBITRATION MEANS THAT YOU WAIVE YOUR RIGHT TO A JURY TRIAL.",
+   "start": 39706,
+   "end": 39766,
+   "page": 17,
+   "section": "the Service",
+   "chunk_id": "researchgate_terms::c0075",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user waives the right to a jury trial by submitting to arbitration.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause explicitly states that arbitration requires users to 'waive your right to a jury trial' under a mandatory binding arbitration scheme.",
+   "precedents": [
+    {
+     "id": "E276",
+     "text": "You agree that, by agreeing to these Terms of Service, the U.S. Federal Arbitration Act governs the interpretation and enforcement of this provision, and that you and Pinterest are each waiving the right to a trial by jury or to participate in a class action.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E496",
+     "text": "The exclusive means of resolving any dispute or claim arising out of or relating to this Agreement (including any alleged breach thereof) or the Service shall be BINDING ARBITRATION administered by JAMS under the JAMS Streamlined Arbitration Rules & Procedures, except as modified by our Arbitration Procedures.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "You give up your right to have a jury or a regular judge decide your legal claims.",
+   "what_it_means": "A private referee makes the final decision on your dispute. You will not get to present your case to a jury of citizens.",
+   "what_you_can_do": "Save copies of all communication and account activity in case you ever need to defend your rights."
+  },
+  {
+   "id": "F39",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Otherwise, the arbitrator’s decision is final and binding on all parties and may be enforced in any federal or state court that has jurisdiction.",
+   "start": 42198,
+   "end": 42343,
+   "page": 18,
+   "section": "Rules. The",
+   "chunk_id": "researchgate_terms::c0080",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider makes the arbitrator's decision final and binding.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause provides that the arbitrator's decision is 'final and binding on all parties' and enforceable in court, establishing binding arbitration.",
+   "precedents": [
+    {
+     "id": "E206",
+     "text": "You and We agree that the arbitrator’s award shall be final and binding, and judgment on the award rendered by the arbitrator may be entered in any court having jurisdiction thereof.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E84",
+     "text": "Any election to arbitrate by one party shall be final and binding on the other.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E117",
+     "text": "If you reside in the United States or are otherwise subject to the US Federal Arbitration Act, you and Evernote agree that any and all disputes or claims that have arisen or may arise between us - except any dispute relating to the enforcement or validity of your, our or either of our licensors’ intellectual property rights - shall be resolved exclusively through final and binding arbitration, rather than in court, except that you may assert claims in small claims court, if your claims qualify.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "You must accept whatever the private referee decides, with almost no chance to appeal the decision.",
+   "what_it_means": "The private arbitrator makes a final ruling. Courts will enforce that decision, and you cannot ask a regular court to review or overturn it.",
+   "what_you_can_do": "Gather strong evidence before starting an arbitration case, because the ruling cannot usually be challenged."
+  },
+  {
+   "id": "F40",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Neither you nor we shall be entitled to join or consolidate claims in arbitration by or against other individuals or entities, or arbitrate any claim as a\n\nrepresentative member of a class or in a private attorney general capacity.",
+   "start": 42344,
+   "end": 42575,
+   "page": 18,
+   "section": "Rules. The",
+   "chunk_id": "researchgate_terms::c0080",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user waives the right to participate in class actions or representative arbitrations.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause prevents users from joining claims or arbitrating as a 'representative member of a class', imposing a binding class-action waiver in arbitration.",
+   "precedents": [
+    {
+     "id": "E117",
+     "text": "If you reside in the United States or are otherwise subject to the US Federal Arbitration Act, you and Evernote agree that any and all disputes or claims that have arisen or may arise between us - except any dispute relating to the enforcement or validity of your, our or either of our licensors’ intellectual property rights - shall be resolved exclusively through final and binding arbitration, rather than in court, except that you may assert claims in small claims court, if your claims qualify.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E84",
+     "text": "Any election to arbitrate by one party shall be final and binding on the other.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "You cannot team up with other users to sue or arbitrate together against the company.",
+   "what_it_means": "If the company harms many people in the same way, you must bring your claim completely alone rather than joining a group lawsuit.",
+   "what_you_can_do": "Keep careful records of your personal losses, since you will have to handle any dispute on your own."
+  },
+  {
+   "id": "F41",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "The U.S. Federal Arbitration Act (including its procedural provisions) is the law that will be applied to determine whether section 9.2 can be enforced and how it should be interpreted.",
+   "start": 44543,
+   "end": 44728,
+   "page": 19,
+   "section": "Accordingly, you > 9.3 Applicable US law",
+   "chunk_id": "researchgate_terms::c0085",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider specifies the Federal Arbitration Act as governing the arbitration clause.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The clause designates the U.S. Federal Arbitration Act to govern whether the arbitration agreement can be enforced and interpreted, applying a specific statutory regime rather than general consumer law.",
+   "precedents": [
+    {
+     "id": "E202",
+     "text": "You and We agree that United States federal law including the Federal Arbitration Act, and (to the extent not inconsistent with or pre-empted by federal law) the laws of the State of California, USA, without regard to conflict of laws principles, will govern all Covered Dispute Matters, except as may be expressly provided in the Special Terms.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Federal arbitration rules decide whether you can be forced into private dispute resolution instead of regular court.",
+   "what_it_means": "United States federal arbitration law determines whether the arbitration agreement is valid and how it works, rather than your local state laws.",
+   "what_you_can_do": "If a major dispute happens, check how federal arbitration rules affect your claim before filing."
+  },
+  {
+   "id": "F42",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "Apart from that, if you are a United States resident, these Terms and our relationship will be governed by Californian law, except for its conflicts of laws principles.",
+   "start": 44730,
+   "end": 44898,
+   "page": 19,
+   "section": "Accordingly, you > 9.3 Applicable US law",
+   "chunk_id": "researchgate_terms::c0085",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider selects California law to govern the agreement for U.S. residents.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The clause specifies that Terms and the parties' relationship are 'governed by Californian law', choosing a specific jurisdiction's law rather than the user's home state or country law.",
+   "precedents": [
+    {
+     "id": "E47",
+     "text": "These Terms will be governed by California law except for its conflicts of laws principles.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E107",
+     "text": "If you are a resident of the United States or Canada, these Terms and the relationship between you and Evernote (including any dispute) shall be governed in all respects by the laws of the State of California, United States of America, as they apply to agreements entered into and to be performed entirely within California between California residents, without regard to its conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "California state laws will apply to your contract, even if you live and study in another state.",
+   "what_it_means": "If you live in the United States, legal rules from California govern your agreement with the company rather than your home state's laws.",
+   "what_you_can_do": "Check if your local state consumer protection laws give you extra rights that override out-of-state rules."
+  },
+  {
+   "id": "F43",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "If you are a United States resident, judicial proceedings that are excluded from the Arbitration Agreement in section 9.2 must be brought in state or federal court in San Francisco, California, unless we both agree to some other location.",
+   "start": 44957,
+   "end": 45195,
+   "page": 20,
+   "section": "Accordingly, you > 9.4 Venue for legal disputes not subject to arbitration",
+   "chunk_id": "researchgate_terms::c0086",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider requires non-arbitrated disputes with U.S. residents to be brought in San Francisco, California.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "The clause requires excluded judicial proceedings to be brought in court in 'San Francisco, California', forcing users residing elsewhere to litigate away from home.",
+   "precedents": [
+    {
+     "id": "E110",
+     "text": "Except where our dispute is being resolved pursuant to an arbitration (as provided below), if you are a resident of the United States or Canada, you agree that any claim or dispute you may have against Evernote must be resolved exclusively by a state or federal court located in San Mateo County, California.",
+     "expert_level": "High",
+     "company": "Evernote"
+    },
+    {
+     "id": "E46",
+     "text": "If the agreement to arbitrate is found not to apply to you or your claim, you agree to the exclusive jurisdiction of the state and federal courts in San Francisco County, California to resolve your claim.",
+     "expert_level": "High",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E42",
+     "text": "You and Dropbox agree that any judicial proceeding to resolve claims relating to these Terms or the Services will be brought in the federal or state courts of San Francisco County, California, subject to the mandatory arbitration provisions below.",
+     "expert_level": "High",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "If you take the company to court, you must travel to San Francisco, California at your own expense.",
+   "what_it_means": "Any court lawsuit that cannot be resolved in arbitration must be filed in San Francisco, California, far from where you might live.",
+   "what_you_can_do": "Consider whether traveling to California is worth the cost before taking any legal action."
+  },
+  {
+   "id": "F44",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "You and ResearchGate both consent to venue and personal jurisdiction in San Francisco, California.",
+   "start": 45196,
+   "end": 45294,
+   "page": 20,
+   "section": "Accordingly, you > 9.4 Venue for legal disputes not subject to arbitration",
+   "chunk_id": "researchgate_terms::c0086",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user consents to the jurisdiction and venue of courts in San Francisco, California.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "Users must consent to 'venue and personal jurisdiction in San Francisco, California', requiring court cases to be held away from where the user lives.",
+   "precedents": [
+    {
+     "id": "E43",
+     "text": "Both you and Dropbox consent to venue and personal jurisdiction in such courts.",
+     "expert_level": "High",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E111",
+     "text": "You agree to submit to the exclusive personal jurisdiction of the courts located within San Mateo County, California (and, for the avoidance of doubt, to exclude the jurisdiction of any other court) for the purpose of litigating all such claims or disputes.",
+     "expert_level": "High",
+     "company": "Evernote"
+    },
+    {
+     "id": "E46",
+     "text": "If the agreement to arbitrate is found not to apply to you or your claim, you agree to the exclusive jurisdiction of the state and federal courts in San Francisco County, California to resolve your claim.",
+     "expert_level": "High",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "You agree that courts in San Francisco have the legal power to judge any court lawsuit involving you.",
+   "what_it_means": "By accepting these terms, you agree to show up in San Francisco courts if there is a trial, giving up your home court advantage.",
+   "what_you_can_do": "Save all terms and contracts, and seek legal guidance on location rules if you face a lawsuit."
+  }
+ ],
+ "stats": {
+  "words": 7196,
+  "pages": 20,
+  "chunks": 87,
+  "passages_scanned": 66,
+  "coverage": 0.734,
+  "read_spans": [
+   [
+    334,
+    787
+   ],
+   [
+    912,
+    1600
+   ],
+   [
+    1602,
+    1831
+   ],
+   [
+    2126,
+    2321
+   ],
+   [
+    2345,
+    2922
+   ],
+   [
+    3629,
+    3948
+   ],
+   [
+    4273,
+    5056
+   ],
+   [
+    5057,
+    5554
+   ],
+   [
+    6176,
+    6976
+   ],
+   [
+    6994,
+    7592
+   ],
+   [
+    7594,
+    8292
+   ],
+   [
+    8294,
+    9021
+   ],
+   [
+    9205,
+    9772
+   ],
+   [
+    9773,
+    10492
+   ],
+   [
+    10493,
+    11144
+   ],
+   [
+    11146,
+    11826
+   ],
+   [
+    11827,
+    12454
+   ],
+   [
+    14053,
+    14759
+   ],
+   [
+    14761,
+    15487
+   ],
+   [
+    15489,
+    15648
+   ],
+   [
+    16337,
+    17101
+   ],
+   [
+    17770,
+    17970
+   ],
+   [
+    20688,
+    22221
+   ],
+   [
+    22222,
+    22829
+   ],
+   [
+    23070,
+    23693
+   ],
+   [
+    24316,
+    24887
+   ],
+   [
+    24889,
+    25482
+   ],
+   [
+    25745,
+    26379
+   ],
+   [
+    26381,
+    26632
+   ],
+   [
+    26662,
+    27240
+   ],
+   [
+    27242,
+    27811
+   ],
+   [
+    27839,
+    28021
+   ],
+   [
+    28055,
+    28471
+   ],
+   [
+    29174,
+    29382
+   ],
+   [
+    29411,
+    30631
+   ],
+   [
+    31295,
+    31911
+   ],
+   [
+    31949,
+    32449
+   ],
+   [
+    32451,
+    33402
+   ],
+   [
+    33704,
+    33924
+   ],
+   [
+    33938,
+    34290
+   ],
+   [
+    34312,
+    34694
+   ],
+   [
+    34751,
+    35308
+   ],
+   [
+    35323,
+    35336
+   ],
+   [
+    35337,
+    36081
+   ],
+   [
+    36082,
+    36638
+   ],
+   [
+    36639,
+    37188
+   ],
+   [
+    37189,
+    37754
+   ],
+   [
+    37755,
+    38385
+   ],
+   [
+    38386,
+    39377
+   ],
+   [
+    39378,
+    40421
+   ],
+   [
+    40435,
+    41013
+   ],
+   [
+    41538,
+    42197
+   ],
+   [
+    42198,
+    42575
+   ],
+   [
+    42595,
+    43477
+   ],
+   [
+    43479,
+    44127
+   ],
+   [
+    44128,
+    44518
+   ],
+   [
+    44543,
+    44898
+   ],
+   [
+    44957,
+    45294
+   ]
+  ],
+  "scanner_raw": 46,
+  "verified_exact": 46,
+  "verified_fuzzy": 0,
+  "rejected_quotes": 0,
+  "merged_duplicates": 2,
+  "rejected_examples": [],
+  "not_assessed": 0,
+  "llm_calls": 0,
+  "llm_cached": 8,
+  "seconds": 1.8
+ },
+ "notice": "This report is generated by AI to help you read the terms. It is not legal advice and may miss or misjudge clauses. Every quote is checked against the document; read the original before deciding.",
+ "document_text": "Terms of Service\n\nLast updated: February 20, 2024\n\nTo help make these terms easy to navigate, the text is broken down into sections covering different topics. You can find an overview of all the sections in the contents. When you visit each section, you’ll find a summary of what it contains and a list of subsections.\n\nIntroduction\n\n● If you live outside of the United States, sections 1 to 8 of these Terms of Service (“Terms”) apply to you.\n\n● If you live in the United States, in addition to sections 1 to 8, section 9 of these Terms applies to you. Section 9 contains additional terms of service for United States residents (“Additional U.S. Terms”), INCLUDING A MANDATORY ARBITRATION CLAUSE IN SECTION 9.2.\n\n● These Terms incorporate the following additional policies (“Policies”):\n\nCommunity Guidelines\n\nStrikes Policy\n\nAppeals Policy\n\nIntellectual Property Policy\n\nUnsolicited Ideas Policy\n\nDefinitions\n\n● “Member” (also referred to as “you” and “your”) – a User who successfully registers for an account on the Service.\n\n● “Member Submission” – any content, article, data, text, image, post, profile information, or other information that a Member adds, creates, uploads, submits, distributes, transmits, sends, shares, or posts, whether privately or publicly, on or to the Service.\n\n● “ResearchGate” (also referred to as “we” and “us”) – ResearchGate GmbH, a German limited liability company.\n\n● “Service”– the services made available at www.researchgate.net and all other websites and properties operated by ResearchGate and all associated applications, including our iOS and Android apps.\n\n● “User” (also referred to as “you” and “your”) – anyone who, as a recipient of the Service, accesses or uses the Service for any purpose.\n\n● “Visitor” (also referred to as “you” and “your”) – an unregistered User of the Service.\n\n1. Agreement 2\n\n2. Our Service 3\n\n3. Content on the Service 4\n\n4. Your conduct 6\n\n5. Community Guidelines and Strikes Policy 9\n\n6. Termination of this agreement 10\n\n7. Changes to this agreement 11\n\n8. Important legal terms 12\n\n9. Additional terms for United States residents 15\n\n1. Agreement\n\nOur Service is available to you provided that you agree to these Terms and our Policies.\n\nAdditionally, you can only access the Service and create an account if you meet our eligibility criteria.\n\n1.1 What terms apply\n\nWe provide the Service as an information society service in the meaning of Article 1(b) of Directive (EU) 2015/1535. Your use of the Service is subject to these Terms, which include the Policies. The Terms become binding on Members once we accept your offer to enter into a binding agreement with us, for example, once you have completed the registration process and we have made your account accessible by you. Visitors may also be asked to agree to these Terms to use certain features. If you do not understand or accept any part of these Terms, you must not use the Service.\n\n1.2 Who can use the Service\n\nThe Service is only available to individual natural persons acting in their professional capacity who are at least 18 years old. You cannot use the Service if you are on a sanctionsrelated list of designated persons maintained by the United Nations Security Council, European Union, or any governmental authority of the United States of America, or are prohibited from receiving the Service under laws applicable to you.\n\nTo register for an account, you must meet our registration criteria, which require you to either register using an email address with a domain of a research institution recognized by us or submit acceptable proof of otherwise being an active researcher. If you don’t meet our registration criteria at the time of registration, we may reject your registration or terminate your membership if we later learn that you successfully registered without meeting our criteria. If you have previously had your membership terminated by us, you may not register for the Service again.\n\n2. Our Service\n\nResearchGate’s mission is to connect the world of science and make research open to all. To achieve this, the Service facilitates discovery, connection, and collaboration, and lets you showcase your research, ideas, and experience.\n\n2.1 Discover and connect with relevant people, entities, and information\n\nYou can use the Service to discover research, discussions, journals, products, services, and collaboration, publishing, learning, development, and career opportunities. As a Member, you can connect and collaborate with other individuals, recruiters, and entities, build a network, exchange knowledge and insights, and engage and interact with the ResearchGate community.\n\nTo be as helpful as possible, the Service takes into account information about you, including information about your career, skills, experience, affiliations, disciplines, location, research output, network, connections, and your and others’ activities on the Service, to personalize your experience and recommend content, people, entities, opportunities, and information that may be relevant and useful to you. We also gather information from external sources, to improve these suggestions and disseminate as much relevant scientific content as possible to drive science forward.\n\nKeeping your profile information accurate and up-to-date helps us to make these recommendations more relevant and useful. For more details about how we make these recommendations and how you can influence your experience, see our Help Center.\n\nFor more information about our processing of personal data, see our Privacy Policy.\n\n2.2 Share your research, ideas, and experience\n\nThe Service enables Members to share their own research-related work, knowledge, professional insights, and ideas by sharing their Member Submissions. Members can also use the Service to showcase their professional identity, including their education, work experience, credentials, skills, journal roles, expertise, and affiliations.\n\nWhile we endeavor to make the Service available as constantly as possible, there may be disruptions or temporary suspension of the Service due to maintenance, security, capacity, or events beyond our control.\n\n3. Content on the Service\n\nWhen using the Service, you may see the content of others or share content of your own. Both of these are subject to a few conditions.\n\n3.1 Third-party content\n\nAs a User of the Service, you may access third-party content made available on the Service.\n\nThird-party content may include Member Submissions, content licensed to us by publishers, or scientific metadata, bibliographic information, or other content that we have sourced from publicly available sources.\n\nThe source of third-party content may be identified next to or in connection\n\nwith the content. You can use third-party content available on the Service in accordance with applicable laws, in particular copyright laws (including any applicable exceptions or limitations), or otherwise in compliance with any applicable license terms.\n\nTrademarks and\n\nlogos displayed on the Service belong to their respective owners.\n\nWe do not represent that third-party content made available on the Service is appropriate or available for use in any particular location. If you choose to access or use the Service, you do so of your own volition and at your own risk. You are responsible for compliance with all applicable local laws, including, if you are in the United States, any applicable export control or foreign assets control regulations, and are solely responsible for any damage or loss to any party resulting from your access to or use of the content.\n\nAll content publicly posted or privately transmitted through the Service is the sole responsibility of the person by whom such content was submitted. We do not endorse and have no control over third-party content made available on the Service. We do not generally monitor content made available on the Service for violations of law or ResearchGate’s policies. We may use automated systems to analyze Member Submissions in order to detect potential copyright infringement based on information and instructions provided to us by rightsholders. Otherwise, we do not manually or automatically preview, review, or filter content, or use algorithmic decision-making for the purpose of content moderation.\n\nTherefore, we do not and cannot, unless notified, have knowledge of possible infringements, inappropriate or inaccurate content, or violations of law caused by Member Submissions.\n\nWe are not liable for such information (Digital Millennium Copyright Act, 17 U.S.C. section 512; Article 6 of Regulation (EU) 2022/2065).\n\nWe will, upon obtaining knowledge about or becoming aware of illegal content, act expeditiously to remove or disable access to such content. To the extent that content collected from third-party sources, including personal data, is made available by ResearchGate on the Service, we are unable to control the legitimacy or accuracy of such content. However, we will review any issues that are reported to us.\n\nOur Help Center provides information about how to report inappropriate, inaccurate, or illegal content, including alleged intellectual property infringements. Section\n\n5 (Community\n\nGuidelines and Strikes Policy) of these Terms describes how we deal with such reports 3.2 Your content If you are a Member, you can add Member Submissions to the Service. You retain all ownership rights in your Member Submissions. However, you grant us a worldwide, nonexclusive, royalty-free, sub-licensable license to use your Member Submissions (including to host, reproduce, distribute, modify, copy, publicly perform or display, translate, and create derivative works of your Member Submissions for the sole purpose of making available and improving our Service. You also grant Users a worldwide, non-exclusive, royalty-free, nontransferable and non-sublicensable license to access your Member Submissions through the Service and use the Member Submissions solely in connection with using the Service.\n\nYour Member Submissions may be displayed next to or in connection with sponsored or commercial content on the Service. For example, your profile information may be displayed in connection with such content if you take an action in relation to that content, such as registering your interest in or recommending it.\n\nTo the extent that you do not have the legal rights to grant these licenses in relation to any Member Submissions, you agree not to upload those Member Submissions. You are responsible for ensuring that the use of your Member Submissions as contemplated by these Terms does not infringe or violate the rights of any third party, including any privacy rights, publicity rights, patent, copyrights, contract rights, or any other intellectual property or proprietary rights. Where your Member Submissions contain personal data, you must have a legal basis to share that personal data. Except where legal exceptions or limitations apply, you represent and warrant that you own or otherwise control any and all rights or licenses required in order to submit or share all content in your Member Submissions on the Service.\n\nYou can end these licenses for a specific Member Submission by deleting that Member Submission from the Service where possible, or generally by closing your account. You may delete your Member Submissions at any time, with some limited exceptions. For example, you may be unable to delete a question if it has been answered, because this content may be valuable for others and its deletion may result in deletion of others’ Member Submissions. Please be aware that we may continue to display some Member Submissions\n\nafter you close your account, including metadata and abstracts on publication pages you created, labs you created, and posts that form part of a discussion thread. If you sent any private messages, the recipients will still have access to the message content.\n\nYou understand that, subject to your Privacy Settings, your profile information, account activity, and Member Submissions may be visible to and shared with third parties, including other Members (including recruiters) and/or Visitors, and that we cannot and do not control any such third parties. For information about what personal data we process and how we use the data, please see our Privacy Policy.\n\nAny idea, information, or feedback you submit to us without our specific request is subject to our Unsolicited Ideas Policy.\n\n4. Your conduct\n\nTo make sure ResearchGate is a constructive and civil space dedicated to research, you agree to follow some basic rules.\n\n4.1 Integrity and authenticity\n\nAs we strive to connect the world of science and make research open to all, we think it’s critical that our Members stay accountable for their opinions and actions. For this reason you agree to:\n\n● Identify yourself using only your real name and, if you choose to use a profile photo, only use a real photo of you and you alone.\n\n● Keep your personal data accurate and up-to-date. Do not accept, adopt, or post any content that falsely or misleadingly implies incorrect or inaccurate information about you, including your roles, authorship, biographical facts, research, qualifications, credentials, work experience, achievements, or the like.\n\n● Only affiliate yourself with institutions that you have an affiliation with, and keep your current affiliation on your profile up-to-date.\n\n● Only register for one account for yourself. Do not register for or operate an account after you have had an account restricted, suspended, or terminated, register for or operate an account for a third party or on behalf of an entity, or circumvent our registration criteria or assist a third party to do so.\n\n● Use a strong password and keep it confidential. Do not give others access to your account or transfer your account to anyone else.\n\n● Only connect your account with email addresses that belong to you as an individual. Do not use a non-personal email address, such as a generic company email address.\n\n4.2 Safety and security\n\nWe want people to always feel safe and secure while they use ResearchGate. With that in mind, you agree not to:\n\n● Annoy, harass, abuse, troll, degrade, disparage, shame, insult, bully, intimidate, threaten, attack, stalk, exploit, or send unwelcome communications to others (including ResearchGate), including unwanted romantic advances.\n\n● Share private communications, personal data of minors, or personal or sensitive data of any other person without a legal basis to do so. This includes sharing someone’s private information online without their permission, sometimes called doxing.\n\n● Share confidential or proprietary information, trade secrets, or any information you do not have a right to share.\n\n● Share files, programs, or software that contain viruses, worms, or harmful code, or otherwise pose a risk of compromising others’ online data or security, including through malicious software or websites, browser extensions, or mobile applications.\n\n● Employ any mechanisms, devices, software, scripts, robots, or any other means or processes (including crawlers, browser plugins, add-ons, or any other technology) when using the Service, or use any such means to access, scrape or copy content, data, or profiles on or from the Service.\n\n● Access, process, harvest, store, or otherwise use any other person's personal data for any purpose other than the natural purpose of such data being made available within the Service.\n\n● Access content or data on the Service at an unusually high rate or attempt to access any content or data you do not have permission or eligibility to access.\n\n4.3 Inappropriate, harmful, or dangerous content\n\nWe want to cultivate a professional, collaborative, and respectful community environment, where every researcher is empowered to do their best work. You therefore agree not to:\n\n● Post anything explicit, derogatory, discriminatory, shocking, graphic, objectionable, offensive, sexually suggestive, immoral, potentially harmful, or potentially dangerous, including demonstrably false claims, disinformation, misinformation, or harmful health claims.\n\n● Disseminate content that poses a risk of intimidating groups of a population, destabilizing political or social structures, or leading to a threat to public security or public health.\n\n● Engage in hateful conduct or share hate speech, including any content that\n\nattacks, denigrates, or promotes violence against people, a group, or class based on their actual or perceived race, color, ethnicity, national origin, political or religious affiliation, sexual orientation, sex, gender, gender identity, gender expression, age, immigration status, disabilities, or diseases.\n\n● Post content containing nudity, or share any pornographic or sexually explicit, suggestive, or inappropriate materials, or content that sexually exploits or endangers children or otherwise violates any applicable legislation for the protection of minors.\n\nContent containing nudity may be permissible where the primary purpose is scientific and the content isn’t gratuitous.\n\n● Share any content that glorifies, incites, or calls for harm or violence of any kind, or praises, supports, legitimizes, or downplays violence, violent actors, or violent events.\n\n● Post or share anything that encourages, threatens, or amounts to commission of a crime, condones, denies, or trivializes crimes of genocide, crimes against humanity, war crimes, or crimes against peace, or that represents, praises, supports, or legitimizes ideologies, organizations, or individuals that engage in or promote violence, organized crime, extremism, hate, or terrorism, including any unconstitutional, terrorist, or former National Socialist (i.e. Nazi) organizations.\n\n● Post or share anything that otherwise does not comply with any applicable laws, regulations, or other legally binding obligations, promotes illegal activity, or infringes the legal rights of others.\n\n4.4 Deceptive or commercial practices\n\nResearchGate is a home for researchers to share and discover research and build valuable connections. To help keep a research-focused environment, you agree not to:\n\n● Post or share anything false, inaccurate, dishonest, fraudulent, misleading, manipulative, deceptive, defamatory, or libelous.\n\n● Use the Service to harm others or their careers or business prospects, or to air personal or legal grievances or disputes.\n\n● Misuse the Service or its features, for example by adding inaccurate, unrelated, outdated or non-research-related information, creating publication pages for research you did not author, or posting content whose primary purpose is to drive Users to properties outside\n\nof the Service.\n\n● Act unprofessionally or inappropriately, including by posting broad, vague, irrelevant, repetitive, untargeted, off-topic, or non-scientific content.\n\n● Distribute, send, post, trigger, or promote advertising or commercial, promotional, or spam-like content, including incentivized endorsements, job offers, business proposals, junk mail, phishing schemes, deceptive or excessive messages or notifications, exam dumps, or game hacks.\n\n● Publish, share, sell, license, commercialize, or make available information that is provided within the Service to any third party outside the Service, unless such a distribution or disclosure is intended within the scope of and in accordance with the Service. Information made available within the Service is not to be commercialized by Users in any way.\n\n● Commercialize any ResearchGate application or any information or software associated with such application.\n\n● Sell, license, or purchase data obtained from ResearchGate or our Service.\n\n● Post excessively within a short timeframe, overburden or interfere with the working, integrity, or appearance of our Service, or impose an unreasonable or disproportionately large load on our infrastructure.\n\n● Block, overwrite, modify, or copy the Service.\n\n● Post or fulfill requests for potentially unauthorized copyrighted material or pirated or cracked versions of software, or promote any form of hacking or cracking.\n\n● Attempt to manipulate our Service’s algorithms, features, or functionalities for unfair advantage, such as to boost content visibility unfairly or game the system for recommendations, followings, or the like.\n\n● Impose an unreasonable or disproportionate administrative burden on ResearchGate, including by sending us a disproportionate amount of communications or reports.\n\n● Misuse any reporting, complaint, or appeals process, including by submitting manifestly unfounded notices, complaints, or appeals.\n\n5. Community Guidelines and Strikes Policy\n\nOur Community Guidelines set the tone for what behavior and content is encouraged on ResearchGate, and what we consider inappropriate. If you violate the guidelines or these Terms, we may take action on your content or account and apply a strike under our Strikes Policy.\n\nGenerally, if we receive a report that content or conduct on the Service violates these Terms, our Community Guidelines, or the law, the reported content or conduct will be\n\nreviewed by a human.\n\nIf, following our review of content or conduct, we consider there are objective reasons to believe that it violates these Terms, our Community Guidelines, or the law, or may expose us, a User, or third parties to harm, potential legal liability, or regulatory impacts, we may take action. The action we take may include:\n\n● Disabling public access to, removing, deleting, blocking, modifying, demoting, or reformatting content.\n\n● Sending a warning to any involved parties or issuing a strike in accordance with our Strikes Policy.\n\n● Suspending a Member’s account access.\n\n● Permanently disabling a Member’s access to their account.\n\nIn determining whether to take action and when applying our Strikes Policy, we will take into account the context, nature, and severity of the event, the rights and legitimate interests of all parties involved, the intent of any actors where it can be reasonably identified, and any previous relevant events.\n\nIf we take action on your content or account, we will notify you what action was taken and the reason why it was taken. We may not notify you of action taken on your content or account, or of our decision following a report or appeal, where we are prohibited from doing so for legal reasons, or it would be unreasonable to do so, bearing in mind the interests of the parties.\n\nIf we decide to take action on your content or account, or we decide not to remove content that you reported as being illegal, and you believe our decision was made in error, you may be able to request an appeal in accordance with our Appeals Policy. In such a case, we will reassess our original decision and notify you of the outcome of our review. Our Appeals Policy also describes other remedies that may be available to you.\n\nIf you frequently submit manifestly unfounded reports or appeals, we may suspend the processing of your reports and appeals.\n\n6. Termination of this agreement\n\nYou are free to terminate this agreement at any time. We can also terminate this agreement with notice or without notice for good cause.\n\nAs a Member, you can terminate this agreement at any time without cause by deleting your account. If you ask us to delete your account for you, we may require that you verify your\n\nidentity before we agree to do so, to protect you and others from accidental or unauthorized account deletion.\n\nIn the interests of data privacy and security, we may delete your account in accordance with our Privacy Policy.\n\nWe may terminate this agreement without cause with a notice period of 30 days.\n\nWe are also entitled to immediate extraordinary termination for good cause at any time.\n\nExtraordinary termination for good cause is defined as an event that makes it unacceptable for the terminating party to continue the agreement until the end of the termination period, taking into account all circumstances of the individual case and weighing up the interests of both parties. A good cause for ResearchGate includes, but is not limited to, the following events:\n\n● You repeatedly or materially fail to comply with any applicable legal provision, a contractual obligation of these Terms, or our Community Guidelines.\n\n● Our reputation is substantially impaired by your online presence.\n\n● You have revoked a consent given under data protection law or objected to further processing of your personal data.\n\n● You expose ResearchGate, yourself, or any third party to potential harm, risk, legal liability, or regulatory impacts.\n\n● A legal requirement or court order requires us to terminate.\n\n● We have good reason to believe your account is not under the control of the person identified in your profile, or is under the control of a person or group of persons operating multiple accounts.\n\nIn the event of termination by ResearchGate, we may either delete your account or disable your access to your account. In the event of termination, the following shall survive:\n\n● The ability of ResearchGate and Users to access, use, and share your Member Submissions in accordance with these Terms and applicable laws, when appropriate.\n\n● Our right to retain your account data in accordance with our Privacy Policy, for example to defend legal claims.\n\n● Your ability to access the Service as a Visitor, in which case these Terms will continue to apply to such use, to the extent applicable.\n\n● Sections 1 (Agreement), 3 (Content on the Service), 4 (Your conduct), 6 (Termination of this agreement), 7 (Changes to this agreement), 8 (Important legal terms), 9 (Additional terms for United States residents) of these Terms.\n\n7. Changes to this agreement\n\nWe can change the Service and these Terms in some circumstances.\n\n7.1 Changes to our Service\n\nWe can modify the Service, for example:\n\n● Where it is technically necessary to do so or to adapt to technological advancements.\n\n● To introduce new features that enhance the Service or discontinue existing ones.\n\n● If we are required to comply with applicable law, a legal order, or a decision by a government authority.\n\n● To prevent abuse or harm or mitigate any potential safety or security issues.\n\n● If the modification is beneficial to Users or is of a purely technical or process-related nature without any material impact on Users.\n\nWe will only change or stop offering any part of the Service for valid reasons, taking into account the reasonable expectations of Users as a whole, and any potential impact on them. We will provide reasonable notice of such changes where appropriate.\n\n7.2 Changes to these Terms\n\nWe may change these Terms from time to time, for example, to clarify the Terms, reflect changes in our Service, and/or reflect changes in the law. You will become subject to the new terms if you explicitly agree to them, or if we provide you with notice of the changes.\n\nWe will provide such notice by sending you an email and/or notifying you on the Service.\n\nYou are obliged to check your emails and account regularly for such notice. In the notice, we will inform you of the new terms and the material changes, your right to object to the changes, and the deadline to object.\n\nUnless we state otherwise, the changes will become effective thirty days from the day they are posted. To object to the changes, you must delete your account and discontinue using the Service before the changes take effect. You can also notify us that you object before the changes take effect, in which case we may terminate our agreement with you and delete your account in accordance with section 6 (Termination of this agreement).\n\nIn applying this procedure, we will not make any changes that materially affect the contractual balance between you and ResearchGate.\n\n8. Important legal terms\n\nAs with all contracts, some legal terms are important to highlight. These terms describe, for example, when we may be liable, when you may need to indemnify us, and what law applies.\n\n8.1 Your indemnification of us\n\nYou will indemnify and hold ResearchGate (including our affiliates and subsidiaries, and our and their respective officers, directors, employees, and agents) harmless from\n\nany claim or demand, including reasonable legal fees, made by any third party due to or arising out of your Member Submissions, breach of these Terms, improper use of the Service, breach of any law, or violation of the rights of a third party.\n\n8.2 Our intellectual property\n\nThe software running the Service, site design and content, logos, and other graphics, as well as the database, are protected by copyright, trademark, and other intellectual property laws in multiple jurisdictions. We reserve all of our intellectual property rights in the Service.\n\nIf you download the ResearchGate app, ResearchGate grants you a personal, worldwide, royalty-free, non-assignable, non-sublicensable, non-transferable, and non-exclusive license to use the software as part of the Service. This license is for the sole purpose of enabling you to use and enjoy the benefit of the Service as provided by ResearchGate, in the manner permitted by these Terms. You are not allowed to copy, modify, distribute, sell, or lease any part of the software, or to reverse-engineer or attempt to extract the source code of the software, unless laws prohibit these restrictions.\n\n8.3 When we may be liable\n\nWe may be liable without limitation for damages resulting from injury to life, limb, or health that occur due to a breach of duty by ResearchGate or one of its legal representatives or vicarious agents. We may also be liable without limitation for damages owing to a lack of a characteristic warranted by ResearchGate or due to malicious conduct by ResearchGate. In addition, we may be liable without limitation for damages due to intent or gross negligence by ResearchGate or one of its legal representatives or vicarious agents.\n\nLiability under the German Product Liability Act remains unaffected.\n\nApart from the cases set out above, our liability shall be limited to typical foreseeable contractual damages in the event of a breach of any of our cardinal contractual duties due to slight negligence. Cardinal contractual duties are an abstract description of those obligations whose fulfillment is indispensable for the proper implementation of an agreement and on whose fulfillment the contracting parties can usually rely. Any other liability on the part of ResearchGate is excluded.\n\nWe shall not be a contracting party to any agreements entered into by Users with other Users or any third party via the Service. Users are solely responsible for the\n\nexecution and/or fulfillment of agreements they enter into. We shall not be held liable for breaches of duty in relation to such agreements. If there is a dispute between you and a third party, you agree that ResearchGate assumes no responsibility and is under no obligation to become involved.\n\nThe Service may contain links to third-party properties that are not owned or controlled by ResearchGate. We have no control over, and assume no responsibility for, such properties.\n\nWe recommend that you proceed with caution when leaving the Service, and review any applicable terms and privacy policies.\n\n8.4 What law applies\n\nExcept as provided below in section 9 (Additional terms for United States residents) with respect to U.S. Users, these Terms shall be governed by the laws of the Federal Republic of Germany, except for its conflicts of laws principles and the CISG (United Nations Convention on the International Sale of Goods).\n\nIf you are deemed to be a consumer in the sense of Article 6 of EU Regulation 593/2008 and have your habitual residence outside of Germany, provisions which, in the absence of choice, would have been applicable and which cannot, by virtue of law, be derogated from by agreement, shall remain unaffected.\n\n8.5 Where disputes will be handled\n\nExcept as provided below in section 9 (Additional terms for United States residents) concerning U.S. Users, the courts of Berlin, Germany shall have sole jurisdiction over any disputes arising out of or in connection with these Terms. This does not apply if the User is deemed to be a consumer in the sense of Article 17 of EU Regulation No.\n\n1215/2012 and is residing in a Member State of the EU; in this case, the international jurisdiction is governed by Article 18 of EU Regulation No. 1215/2012.\n\nIf the User is a merchant, legal person under public law, or special funds under public law, and is either a resident of Germany or resides outside of the European Union (EU), or is resident of another Member State of the EU and is not a consumer in the sense of Article 17 of EU Regulation No. 1215/2012, or has its residence outside of the EU, the courts of Berlin, Germany, shall have sole jurisdiction over any disputes arising out of or in connection with these Terms.\n\nStatutory provisions regarding exclusive jurisdiction shall remain unaffected.\n\nThe EU Commission provides an Online Dispute Resolution (ODR) platform for the out-ofcourt resolution of disputes concerning contractual obligations with consumers (as defined in Article 4 of EU Directive No 11/2013). You can find the link to this platform here. We do not participate in such ODR.\n\nWe do not use alternative dispute resolution (ADR) procedures to resolve disputes with consumers.\n\n8.6 No waiver\n\nIf ResearchGate does not act to enforce a breach of these Terms, that does not mean ResearchGate has waived its rights to enforce these Terms.\n\n8.7 Assignment\n\nWe may transfer all or part of this agreement to an affiliate or, if ResearchGate is sold, to a third party.\n\n8.8 Severance\n\nIf any provision or portion of these Terms is held to be or becomes invalid, illegal, or unenforceable, the validity, legality, and enforceability of the remaining provisions shall not in any way be affected or impaired.\n\n8.9 Notice\n\nAny administrative emails from ResearchGate will be sent to your current primary email address listed for your account. You must keep this email address up-to-date. In the event this address is not valid, or for any reason not capable of receiving our email, our dispatch of the email containing any notice will nonetheless constitute effective notice.\n\n8.10 Miscellaneous\n\nThese Terms are only available and binding in this English-language version.\n\n9. Additional terms for United States residents\n\nThe following Additional U.S. Terms apply only to United States residents and apply in addition to the Terms set out above. To the extent the Additional U.S. Terms are inconsistent with any previous Terms, the following Additional U.S Terms shall prevail.\n\n9.1 No warranty, release, and limitation of liability\n\nThe Service is provided \"as is\" and we disclaim any and all representations and warranties, whether express or implied, including, but not limited to, implied warranties of title, merchantability, fitness for any particular purpose, or non-infringement. We do not promise any specific results, effects, or outcomes from the use of the Service. We do not represent or warrant that the Service and the data and information provided are accurate, up-to-date, complete, or reliable.\n\nYou acknowledge and agree that you assume full responsibility for your use of\n\nthe Service\n\nand the data. Recognizing such, you understand and agree that, to the fullest extent permitted by applicable law, neither we (and our affiliates and subsidiaries, and our and their respective officers, directors, employees, and agents) nor any of our suppliers or licensors will be liable to you for any direct, indirect, incidental, special, consequential, punitive, exemplary, or other damages of any kind, including without limitation damages for loss of profits, goodwill, use, data or other tangible or intangible losses or any other damages based on contract, tort (including but not limited to negligence), strict liability, or any other theory (even if we have been advised of the possibility of such damages), resulting from your use of or inability to use the Service and/or the data; unauthorized access to or alteration of your transmissions or data; any actions we take or fail to take as a result of communications you send us; human errors; viruses; or technical malfunctions.\n\nNotwithstanding anything to the contrary contained herein, our liability to you for any cause whatsoever and regardless of the form of action, will at all times be limited to the amount paid, if any, by you to us for use of the Service over the past twelve (12) months, or one hundred dollars ($100), whichever is greater. Some laws do not allow the limitation or exclusion of liability, so these limits may not apply to you. However, if you are a resident of the State of New Jersey, these limitations and exclusions do apply to you.\n\nIf you have a dispute with one or more Users, you release us (and our affiliates and subsidiaries, and our and their respective officers, directors, employees, and agents) from claims, demands, and damages (actual and consequential) of every kind and nature, known and unknown, arising out of or in any way connected with such disputes. In entering into this release, you expressly waive any protections (whether statutory or otherwise) that would otherwise limit the coverage of this release to include only those claims that you may know or suspect to exist in your favor at the time of agreeing to this release.\n\n9.2 Agreement to arbitrate, class action waiver and release This section only applies to Users in the United States.\n\nPLEASE READ THIS SECTION CAREFULLY – IT MAY SIGNIFICANTLY AFFECT YOUR LEGAL RIGHTS, INCLUDING YOUR RIGHT TO FILE A LAWSUIT IN COURT AND TO HAVE A JURY HEAR YOUR CLAIMS. In order to expedite and control the cost of disputes, you and we agree that any legal or equitable claim arising out of or relating in any way to\n\nyour use of the\n\nService or these Terms, and the formation, validity, enforceability, scope, or applicability of these Terms, including this section 9.2 (referred to as a “Claim”) will be resolved as follows:\n\nInformal Resolution. We will first try to resolve any Claim informally.\n\nAccordingly, neither of us may start a formal proceeding (except for Claims described in the “Exceptions” section below) for at least 30 days after one of us notifies the other of a Claim in writing. Notice of the Claim will include a brief written statement that sets forth the name, address, and contact information of the party giving it, the facts giving rise to the dispute, claim, or controversy, and the relief requested. You will send your notice by email to support[at]researchgate.net AND to this address: ResearchGate GmbH, Chausseestr.\n\n20,\n\n10115 Berlin, Germany. We will send our notice by email to the email address associated with your account. Notwithstanding the foregoing, the notice and 30-day negotiation period required by this paragraph shall not apply, however, to disputes, claims, or controversies concerning patents, copyrights, moral rights, trademarks, and trade secrets, and claims of piracy or unauthorized use of the Service.\n\nFormal Resolution. Except as provided in the “Exceptions” section below, if we cannot resolve a Claim informally, any Claim either of us asserts will be resolved only by binding arbitration and not in courts of general jurisdiction. The arbitration will be conducted under the rules of JAMS that are in effect at the time the arbitration is initiated (referred to as the “JAMS Rules”) and under the rules set forth in these Terms. If there is a conflict between JAMS Rules and the rules set forth in these Terms, the rules set forth in these Terms will govern. ARBITRATION MEANS THAT YOU WAIVE YOUR RIGHT TO A JURY TRIAL. You may, in arbitration, seek any and all remedies otherwise available to you pursuant to your state’s law.\n\n(a) Personal Users. If you are a User who uses the Service solely for your own personal, noncommercial use, and not in a professional capacity and you decide to initiate arbitration on your own behalf as a living person (“Personal User”), we agree to reimburse your arbitration initiation fee, and any additional deposit required by JAMS to initiate your arbitration. We also agree to pay the costs of the arbitration proceeding. Other fees, such as attorney’s fees and expenses of travel to the arbitration, will be paid in accordance with JAMS\n\nRules. The\n\narbitration will be held at a location in your hometown area unless you and we both agree to another location or telephonic arbitration. To start an arbitration, you or we must do the following things:\n\n● Write a Demand for Arbitration. The demand must include a description of the Claim and the amount of damages sought to be recovered. You can find a copy of a Demand for Arbitration at www.jamsadr.com.\n\n● Send three copies of the Demand for Arbitration, plus the appropriate filing fee, to: JAMS, 500 North State College Blvd., Suite 600, Orange, CA 92868 (1-800-352- 5267).\n\n● Send one copy of the Demand for Arbitration to us at: ResearchGate GmbH, Chausseestr. 20, 10115 Berlin, Germany.\n\n(b) Professional Users. If you are a User who uses the Service in a professional capacity in connection with an educational institution or legal entity (“Professional User”) and you decide to initiate arbitration associated with your professional use of the Service, you will be required to pay the arbitration initiation fee as well as any additional deposit required by JAMS to initiate your arbitration. You also agree to pay the costs of the arbitration proceeding. Other fees, such as attorney’s fees and expenses of travel to the arbitration, will be paid in accordance with JAMS Rules. The arbitration will be held in San Francisco, California unless you and we both agree to another location or telephonic arbitration. To start an arbitration, you or we must do the following things:\n\n● Send one copy of the Demand for Arbitration to us at ResearchGate GmbH, Chausseestr. 20, 10115 Berlin, Germany.\n\nSpecial Rules. In the arbitration proceeding, the arbitrator has no authority to make errors of law and any award may be challenged if the arbitrator does so. Otherwise, the arbitrator’s decision is final and binding on all parties and may be enforced in any federal or state court that has jurisdiction. Neither you nor we shall be entitled to join or consolidate claims in arbitration by or against other individuals or entities, or arbitrate any claim as a\n\nrepresentative member of a class or in a private attorney general capacity.\n\nAccordingly, you\n\nand we agree that the JAMS Class Action Procedures do not apply to our arbitration. A court may sever any portion of section 9.2 that it finds to be unenforceable, except for the prohibition on class, representative, and private attorney general arbitration.\n\nExceptions. Notwithstanding the foregoing, disputes, claims, or controversies concerning patents, copyrights, moral rights, trademarks, and trade secrets and claims of piracy or unauthorized access of the Service, including disputes involving a violation of the Communications Act of 1934, 47 U.S.C. § 605, or the Digital Millennium Copyright Act, 17 U.S.C. § 1201, or the Electronic Communications Privacy Act, 18 U.S.C. §§ 2510-2521, or any other statement or law governing theft of service, shall not be subject to arbitration as set out in this section 9.2 and may be decided only by a court of competent jurisdiction.\n\nMoreover, you may choose to pursue your claim in small claims court where jurisdiction and venue over ResearchGate and you otherwise qualify for such small claims court and where your claim does not include a request for any type of equitable relief.\n\nPersonal User right to opt out. If you are a Personal User, you have the right to opt out and not be bound by the binding arbitration requirement by sending written notice of your decision to opt out to the email address support[at]researchgate.net. The notice must be sent within 30 days of the initial effective date of these Terms for you, or your first use of the Service, whichever is later. If you opt out of the binding arbitration requirement, we also will not be bound by the requirement. Professional Users may not opt out of the binding arbitration requirements.\n\nChanges to this section. We will provide 30 days’ notice of any changes to this section.\n\nChanges will become effective on the 30th day, and will apply prospectively only to any claims arising after the 30th day.\n\n9.3 Applicable US law\n\nThe U.S. Federal Arbitration Act (including its procedural provisions) is the law that will be applied to determine whether section 9.2 can be enforced and how it should be interpreted.\n\nApart from that, if you are a United States resident, these Terms and our relationship will be governed by Californian law, except for its conflicts of laws principles.\n\n9.4 Venue for legal disputes not subject to arbitration\n\nIf you are a United States resident, judicial proceedings that are excluded from the Arbitration Agreement in section 9.2 must be brought in state or federal court in San Francisco, California, unless we both agree to some other location. You and ResearchGate both consent to venue and personal jurisdiction in San Francisco, California."
+}

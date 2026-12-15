@@ -1,0 +1,870 @@
+{
+ "doc_id": "facebook_terms",
+ "title": "facebook_terms",
+ "source": "data\\tos_samples\\facebook_terms.txt",
+ "analysed_at": "2026-12-12 19:17",
+ "settings": {
+  "model": "gemini-3.8-flash",
+  "agents": 3,
+  "retrieval": "hybrid(lexical+gemini), top 10 per category",
+  "chunk_tokens": 150,
+  "overlap": 0.15,
+  "thinking": "default"
+ },
+ "grade": "D",
+ "grade_reason": "The terms are uneven, with important issues. Based on 2 high-risk areas (Broad licence to your content, Jurisdiction) and 8 medium-risk areas (Choice of law, Content removal, Contract by using, Limitation of liability, Sharing or selling personal data, Tracking and profiling, Unilateral change, Unilateral termination).",
+ "points": 22,
+ "category_levels": {
+  "tracking": "Medium",
+  "data_sharing": "Medium",
+  "cr": "Medium",
+  "ter": "Medium",
+  "ch": "Medium",
+  "content_license": "High",
+  "use": "Medium",
+  "ltd": "Medium",
+  "j": "High",
+  "law": "Medium"
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "category": "tracking",
+   "category_name": "Tracking and profiling",
+   "quote": "We use your personal data to help determine which personalised ads to show you.",
+   "start": 1606,
+   "end": 1685,
+   "page": 1,
+   "section": "Overview",
+   "chunk_id": "facebook_terms::c0002",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Meta uses personal data to profile users and target ads.",
+   "risk_level": "Medium",
+   "rule_id": "tracking.medium",
+   "rule_text": "Tracking or profiling for ads, with settings or an opt-out.",
+   "reason": "The clause states that personal data is used to determine personalised ads. As it profiles users for advertising without specifying cross-site tracking or precise location in the text, it falls under medium risk.",
+   "precedents": [],
+   "plain_warning": "The company watches your activity to show you targeted advertisements.",
+   "what_it_means": "The platform studies your personal information to figure out what you like. Then, it picks specific ads to show you based on what it learned about you.",
+   "what_you_can_do": "Go to your Ad Preferences in your account settings to limit how your data is used for ads."
+  },
+  {
+   "id": "F2",
+   "category": "data_sharing",
+   "category_name": "Sharing or selling personal data",
+   "quote": "To operate our global services and enable you to connect with people around the world, we need to transfer, store and distribute content and data to our data centres, partners, service providers, vendors and systems around the world, including outside your country of residence.",
+   "start": 8636,
+   "end": 8914,
+   "page": 3,
+   "section": "Overview > 1.9 Ensuring access to our services:",
+   "chunk_id": "facebook_terms::c0016",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Meta shares and distributes user data to external partners and vendors globally.",
+   "risk_level": "Medium",
+   "rule_id": "data_sharing.medium",
+   "rule_text": "Data is shared with partners or affiliates for stated purposes, or with an opt-out.",
+   "reason": "The clause permits transferring and distributing content and data to partners, service providers, and vendors for the stated purpose of operating global services.",
+   "precedents": [],
+   "plain_warning": "Your personal data and posts can be sent to other companies and servers across the world.",
+   "what_it_means": "To run its global network, the company sends and stores your information on servers and with outside partners in other countries, which may have different privacy rules.",
+   "what_you_can_do": "Check your privacy settings to limit who can see what you share, or download a copy of your data."
+  },
+  {
+   "id": "F3",
+   "category": "tracking",
+   "category_name": "Tracking and profiling",
+   "quote": "We use your personal data, such as information about your activity and interests, to show you personalised ads and sponsored content that may be more relevant to you.",
+   "start": 9493,
+   "end": 9659,
+   "page": 4,
+   "section": "Overview > 2. How our services are funded",
+   "chunk_id": "facebook_terms::c0017",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Meta tracks user activity and interests to profile users and target sponsored content.",
+   "risk_level": "Medium",
+   "rule_id": "tracking.medium",
+   "rule_text": "Tracking or profiling for ads, with settings or an opt-out.",
+   "reason": "The clause states that personal data such as user activity and interests is used to show personalised ads and sponsored content, establishing profiling for advertising without mentioning cross-site tracking or precise location data.",
+   "precedents": [],
+   "plain_warning": "The service tracks what you do and like to pick ads and sponsored posts for you.",
+   "what_it_means": "The platform looks at your interests and how you use the app. It uses this info to decide which paid ads and promotions you see on your feed.",
+   "what_you_can_do": "Review your ad topic settings to hide ads about subjects you do not want to see."
+  },
+  {
+   "id": "F4",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "We can remove or restrict access to content that is in violation of these provisions.",
+   "start": 14731,
+   "end": 14816,
+   "page": 5,
+   "section": "Overview > 3.2 What you can share and do on Meta Products",
+   "chunk_id": "facebook_terms::c0026",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Meta can delete or restrict access to user content violating the rules.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "The clause specifies a clear condition for removing content, restricting removal to content that is 'in violation of these provisions'.",
+   "precedents": [
+    {
+     "id": "E121",
+     "text": "We can remove or block content that is in breach of these provisions.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    }
+   ],
+   "plain_warning": "The company can take down or hide your posts if you break their rules.",
+   "what_it_means": "If anything you post goes against the platform's terms or community guidelines, the company can delete it or stop other people from seeing it.",
+   "what_you_can_do": "Read the community standards so you know the posting rules, and keep backups of important photos or text."
+  },
+  {
+   "id": "F5",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We can also suspend or disable your account for conduct that violates these provisions, as provided in Section 4.2.",
+   "start": 14817,
+   "end": 14932,
+   "page": 5,
+   "section": "Overview > 3.2 What you can share and do on Meta Products",
+   "chunk_id": "facebook_terms::c0026",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Meta can suspend or terminate user accounts for violating provisions.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause states a specific reason for account termination or suspension, applying only to 'conduct that violates these provisions'.",
+   "precedents": [
+    {
+     "id": "E125",
+     "text": "If we determine that you have clearly, seriously or repeatedly breached our Terms or Policies, including in particular our Community Standards, we may suspend or permanently disable access to your account.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    },
+    {
+     "id": "E126",
+     "text": "We may also suspend or disable your account if you repeatedly infringe other people’s intellectual property rights or where we are required to do so for legal reasons.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    }
+   ],
+   "plain_warning": "You could lose access to your account if you break the rules.",
+   "what_it_means": "If you violate the terms of service, the company can freeze or completely shut down your account.",
+   "what_you_can_do": "Keep your contact information up to date so you can follow any appeal steps if your account gets locked."
+  },
+  {
+   "id": "F6",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We also can remove or restrict access to content, features, services or information if we determine that doing so is reasonably necessary to avoid or mitigate misuse of our services or adverse legal or regulatory impacts to Meta.",
+   "start": 16007,
+   "end": 16236,
+   "page": 6,
+   "section": "Overview > 3.2 What you can share and do on Meta Products",
+   "chunk_id": "facebook_terms::c0028",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Meta can unilaterally restrict or change features and services to avoid legal or regulatory impacts.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The rubric classifies all unilateral changes to services or features as medium risk.",
+   "precedents": [
+    {
+     "id": "E519",
+     "text": "TripAdvisor may change, add or delete these Terms and Conditions or any portion thereof from time to time in its sole discretion where it deems it necessary for legal, general regulatory and technical purposes, or due to changes in the services provided or nature or layout of the Website.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E522",
+     "text": "TripAdvisor may also impose limits on certain features and services or restrict your access to all or parts of the Website or any other TripAdvisor web site without notice or liability for technical or security reasons, to prevent against unauthorised access, loss of, or destruction of data or where we consider in our sole discretion that you are in breach of any provision of these Terms and Conditions or of any law or regulation and where it decides to discontinue providing a service.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "Features or tools you use could disappear or change without much warning.",
+   "what_it_means": "The company can remove tools, content, or features if it believes doing so prevents legal trouble, follows new laws, or stops people from abusing the app.",
+   "what_you_can_do": "Do not rely on this platform as your only place to store important work, files, or contacts."
+  },
+  {
+   "id": "F7",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "We also can remove or restrict access to content, features, services or information if we determine that doing so is reasonably necessary to avoid or mitigate misuse of our services or adverse legal or regulatory impacts to Meta.",
+   "start": 16007,
+   "end": 16236,
+   "page": 6,
+   "section": "Overview > 3.2 What you can share and do on Meta Products",
+   "chunk_id": "facebook_terms::c0028",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Meta can remove or restrict access to user content to avoid legal or regulatory consequences.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "The clause provides specific conditions for removing or restricting access to content, namely where reasonably necessary to avoid misuse or adverse legal or regulatory impacts.",
+   "precedents": [
+    {
+     "id": "E122",
+     "text": "We also can remove or restrict access to your content, services or information if we determine that doing so is reasonably necessary to avoid or mitigate adverse legal or regulatory impacts to Facebook.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    }
+   ],
+   "plain_warning": "Your posts or content could be removed to protect the company from legal trouble.",
+   "what_it_means": "The platform can delete or hide your content if they decide it is necessary to avoid legal problems or stop misuse of their services.",
+   "what_you_can_do": "Always save a separate copy of any important photos, videos, or messages on your own device."
+  },
+  {
+   "id": "F8",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "Permission to use content that you create and share: Specifically, when you share, post or upload content that is covered by intellectual property rights on or in connection with our Products, you grant us a non-exclusive, transferable, sub-licensable, royalty-free and worldwide licence to host, use, distribute, modify, run, copy, publicly perform or display, translate and create derivative works of your content (consistent with your privacy and application settings).",
+   "start": 17061,
+   "end": 17533,
+   "page": 6,
+   "section": "Overview > 3.3 The permissions you give us",
+   "chunk_id": "facebook_terms::c0031",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user grants Meta an extensive, worldwide, royalty-free license to use their content.",
+   "risk_level": "Medium",
+   "rule_id": "content_license.medium",
+   "rule_text": "A broad worldwide licence that ends when the content or account is deleted.",
+   "reason": "The clause grants a broad worldwide, transferable, and sublicensable licence to user content, but the surrounding context specifies that this licence ends when the content is deleted.",
+   "precedents": [],
+   "plain_warning": "The company can use, share, copy, and modify your posts around the world for free.",
+   "what_it_means": "When you post things like photos or videos, you let the company use and share them worldwide without paying you. This permission stops when you delete the content.",
+   "what_you_can_do": "Set your posts to private so only friends can see them, and delete old content you no longer want online."
+  },
+  {
+   "id": "F9",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "4. Permission to use your name, profile picture and information about your actions with ads and sponsored or commercial content: You give us permission to use your name and profile picture and information about actions that you have taken on Facebook next to or in connection with ads, offers and other sponsored or commercial content that we display across our Products, without any compensation to you.",
+   "start": 20305,
+   "end": 20709,
+   "page": 7,
+   "section": "Overview > 3.3 The permissions you give us",
+   "chunk_id": "facebook_terms::c0036",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants the provider permission to use the user's name, profile picture, and actions alongside commercial or sponsored content without compensation.",
+   "risk_level": "High",
+   "rule_id": "content_license.high",
+   "rule_text": "Users grant a perpetual, irrevocable or sublicensable licence that survives deletion, or lets their content be used in ads without pay.",
+   "reason": "The clause allows the provider to use the user's name, profile picture, and actions in connection with ads and commercial content 'without any compensation to you'.",
+   "precedents": [],
+   "plain_warning": "Your name and photo can be used in ads shown to other people without paying you.",
+   "what_it_means": "If you like or interact with a page or product, the company can put your name and picture into ads for that brand, without giving you any money or asking again.",
+   "what_you_can_do": "Turn off social interactions in your ad settings so your name and picture do not appear in advertisements."
+  },
+  {
+   "id": "F10",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "As a result, we may need to update these Terms from time to time to accurately reflect our services and practices, to promote a safe and secure experience on our Products and services, and/or to comply with applicable law.",
+   "start": 22385,
+   "end": 22607,
+   "page": 8,
+   "section": "Overview > 4.1 Updating our Terms",
+   "chunk_id": "facebook_terms::c0040",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to update the terms from time to time.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The provider reserves the right to update the terms, which the rubric designates as medium risk.",
+   "precedents": [
+    {
+     "id": "E49",
+     "text": "We may revise these Terms from time to time to better reflect: (a) changes to the law, (b) new regulatory requirements, or (c) improvements or enhancements made to our Services.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E123",
+     "text": "As a result, we may need to update these Terms from time to time to accurately reflect our services and practices.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    }
+   ],
+   "plain_warning": "The rules you agreed to can change over time.",
+   "what_it_means": "The company can update these terms to reflect new features, changes in the law, or new safety rules.",
+   "what_you_can_do": "Keep an eye out for emails or notifications about policy updates and read through the key changes."
+  },
+  {
+   "id": "F11",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We will only make any changes if the provisions are no longer appropriate or if they are incomplete, and only if the changes are reasonable and take due account of your interests, or if the changes are required for safety and security purposes or to comply with applicable law.",
+   "start": 22608,
+   "end": 22885,
+   "page": 8,
+   "section": "Overview > 4.1 Updating our Terms",
+   "chunk_id": "facebook_terms::c0040",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to make unilateral changes to the terms under specified conditions.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The rubric designates all unilateral contract modifications as medium risk.",
+   "precedents": [
+    {
+     "id": "E228",
+     "text": "We may make changes to the Contract.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E417",
+     "text": "Occasionally we may, in our discretion, make changes to the Agreements.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "The platform can alter its contract terms if it decides the old ones are outdated.",
+   "what_it_means": "The company promises to only change the rules if they are incomplete, outdated, required by law, or for safety reasons, while considering your interests.",
+   "what_you_can_do": "Check notifications about rule updates to decide if you still want to use the platform under the new terms."
+  },
+  {
+   "id": "F12",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "Once any updated terms are in effect, you will be bound by them if you continue to access or use our Products.",
+   "start": 23116,
+   "end": 23226,
+   "page": 8,
+   "section": "Overview > 4.1 Updating our Terms",
+   "chunk_id": "facebook_terms::c0041",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Binds the user to updated terms merely by continued use of the service.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The clause specifies that continuing to access or use the Products binds the user to updated terms.",
+   "precedents": [
+    {
+     "id": "E124",
+     "text": "Once any updated Terms are in effect, you will be bound by them if you continue to use our Products.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    },
+    {
+     "id": "E283",
+     "text": "By continuing to access or use Pinterest after revisions become effective, you agree to be bound by the new Terms.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E50",
+     "text": "By continuing to use or access the Services after the updates come into effect, you agree to be bound by the revised Terms.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "If Meta changes its rules and you keep using the app, you automatically agree to the new rules.",
+   "what_it_means": "Meta can change its terms. If you log in or use the platform after the update happens, you accept the new rules, even if you never read them.",
+   "what_you_can_do": "Check for announcements about rule updates. If you do not like the new terms, stop using the app and close your account."
+  },
+  {
+   "id": "F13",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "If we determine, in our discretion, that you have clearly, seriously or repeatedly breached our Terms or Policies, including, in particular, the Community Standards, we may suspend or permanently disable your access to Meta Company Products, and we may permanently disable or delete your account.",
+   "start": 23664,
+   "end": 23960,
+   "page": 8,
+   "section": "Overview > 4.2 Account suspension or termination",
+   "chunk_id": "facebook_terms::c0042",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to suspend or permanently delete the user's account and access.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause provides specific grounds for suspension or permanent disabling, specifically clear, serious, or repeated breaches of Terms or Policies.",
+   "precedents": [
+    {
+     "id": "E125",
+     "text": "If we determine that you have clearly, seriously or repeatedly breached our Terms or Policies, including in particular our Community Standards, we may suspend or permanently disable access to your account.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    },
+    {
+     "id": "E265",
+     "text": "We may terminate or suspend your access immediately and without notice if we have a good reason, including any violation of our Community Guidelines.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "Meta can shut down or permanently delete your account if it decides you broke its rules multiple times or very badly.",
+   "what_it_means": "If you seriously break the rules, such as community guidelines, Meta can block you from using their apps or delete your account forever.",
+   "what_you_can_do": "Read the Community Standards so you know what is allowed. Always keep personal backups of photos or contacts you do not want to lose."
+  },
+  {
+   "id": "F14",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We may also disable or delete your account if you repeatedly infringe other people's intellectual property rights or where we are required to do so for legal reasons.",
+   "start": 23961,
+   "end": 24127,
+   "page": 8,
+   "section": "Overview > 4.2 Account suspension or termination",
+   "chunk_id": "facebook_terms::c0042",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to disable or delete the user's account for IP infringement or legal reasons.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause identifies specific reasons for account disabling or deletion, namely repeated intellectual property infringement or legal compliance requirements.",
+   "precedents": [
+    {
+     "id": "E126",
+     "text": "We may also suspend or disable your account if you repeatedly infringe other people’s intellectual property rights or where we are required to do so for legal reasons.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    },
+    {
+     "id": "E144",
+     "text": "It is Garmin's policy, at its discretion and when appropriate, to terminate the accounts of users who may infringe or repeatedly infringe the copyrights of third parties.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "You can lose your account forever if you post other people's work without permission or if the law forces Meta to do so.",
+   "what_it_means": "Meta will delete your account if you repeatedly share copyrighted work, music, or photos that belong to someone else, or if a court requires it.",
+   "what_you_can_do": "Only post content you created yourself or have permission to use. Remove any posts immediately if someone complains about copyright."
+  },
+  {
+   "id": "F15",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We may disable or delete your account if, after registration, your account is not confirmed, your account is unused and remains inactive for an extended period of time or if we detect that someone may have used it without your permission and we are unable to confirm your ownership of the account.",
+   "start": 24129,
+   "end": 24426,
+   "page": 8,
+   "section": "Overview > 4.2 Account suspension or termination",
+   "chunk_id": "facebook_terms::c0043",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Permits the provider to disable or delete unconfirmed, inactive, or unverified accounts.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause lists specific causes for account deletion or disabling, including unconfirmed registration, extended inactivity, or suspected unauthorized use.",
+   "precedents": [
+    {
+     "id": "E8",
+     "text": "Without notice to you, Booking.com also reserves the right to “unregister\" or otherwise disable an account that is inactive.",
+     "expert_level": "Medium",
+     "company": "Booking"
+    }
+   ],
+   "plain_warning": "Meta might delete your account if you do not confirm it, leave it inactive for a long time, or get hacked.",
+   "what_it_means": "Meta can close your account if you never confirm your email, stop logging in for a long time, or if someone hacks it and you cannot prove it is yours.",
+   "what_you_can_do": "Verify your email when you sign up, log in occasionally, and turn on two-factor authentication to keep your account secure."
+  },
+  {
+   "id": "F16",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We do not control or direct what people and others do or say, and we are not responsible for their actions or conduct (whether online or offline) or any content that they share (including offensive, inappropriate, obscene, unlawful and other objectionable content).",
+   "start": 25945,
+   "end": 26210,
+   "page": 9,
+   "section": "Overview > 4.3 Limits on liability",
+   "chunk_id": "facebook_terms::c0047",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes the provider's responsibility for user actions, conduct, and shared content.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes responsibility for the conduct, actions, and objectionable or unlawful content of third parties.",
+   "precedents": [
+    {
+     "id": "E40",
+     "text": "DROPBOX AND ITS AFFILIATES AREN’T RESPONSIBLE FOR THE CONDUCT, WHETHER ONLINE OR OFFLINE, OF ANY USER OF THE SERVICES.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E235",
+     "text": "You agree that we are not responsible for others’ (including other Members’) content or information.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "Meta will not take responsibility if another user harms, scams, or offends you on their platform.",
+   "what_it_means": "Meta does not manage everything users post or do. If someone posts offensive, illegal, or harmful things, you cannot hold Meta responsible for it.",
+   "what_you_can_do": "Block or report users who harass you or post bad content. Be cautious about trusting strangers or clicking unknown links."
+  },
+  {
+   "id": "F17",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Accordingly, our liability shall be limited to the fullest extent permitted by applicable law.",
+   "start": 26271,
+   "end": 26365,
+   "page": 9,
+   "section": "Overview > 4.3 Limits on liability",
+   "chunk_id": "facebook_terms::c0047",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Limits the provider's liability to the maximum extent allowed by law.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause broadly limits liability 'to the fullest extent permitted by applicable law.'",
+   "precedents": [
+    {
+     "id": "E135",
+     "text": "IF ANY OF THE ABOVE PROVISIONS ARE VOID UNDER APPLICABLE LAW, GARMIN'S LIABILITY SHALL BE LIMITED TO THE FULL EXTENT PERMITTED BY LAW.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E106",
+     "text": "ACCORDINGLY, ONLY THOSE LIABILITY AND OTHER LIMITATIONS WHICH ARE LAWFUL IN YOUR JURISDICTION (IF ANY) WILL APPLY TO YOU AND OUR LIABILITY IS LIMITED TO THE MAXIMUM EXTENT PERMITTED BY LAW.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E430",
+     "text": "If you or Spotify terminate the Agreements, or if Spotify suspends your access to the Spotify Service, you agree that Spotify shall have no liability or responsibility to you and Spotify will not refund any amounts that you have already paid, to the fullest extent permitted under applicable law.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "If something goes wrong and you suffer harm, Meta limits its legal responsibility as much as the law allows.",
+   "what_it_means": "Meta protects itself from having to pay you money or take the blame if you have problems with their services, up to the maximum legal limit.",
+   "what_you_can_do": "Do not rely solely on the app for critical tasks or business needs, because Meta will not pay for any damages you face."
+  },
+  {
+   "id": "F18",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "To the fullest extent permitted by applicable law, under no circumstance will we be liable to you for any lost profits, revenues, information or data, or consequential, special, indirect, exemplary, punitive or incidental damages arising out of or related to these Terms or the Meta Products (however caused and on any theory of liability, including negligence), even if we have been advised of the possibility of such damages.",
+   "start": 26366,
+   "end": 26793,
+   "page": 9,
+   "section": "Overview > 4.3 Limits on liability",
+   "chunk_id": "facebook_terms::c0048",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for lost profits, data, and indirect or consequential damages.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Liability is excluded to the fullest extent permitted by law for broad categories of damages, including lost profits, data loss, and indirect damages.",
+   "precedents": [
+    {
+     "id": "E198",
+     "text": "YOU ACKNOWLEDGE AND AGREE THAT, TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, UNDER NO CIRCUMSTANCES, INCLUDING NEGLIGENCE, WILL GRINDR (WHICH INCLUDES, FOR PURPOSES OF THIS SECTION 18, ITS AFFILIATES, CONTRACTORS, EMPLOYEES, AGENTS, OR THIRD-PARTY LICENSORS OR SUPPLIERS) BE LIABLE TO YOU FOR ANY SPECIAL, INDIRECT, INCIDENTAL, PUNITIVE, RELIANCE, CONSEQUENTIAL, OR EXEMPLARY DAMAGES RELATED TO OR RESULTING FROM: (A) YOUR USE OF THE GRINDR SERVICES; (B) OUR DISCLOSURE, DISPLAY, OR MAINTENANCE OF YOUR LOCATION INFORMATION; (C) YOUR USE OR INABILITY TO USE THE GRINDR SERVICES; (D) THE GRINDR SERVICES GENERALLY (INCLUDING THE GRINDR SOFTWARE) OR SYSTEMS THAT MAKE THE GRINDR SERVICES AVAILABLE; OR (E) ANY OTHER INTERACTIONS WITH GRINDR OR ANY OTHER USER OF THE GRINDR SERVICES, EVEN IF GRINDR OR A GRINDR AUTHORIZED REPRESENTATIVE HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E196",
+     "text": "YOU ACKNOWLEDGE AND AGREE THAT, TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, UNDER NO CIRCUMSTANCES, INCLUDING NEGLIGENCE, WILL GRINDR (WHICH INCLUDES, FOR PURPOSES OF THIS SECTION 18, ITS AFFILIATES, CONTRACTORS, EMPLOYEES, AGENTS, OR THIRD-PARTY LICENSORS OR SUPPLIERS) BE LIABLE TO YOU FOR ANY SPECIAL, INDIRECT, INCIDENTAL, PUNITIVE, RELIANCE, CONSEQUENTIAL, OR EXEMPLARY DAMAGES RELATED TO OR RESULTING FROM: (A) YOUR USE OF THE GRINDR SERVICES; (B) OUR DISCLOSURE, DISPLAY, OR MAINTENANCE OF YOUR LOCATION INFORMATION; (C) YOUR USE OR INABILITY TO USE THE GRINDR SERVICES; (D) THE GRINDR SERVICES GENERALLY (INCLUDING THE GRINDR SOFTWARE) OR SYSTEMS THAT MAKE THE GRINDR SERVICES AVAILABLE; OR (E) ANY OTHER INTERACTIONS WITH GRINDR OR ANY OTHER USER OF THE GRINDR SERVICES, EVEN IF GRINDR OR A GRINDR AUTHORIZED REPRESENTATIVE HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E156",
+     "text": "When permitted by law, Google and Google’s suppliers and distributors will not be responsible for lost profits, revenues or data, financial losses or indirect, special, consequential, exemplary or punitive damages.",
+     "expert_level": "Medium",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "If Meta loses your data or causes your business to lose money, you cannot make them pay you back.",
+   "what_it_means": "Meta will not pay you for lost profits, lost files, or indirect damages caused by using their apps, even if the problem was Meta's fault.",
+   "what_you_can_do": "Regularly download a copy of your photos, posts, and data from your account settings so you do not lose anything important."
+  },
+  {
+   "id": "F19",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "In all other cases, and for any claim, cause of action or dispute that Meta files against you, you and Meta agree that any such claim, cause of action or dispute must be resolved exclusively in the US District Court for the Northern District of California or a state court located in San Mateo County.",
+   "start": 27378,
+   "end": 27679,
+   "page": 9,
+   "section": "Overview > 4.4 Disputes",
+   "chunk_id": "facebook_terms::c0050",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires disputes outside of consumer exceptions to be brought exclusively in specific California courts.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "Disputes outside the consumer exception must be resolved exclusively in federal or state courts in California, away from the user's home jurisdiction.",
+   "precedents": [
+    {
+     "id": "E110",
+     "text": "Except where our dispute is being resolved pursuant to an arbitration (as provided below), if you are a resident of the United States or Canada, you agree that any claim or dispute you may have against Evernote must be resolved exclusively by a state or federal court located in San Mateo County, California.",
+     "expert_level": "High",
+     "company": "Evernote"
+    },
+    {
+     "id": "E279",
+     "text": "If you are not a consumer in the EEA, the exclusive place of jurisdiction for all disputes arising from or in connection with this agreement is San Francisco County, California, or the United States District Court for the Northern District of California and our dispute will be determined under California law.",
+     "expert_level": "High",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "If you have a legal fight with Meta, you must travel to California and handle it in court there.",
+   "what_it_means": "You cannot take Meta to court near your home. Any legal disputes outside small consumer issues must go to specific courts in California.",
+   "what_you_can_do": "If you ever have a serious dispute with Meta, check whether your case qualifies as a consumer claim before hiring legal help."
+  },
+  {
+   "id": "F20",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "You also agree that you submit to the personal jurisdiction of either of these courts for the purpose of litigating any such claim, and that the laws of the State of California will govern these Terms and any claim, cause of action or dispute without regard to conflict of law provisions.",
+   "start": 27680,
+   "end": 27968,
+   "page": 9,
+   "section": "Overview > 4.4 Disputes",
+   "chunk_id": "facebook_terms::c0050",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Mandates submission to the personal jurisdiction of specific California courts.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "The clause requires the user to submit to personal jurisdiction in California courts, which is away from where the user lives.",
+   "precedents": [
+    {
+     "id": "E208",
+     "text": "You and Grindr agree to submit to the exclusive personal jurisdiction of the courts located within Los Angeles County, California for the purpose of litigating all such claims or disputes.",
+     "expert_level": "High",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You agree to let California courts make legal decisions about you, even if you live far away or in another country.",
+   "what_it_means": "You give California judges the legal power to hear cases involving you and Meta. This makes fighting a case much more expensive and difficult.",
+   "what_you_can_do": "Be aware that taking legal action against Meta could require traveling to California or hiring lawyers who work there."
+  },
+  {
+   "id": "F21",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "You also agree that you submit to the personal jurisdiction of either of these courts for the purpose of litigating any such claim, and that the laws of the State of California will govern these Terms and any claim, cause of action or dispute without regard to conflict of law provisions.",
+   "start": 27680,
+   "end": 27968,
+   "page": 9,
+   "section": "Overview > 4.4 Disputes",
+   "chunk_id": "facebook_terms::c0050",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Specifies that the laws of the State of California govern the terms and disputes.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The clause designates California state law to govern disputes, which is a foreign law for users residing outside California.",
+   "precedents": [
+    {
+     "id": "E259",
+     "text": "The Communications and these Terms are governed by the laws of the state of California, U.S.A., excluding its conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    }
+   ],
+   "plain_warning": "Any dispute with Meta will follow California state laws, not the laws of your home state or country.",
+   "what_it_means": "Even if you live far away, California law applies to these terms. Your local consumer laws might not protect you if this rule applies.",
+   "what_you_can_do": "If you run into a serious legal conflict, check with a local legal clinic to see if local consumer protection laws still apply."
+  }
+ ],
+ "stats": {
+  "words": 5663,
+  "pages": 12,
+  "chunks": 64,
+  "passages_scanned": 52,
+  "coverage": 0.81,
+  "read_spans": [
+   [
+    18,
+    2217
+   ],
+   [
+    2218,
+    2705
+   ],
+   [
+    4553,
+    5237
+   ],
+   [
+    5239,
+    5844
+   ],
+   [
+    6476,
+    7122
+   ],
+   [
+    8636,
+    9151
+   ],
+   [
+    9185,
+    9847
+   ],
+   [
+    9848,
+    10311
+   ],
+   [
+    10312,
+    10917
+   ],
+   [
+    10918,
+    11157
+   ],
+   [
+    11210,
+    12468
+   ],
+   [
+    12470,
+    13104
+   ],
+   [
+    13106,
+    13809
+   ],
+   [
+    13811,
+    14408
+   ],
+   [
+    14410,
+    14932
+   ],
+   [
+    15538,
+    16236
+   ],
+   [
+    16271,
+    17785
+   ],
+   [
+    17786,
+    18992
+   ],
+   [
+    18994,
+    19572
+   ],
+   [
+    19574,
+    20303
+   ],
+   [
+    20305,
+    20892
+   ],
+   [
+    21321,
+    21771
+   ],
+   [
+    22262,
+    22885
+   ],
+   [
+    22887,
+    23498
+   ],
+   [
+    23539,
+    24127
+   ],
+   [
+    24129,
+    25044
+   ],
+   [
+    25046,
+    25370
+   ],
+   [
+    25397,
+    25943
+   ],
+   [
+    25945,
+    26793
+   ],
+   [
+    26809,
+    27377
+   ],
+   [
+    27378,
+    27968
+   ],
+   [
+    27969,
+    28214
+   ],
+   [
+    28235,
+    29770
+   ],
+   [
+    29771,
+    30379
+   ],
+   [
+    30381,
+    30858
+   ],
+   [
+    30911,
+    31592
+   ],
+   [
+    31594,
+    32298
+   ],
+   [
+    32937,
+    33274
+   ],
+   [
+    33292,
+    34145
+   ],
+   [
+    34159,
+    34336
+   ]
+  ],
+  "scanner_raw": 22,
+  "verified_exact": 22,
+  "verified_fuzzy": 0,
+  "rejected_quotes": 0,
+  "merged_duplicates": 1,
+  "rejected_examples": [],
+  "not_assessed": 0,
+  "llm_calls": 0,
+  "llm_cached": 6,
+  "seconds": 1.6
+ },
+ "notice": "This report is generated by AI to help you read the terms. It is not legal advice and may miss or misjudge clauses. Every quote is checked against the document; read the original before deciding.",
+ "document_text": "Terms of Service\n\nExplore the policy\n\nOverview\n\n1. The services we provide\n\n2. How our services are funded\n\n3. Your commitments to Facebook and our community\n\n4. Additional provisions\n\n5. Other Terms and Policies that may apply to you\n\nOverview\n\nEffective from 1 January 2025\n\nMeta builds technologies and services that enable people to connect with each other, build communities and grow businesses. These Terms of Service (the \"Terms\") govern your access and use of Facebook, Messenger and the other products, websites, features, apps, services, technologies and software we offer (the Meta Products or Products), except where we expressly state that separate terms (and not these) apply. (For example, your use of Instagram is subject to the Instagram Terms of Use). These Products are provided to you by Meta Platforms, Inc. These Terms therefore constitute an agreement between you and Meta Platforms, Inc. If you do not agree to these Terms, then do not access or use Facebook or the other products and services covered by these Terms.\n\nThese Terms (formerly known as the Statement of Rights and Responsibilities) make up the entire agreement between you and Meta Platforms, Inc. regarding your use of our Products. They supersede any prior agreements.\n\nWe don't charge you to use Facebook or the other products and services covered by these Terms, unless we state otherwise. Instead, businesses, organisations and other persons pay us to show you ads for their products and services. By using our Products, you agree that we can show you ads that we think may be relevant to you and your interests. We use your personal data to help determine which personalised ads to show you.\n\nWe don't sell your personal data to advertisers, and we don't share information that directly identifies you (such as your name, email address or other contact information) with advertisers unless you give us specific permission. Instead, advertisers can tell us things such as the kind of audience that they want to see their ads, and we show those ads to people who may be interested. We provide advertisers with reports about the performance of their ads that help them understand how people are interacting with their content. See Section 2 below to learn more about how personalised advertising under these Terms works on the Meta Products.\n\nOur Privacy Policy explains how we collect and use your personal data to determine some of the ads that you see and provide all of the other services described below. You can also go to your settings pages of the relevant Meta Product at any time to review the privacy choices that you have about how we use\n\nyour data.\n\nWhat Products do these Terms cover?\n\nReturn to top\n\n1. The services we provide\n\nOur mission is to give people the power to build community and bring the world closer together. To help advance this mission, we provide the Products and services described below to you:\n\n1.1 Provide a personalised experience for you:\n\nYour experience on Facebook is unlike anyone else's: from the posts, stories, events, ads and other content that you see in Facebook Feed or our video platform to the Facebook Pages you follow and other features you might use, such as Facebook Marketplace and search. For example, we use data about the connections you make, the choices and settings you select, and what you share and do on and off our Products to personalise your experience.\n\n1.2 Connect you with people and organisations that you care about:\n\nWe help you find and connect with people, groups, businesses, organisations and others that matter to you across the Meta Products you use. We use data to make suggestions for you and others – for example, groups to join, events to attend, Facebook Pages to follow or send a message to, shows to watch and people you may want to become friends with. Stronger ties make for better communities, and we believe that our services are most useful when people are connected to people, groups and organisations that they care about.\n\n1.3 Empower you to express yourself and communicate about what matters to you:\n\nThere are many ways to express yourself on Facebook to communicate with friends, family and others about what matters to you – for example, sharing status updates, photos, videos and stories across the Meta Products (consistent with your settings), sending messages or making voice or video calls to a friend or several people, creating events or groups, or adding content to your profile, as well as showing you insights on how others engage with your content. We have also developed, and continue to explore, new ways for people to use technology, such as augmented reality and 360 video to create and share more expressive and engaging content on Meta Products.\n\n1.4 Help you discover content, products and services that may interest you:\n\nWe show you personalised ads, offers and other sponsored or commercial content to help you discover content, products and services that are offered by the many businesses and organisations that use Facebook and other Meta Products. Section 2 below explains this in more detail.\n\n1.5 Promote the safety, security and integrity of our services, combat harmful conduct and keep our community of users safe:\n\nPeople will only build community on Meta Products if they feel safe and secure.\n\nWe work hard to maintain the security (including the availability, authenticity, integrity and confidentiality) of our Products and services. We employ dedicated teams around the world, work with external service providers, partners and other relevant entities and develop advanced technical systems to detect potential misuse of our Products, harmful conduct towards others and situations where we may be able to help support or protect our community, including to respond to\n\nuser reports of potentially violating content. If we learn of content or conduct such as this, we may take appropriate action based on our assessment that may include notifying you, offering help, removing content, removing or restricting access to certain features, disabling an account or contacting law enforcement.\n\nWe share data across Meta Companies when we detect misuse or harmful conduct by someone using one of our Products or to help keep Meta Products, users and the community safe. For example, we share information with Meta Companies that provide financial products and services to help them promote safety, security and integrity and comply with applicable law. Meta may access, preserve, use and share any information it collects about you where it has a good faith belief that it is required or permitted by law to do so. For more information, please review our Privacy Policy.\n\nIn some cases, the Oversight Board may review our decisions, subject to its terms and bylaws. Learn more here.\n\n1.6 Use and develop advanced technologies to provide safe and functional services for everyone:\n\nWe use and develop advanced technologies such as artificial intelligence, machine learning systems and augmented reality so that people can use our Products safely regardless of physical ability or geographic location. For example, technology such as this helps people who have visual impairments understand what or who is in photos or videos shared on Facebook or Instagram.\n\nWe also build sophisticated network and communication technology to help more people connect to the Internet in areas with limited access. And we develop automated systems to improve our ability to detect and remove abusive and dangerous activity that may harm our community and the integrity of our Products.\n\n1.7 Research ways to make our services better:\n\nWe engage in research to develop, test and improve our Products. This includes analysing data that we have about our users, and understanding how people use our Products, for example by conducting surveys and testing and troubleshooting new features. Our Privacy Policy explains how we use data to support this research for the purposes of developing and improving our services.\n\n1.8 Provide consistent and seamless experiences across the Meta Company Products:\n\nOur Products help you find and connect with people, groups, businesses, organisations and others that are important to you. We design our systems so that your experience is consistent and seamless across the different Meta Company Products that you use. For example, we use data about the people you engage with on Facebook to make it easier for you to connect with them on Instagram or Messenger, and we enable you to communicate with businesses that you follow on Facebook through Messenger.\n\n1.9 Ensuring access to our services:\n\nTo operate our global services and enable you to connect with people around the world, we need to transfer, store and distribute content and data to our data centres, partners, service providers, vendors and systems around the world, including outside your country of residence. The use of this global infrastructure is necessary and essential to provide our services. This infrastructure may be owned, operated or controlled by Meta Platforms, Inc., Meta Platforms Ireland Limited or its affiliates.\n\nReturn to top\n\n2. How our services are funded\n\nInstead of paying to use Facebook and the other products and services we offer, by using the Meta Products covered by these Terms, you agree that we can show you personalised ads and other commercial and sponsored content that businesses and organisations pay us to promote on and off Meta Company Products. We use your personal data, such as information about your activity and interests, to show you personalised ads and sponsored content that may be more relevant to you.\n\nProtecting people's privacy is central to how we've designed our personalised ads system. This means that we can show you relevant and useful ads without telling advertisers who you are. We don't sell your personal data. We allow advertisers to tell us things such as their business goal, and the kind of audience that they want to see their ads (for example, people between the ages of 18-35 who like cycling). We then show their ad to people who we think might be interested.\n\nWe also provide advertisers with reports about the performance of their ads to help them understand how people are interacting with their content on and off Meta Products. For example, we provide general demographic and interest information to advertisers to help them better understand their audience, such as the fact that women between the ages of 25 and 34 who live in Madrid and like software engineering have seen an ad. We don't share information that directly identifies you (information such as your name or email address that by itself can be used to contact you or identifies who you are) unless you give us specific permission. Learn more about how Meta ads work here.\n\nWe collect and use your personal data in order to provide the services described above for you. You can learn about how we collect and use your data in our Privacy Policy. You have controls over the types of ads and advertisers you see, and the types of information we use to determine which ads we show you. Learn more.\n\nReturn to top\n\n3. Your commitments to Facebook and our community\n\nWe provide these services to you and others to help advance our mission. In exchange, we need you to make the following commitments:\n\n3.1 Who can use Facebook\n\nWhen people stand behind their opinions and actions, our community is safer and more accountable. For this reason, you must:\n\nProvide for your account the same name that you use in everyday life.\n\nProvide accurate information about yourself;\n\nOnly create one account (your own) and use it for personal purposes.\n\nNot share your password, give access to your Facebook account to others or transfer your account to anyone else (without our permission).\n\nWe try to make Facebook broadly available to everyone, but you cannot use Facebook if:\n\nYou are under 13 years old.\n\nYou are a convicted sex offender.\n\nWe've previously disabled your account for violations of our Terms, the Community Standards or other terms and policies that apply to your use of Facebook. If we disable your account for a violation of our Terms, the Community Standards or other terms and policies, you agree not to create another account without our permission. Receiving permission to create a new account is provided at our sole discretion, and does not mean or imply that the disciplinary action was wrong or without cause.\n\nYou are prohibited from receiving our products, services or software under applicable laws.\n\n3.2 What you can share and do on Meta Products\n\nWe want people to use Meta Products to express themselves and to share content that is important to them, but not at the expense of the safety and well-being of others or the integrity of our community. You therefore agree not to engage in the conduct described below (or to facilitate or support others in doing so):\n\nYou may not use our Products to do or share anything:\n\nThat violates these Terms, the Community Standards, or other terms and policies that apply to your use of our Products.\n\nThat is unlawful, misleading, discriminatory or fraudulent (or assists someone else in using our Products in such a way).\n\nThat you do not own or have the necessary rights to share.\n\nThat infringes or violates someone else's rights, including their intellectual property rights (such as by infringing another's copyright or trademark, or distributing or selling counterfeit or pirated goods), unless an exception or limitation applies under applicable law.\n\nYou may not upload viruses or malicious code, use the services to send spam or do anything else that could disable, overburden, interfere with or impair the proper working, integrity, operation or appearance of our services, systems or Products.\n\nYou may not access or collect data from our Products using automated means (without our prior permission) or attempt to access data that you do not have permission to access, regardless of whether such automated access or collection is undertaken while logged in to a Facebook account.\n\nYou may not proxy, request or collect Product usernames or passwords, or misappropriate access tokens.\n\nExcept as provided in the Platform Terms, you may not sell, license or purchase any data obtained from us or our services, regardless of whether such data was obtained while logged in to a Facebook account.\n\nYou may not misuse any reporting, flagging, dispute or appeals channel, such as by making fraudulent, duplicative or groundless reports or appeals.\n\nYou may not do, or attempt to do, anything to circumvent, bypass or override any technological measures that Meta uses to control or limit access to our Products or data.\n\nWe can remove or restrict access to content that is in violation of these provisions. We can also suspend or disable your account for conduct that violates these provisions, as provided in Section 4.2.\n\nIf we remove content that you have shared in violation of the Community Standards, we'll let you know and explain any options that you have to request another review, unless you seriously or repeatedly violate these Terms or if doing so may expose us or others to legal liability; harm our community of users; compromise or interfere with the integrity or operation of any of our\n\nservices, systems or Products; where we are restricted due to technical limitations; or where we are prohibited from doing so for legal reasons. For information on account suspension or termination, see Section 4.2 below.\n\nWe work with independent fact-checkers in many jurisdictions to combat misinformation. When content has been rated by fact-checkers, we may add a notice to provide additional context. You can find more information about fact-checking here.\n\nTo help support our community, we encourage you to report content or conduct that you believe violates your rights (including intellectual property rights) or our Terms and Policies, if this feature exists in your jurisdiction. We also can remove or restrict access to content, features, services or information if we determine that doing so is reasonably necessary to avoid or mitigate misuse of our services or adverse legal or regulatory impacts to Meta.\n\n3.3 The permissions you give us\n\nWe need certain permissions from you to provide our services:\n\n1. Your content: Some content that you share or upload, such as photos or videos, may be protected by intellectual property laws.\n\nYou retain ownership of the intellectual property rights (things such as copyright or trademarks) in any such content that you create and share on Facebook and other Meta Company Products that you use. Nothing in these Terms takes away the rights you have to your own content. You are free to share your content with anyone else, wherever you want.\n\nHowever, to provide our services, we need you to give us some legal permissions (known as a \"Licence\") to use that content. This is solely for the purposes of providing and improving our Products and services as described in Section 1 above.\n\n2. Permission to use content that you create and share: Specifically, when you share, post or upload content that is covered by intellectual property rights on or in connection with our Products, you grant us a non-exclusive, transferable, sub-licensable, royalty-free and worldwide licence to host, use, distribute, modify, run, copy, publicly perform or display, translate and create derivative works of your content (consistent with your privacy and application settings).\n\nThis means, for example, that if you share a photo on Facebook, you give us permission to store, copy and share it with others (again, consistent with your settings) such as Meta Products or service providers that support those products and services. This licence will end when your content is deleted from our systems.\n\n3. Deleting your content: You can delete individual content that you share, post and upload at any time. In addition, all content posted to your personal account will be deleted if you delete your account. Learn more about how to delete your account. Account deletion does not automatically delete content that you post as an admin of a Page or content that you create collectively with other users, such as photos in Shared Albums that may continue to be visible to other album members.\n\nIt may take up to 90 days to delete content after we've begun the account\n\ndeletion process or receives a content deletion request. If you send content to the bin, the deletion process will automatically begin in 30 days unless you choose to delete the content sooner. While the deletion process for such content is being undertaken, the content is no longer visible to other users. After the content has been deleted, it may take us up to another 90 days to remove it from backups and disaster recovery systems.\n\nContent will not be deleted within 90 days of the account deletion or content deletion process beginning in the following situations:\n\nwhere your content has been used by others in accordance with this licence and they have not deleted it (in which case this licence will continue to apply until that content has been deleted);\n\nwhere deletion within 90 days is not possible due to technical limitations of our systems, in which case, we will complete the deletion as soon as technically feasible; or Where immediate deletion would restrict our ability to:\n\ninvestigate or identify illegal activity or breaches of our Terms and Policies (for example, to identify or investigate misuse of our Products or systems);\n\nprotect the safety, integrity and security of our Products, systems, services, our employees and users, and to defend ourselves;\n\ncomply with legal obligations for the preservation of evidence, including data that Meta Companies providing financial products and services preserve to comply with any record-keeping obligations required by law; or comply with a request of a judicial or administrative authority, law enforcement or a government agency;\n\nin which case, the content will be retained for no longer than is necessary for the purposes for which it has been retained (the exact duration will vary on a case-by-case basis).\n\nIn each of the above cases, this licence will continue until the content has been fully deleted.\n\n4. Permission to use your name, profile picture and information about your actions with ads and sponsored or commercial content: You give us permission to use your name and profile picture and information about actions that you have taken on Facebook next to or in connection with ads, offers and other sponsored or commercial content that we display across our Products, without any compensation to you. For example, we may show your friends that you are interested in an advertised event or have liked a Facebook Page created by a brand that has paid us to display its ads on Facebook. Ads and content such as this can only be seen by people who have your permission to see the actions that you've taken on Meta Products. You can learn more about your ad settings and preferences.\n\n5. Permission to update software that you use or download: If you download or use our software, you give us permission to download and install updates to the software where available.\n\n3.4 Limits on using our intellectual property\n\nIf you use content covered by intellectual property rights that we have and make available in our Products (for example, images, designs, videos or sounds that we provide, which you add to content that you create or share on Facebook), we retain all rights to that content (but not yours). You can only use our\n\ncopyrights or trademarks (or any similar marks) as expressly permitted by our Brand Usage Guidelines or with our prior written permission. You must obtain our written permission (or permission under an open-source licence) to modify, translate, create derivative works of, decompile or reverse-engineer our products or their components, or otherwise attempt to extract source code from us, unless an exception or limitation applies under applicable law or your conduct relates to the Meta Bug Bounty Programme. We reserve all rights not expressly granted to you.\n\nReturn to top\n\n4. Additional provisions\n\n4.1 Updating our Terms\n\nWe work constantly to improve our services and develop new features to make our Products better for you and our community. As a result, we may need to update these Terms from time to time to accurately reflect our services and practices, to promote a safe and secure experience on our Products and services, and/or to comply with applicable law. We will only make any changes if the provisions are no longer appropriate or if they are incomplete, and only if the changes are reasonable and take due account of your interests, or if the changes are required for safety and security purposes or to comply with applicable law.\n\nWe will notify you (for example, by email or through our Products) at least 30 days before we make changes to these Terms and give you an opportunity to review them before they go into effect, unless changes are required by law. Once any updated terms are in effect, you will be bound by them if you continue to access or use our Products.\n\nWe hope that you will continue using our Products, but if you do not agree to our updated Terms, or wish to terminate your agreement to this contract, you can delete your account at any time and you must also stop accessing or using Facebook and the other Meta Products.\n\n4.2 Account suspension or termination\n\nWe want Facebook to be a place where people feel welcome and safe to express themselves and share their thoughts and ideas.\n\nIf we determine, in our discretion, that you have clearly, seriously or repeatedly breached our Terms or Policies, including, in particular, the Community Standards, we may suspend or permanently disable your access to Meta Company Products, and we may permanently disable or delete your account. We may also disable or delete your account if you repeatedly infringe other people's intellectual property rights or where we are required to do so for legal reasons.\n\nWe may disable or delete your account if, after registration, your account is not confirmed, your account is unused and remains inactive for an extended period of time or if we detect that someone may have used it without your permission and we are unable to confirm your ownership of the account. Learn more about how we disable and delete accounts.\n\nWhere we take such action, we'll let you know and explain any options you have to request a review, unless doing so may expose us or others to legal liability;\n\nharm our community of users; compromise or interfere with the integrity or\n\noperation of any of our services, systems or Products; where we are restricted due to technical limitations; or where we are prohibited from doing so for legal reasons.\n\nYou can learn more about what you can do if your account has been disabled and how to contact us if you think that we have disabled your account by mistake.\n\nIf you delete or we disable or delete your account, and you stop accessing, using or visiting Facebook and the other Meta Products, or if this contract is otherwise terminated, then these terms shall terminate as an agreement between you and us, except for the following provisions, which will remain in place: (3, 4.2-4.5).\n\n4.3 Limits on liability\n\nWe work hard to provide the best Products we can and to specify clear guidelines for everyone who uses them. Our Products, however, are provided \"As is,\" and to the extent permissible by law, we make no guarantees that they always will be safe, secure or error-free or that they will function without disruptions, delays or imperfections. To the extent permitted by law, we also DISCLAIM ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT.\n\nWe do not control or direct what people and others do or say, and we are not responsible for their actions or conduct (whether online or offline) or any content that they share (including offensive, inappropriate, obscene, unlawful and other objectionable content).\n\nWe cannot predict when issues may arise with our Products. Accordingly, our liability shall be limited to the fullest extent permitted by applicable law. To the fullest extent permitted by applicable law, under no circumstance will we be liable to you for any lost profits, revenues, information or data, or consequential, special, indirect, exemplary, punitive or incidental damages arising out of or related to these Terms or the Meta Products (however caused and on any theory of liability, including negligence), even if we have been advised of the possibility of such damages.\n\n4.4 Disputes\n\nWe try to provide clear rules so that we can limit or hopefully avoid disputes between you and us. If a dispute does arise, however, it's useful to know upfront where it can be resolved and what laws will apply.\n\nIf you are a consumer, or where required by applicable law, the laws of the country in which you reside will apply to any claim, cause of action or dispute that you have against us that arises out of or relates to these Terms or the Meta Products, and you may resolve your claim in any competent court in that country that has jurisdiction over the claim. In all other cases, and for any claim, cause of action or dispute that Meta files against you, you and Meta agree that any such claim, cause of action or dispute must be resolved exclusively in the US District Court for the Northern District of California or a state court located in San Mateo County. You also agree that you submit to the personal jurisdiction of either of these courts for the purpose of litigating any such claim, and that the laws of the State of California will govern these Terms and any claim, cause of action or dispute without regard to conflict of law provisions. Without prejudice to the foregoing, you agree that, at its sole discretion, Meta may bring any claim, cause of action or dispute we have against\n\nyou in any competent court in the country in which you reside that has jurisdiction over the claim.\n\n4.5 Miscellaneous\n\nSupplemental Terms: Some of the Products that we offer are also governed by supplemental terms. If you use any of those Products, supplemental terms will be made available and will become part of our agreement with you. For instance, if you access or use our Products for commercial or business purposes, such as buying ads, selling products, developing apps, managing a group or Page for your business, or using our measurement services, you must agree to our Commercial Terms. If you post or share content containing music, you must comply with our Music Guidelines. If you use Avatars, then the Avatar Terms also apply. If you use our AI products and features, the Meta AI Terms also apply. To the extent that any supplemental Terms conflict with these Terms, the supplemental Terms shall govern to the extent of the conflict.\n\nSeverability: If any portion of these Terms is found to be unenforceable, the unenforceable portion will be deemed amended to the minimum extent necessary to make it enforceable and if it can't be made enforceable, then it will be severed and the remaining portion will remain in full force and effect. If we fail to enforce any of these Terms, it will not be considered a waiver. Any amendment to or waiver of these Terms must be made in writing and signed by us.\n\nNo transfer: You will not transfer any of your rights or obligations under these terms to anyone else without our consent.\n\nLegacy contact: You may designate a person (called a legacy contact) to manage your account if it is memorialised. If you enable it in your settings, only your legacy contact or a person who you have identified in a valid will or similar legal document expressing clear consent to disclose your content to that person upon death or incapacity will be able to seek limited disclosure of information from your account after it has been memorialised.\n\nNo third-party beneficiaries terms. These Terms do not confer any third-party beneficiary rights. All of our rights and obligations under these Terms are freely assignable by us in connection with a merger, acquisition or sale of assets, or by operation of law or otherwise.\n\nUser name change: We may change the username for your account in certain circumstances (for example, if someone else claims the username and it appears unrelated to the name you use in everyday life).\n\nFeedback: We always appreciate your feedback and other suggestions about our products and services. But we may use feedback and other suggestions without any restriction or obligation to compensate you, and we are under no obligation to keep them confidential.\n\nReturn to top\n\n5. Other Terms and Policies that may apply to you\n\nCommunity Standards: These guidelines outline our standards regarding the content that you post to Facebook and your activity on Facebook and other Meta Products.\n\nCommercial Terms: These terms apply if you also access or use our Products for any commercial or business purpose, including advertising, operating an app on our Platform, using our measurement services, managing a group or a Page for a business, or selling goods or services.\n\nCommunity Payment Terms: These terms apply to payments made on or through Meta Products.\n\nCommerce Policies: These guidelines outline the policies that apply when you offer products or services for sale on Facebook, Instagram and WhatsApp.\n\nMusic guidelines: These guidelines outline the policies that apply if you post or share content containing music on any Meta Products.\n\nAdvertising Policies: These policies apply to partners who advertise across the Meta Products and specify what types of ad content are allowed by partners who advertise across the Meta Products.\n\nSelf-serve Ad Terms: These terms apply when you use self-serve advertising interfaces to create, submit or deliver advertising or other commercial or sponsored activity or content.\n\nFacebook Pages, Groups and Events Policy: These guidelines apply if you create or administer a Facebook Page, group or event, or if you use Facebook to communicate or administer a promotion.\n\nMeta Platform Policy: These terms apply to the use of the set of APIs, SDKs, tools, plugins, code, technology, content and services that enables others to develop functionality, retrieve data from MetaProducts or provide data to us.\n\nDeveloper Payment Terms: These terms apply to developers of applications that use Facebook Payments.\n\nMeta brand resources: These guidelines outline the policies that apply to use of Meta trademarks, logos and screenshots.\n\nRecommendations guidelines: The Facebook recommendations guidelines and Instagram recommendations guidelines outline our standards for recommending and not recommending content.\n\nLive policies: These policies apply to all content broadcast to Facebook Live.\n\nAvatar Terms: These terms apply to the use of our Avatars and our Avatar features, including purchases and acquisitions of Avatar clothing in the Avatar store.\n\nMeta AI Terms: These terms govern use of our Generative AI products and features.\n\nReturn to top\n\nPrivacy Policy\n\nWe've updated our Privacy Policy. Read the new policy.\n\nExplore the policy\n\nWhat is the Privacy Policy and what does it cover?\n\nWhat information do we collect?\n\nHow do we use your information?\n\nHow is your information shared on Meta Products or with integrated partners?\n\nHow do we share information with third parties?\n\nHow do the Meta Companies work together?\n\nHow can you manage or delete your information and exercise your rights?\n\nHow long do we keep your information for?\n\nHow do we transfer information?\n\nHow do we respond to legal requests, comply with applicable law and prevent harm?\n\nHow will you know that the Policy has changed?\n\nHow to contact Meta with questions\n\nWhy and how we process your information\n\nOther policies\n\nTerms of Service\n\nCookies policy\n\nWhat is the Privacy Policy and what does it cover?\n\nEffective from 16 December 2025\n\nHighlights\n\nThis Privacy Policy explains how we collect, use and share your information. It also describes how long we keep your information for and how we keep it safe when we transfer it."
+}

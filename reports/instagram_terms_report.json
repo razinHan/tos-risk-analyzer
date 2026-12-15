@@ -1,0 +1,768 @@
+{
+ "doc_id": "instagram_terms",
+ "title": "instagram_terms",
+ "source": "data\\tos_samples\\instagram_terms.txt",
+ "analysed_at": "2026-12-12 19:17",
+ "settings": {
+  "model": "gemini-3.8-flash",
+  "agents": 3,
+  "retrieval": "hybrid(lexical+gemini), top 10 per category",
+  "chunk_tokens": 150,
+  "overlap": 0.15,
+  "thinking": "default"
+ },
+ "grade": "C",
+ "grade_reason": "Some issues need your attention. Based on 1 high-risk area (Jurisdiction) and 10 medium-risk areas (Broad licence to your content, Choice of law, Content removal, Contract by using, Limitation of liability, Privacy included, Sharing or selling personal data, Tracking and profiling, Unilateral change, Unilateral termination).",
+ "points": 23,
+ "category_levels": {
+  "data_sharing": "Medium",
+  "tracking": "Medium",
+  "pinc": "Medium",
+  "content_license": "Medium",
+  "cr": "Medium",
+  "ter": "Medium",
+  "ch": "Medium",
+  "ltd": "Medium",
+  "j": "High",
+  "law": "Medium",
+  "use": "Medium"
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "category": "data_sharing",
+   "category_name": "Sharing or selling personal data",
+   "quote": "Instagram is part of the Meta Companies, which share technology, systems, insights and information-including the information that we have about you (learn more in the Privacy Policy) in order to provide services that are better, safer and more secure.",
+   "start": 3160,
+   "end": 3411,
+   "page": 2,
+   "section": "Welcome to Instagram! > 1. The Instagram Service",
+   "chunk_id": "instagram_terms::c0006",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It allows the company to share personal data across Meta Companies.",
+   "risk_level": "Medium",
+   "rule_id": "data_sharing.medium",
+   "rule_text": "Data is shared with partners or affiliates for stated purposes, or with an opt-out.",
+   "reason": "The clause states that information about you is shared across Meta Companies (affiliates) for the stated purpose of providing services that are better, safer, and more secure.",
+   "precedents": [],
+   "plain_warning": "Your personal information and account details are shared across other Meta platforms like Facebook.",
+   "what_it_means": "Instagram shares what it knows about you with other Meta companies. They do this to run their systems, connect features across apps, and keep services secure.",
+   "what_you_can_do": "Review your Meta Accounts Centre settings to see how your accounts are linked and manage connected experiences."
+  },
+  {
+   "id": "F2",
+   "category": "tracking",
+   "category_name": "Tracking and profiling",
+   "quote": "We use your personal data, such as information about your activity and interests, to show you ads that are more relevant to you.",
+   "start": 4932,
+   "end": 5060,
+   "page": 2,
+   "section": "Welcome to Instagram! > 2. How our service is funded",
+   "chunk_id": "instagram_terms::c0009",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It tracks user activity and interests to target advertising.",
+   "risk_level": "Medium",
+   "rule_id": "tracking.medium",
+   "rule_text": "Tracking or profiling for ads, with settings or an opt-out.",
+   "reason": "The clause states that personal data such as activity and interests is used to profile users and show relevant ads, subject to controls referenced in the context.",
+   "precedents": [],
+   "plain_warning": "Instagram tracks what you do on the app to build a profile and show you targeted advertisements.",
+   "what_it_means": "The app tracks your posts, likes, and activity to guess what you like. Advertisers then pay to show you ads based on this information.",
+   "what_you_can_do": "Go to your ad settings in the app to adjust your ad preferences and limit personalized advertising."
+  },
+  {
+   "id": "F3",
+   "category": "pinc",
+   "category_name": "Privacy included",
+   "quote": "You must agree to the Privacy Policy to use Instagram.",
+   "start": 6457,
+   "end": 6511,
+   "page": 2,
+   "section": "Welcome to Instagram! > 3. The Privacy Policy",
+   "chunk_id": "instagram_terms::c0012",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It requires agreement to the privacy policy as a condition of using the service.",
+   "risk_level": "Medium",
+   "rule_id": "pinc.medium",
+   "rule_text": "Accepting the terms also counts as accepting the privacy policy.",
+   "reason": "'You must agree to the Privacy Policy to use Instagram' means accepting the terms also requires accepting the privacy policy.",
+   "precedents": [
+    {
+     "id": "E286",
+     "text": "When you use the Quora platform, you also agree to our Terms of Service, acknowledge our Privacy Policy, and agree to follow our Acceptable Use Policy, Copyright Policy, and Trademark Policy.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    },
+    {
+     "id": "E465",
+     "text": "2.7 By placing an order with us, you agree to and accept these terms, as well as our privacy policy and the terms of website use.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E25",
+     "text": "By using our Services, you’re agreeing to be bound by these Terms, our Privacy Policy, and Acceptable Use Policy.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "You cannot use Instagram without also agreeing to their separate, detailed Privacy Policy.",
+   "what_it_means": "By accepting these terms, you automatically agree to how the company collects, uses, and shares your data described in their full Privacy Policy.",
+   "what_you_can_do": "Read through the Privacy Policy before creating an account so you know exactly what information they collect."
+  },
+  {
+   "id": "F4",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "When you share, post or upload content that is covered by intellectual property rights (such as photos or videos) on or in connection with our Service, you hereby grant to us a non-exclusive, royalty-free, transferable, sublicensable, worldwide licence to host, use, distribute, modify, run, copy, publicly perform or display, translate and create derivative works of your content (consistent with your privacy and application settings).",
+   "start": 10803,
+   "end": 11240,
+   "page": 4,
+   "section": "Welcome to Instagram! > 4. Your Commitments",
+   "chunk_id": "instagram_terms::c0021",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It grants the company a broad, worldwide, sublicensable licence to user content.",
+   "risk_level": "Medium",
+   "rule_id": "content_license.medium",
+   "rule_text": "A broad worldwide licence that ends when the content or account is deleted.",
+   "reason": "The clause grants a broad, worldwide, transferable, and sublicensable licence, but the context expressly confirms that '[t]his licence will end when your content is deleted from our systems.'",
+   "precedents": [],
+   "plain_warning": "Instagram can use, modify, and share your photos and videos worldwide without paying you, until you delete them.",
+   "what_it_means": "You keep ownership of your posts, but you give Instagram permission to show, copy, and distribute your content across its services. This permission ends when you delete your posts.",
+   "what_you_can_do": "Adjust your account privacy settings to control who sees your posts, and delete photos if you want Instagram to stop using them."
+  },
+  {
+   "id": "F5",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "Content removal and disabling or terminating your account We can remove any content or information that you share on the Service if we believe that it violates these Terms of Use, our policies (including our Community Standards), or we are permitted or required to do so by law.",
+   "start": 13386,
+   "end": 13664,
+   "page": 5,
+   "section": "Welcome to Instagram! > 5. Additional rights that we retain",
+   "chunk_id": "instagram_terms::c0025",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It allows the company to remove user content at its discretion.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "The clause states specific conditions for removing content, namely if Instagram believes it 'violates these Terms of Use, our policies... or we are permitted or required to do so by law.'",
+   "precedents": [
+    {
+     "id": "E263",
+     "text": "This includes User Content that we believe violates these Terms, our Community Guidelines, or any other policies.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E151",
+     "text": "We may review content to determine whether it is illegal or violates our policies, and we may remove or refuse to display content that we reasonably believe violates our policies or the law.",
+     "expert_level": "Medium",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "Instagram can take down your posts, stories, or videos if they break community rules or the law.",
+   "what_it_means": "If Instagram thinks your post breaks their rules or violates a law, they can remove it from the platform without needing your permission first.",
+   "what_you_can_do": "Keep backups of important photos and videos on your phone or computer, and check the Community Guidelines to avoid violations."
+  },
+  {
+   "id": "F6",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We can refuse to provide or stop providing all or part of the Service to you (including terminating or disabling your access to the Meta Products and Meta Company Products) immediately to protect our community or services, or if you create risk or legal exposure for us, violate these Terms of Use or our policies (including our Community Standards), if you repeatedly infringe other people's intellectual property rights, or where we are permitted or required to do so by law.",
+   "start": 13906,
+   "end": 14383,
+   "page": 5,
+   "section": "Welcome to Instagram! > 5. Additional rights that we retain",
+   "chunk_id": "instagram_terms::c0026",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It allows the company to immediately terminate or disable user accounts.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause sets out specific reasons for terminating access, including protecting the community, legal exposure, violating terms or policies, repeated IP infringement, or legal requirements.",
+   "precedents": [
+    {
+     "id": "E125",
+     "text": "If we determine that you have clearly, seriously or repeatedly breached our Terms or Policies, including in particular our Community Standards, we may suspend or permanently disable access to your account.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    },
+    {
+     "id": "E126",
+     "text": "We may also suspend or disable your account if you repeatedly infringe other people’s intellectual property rights or where we are required to do so for legal reasons.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    },
+    {
+     "id": "E253",
+     "text": "We may suspend or terminate your access to our Communications at any time for any reason, including, but not limited to, if we reasonably believe: (i) you have violated these Terms, our Acceptable Use Policy, or other relevant policy; (ii) you create risk or possible legal exposure for us; or (iii) our provision of the Communications to you is no longer commercially viable.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    }
+   ],
+   "plain_warning": "You could lose access to your account and other Meta apps immediately if you break rules or cause legal issues.",
+   "what_it_means": "Instagram can ban or close your account if you repeatedly break rules, copy other people's work without permission, or create legal trouble for the company.",
+   "what_you_can_do": "Follow the rules, avoid posting copyrighted work, and regularly download your account data so you do not lose your memories."
+  },
+  {
+   "id": "F7",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We can also terminate or change the Service, remove or block content or information shared on our Service, or stop providing all or part of the Service if we determine that doing so is reasonably necessary to avoid or mitigate adverse legal or regulatory impacts on us.",
+   "start": 14384,
+   "end": 14653,
+   "page": 5,
+   "section": "Welcome to Instagram! > 5. Additional rights that we retain",
+   "chunk_id": "instagram_terms::c0027",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It allows the company to unilaterally change the service.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause allows the provider to unilaterally 'change the Service' if it determines doing so is reasonably necessary to avoid or mitigate adverse legal or regulatory impacts.",
+   "precedents": [
+    {
+     "id": "E154",
+     "text": "We may add or remove functionalities or features and we may suspend or stop a Service altogether.",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E54",
+     "text": "From time to time, EA may update, change or modify an EA Service, Content or Entitlements, without notice to you.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "Instagram can change how the app works or remove features at any time to avoid legal or government problems.",
+   "what_it_means": "If laws or regulations change, Instagram can alter its services or tools without asking you, so the company stays legally compliant.",
+   "what_you_can_do": "Keep your app updated and be aware that specific features may change or disappear over time."
+  },
+  {
+   "id": "F8",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "We can also terminate or change the Service, remove or block content or information shared on our Service, or stop providing all or part of the Service if we determine that doing so is reasonably necessary to avoid or mitigate adverse legal or regulatory impacts on us.",
+   "start": 14384,
+   "end": 14653,
+   "page": 5,
+   "section": "Welcome to Instagram! > 5. Additional rights that we retain",
+   "chunk_id": "instagram_terms::c0027",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It allows the company to remove or block user content.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "The clause sets a specific condition for removing or blocking content, applying when 'reasonably necessary to avoid or mitigate adverse legal or regulatory impacts on us.'",
+   "precedents": [
+    {
+     "id": "E122",
+     "text": "We also can remove or restrict access to your content, services or information if we determine that doing so is reasonably necessary to avoid or mitigate adverse legal or regulatory impacts to Facebook.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    },
+    {
+     "id": "E121",
+     "text": "We can remove or block content that is in breach of these provisions.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    }
+   ],
+   "plain_warning": "Instagram can delete or hide your content if keeping it online could get the company into legal or regulatory trouble.",
+   "what_it_means": "Even if you did not mean to break rules, Instagram can remove or block your posts if necessary to protect itself from legal or regulatory penalties.",
+   "what_you_can_do": "Always save original copies of your important posts and photos somewhere outside Instagram."
+  },
+  {
+   "id": "F9",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We can also terminate or change the Service, remove or block content or information shared on our Service, or stop providing all or part of the Service if we determine that doing so is reasonably necessary to avoid or mitigate adverse legal or regulatory impacts on us.",
+   "start": 14384,
+   "end": 14653,
+   "page": 5,
+   "section": "Welcome to Instagram! > 5. Additional rights that we retain",
+   "chunk_id": "instagram_terms::c0027",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It allows the company to terminate or stop providing the service.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause sets out a specific justification for stopping the service, applying when determined reasonably necessary to avoid or mitigate adverse legal or regulatory impacts.",
+   "precedents": [
+    {
+     "id": "E122",
+     "text": "We also can remove or restrict access to your content, services or information if we determine that doing so is reasonably necessary to avoid or mitigate adverse legal or regulatory impacts to Facebook.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    },
+    {
+     "id": "E154",
+     "text": "We may add or remove functionalities or features and we may suspend or stop a Service altogether.",
+     "expert_level": "Medium",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "Instagram can shut down parts of its service or close accounts if necessary to avoid legal or regulatory problems.",
+   "what_it_means": "The platform may stop providing services in your area or close access if needed to avoid lawsuits, fines, or government penalties.",
+   "what_you_can_do": "Do not rely solely on Instagram for communication or business; keep alternative ways to reach your audience and back up your data."
+  },
+  {
+   "id": "F10",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We also don't control what people and others do or say, and we aren't responsible for their (or your) actions or conduct (whether online or offline) or content (including unlawful or objectionable content).",
+   "start": 18644,
+   "end": 18850,
+   "page": 6,
+   "section": "Welcome to Instagram! > 7. Our agreement and what happens if we disagree",
+   "chunk_id": "instagram_terms::c0035",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It excludes liability for actions, conduct, or content of users and third parties.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for third-party actions, conduct, and content, which limits responsibility for broad categories of third-party behavior.",
+   "precedents": [
+    {
+     "id": "E40",
+     "text": "DROPBOX AND ITS AFFILIATES AREN’T RESPONSIBLE FOR THE CONDUCT, WHETHER ONLINE OR OFFLINE, OF ANY USER OF THE SERVICES.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E235",
+     "text": "You agree that we are not responsible for others’ (including other Members’) content or information.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "If another user hurts, scams, or harasses you, you cannot hold Instagram responsible for their behavior or posts.",
+   "what_it_means": "Instagram does not take responsibility for what other people say or do on the app. Even if someone posts harmful, illegal, or offensive things, the company says you cannot blame them for it.",
+   "what_you_can_do": "Block or report users who break rules or harass you, and report serious threats or illegal activity directly to local authorities."
+  },
+  {
+   "id": "F11",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We also aren't responsible for services and features offered by other people or companies, even if you access them through our Service.",
+   "start": 18851,
+   "end": 18986,
+   "page": 6,
+   "section": "Welcome to Instagram! > 7. Our agreement and what happens if we disagree",
+   "chunk_id": "instagram_terms::c0035",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It disclaims responsibility for third-party services and features.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Stating that the provider is not responsible for third-party services and features accessed through the platform is a standard exclusion of liability regarding third parties.",
+   "precedents": [
+    {
+     "id": "E40",
+     "text": "DROPBOX AND ITS AFFILIATES AREN’T RESPONSIBLE FOR THE CONDUCT, WHETHER ONLINE OR OFFLINE, OF ANY USER OF THE SERVICES.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E236",
+     "text": "We cannot always prevent this misuse of our Services, and you agree that we are not responsible for any such misuse.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "If an outside tool, website, or service breaks or misuses your data, Instagram is not responsible, even if found on their app.",
+   "what_it_means": "You might click links or use extra tools made by other companies while on Instagram. If something goes wrong with those external services, Instagram will not step in or take the blame.",
+   "what_you_can_do": "Check the privacy settings and rules of any third-party apps or websites before you connect your account or buy things through them."
+  },
+  {
+   "id": "F12",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Our responsibility for anything that happens on the Service (also called \"liability\") is limited as much as the law will allow.",
+   "start": 18988,
+   "end": 19115,
+   "page": 6,
+   "section": "Welcome to Instagram! > 7. Our agreement and what happens if we disagree",
+   "chunk_id": "instagram_terms::c0035",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It caps the company's liability to the maximum extent permitted by law.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Limiting responsibility 'as much as the law will allow' broadly restricts liability to the fullest extent permitted by applicable law.",
+   "precedents": [
+    {
+     "id": "E106",
+     "text": "ACCORDINGLY, ONLY THOSE LIABILITY AND OTHER LIMITATIONS WHICH ARE LAWFUL IN YOUR JURISDICTION (IF ANY) WILL APPLY TO YOU AND OUR LIABILITY IS LIMITED TO THE MAXIMUM EXTENT PERMITTED BY LAW.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E135",
+     "text": "IF ANY OF THE ABOVE PROVISIONS ARE VOID UNDER APPLICABLE LAW, GARMIN'S LIABILITY SHALL BE LIMITED TO THE FULL EXTENT PERMITTED BY LAW.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "If something goes wrong while using the app, you may not be able to get money or help from the company.",
+   "what_it_means": "The platform cuts down its legal responsibility as far as local laws allow. If the service causes you trouble or losses, the company protects itself from paying for the damage.",
+   "what_you_can_do": "Do not rely on the platform for critical tasks, and keep personal copies of anything you cannot afford to lose."
+  },
+  {
+   "id": "F13",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You agree that we won't be responsible (\"liable\") for any lost profits, revenues, information or data, or consequential, special, indirect, exemplary, punitive or incidental damages arising out of or related to these Terms, even if we know that they are possible.",
+   "start": 19209,
+   "end": 19472,
+   "page": 6,
+   "section": "Welcome to Instagram! > 7. Our agreement and what happens if we disagree",
+   "chunk_id": "instagram_terms::c0036",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It disclaims liability for lost profits, data loss, and indirect or consequential damages.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The wording explicitly disclaims liability for broad types of losses, including lost profits, data loss, and indirect or consequential damages.",
+   "precedents": [
+    {
+     "id": "E156",
+     "text": "When permitted by law, Google and Google’s suppliers and distributors will not be responsible for lost profits, revenues or data, financial losses or indirect, special, consequential, exemplary or punitive damages.",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E254",
+     "text": "EXCEPT AS REQUIRED BY LAW, MOZILLA AND THE INDEMNIFIED PARTIES WILL NOT BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES ARISING OUT OF OR IN ANY WAY RELATING TO THESE TERMS OR THE USE OF OR INABILITY TO USE THE COMMUNICATIONS, INCLUDING WITHOUT LIMITATION DIRECT AND INDIRECT DAMAGES FOR LOSS OF GOODWILL, WORK STOPPAGE, LOST PROFITS, LOSS OF DATA, AND COMPUTER FAILURE OR MALFUNCTION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES AND REGARDLESS OF THE THEORY (CONTRACT, TORT, OR OTHERWISE) UPON WHICH SUCH CLAIM IS BASED.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E345",
+     "text": "(a) any indirect, special, incidental or consequential damages; or",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "If you lose money, sales, or important files because the app breaks, the company will not pay for your losses.",
+   "what_it_means": "Instagram refuses to pay for indirect losses, lost business revenue, or lost data. Even if they knew a problem could happen, they will not cover the financial damage it causes you.",
+   "what_you_can_do": "Never use the platform as your only storage for business records, important conversations, or personal media."
+  },
+  {
+   "id": "F14",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "This includes when we delete your content, information or account.",
+   "start": 19473,
+   "end": 19539,
+   "page": 6,
+   "section": "Welcome to Instagram! > 7. Our agreement and what happens if we disagree",
+   "chunk_id": "instagram_terms::c0036",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It excludes liability for deleting content, information, or accounts.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause extends the limitation of liability to instances where the provider deletes user content, information, or accounts, excluding damages for broad causes of loss.",
+   "precedents": [
+    {
+     "id": "E235",
+     "text": "You agree that we are not responsible for others’ (including other Members’) content or information.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E393",
+     "text": "So we cannot—and do not—take responsibility for any content that others provide through the Services.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E422",
+     "text": "Spotify is not responsible for User Content nor does it endorse any opinion contained in any User Content.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "If Instagram deletes your posts, files, or entire account, you cannot sue them to get paid for your lost content.",
+   "what_it_means": "The company protects itself from paying you damages if it removes your photos, videos, or account. Even if you lose valuable work or followers, they take no financial blame.",
+   "what_you_can_do": "Regularly download a copy of your data through account settings and back up original photos and videos on your own device."
+  },
+  {
+   "id": "F15",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "In all other cases, you agree that the claim must be resolved exclusively in the US District Court for the Northern District of California or a state court located in San Mateo County, that you submit to the personal jurisdiction of either of these courts for the purpose of litigating any such claim, and that the laws of the State of California will govern these Terms and any claim, without regard to conflict of law provisions.",
+   "start": 19883,
+   "end": 20314,
+   "page": 6,
+   "section": "Welcome to Instagram! > 7. Our agreement and what happens if we disagree",
+   "chunk_id": "instagram_terms::c0038",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It specifies exclusive jurisdiction in California courts for non-consumer disputes.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "For non-consumer claims ('In all other cases'), disputes must be resolved exclusively in federal or state courts located in California, forcing proceedings away from the user's home venue.",
+   "precedents": [
+    {
+     "id": "E110",
+     "text": "Except where our dispute is being resolved pursuant to an arbitration (as provided below), if you are a resident of the United States or Canada, you agree that any claim or dispute you may have against Evernote must be resolved exclusively by a state or federal court located in San Mateo County, California.",
+     "expert_level": "High",
+     "company": "Evernote"
+    },
+    {
+     "id": "E111",
+     "text": "You agree to submit to the exclusive personal jurisdiction of the courts located within San Mateo County, California (and, for the avoidance of doubt, to exclude the jurisdiction of any other court) for the purpose of litigating all such claims or disputes.",
+     "expert_level": "High",
+     "company": "Evernote"
+    },
+    {
+     "id": "E130",
+     "text": "In all other cases, you agree that the claim must be resolved in a competent court in the Republic of Ireland and that Irish law will govern these Terms and any claim, without regard to conflict of law provisions.",
+     "expert_level": "High",
+     "company": "Facebook"
+    }
+   ],
+   "plain_warning": "If you have a business dispute with Instagram, you must travel to California and pay to fight them in their local courts.",
+   "what_it_means": "For non-consumer legal claims, you must go to court in San Mateo County or Northern California. You give up the right to handle disputes in your own home state or country.",
+   "what_you_can_do": "If you run a business or brand on Instagram, check your local legal options or ask a student legal adviser about dispute rules."
+  },
+  {
+   "id": "F16",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "In all other cases, you agree that the claim must be resolved exclusively in the US District Court for the Northern District of California or a state court located in San Mateo County, that you submit to the personal jurisdiction of either of these courts for the purpose of litigating any such claim, and that the laws of the State of California will govern these Terms and any claim, without regard to conflict of law provisions.",
+   "start": 19883,
+   "end": 20314,
+   "page": 6,
+   "section": "Welcome to Instagram! > 7. Our agreement and what happens if we disagree",
+   "chunk_id": "instagram_terms::c0038",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It selects the laws of California to govern the terms and claims.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The clause specifies that the laws of the State of California govern in non-consumer cases, choosing a law other than the user's local jurisdiction.",
+   "precedents": [
+    {
+     "id": "E259",
+     "text": "The Communications and these Terms are governed by the laws of the state of California, U.S.A., excluding its conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    }
+   ],
+   "plain_warning": "For commercial claims, the rules of California apply to your disputes, even if you live far away with different consumer protections.",
+   "what_it_means": "Any non-consumer legal disagreement will be decided under California state law. This means your own home state's or country's laws might not protect you if you take legal action.",
+   "what_you_can_do": "Keep in mind that business activities on the platform follow California law rather than your local rules."
+  },
+  {
+   "id": "F17",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We may change our Service and Policies, and we may need to make changes to these Terms so that they accurately reflect our Service and policies.",
+   "start": 20868,
+   "end": 21012,
+   "page": 7,
+   "section": "Welcome to Instagram! > 8. Updating these Terms",
+   "chunk_id": "instagram_terms::c0040",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It reserves the right to change the service, policies, and terms.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The statement 'We may change our Service and Policies, and we may need to make changes to these Terms' reserves the right for the provider to modify the contract and service.",
+   "precedents": [
+    {
+     "id": "E228",
+     "text": "We may make changes to the Contract.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E316",
+     "text": "3.1 Skype may make changes to these Terms from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E473",
+     "text": "We may make changes to this Agreement and to the Service from time to time.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Instagram can alter its services, rules, and user agreements over time without asking for your personal permission first.",
+   "what_it_means": "The company reserves the right to modify how features work and update these terms whenever it wants. This helps them adjust rules when they launch new tools or policies.",
+   "what_you_can_do": "Watch for in-app notices or emails about terms updates so you know when important policies change."
+  },
+  {
+   "id": "F18",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "Then, if you continue to access or use the Service, you will be bound by the updated Terms.",
+   "start": 21210,
+   "end": 21301,
+   "page": 7,
+   "section": "Welcome to Instagram! > 8. Updating these Terms",
+   "chunk_id": "instagram_terms::c0040",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It binds users to updated terms simply by continuing to use the service.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The phrase 'if you continue to access or use the Service, you will be bound by the updated Terms' deems continued use to be acceptance of modified terms.",
+   "precedents": [
+    {
+     "id": "E92",
+     "text": "If we do update these Terms, you are free to decide whether to accept the updated terms or to stop using our Service (see “How is My Account Closed” below); your continued use of the Service after the effectiveness of that update will be deemed to represent your agreement with, and consent to be bound by, the new Terms.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E124",
+     "text": "Once any updated Terms are in effect, you will be bound by them if you continue to use our Products.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    },
+    {
+     "id": "E283",
+     "text": "By continuing to access or use Pinterest after revisions become effective, you agree to be bound by the new Terms.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "Opening or using the app after a rule change automatically signs you up for the new rules.",
+   "what_it_means": "You do not need to click 'agree' for updated terms to apply. Simply continuing to use your account counts as full acceptance of the new contract.",
+   "what_you_can_do": "Read update announcements when they appear; if you disagree with new terms, stop using the app and close your account."
+  }
+ ],
+ "stats": {
+  "words": 3653,
+  "pages": 7,
+  "chunks": 43,
+  "passages_scanned": 39,
+  "coverage": 0.906,
+  "read_spans": [
+   [
+    14,
+    698
+   ],
+   [
+    726,
+    4688
+   ],
+   [
+    4720,
+    5908
+   ],
+   [
+    6159,
+    6511
+   ],
+   [
+    6534,
+    6989
+   ],
+   [
+    6991,
+    8159
+   ],
+   [
+    8161,
+    9076
+   ],
+   [
+    9752,
+    10405
+   ],
+   [
+    10407,
+    12011
+   ],
+   [
+    12552,
+    13202
+   ],
+   [
+    13204,
+    14383
+   ],
+   [
+    14384,
+    15466
+   ],
+   [
+    15468,
+    16109
+   ],
+   [
+    16471,
+    16928
+   ],
+   [
+    16980,
+    18434
+   ],
+   [
+    18435,
+    19115
+   ],
+   [
+    19116,
+    19882
+   ],
+   [
+    19883,
+    20518
+   ],
+   [
+    20520,
+    20841
+   ],
+   [
+    20868,
+    21301
+   ],
+   [
+    21302,
+    21823
+   ],
+   [
+    21852,
+    22098
+   ]
+  ],
+  "scanner_raw": 18,
+  "verified_exact": 18,
+  "verified_fuzzy": 0,
+  "rejected_quotes": 0,
+  "merged_duplicates": 0,
+  "rejected_examples": [],
+  "not_assessed": 0,
+  "llm_calls": 0,
+  "llm_cached": 5,
+  "seconds": 1.6
+ },
+ "notice": "This report is generated by AI to help you read the terms. It is not legal advice and may miss or misjudge clauses. Every quote is checked against the document; read the original before deciding.",
+ "document_text": "Terms of Use\n\nWe sent a notification in error about a Terms update. There are no changes to the current Terms and they still apply.\n\nWelcome to Instagram!\n\nThese Terms of Use (or \"Terms\") govern your access and use of Instagram, except where we expressly state that separate terms (and not these) apply and provide information about the Instagram Service (the \"Service\"), outlined below. The Meta Terms of Service do not apply to this Service.\n\nThe Instagram Service is one of the Meta Products, provided to you by Meta Platforms, Inc. These Terms of Use therefore constitute an agreement between you and Meta Platforms, Inc. If you do not agree to these Terms, then do not access or use Instagram.\n\n1. The Instagram Service\n\nWe agree to provide you with the Instagram Service. The Service includes all of the Instagram products, features, applications, services, technologies and software that we provide to advance Instagram's mission: To bring you closer to the people and things that you love. The Service is made up of the following aspects:\n\nOffering personalised opportunities to create, connect, communicate, discover and share. People are different. So, we offer you different types of accounts and features to help you create, share, grow your presence and communicate with people on and off Instagram. We also want to strengthen your relationships through shared experiences that you actually care about. So we build systems that try to understand who and what you and others care about, and use that information to help you create, find, join and share in experiences that matter to you. Part of that is highlighting content, features, offers and accounts that you might be interested in, and offering ways for you to experience Instagram, based on things that you and others do on and off Instagram.\n\nFostering a positive, inclusive and safe environment.\n\nWe develop and use tools and offer resources to our community members that help to make their experiences positive and inclusive, including when we think that they might need help. We also have teams and systems that work to combat abuse and breaches of our Terms and policies, as well as harmful and deceptive behaviour. We use all of the information that we have – including your information – to try to keep our platform secure. We may also share information about misuse or harmful content with other Meta Companies or law enforcement.\n\nLearn more in the Privacy Policy.\n\nDeveloping and using technologies that help us consistently serve our growing community.\n\nOrganising and analysing information for our growing community is central to our Service. A big part of our Service is creating and using cutting-edge technologies that help us personalise, protect and improve our Service on an incredibly large scale for a broad global community. Technologies such as artificial intelligence and machine learning give us the power to apply complex processes across our Service. Automated technologies also help us to ensure the functionality and integrity of our Service. Learn more in the Privacy Policy.\n\nProviding consistent and seamless experiences across other Meta Company\n\nProducts.\n\nInstagram is part of the Meta Companies, which share technology, systems, insights and information-including the information that we have about you (learn more in the Privacy Policy) in order to provide services that are better, safer and more secure. We also provide ways to interact across the Meta Company Products that you use, and designed systems to achieve a seamless and consistent experience across the Meta Company Products depending on your choices.\n\nEnsuring access to our Service.\n\nTo operate our global Service, we must store and transfer data across our systems around the world, including outside of your country of residence. The use of this global infrastructure is necessary and essential to provide our Service. This infrastructure may be owned or operated by Meta Platforms, Inc., Meta Platforms Ireland Limited or their affiliates. For more information about how we transfer, store or process your information, please review our Privacy Policy.\n\nConnecting you with brands, products and services in ways that you care about.\n\nWe use data from Instagram and other Meta Company Products, as well as from third-party partners, to show you ads, offers and other sponsored content that we believe will be meaningful to you. And we try to make that content as relevant as all of your other experiences on Instagram.\n\nResearch and innovation.\n\nWe use the information we have to study our Service and collaborate with others on research to make our Service better and contribute to the well-being of our community.\n\n2. How our service is funded\n\nInstead of paying to use Instagram, by using the Service covered by these Terms, you acknowledge that we can show you ads that businesses and organisations pay us to promote on and off the Meta Company Products. We use your personal data, such as information about your activity and interests, to show you ads that are more relevant to you.\n\nWe show you relevant and useful ads without telling advertisers who you are. We don't sell your personal data. We allow advertisers to tell us things such as their business goal and the kind of audience they want to see their ads. We then show their ad to people who might be interested.\n\nWe also provide advertisers with reports about the performance of their ads to help them understand how people are interacting with their content on and off Instagram. For example, we provide general demographic and interest information to advertisers to help them better understand their audience. We don't share information that directly identifies you (information such as your name or email address that by itself can be used to contact you or identifies who you are) unless you give us specific permission. Learn more about how Instagram ads work here.\n\nYou may see branded content on Instagram posted by account holders who promote products or services based on a commercial relationship with the business partner mentioned in their content. You can learn more about this here.\n\n3. The Privacy Policy\n\nProviding our Service requires collecting and using your information. The Privacy Policy explains how we collect, use and share information across the Meta Products. It also explains the many ways in which you can control your information, including in the Instagram privacy and security settings. You must agree to the Privacy Policy to use Instagram.\n\n4. Your Commitments\n\nIn return for our commitment to provide the Service, we require you to make the below commitments to us.\n\n4.1 Who can use Instagram. We want our Service to be as open and inclusive as possible, but we also want it to be safe, secure and in accordance with the law.\n\nSo, we need you to commit to a few restrictions in order to be part of the Instagram community.\n\nYou must be at least 13 years old or the minimum legal age in your country to use Instagram.\n\nYou must not be prohibited from receiving any aspect of our Service under applicable laws or engaging in payments-related Services if you are on an applicable denied party listing.\n\nWe must not have previously disabled your account for violation of law or any of our policies.\n\nYou must not be a convicted sex offender.\n\n4.2 How you can't use Instagram. Providing a safe and open Service for a broad community requires that we all do our part.\n\nYou can't impersonate others or provide inaccurate information.\n\nYou don't have to disclose your identity on Instagram, but you must provide us with accurate and up-to-date information (including registration information), which may include providing personal data. Also, you may not impersonate someone or something you aren't, and you can't create an account for someone else unless you have their express permission.\n\nYou can't do anything unlawful, misleading or fraudulent or for an illegal or unauthorised purpose.\n\nYou can't violate (or help or encourage others to violate) these Terms or our policies, including in particular the Community Standards, Meta Platform Terms and Developer Policies and Music Guidelines.\n\nIf you post branded content, you must comply with our Branded Content Policies, which require you to use our branded content tool. Learn how to report conduct or content in our Help Centre.\n\nYou can't do anything to interfere with or impair the intended operation of the Service.\n\nThis includes misusing any reporting, dispute or appeals channel, such as by making fraudulent or groundless reports or appeals.\n\nYou can't attempt to create accounts or access or collect information in unauthorised ways.\n\nThis includes creating accounts or accessing or collecting information in an automated way without our express permission, regardless of whether such automated access or collection is undertaken while logged in to an Instagram account.\n\nYou can't sell, licence or purchase any account or data obtained from us or our Service, regardless of whether such data was obtained while logged in to an Instagram account.\n\nThis includes attempts to buy, sell or transfer any aspect of your account (including your username); solicit, collect or use login credentials or badges of other users; or request or collect Instagram usernames, passwords or misappropriate access tokens.\n\nYou can't post someone else's private or confidential information without permission or do anything that violates someone else's rights, including intellectual property rights (e.g. copyright infringement, trademark infringement, counterfeit or pirated goods).\n\nYou may use someone else's works under exceptions or limitations to copyright and related rights under applicable law. You represent that you own or have\n\nobtained all necessary rights to the content you post or share. Learn more, including how to report content that you think infringes your intellectual property rights, here.\n\nYou can't modify, translate, create derivative works of or reverse-engineer our products or their components.\n\nYou can't use a domain name or URL in your username without our prior written consent.\n\nYou can't do, or attempt to do, anything to circumvent, bypass or override any technological measures that control or limit access to the Service or data.\n\n4.3 Permissions you give to us. As part of our agreement, you also give us permissions that we need to provide the Service.\n\nWe do not claim ownership of your content, but you grant us a licence to use it.\n\nNothing is changing about your rights in your content. We do not claim ownership of your content that you post on or through the Service and you are free to share your content with anyone else, wherever you choose. However, we need certain legal permissions from you (known as a \"licence\") to provide the Service. When you share, post or upload content that is covered by intellectual property rights (such as photos or videos) on or in connection with our Service, you hereby grant to us a non-exclusive, royalty-free, transferable, sublicensable, worldwide licence to host, use, distribute, modify, run, copy, publicly perform or display, translate and create derivative works of your content (consistent with your privacy and application settings). This licence will end when your content is deleted from our systems. You can delete content individually or all at once by deleting your account. To learn more about how we use information, and how to control or delete your content, review the Privacy Policy and visit the Instagram Help Centre.\n\nPermission to use your username, profile picture and information about your relationships and actions with accounts, ads and sponsored content.\n\nYou give us permission to show your username, profile picture and information about your actions (such as likes) or relationships (such as follows) next to or in connection with accounts, ads, offers and other sponsored content that you follow or engage with that are displayed on Meta Products, without any compensation to you. For example, we may show that you liked a sponsored post created by a brand that has paid us to display its ads on Instagram. As with actions on other content and follows of other accounts, actions on sponsored content and follows of sponsored accounts can only be seen by people who have permission to see that content or follow. We will also respect your ad settings.\n\nYou can learn more here about your ad settings.\n\nYou agree that we can download and install updates to the Service on your device.\n\n5. Additional rights that we retain\n\nIf you select a username or similar identifier for your account, we may change it if we believe that it is appropriate or necessary (for example, if it infringes someone's intellectual property or impersonates another user).\n\nIf you use content covered by intellectual property rights that we have and make available in our Service (for example, images, designs, videos or sounds we provide that you add to content you create or share), we retain all rights to our content (but not yours).\n\nYou can only use our intellectual property and trademarks or similar marks as expressly permitted by our Brand Guidelines or with our prior written permission.\n\nYou must obtain written permission from us or under an open-source licence to modify, create derivative works of, decompile or otherwise attempt to extract\n\nsource code from us.\n\n6. Content removal and disabling or terminating your account We can remove any content or information that you share on the Service if we believe that it violates these Terms of Use, our policies (including our Community Standards), or we are permitted or required to do so by law. We work with independent fact-checkers in many jurisdictions to combat misinformation.\n\nWhen content has been rated by fact-checkers, we may add a notice to provide additional context. You can find more information about fact-checking here. We can refuse to provide or stop providing all or part of the Service to you (including terminating or disabling your access to the Meta Products and Meta Company Products) immediately to protect our community or services, or if you create risk or legal exposure for us, violate these Terms of Use or our policies (including our Community Standards), if you repeatedly infringe other people's intellectual property rights, or where we are permitted or required to do so by law. We can also terminate or change the Service, remove or block content or information shared on our Service, or stop providing all or part of the Service if we determine that doing so is reasonably necessary to avoid or mitigate adverse legal or regulatory impacts on us. If you believe that your account has been terminated in error, or you want to disable or permanently delete your account, consult our Help Centre. When you request to delete content or your account, the deletion process will automatically begin no more than 30 days after your request. It may take up to 90 days to delete content after the deletion process has begun. While the deletion process for such content is being undertaken, the content is no longer visible to other users, but remains subject to these Terms of Use and our Privacy Policy. After the content has been deleted, it may take us up to another 90 days to remove it from backups and disaster recovery systems.\n\nContent will not be deleted within 90 days of the account deletion or content deletion process beginning in the following situations:\n\nwhere your content has been used by others in accordance with this licence and they have not deleted it (in which case this licence will continue to apply until that content has been deleted); or where deletion within 90 days is not possible due to technical limitations of our systems, in which case, we will complete the deletion as soon as technically feasible; or where deletion would restrict our ability to:\n\ninvestigate or identify illegal activity or violations of our terms and policies (for example, to identify or investigate misuse of our products or systems);\n\nprotect the safety and security of our products, systems and users;\n\ncomply with a legal obligation, such as the preservation of evidence; or comply with a request of a judicial or administrative authority, law enforcement or a government agency;\n\nin which case, the content will be retained for no longer than is necessary for the purposes for which it has been retained (the exact duration will vary on a case-by-case basis).\n\nIf you delete or we disable your account, and you stop accessing or using Instagram, or if this contract is otherwise terminated, then these Terms shall terminate as an agreement between you and us, but this section, the section above called \"Your Commitments\", and the section below called \"Our Agreement and What Happens if We Disagree\" will still apply even after your account is terminated, disabled or deleted, or this contract is otherwise terminated.\n\n7. Our agreement and what happens if we disagree\n\n7.1 Our Agreement.\n\nYour use of music on the Service is also subject to our Music Guidelines, and your use of our API is subject to our Meta Platform Terms and Developer Policies. If you use certain other features or related services, additional terms will be made available and will also become a part of our agreement. For example, if you use payment features, you will be asked to agree to the Community Payment Terms. If you use Avatars, then the Avatar Terms also apply.\n\nIf you use our AI products and features, the Meta AI Terms also apply. If any of those terms conflict with this agreement, those other terms will govern.\n\nIf any aspect of this agreement is unenforceable, the rest will remain in effect.\n\nAny amendment or waiver to our agreement must be in writing and signed by us. If we fail to enforce any aspect of this agreement, it will not be a waiver.\n\nWe reserve all rights not expressly granted to you.\n\n7.2 Who has rights under this Agreement.\n\nThis agreement does not give rights to any third parties.\n\nYou cannot transfer your rights or obligations under this agreement without our consent.\n\nOur rights and obligations can be assigned to others. For example, this could occur if our ownership changes (as in a merger, acquisition or sale of assets) or by law.\n\n7.3 Who is responsible if something happens.\n\nOur Service is provided \"as is\", and we can't guarantee that it will be safe and secure or will work perfectly all the time. TO THE EXTENT PERMITTED BY LAW, WE ALSO DISCLAIM ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT.\n\nWe also don't control what people and others do or say, and we aren't responsible for their (or your) actions or conduct (whether online or offline) or content (including unlawful or objectionable content). We also aren't responsible for services and features offered by other people or companies, even if you access them through our Service.\n\nOur responsibility for anything that happens on the Service (also called \"liability\") is limited as much as the law will allow. If there is an issue with our Service, we can't know what all the possible impacts might be. You agree that we won't be responsible (\"liable\") for any lost profits, revenues, information or data, or consequential, special, indirect, exemplary, punitive or incidental damages arising out of or related to these Terms, even if we know that they are possible. This includes when we delete your content, information or account.\n\n7.4 How we will handle disputes.\n\nIf you are a consumer, the laws of the country in which you reside will apply to any claim, cause of action or dispute that you have against us that arises out of or relates to these Terms (\"claim\"), and you may resolve your claim in any competent court in that country that has jurisdiction over the claim. In all other cases, you agree that the claim must be resolved exclusively in the US District Court for the Northern District of California or a state court located in San Mateo County, that you submit to the personal jurisdiction of either of these courts for the purpose of litigating any such claim, and that the laws of the State of California will govern these Terms and any claim, without regard to conflict of law provisions. Without prejudice to the foregoing, you agree that, in its sole discretion, Meta Platforms Inc. may also bring any claim that we have against you related to efforts to abuse, interfere or engage with our\n\nproducts in unauthorised ways in the country in which you reside that has jurisdiction over the claim.\n\n7.5 Unsolicited material.\n\nWe always appreciate feedback or other suggestions, but may use them without any restrictions or obligation to compensate you for them, and are under no obligation to keep them confidential.\n\n8. Updating these Terms\n\nWe may change our Service and Policies, and we may need to make changes to these Terms so that they accurately reflect our Service and policies. Unless otherwise required by law, we will notify you (for example, through our Service) before we make changes to these Terms and give you an opportunity to review them before they go into effect. Then, if you continue to access or use the Service, you will be bound by the updated Terms. If you do not agree to any updated Terms or wish to terminate your agreement to this contract, you can do so by deleting your account here and no longer accessing or using any part of the Instagram Service.\n\nWas this helpful?\n\nRelated articles\n\nIntellectual property\n\nWhy we added more information to our Terms\n\nWhy your account has been restricted for data scraping and what can you do Exposed private information Information for law enforcement How long does copyright protection last?\n\nOther ways to get help\n\nAbout us\n\nAPI\n\nJobs\n\nTerms\n\nPrivacy\n\nFrom Meta logo\n\n© 2026 Meta\n\nMeta AI support assistant\n\nHow can I report a post or reel?\n\nHow can I reset my password?\n\nWhat's public on a profile?\n\nBy using this service, you agree to Meta's . Your interactions with AIs will be used to improve .\n\nPrivacy Centre"
+}

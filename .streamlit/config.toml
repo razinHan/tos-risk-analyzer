@@ -1,0 +1,31 @@
+# "Redline" theme: neutral ink and paper; colour is kept for risk levels (set in ui/logic.py).
+# Light and dark versions: switch with the menu at the top right (Settings > Choose app theme).
+
+[theme]
+font = "sans-serif"
+headingFont = "serif"
+codeFont = "monospace"
+baseRadius = "small"
+showSidebarBorder = true
+
+[theme.light]
+primaryColor = "#1C1C1A"
+backgroundColor = "#FAF9F6"
+secondaryBackgroundColor = "#F0EEE9"
+textColor = "#1C1C1A"
+borderColor = "#DEDBD3"
+linkColor = "#1C1C1A"
+
+[theme.dark]
+primaryColor = "#4F6D8F"
+backgroundColor = "#111214"
+secondaryBackgroundColor = "#18191C"
+textColor = "#E9E7E1"
+borderColor = "#2A2C31"
+linkColor = "#E9E7E1"
+
+[client]
+toolbarMode = "viewer"  # hides the Deploy button and developer options; keeps Settings (theme switch)
+
+[server]
+maxUploadSize = 25  # MB

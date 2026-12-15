@@ -1,0 +1,29 @@
+# Python 3.11 or 3.12 recommended (best package support on Windows and macOS)
+
+# documents
+pymupdf>=1.24
+pdfplumber>=0.11
+pypdf>=4.0
+trafilatura>=1.8
+
+# RAG
+chromadb>=0.5
+google-genai>=1.0
+numpy>=1.26
+scikit-learn>=1.4
+
+# evaluation
+datasets>=2.19
+pandas>=2.0
+matplotlib>=3.8
+
+# web app (Iteration 3)
+streamlit>=1.40
+
+# utilities
+python-dotenv>=1.0
+pydantic>=2.6
+pytest>=8.0
+
+# optional: free offline embeddings (TOS_EMBEDDER=local); downloads ~130 MB model on first use
+# sentence-transformers>=3.0

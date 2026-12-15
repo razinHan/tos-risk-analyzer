@@ -1,0 +1,2170 @@
+{
+ "doc_id": "x_terms",
+ "title": "x_terms",
+ "source": "data\\tos_samples\\x_terms.txt",
+ "analysed_at": "2026-12-12 19:17",
+ "settings": {
+  "model": "gemini-3.8-flash",
+  "agents": 3,
+  "retrieval": "hybrid(lexical+gemini), top 10 per category",
+  "chunk_tokens": 150,
+  "overlap": 0.15,
+  "thinking": "default"
+ },
+ "grade": "E",
+ "grade_reason": "The terms raise very serious concerns. Based on 5 high-risk areas (Arbitration, Broad licence to your content, Content removal, Jurisdiction, Unilateral termination) and 5 medium-risk areas (Choice of law, Contract by using, Limitation of liability, Privacy included, Unilateral change).",
+ "points": 25,
+ "category_levels": {
+  "a": "High",
+  "j": "High",
+  "law": "Medium",
+  "cr": "High",
+  "ter": "High",
+  "content_license": "High",
+  "ltd": "Medium",
+  "ch": "Medium",
+  "pinc": "Medium",
+  "use": "Medium"
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Unless you are a recipient of the X Service in the European Union, EFTA States, or the United Kingdom, any disputes between you and us will be resolved by a court in Texas, based on Texas law except that if the forum selection clause in these Terms is unenforceable for any reason, then the dispute will be arbitrated.",
+   "start": 1180,
+   "end": 1498,
+   "page": 1,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0002",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Mandates arbitration if the court forum selection clause is unenforceable.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause provides that if the Texas forum selection clause is unenforceable, disputes will be resolved through arbitration, creating a binding arbitration requirement without specifying an unfair distant forum for the arbitration itself.",
+   "precedents": [
+    {
+     "id": "E117",
+     "text": "If you reside in the United States or are otherwise subject to the US Federal Arbitration Act, you and Evernote agree that any and all disputes or claims that have arisen or may arise between us - except any dispute relating to the enforcement or validity of your, our or either of our licensors’ intellectual property rights - shall be resolved exclusively through final and binding arbitration, rather than in court, except that you may assert claims in small claims court, if your claims qualify.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "You may have to settle any legal dispute through private arbitration instead of a standard court.",
+   "what_it_means": "If you live outside Europe or the UK, disputes usually go to a Texas court. But if a judge says that is not allowed, you must use private arbitration instead of a court trial.",
+   "what_you_can_do": "Keep records of your account use and check if your local consumer protection group can help if a serious dispute happens."
+  },
+  {
+   "id": "F2",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "Unless you are a recipient of the X Service in the European Union, EFTA States, or the United Kingdom, any disputes between you and us will be resolved by a court in Texas, based on Texas law except that if the forum selection clause in these Terms is unenforceable for any reason, then the dispute will be arbitrated.",
+   "start": 1180,
+   "end": 1498,
+   "page": 1,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0002",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires disputes to be resolved exclusively in a court located in Texas.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "The clause requires any disputes for users outside the EU, EFTA, or the UK to be resolved exclusively by a court in Texas, forcing users to litigate far from where they live.",
+   "precedents": [
+    {
+     "id": "E110",
+     "text": "Except where our dispute is being resolved pursuant to an arbitration (as provided below), if you are a resident of the United States or Canada, you agree that any claim or dispute you may have against Evernote must be resolved exclusively by a state or federal court located in San Mateo County, California.",
+     "expert_level": "High",
+     "company": "Evernote"
+    },
+    {
+     "id": "E114",
+     "text": "Except where our dispute is being resolved pursuant to an arbitration (as provided below), if you are not a resident of the United States, Canada, or Brazil, you agree that any claim or dispute you may have against Evernote must be resolved exclusively by the courts in Zurich, Switzerland.",
+     "expert_level": "High",
+     "company": "Evernote"
+    },
+    {
+     "id": "E409",
+     "text": "To the extent the parties are permitted under these Terms to initiate litigation in a court, both you and Snap Group Limited agree that all claims and disputes (whether contractual or otherwise) arising out of or relating to the Terms or the use of the Services will be litigated exclusively in the courts of England in the United Kingdom, unless this is prohibited by the laws of the country where you reside.",
+     "expert_level": "High",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "If you sue the company, you must travel to Texas and pay for a case there, even if you live far away.",
+   "what_it_means": "Unless you live in the UK or Europe, you agree to handle any court cases only in Texas. This makes resolving problems very expensive and difficult if you live in another state or country.",
+   "what_you_can_do": "Check where you live. If Texas is too far, think twice about doing business or buying paid services on this platform."
+  },
+  {
+   "id": "F3",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "Unless you are a recipient of the X Service in the European Union, EFTA States, or the United Kingdom, any disputes between you and us will be resolved by a court in Texas, based on Texas law except that if the forum selection clause in these Terms is unenforceable for any reason, then the dispute will be arbitrated.",
+   "start": 1180,
+   "end": 1498,
+   "page": 1,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0002",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Specifies that Texas law governs any disputes.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The clause selects Texas law to govern disputes for users outside the EU, EFTA, or UK, applying a law other than the user's home country law without explicitly waiving statutory consumer rights.",
+   "precedents": [
+    {
+     "id": "E498",
+     "text": "For members residing in the EU or European Economic Area or elsewhere where our arbitration agreement is prohibited by law, the laws of Texas, U.S.A., excluding Texas’s conflict of laws rules, will apply to any disputes arising out of or relating to this Agreement or the Service.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E433",
+     "text": "Unless otherwise required by a mandatory law of a member state of the European Union or any other jurisdiction, the Agreements (and any non-contractual disputes/claims arising out of or in connection with them) are subject to the laws of the state or country listed below, without regard to choice or conflicts of law principles.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "Texas state rules will decide any legal dispute you have with the platform, not the rules of your home area.",
+   "what_it_means": "If you live outside Europe or the UK, the company applies Texas law to your account. Your local consumer laws might not protect you the same way they usually do at home.",
+   "what_you_can_do": "Read up on your rights or check with a local student consumer group if you ever have a major contract issue."
+  },
+  {
+   "id": "F4",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "To the extent permitted by applicable law, you agree to waive any right to bring a class action or other representative action.",
+   "start": 1500,
+   "end": 1627,
+   "page": 1,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0002",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Waives the user's right to participate in class actions or representative actions.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause states that users 'agree to waive any right to bring a class action or other representative action,' which restricts dispute resolution to individual actions.",
+   "precedents": [
+    {
+     "id": "E276",
+     "text": "You agree that, by agreeing to these Terms of Service, the U.S. Federal Arbitration Act governs the interpretation and enforcement of this provision, and that you and Pinterest are each waiving the right to a trial by jury or to participate in a class action.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E52",
+     "text": "FOR RESIDENTS OF CERTAIN COUNTRIES, YOU AGREE TO THE ARBITRATION AGREEMENT AND CLASS ACTION WAIVER DESCRIBED IN SECTION 15 TO RESOLVE ANY DISPUTES WITH EA.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "You cannot join other users to file a group lawsuit against the company if something goes wrong.",
+   "what_it_means": "You give up your right to join a class action. If the company harms millions of users the same way, each person has to fight their own case alone.",
+   "what_you_can_do": "If you and others face the same problem, talk to a student advice center or report the issue together to consumer protection agencies."
+  },
+  {
+   "id": "F5",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "X reserves the right to take enforcement actions against you if you do violate these terms, such as, for example, removing your Content, limiting visibility, discontinuing your access to X, or taking legal action.",
+   "start": 1663,
+   "end": 1876,
+   "page": 1,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0003",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the service to remove content for violations of the terms.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "The clause specifies a condition for removing content, stating that enforcement actions such as 'removing your Content' may be taken 'if you do violate these terms.'",
+   "precedents": [
+    {
+     "id": "E119",
+     "text": "If we learn of content or conduct like this, we will take appropriate action - for example, offering help, removing content, blocking access to certain features, disabling an account, or contacting law enforcement.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    }
+   ],
+   "plain_warning": "The company can hide or delete your posts if it decides you broke the platform rules.",
+   "what_it_means": "If the company believes you broke any rule in the terms, it can remove your posts, hide them from other people, or block your access.",
+   "what_you_can_do": "Keep backup copies of important posts, photos, or videos on your own phone or computer before you share them."
+  },
+  {
+   "id": "F6",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "X reserves the right to take enforcement actions against you if you do violate these terms, such as, for example, removing your Content, limiting visibility, discontinuing your access to X, or taking legal action.",
+   "start": 1663,
+   "end": 1876,
+   "page": 1,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0003",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the service to discontinue user access if terms are violated.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause ties ending or discontinuing access to a specific condition, allowing enforcement actions 'if you do violate these terms.'",
+   "precedents": [
+    {
+     "id": "E119",
+     "text": "If we learn of content or conduct like this, we will take appropriate action - for example, offering help, removing content, blocking access to certain features, disabling an account, or contacting law enforcement.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    }
+   ],
+   "plain_warning": "You could lose your account and access to everything you posted if the company decides you broke the rules.",
+   "what_it_means": "If you violate these rules, the company can shut down your account or even take legal steps against you.",
+   "what_you_can_do": "Download an archive of your account data every few months so you do not lose your memories or contacts."
+  },
+  {
+   "id": "F7",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We may also suspend or terminate your account for other reasons, such as prolonged inactivity, risk of legal exposure, or commercial inviability.",
+   "start": 2192,
+   "end": 2337,
+   "page": 1,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0003",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the provider to suspend or terminate accounts for inactivity, risk, or commercial reasons.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause specifies grounds for suspension or termination, citing reasons 'such as prolonged inactivity, risk of legal exposure, or commercial inviability.'",
+   "precedents": [
+    {
+     "id": "E186",
+     "text": "For example, We may deactivate Your User Account due to prolonged inactivity.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E139",
+     "text": "We may suspend or terminate your account and your ability to use any Garmin Site or portion thereof for failure to comply with these Terms of Use or any special terms related to a particular service.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "The company can shut down your account if you do not log in often or if running it costs too much money.",
+   "what_it_means": "You do not have to break a rule to lose your account. The platform can close it if you are inactive for a long time or if keeping your account active is not profitable.",
+   "what_you_can_do": "Log in every few months to keep your account active, and save your valuable posts in another safe place."
+  },
+  {
+   "id": "F8",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "You retain ownership and rights to any of your Content you post or share, and you provide us with a broad, royalty-free license to make your Content available to the rest of the world and to let others do the same.",
+   "start": 2396,
+   "end": 2610,
+   "page": 1,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0004",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants the provider a broad, royalty-free license to the user's content.",
+   "risk_level": "Medium",
+   "rule_id": "content_license.medium",
+   "rule_text": "A broad worldwide licence that ends when the content or account is deleted.",
+   "reason": "The clause grants a 'broad, royalty-free license to make your Content available to the rest of the world and to let others do the same,' but does not state that it is perpetual or survives deletion.",
+   "precedents": [],
+   "plain_warning": "The company can share, show, and distribute your posts to anyone worldwide without paying you any money.",
+   "what_it_means": "You still own what you create, but you give the company free permission to show your posts across the globe and let other people share them too.",
+   "what_you_can_do": "Think carefully before posting private work or creative projects, or use privacy settings to limit who can see your profile."
+  },
+  {
+   "id": "F9",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Your use of the Services is at your own risk.",
+   "start": 2825,
+   "end": 2870,
+   "page": 2,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0005",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Shifts all risk of using the services onto the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The phrase 'Your use of the Services is at your own risk' broadly shifts responsibility and potential losses onto the user.",
+   "precedents": [
+    {
+     "id": "E349",
+     "text": "(i) your inability to use the Software to contact Emergency Services;",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E382",
+     "text": "Skyscanner has no responsibility whatsoever for any arrangements you make with any third party as a result of your use of our Services or Platforms (including, without limitation, any Travel Provider).",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    }
+   ],
+   "plain_warning": "If anything goes wrong while using the platform, the company will not take responsibility for your losses or trouble.",
+   "what_it_means": "You agree that you are using the app entirely at your own risk. The company will not pay for any harm, stress, or problems that happen while you are on it.",
+   "what_you_can_do": "Do not rely on the platform for critical tasks or secure storage, and protect your login details with strong passwords."
+  },
+  {
+   "id": "F10",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We provide the Services on an “AS IS” and “AS AVAILABLE” basis, and we disclaim all warranties, responsibility, and liability to you or others to the extent permitted by law.",
+   "start": 2871,
+   "end": 3045,
+   "page": 2,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0005",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disclaims all responsibility and liability to the maximum extent permitted by law.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause provides services 'AS IS' and 'AS AVAILABLE' and disclaims all warranties, responsibility, and liability 'to the extent permitted by law.'",
+   "precedents": [
+    {
+     "id": "E157",
+     "text": "To the extent permitted by law, the total liability of Google and its suppliers and distributors for any claims under these terms, including for any implied warranties, is limited to the amount that you paid us to use the Services (or, if we choose, to supplying you with the Services again).",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E135",
+     "text": "IF ANY OF THE ABOVE PROVISIONS ARE VOID UNDER APPLICABLE LAW, GARMIN'S LIABILITY SHALL BE LIMITED TO THE FULL EXTENT PERMITTED BY LAW.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "The service might break, crash, or lose your data, and the company makes no promises to fix it or help you.",
+   "what_it_means": "The app is provided as it is right now. The company does not promise that it will work without bugs, stay safe, or always be online.",
+   "what_you_can_do": "Keep your own copies of anything important and do not depend on the app for urgent school or work communication."
+  },
+  {
+   "id": "F11",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "The Services may change from time to time, and we may limit or terminate availability of the Services or particular features to you or other users at any time.",
+   "start": 3120,
+   "end": 3279,
+   "page": 2,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0005",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to change the services at any time.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause allows the provider to unilaterally alter the service, stating that 'Services may change from time to time.'",
+   "precedents": [
+    {
+     "id": "E123",
+     "text": "As a result, we may need to update these Terms from time to time to accurately reflect our services and practices.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    },
+    {
+     "id": "E313",
+     "text": "Skype may need to change or withdraw the number allocated to you from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "Features you like or rely on might change, stop working, or disappear without any warning.",
+   "what_it_means": "The company can update the app, remove tools you use, or stop offering certain features whenever it wants without asking you first.",
+   "what_you_can_do": "Check app updates regularly and avoid paying for a specific feature if you cannot afford for it to change later."
+  },
+  {
+   "id": "F12",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "The Services may change from time to time, and we may limit or terminate availability of the Services or particular features to you or other users at any time.",
+   "start": 3120,
+   "end": 3279,
+   "page": 2,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0005",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the provider to terminate availability of the service or features at any time.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The clause permits the provider to 'limit or terminate availability of the Services or particular features to you or other users at any time' without requiring prior notice or specific justification.",
+   "precedents": [
+    {
+     "id": "E155",
+     "text": "Google may also stop providing Services to you or add or create new limits to our Services at any time.",
+     "expert_level": "High",
+     "company": "Google"
+    },
+    {
+     "id": "E244",
+     "text": "Both you and LinkedIn may terminate this Contract at any time with notice to the other.",
+     "expert_level": "High",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "The company can cut off your access to the service or any feature at any time without giving you any reason.",
+   "what_it_means": "The company gives itself the power to block your access or shut down the service completely whenever it wants. It does not need a specific reason or advance warning.",
+   "what_you_can_do": "Download your data regularly and keep other ways to contact friends or followers so you are never suddenly locked out."
+  },
+  {
+   "id": "F13",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Depending on your country of residence, we may not be liable for certain types of damages as described in the agreement, and in any event, our aggregate liability shall not exceed the greater of $100 USD or the amount you paid us, if any, in the past six months for the Services giving rise to the claim.",
+   "start": 3478,
+   "end": 3782,
+   "page": 2,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0006",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Caps the company's liability to $100 or amounts paid in the past six months.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for certain types of damages and caps aggregate liability at 'the greater of $100 USD or the amount you paid us, if any, in the past six months.'",
+   "precedents": [
+    {
+     "id": "E405",
+     "text": "In no event will Snap Group Limited, Snap Inc., or their affiliates’ aggregate liability for all claims relating to the Services exceed the greater of £100 GBP or the amount you paid Snap Group Limited, if any, in the last 12 months.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E269",
+     "text": "IN NO EVENT SHALL PINTEREST'S AGGREGATE LIABILITY FOR ALL CLAIMS RELATING TO THE SERVICE EXCEED ONE HUNDRED U.S. DOLLARS (U.S. $100.00).",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E518",
+     "text": "If the TripAdvisor Media Group Companies are found liable for any loss or damage that arises out of or is in any way connected with your use of our sites or services, then the TripAdvisor Media Group Companies' liabilities will in no event exceed, in the aggregate, the greater of (a) the transaction fees paid to TripAdvisor for the transaction(s) on this Website giving rise to the claim, or (b) One-Hundred Dollars (US $100.00).",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "If the company causes you major financial loss, the most you can get back is one hundred dollars or your recent fees.",
+   "what_it_means": "The company caps how much money it will pay you if it messes up. Even if you lose a lot of money, you can only get up to one hundred dollars or what you paid in the last six months.",
+   "what_you_can_do": "Do not use the platform for high-value business deals or storing vital financial information."
+  },
+  {
+   "id": "F14",
+   "category": "pinc",
+   "category_name": "Privacy included",
+   "quote": "Please also note that these Terms incorporate our Privacy Policy (https://x.com/privacy) as well as other terms applicable to your use of the Services and your Content.",
+   "start": 4609,
+   "end": 4777,
+   "page": 2,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0008",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Incorporates the Privacy Policy directly into the Terms of Service.",
+   "risk_level": "Medium",
+   "rule_id": "pinc.medium",
+   "rule_text": "Accepting the terms also counts as accepting the privacy policy.",
+   "reason": "The clause states that 'these Terms incorporate our Privacy Policy,' meaning that agreeing to the Terms automatically binds the user to the privacy policy.",
+   "precedents": [
+    {
+     "id": "E375",
+     "text": "These terms and conditions (“Terms”) govern your access to and use of our Services and Platforms, together with our privacy policy, cookie policy and community guidelines.",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    },
+    {
+     "id": "E415",
+     "text": "Your agreement with us includes these Terms and Conditions of Use (“Terms”) and our Privacy Policy. (",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E25",
+     "text": "By using our Services, you’re agreeing to be bound by these Terms, our Privacy Policy, and Acceptable Use Policy.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "By agreeing to these terms, you automatically agree to the entire privacy policy and how your data is collected.",
+   "what_it_means": "The platform folds its separate privacy policy into these terms. Agreeing here means you also accept all their rules on tracking you and sharing your personal information.",
+   "what_you_can_do": "Go to your account settings right away to review and turn off any unwanted data sharing and tracking options."
+  },
+  {
+   "id": "F15",
+   "category": "pinc",
+   "category_name": "Privacy included",
+   "quote": "If you live outside the European Union, EFTA States, or the United Kingdom, including if you live in the United States, the X User Agreement comprises these Terms of Service, our Privacy Policy, our Rules and Policies, and all incorporated policies.",
+   "start": 4899,
+   "end": 5148,
+   "page": 2,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0009",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Binds users outside the EU/UK to the Privacy Policy as part of the User Agreement.",
+   "risk_level": "Medium",
+   "rule_id": "pinc.medium",
+   "rule_text": "Accepting the terms also counts as accepting the privacy policy.",
+   "reason": "The clause states that the User Agreement comprises the Terms of Service, Privacy Policy, and other policies, meaning that agreeing to the terms automatically includes acceptance of the privacy policy.",
+   "precedents": [
+    {
+     "id": "E415",
+     "text": "Your agreement with us includes these Terms and Conditions of Use (“Terms”) and our Privacy Policy. (",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E86",
+     "text": "The Terms include the provisions set forth in this document and in the Evernote Privacy Policy, Commercial Terms, Evernote Busines­­s Agreement, User Guidelines, IP Compliance Program and other terms or conditions that may be presented by us and accepted by you from time to time in connection with specific Service offerings (all of which we collectively refer to as the “Terms of Service” or “Terms”).",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "You automatically agree to their Privacy Policy and rules just by accepting these main terms.",
+   "what_it_means": "When you sign up, you are not just agreeing to the rules of use. You also agree to their privacy rules and other company policies all at once.",
+   "what_you_can_do": "Read the Privacy Policy before joining to understand how your personal data will be collected and used."
+  },
+  {
+   "id": "F16",
+   "category": "pinc",
+   "category_name": "Privacy included",
+   "quote": "If you live in the European Union, EFTA States, or the United Kingdom, the X User Agreement comprises these Terms of Service, our Privacy Policy, our Rules and Policies, and all incorporated policies.",
+   "start": 5150,
+   "end": 5350,
+   "page": 2,
+   "section": "Summary of our Terms",
+   "chunk_id": "x_terms::c0009",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Binds users in the EU/UK to the Privacy Policy as part of the User Agreement.",
+   "risk_level": "Medium",
+   "rule_id": "pinc.medium",
+   "rule_text": "Accepting the terms also counts as accepting the privacy policy.",
+   "reason": "By stating that the User Agreement comprises the Terms of Service and Privacy Policy, accepting the terms also counts as accepting the privacy policy.",
+   "precedents": [
+    {
+     "id": "E415",
+     "text": "Your agreement with us includes these Terms and Conditions of Use (“Terms”) and our Privacy Policy. (",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E86",
+     "text": "The Terms include the provisions set forth in this document and in the Evernote Privacy Policy, Commercial Terms, Evernote Busines­­s Agreement, User Guidelines, IP Compliance Program and other terms or conditions that may be presented by us and accepted by you from time to time in connection with specific Service offerings (all of which we collectively refer to as the “Terms of Service” or “Terms”).",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E286",
+     "text": "When you use the Quora platform, you also agree to our Terms of Service, acknowledge our Privacy Policy, and agree to follow our Acceptable Use Policy, Copyright Policy, and Trademark Policy.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "Accepting these terms means you also automatically agree to their privacy rules and all other policies.",
+   "what_it_means": "If you live in Europe or the UK, agreeing to these terms also binds you to their privacy policy and community rules at the same time.",
+   "what_you_can_do": "Check the Privacy Policy to see how they handle your personal information before you create an account."
+  },
+  {
+   "id": "F17",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By using the Services you agree to be bound by these Terms.",
+   "start": 6066,
+   "end": 6125,
+   "page": 3,
+   "section": "X Terms of Service",
+   "chunk_id": "x_terms::c0010",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Binds users to the agreement simply by using the services.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "'By using the Services you agree to be bound by these Terms' establishes that merely accessing or using the service constitutes acceptance of the terms.",
+   "precedents": [
+    {
+     "id": "E391",
+     "text": "By using the Services, you agree to the Terms.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E51",
+     "text": "BY USING EA SERVICES, YOU AGREE TO THESE TERMS.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E148",
+     "text": "By using our Services, you are agreeing to these terms.",
+     "expert_level": "Medium",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "Just by visiting or using the app, you are legally tied to all of their rules.",
+   "what_it_means": "You do not need to click an \"I Agree\" button. Simply opening or browsing the platform means you accept all their terms.",
+   "what_you_can_do": "If you do not want to follow these rules, stop using the app and delete your account."
+  },
+  {
+   "id": "F18",
+   "category": "pinc",
+   "category_name": "Privacy included",
+   "quote": "You understand that through your use of the Services you consent to the collection and use (as set forth in the Privacy Policy) of this information, including the transfer of this information to the United States, Ireland, and/or other countries for storage, processing and use by us and our affiliates.",
+   "start": 7582,
+   "end": 7885,
+   "page": 3,
+   "section": "X Terms of Service > 2. Privacy",
+   "chunk_id": "x_terms::c0015",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Deems use of the services as consent to the Privacy Policy.",
+   "risk_level": "Medium",
+   "rule_id": "pinc.medium",
+   "rule_text": "Accepting the terms also counts as accepting the privacy policy.",
+   "reason": "The clause provides that through use of the Services, the user consents to the collection, use, and transfer of information as set forth in the Privacy Policy.",
+   "precedents": [
+    {
+     "id": "E170",
+     "text": "You consent to the collection, retention, use, and sharing of this information as set forth in Our Privacy Policy.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E449",
+     "text": "By continuing to use the services offered by Terravision after the publication of an updated Privacy Policy version, the user tacitly accepts the Privacy Policy with its changes.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E25",
+     "text": "By using our Services, you’re agreeing to be bound by these Terms, our Privacy Policy, and Acceptable Use Policy.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "By using the app, you let them collect your personal data and send it to other countries.",
+   "what_it_means": "Using the service means you agree to let them gather your info and transfer it across borders, including to the United States and Ireland.",
+   "what_you_can_do": "Review your privacy settings in the app to limit what data is shared or tracked."
+  },
+  {
+   "id": "F19",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We may not monitor or control the Content posted, generated, inputted, or created via the Services, and we cannot take responsibility for such Content.",
+   "start": 9334,
+   "end": 9485,
+   "page": 4,
+   "section": "X Terms of Service > 3. Content on the Services",
+   "chunk_id": "x_terms::c0018",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes responsibility for user-posted content.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Stating that 'we cannot take responsibility for such Content' posted or created via the Services excludes the provider's liability for third-party content.",
+   "precedents": [
+    {
+     "id": "E393",
+     "text": "So we cannot—and do not—take responsibility for any content that others provide through the Services.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E191",
+     "text": "If at any time Grindr chooses, in its sole discretion, to monitor User Content, Grindr nonetheless assumes no responsibility for the content of the User Content, no obligation to modify or remove any inappropriate User Content, and no responsibility for the conduct of the User submitting User Content.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E384",
+     "text": "Each individual advertiser is solely responsible for the content of its advertising material and Skyscanner accepts no responsibility for the content of advertising material, including, without limitation, any errors, omissions or inaccuracies.",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    }
+   ],
+   "plain_warning": "The company is not responsible for harmful, false, or offensive things other users post or share.",
+   "what_it_means": "The company does not check everything people post. If someone posts something mean, wrong, or upsetting, the company will not take the blame.",
+   "what_you_can_do": "Block or mute harmful users, and report bad posts through the in-app reporting tool."
+  },
+  {
+   "id": "F20",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "We reserve the right to remove Content that violates the User Agreement, including for example, copyright or trademark violations or other intellectual property misappropriation, impersonation, unlawful conduct, or harassment.",
+   "start": 9487,
+   "end": 9713,
+   "page": 4,
+   "section": "X Terms of Service > 3. Content on the Services",
+   "chunk_id": "x_terms::c0018",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Reserves the right to delete content that violates the rules.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "The clause specifies conditions for content removal, namely Content that 'violates the User Agreement', such as intellectual property violations, unlawful conduct, or harassment.",
+   "precedents": [
+    {
+     "id": "E94",
+     "text": "If we find that any shared Content in your account violates our Terms of Service (including by violating another person’s intellectual property or privacy rights), we reserve the right to un-share or take down such content.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E484",
+     "text": "Although Tinder reserves the right to review and remove Content that violates this Agreement, such Content is the sole responsibility of the member who posts it, and Tinder cannot guarantee that all Content will comply with this Agreement.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "The company can take down your posts if they believe you broke the rules or laws.",
+   "what_it_means": "If your post breaks copyright, harasses someone, copies someone else's identity, or violates their rules, they can delete it.",
+   "what_you_can_do": "Keep your own copies of your photos and writings before posting them online."
+  },
+  {
+   "id": "F21",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "In choosing to submit, input, create, generate, post, or display Content on or through the Services, you grant us a worldwide, non-exclusive, royalty-free license (with the right to sublicense) to use, copy, reproduce, process, adapt, modify, publish, transmit, display, upload, download, and distribute such Content, including anything referenced therein, in any and all media or distribution methods now known or later developed, for any purpose.",
+   "start": 11227,
+   "end": 11675,
+   "page": 4,
+   "section": "Austin, TX 78701",
+   "chunk_id": "x_terms::c0022",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants a broad, worldwide, royalty-free license to use and distribute user content for any purpose.",
+   "risk_level": "High",
+   "rule_id": "content_license.high",
+   "rule_text": "Users grant a perpetual, irrevocable or sublicensable licence that survives deletion, or lets their content be used in ads without pay.",
+   "reason": "Users grant a 'worldwide, non-exclusive, royalty-free license (with the right to sublicense)' to use and distribute content in any media 'for any purpose', which is an extremely broad, sublicensable licence.",
+   "precedents": [],
+   "plain_warning": "The company can freely use, change, copy, and share your posts anywhere in the world for any purpose.",
+   "what_it_means": "Anything you upload gives the company full permission to use your content for free, forever, in any media, and share it with others.",
+   "what_you_can_do": "Do not post original creative work, private photos, or sensitive ideas that you want to control exclusively."
+  },
+  {
+   "id": "F22",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "You agree that this license includes the right for us to (i) analyze text and other information you provide and to otherwise provide, promote, and improve the Services, including, for example, for use with and training of our machine learning and artificial intelligence models, whether generative or another type; and (ii) to make Content submitted to or through the Services available to other companies, organizations or individuals, including, for example, for improving the Services and the syndication, broadcast, distribution, repost, promotion or publication of such Content on other media and services, subject to our terms and conditions for such Content use.",
+   "start": 11879,
+   "end": 12548,
+   "page": 4,
+   "section": "Austin, TX 78701",
+   "chunk_id": "x_terms::c0023",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants wide rights to use user content for AI training and third-party syndication.",
+   "risk_level": "High",
+   "rule_id": "content_license.high",
+   "rule_text": "Users grant a perpetual, irrevocable or sublicensable licence that survives deletion, or lets their content be used in ads without pay.",
+   "reason": "The clause grants the right to make user content available to other companies and organizations for syndication, broadcast, and distribution, conferring broad sublicensing rights, and permits using content for training machine learning and artificial intelligence models.",
+   "precedents": [],
+   "plain_warning": "Your posts and texts can be given to other companies and used to train artificial intelligence models.",
+   "what_it_means": "The company can share your content with outside partners and use whatever you write or post to teach AI systems and improve their tools.",
+   "what_you_can_do": "Avoid posting personal writing or artwork on the platform, and check account settings for any AI training opt-outs."
+  },
+  {
+   "id": "F23",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "As such, the Services may change from time to time, at our discretion.",
+   "start": 14492,
+   "end": 14562,
+   "page": 5,
+   "section": "Austin, TX 78701 > 4. Using the Services",
+   "chunk_id": "x_terms::c0027",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the service to be modified at the provider's discretion.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "'the Services may change from time to time, at our discretion' allows the provider to unilaterally alter the service at its own choice.",
+   "precedents": [
+    {
+     "id": "E377",
+     "text": "We may amend these Terms at any time at our discretion.",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    },
+    {
+     "id": "E313",
+     "text": "Skype may need to change or withdraw the number allocated to you from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E397",
+     "text": "We reserve the right to set storage limits for Memories, and we may change these limits from time to time in our sole discretion.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "The company can alter, add, or remove features at any time without asking you first.",
+   "what_it_means": "How the app works can change whenever the company decides. Tools or features you enjoy might disappear or look different tomorrow.",
+   "what_you_can_do": "Check recent app update notes to stay informed about what has changed."
+  },
+  {
+   "id": "F24",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We may stop (permanently or temporarily) providing the Services or any features within the Services to you or to users generally.",
+   "start": 14563,
+   "end": 14692,
+   "page": 5,
+   "section": "Austin, TX 78701 > 4. Using the Services",
+   "chunk_id": "x_terms::c0028",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Gives the provider the right to permanently or temporarily discontinue services.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "'We may stop (permanently or temporarily) providing the Services... to you or to users generally' allows the provider to discontinue the service at any time without notice or cause.",
+   "precedents": [
+    {
+     "id": "E155",
+     "text": "Google may also stop providing Services to you or add or create new limits to our Services at any time.",
+     "expert_level": "High",
+     "company": "Google"
+    },
+    {
+     "id": "E400",
+     "text": "Our right to terminate these Terms means that we may stop providing you with any Services, or impose new or additional limits on your ability to use the Services.",
+     "expert_level": "High",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "The platform can shut down completely or block your access at any time without warning.",
+   "what_it_means": "The company can stop offering its services to you or to everyone, either temporarily or permanently, whenever it chooses.",
+   "what_you_can_do": "Regularly download an archive of your account data and posts so you never lose your history."
+  },
+  {
+   "id": "F25",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We also retain the right to create limits on use and storage at our sole discretion at any time.",
+   "start": 14693,
+   "end": 14789,
+   "page": 5,
+   "section": "Austin, TX 78701 > 4. Using the Services",
+   "chunk_id": "x_terms::c0028",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the provider to unilaterally change limits on use and storage.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "'retain the right to create limits on use and storage at our sole discretion at any time' allows the provider to modify service limitations unilaterally.",
+   "precedents": [
+    {
+     "id": "E397",
+     "text": "We reserve the right to set storage limits for Memories, and we may change these limits from time to time in our sole discretion.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E177",
+     "text": "Any promotional program may be terminated or modified by Grindr at any time in Our sole discretion.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E95",
+     "text": "We retain the right, in our sole discretion, to implement new elements as part of and/or ancillary to the Service, including changes that may affect the previous mode of operation of the Service or Evernote Software.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "The company can limit how much you can post or store on the app at any time.",
+   "what_it_means": "They can set new caps on your file storage or restrict how many times you can use certain tools whenever they want.",
+   "what_you_can_do": "Back up your files and media on your own hard drive or another cloud service."
+  },
+  {
+   "id": "F26",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "We may also remove or refuse to distribute any Content on the Services, limit distribution or visibility of any Content on the service, suspend or terminate users, and reclaim usernames without liability to you.",
+   "start": 14790,
+   "end": 15001,
+   "page": 5,
+   "section": "Austin, TX 78701 > 4. Using the Services",
+   "chunk_id": "x_terms::c0028",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Permits removing or limiting the visibility of any user content.",
+   "risk_level": "High",
+   "rule_id": "cr.high",
+   "rule_text": "Content can be removed at the provider's full discretion, or at any time for any or no reason, or without notice or a chance to retrieve it.",
+   "reason": "'remove or refuse to distribute any Content on the Services, limit distribution or visibility... without liability to you' permits content removal and throttling without specifying grounds, notice, or limitations.",
+   "precedents": [
+    {
+     "id": "E294",
+     "text": "We have the right but not the obligation to refuse to distribute any content on the Quora Platform or to remove content.",
+     "expert_level": "High",
+     "company": "Quora"
+    },
+    {
+     "id": "E292",
+     "text": "We also may remove or refuse to publish Your Content, in whole or part, at any time.",
+     "expert_level": "High",
+     "company": "Quora"
+    },
+    {
+     "id": "E231",
+     "text": "We are not obligated to publish any information or content on our Service and can remove it with or without notice.",
+     "expert_level": "High",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "The company can hide or delete your posts, ban you, or take your username without giving a reason.",
+   "what_it_means": "The platform has total power to remove your content, limit who sees your posts, suspend you, or give your handle to someone else.",
+   "what_you_can_do": "Save copies of important posts on your own device and avoid building a brand solely around one username."
+  },
+  {
+   "id": "F27",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We may also remove or refuse to distribute any Content on the Services, limit distribution or visibility of any Content on the service, suspend or terminate users, and reclaim usernames without liability to you.",
+   "start": 14790,
+   "end": 15001,
+   "page": 5,
+   "section": "Austin, TX 78701 > 4. Using the Services",
+   "chunk_id": "x_terms::c0028",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for removing content or terminating accounts.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The phrase 'without liability to you' limits the provider's liability for removing content, limiting visibility, suspending accounts, or reclaiming usernames.",
+   "precedents": [
+    {
+     "id": "E58",
+     "text": "EA does not assume any responsibility or liability for UGC, for removing it, or not removing it or other Content.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E393",
+     "text": "So we cannot—and do not—take responsibility for any content that others provide through the Services.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "If the company deletes your content, limits your visibility, or bans your account, you cannot make them pay.",
+   "what_it_means": "Even if the company unfairly removes your posts, hides your account, or takes away your handle, they are not legally responsible for any harm.",
+   "what_you_can_do": "Keep backups of your content elsewhere so an account suspension does not destroy your work."
+  },
+  {
+   "id": "F28",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We may also remove or refuse to distribute any Content on the Services, limit distribution or visibility of any Content on the service, suspend or terminate users, and reclaim usernames without liability to you.",
+   "start": 14790,
+   "end": 15001,
+   "page": 5,
+   "section": "Austin, TX 78701 > 4. Using the Services",
+   "chunk_id": "x_terms::c0028",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Permits suspending or terminating users at will.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The provider reserves the right to 'suspend or terminate users, and reclaim usernames without liability to you', allowing termination without requiring prior notice or specific cause.",
+   "precedents": [
+    {
+     "id": "E183",
+     "text": "Grindr may suspend or terminate any User Account You have with the Grindr Services or Your access to or use of the Grindr Services or any portion thereof, if Grindr believes that Your profile content or Your conduct within the Grindr Services violates Our Terms of Service or you have otherwise breached this Agreement, or for any other reason, in its sole discretion, subject to Sections 11.4 and 11.5 below.",
+     "expert_level": "High",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "The platform can ban your account and take away your username whenever they want without any notice.",
+   "what_it_means": "The company can suspend you, delete your profile, or reassign your username to another person at any time, without owing you an explanation.",
+   "what_you_can_do": "Make sure your followers know other ways to contact you, like your personal website or email."
+  },
+  {
+   "id": "F29",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We cannot and will not be liable for any loss or damage arising from your failure to comply with the above.",
+   "start": 18344,
+   "end": 18451,
+   "page": 6,
+   "section": "Your Account",
+   "chunk_id": "x_terms::c0034",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disclaims liability for losses resulting from failure to secure your account.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause states X 'will not be liable for any loss or damage' resulting from the user's failure to safeguard their account.",
+   "precedents": [
+    {
+     "id": "E452",
+     "text": "The Company will not be liable for any loss or damage caused by such an occurrence.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E158",
+     "text": "In all cases, Google and its suppliers and distributors will not be liable for any loss or damage that is not reasonably foreseeable.",
+     "expert_level": "Medium",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "If someone hacks your account because you did not keep your password safe, the company will not repay your losses.",
+   "what_it_means": "You must protect your password and account details. If you fail to do so and lose access, data, or money as a result, the company takes no blame and will not help pay for any damage.",
+   "what_you_can_do": "Pick a strong, unique password and turn on two-factor login in your account settings."
+  },
+  {
+   "id": "F30",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "To the extent permitted by law, we may also terminate your account or cease providing you with all or part of the Services for any other reason or no reason at our convenience.",
+   "start": 23630,
+   "end": 23806,
+   "page": 8,
+   "section": "Ending These Terms",
+   "chunk_id": "x_terms::c0044",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the provider to terminate accounts or services at convenience for any or no reason.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The service may terminate the account or cease providing services 'for any other reason or no reason at our convenience'.",
+   "precedents": [
+    {
+     "id": "E288",
+     "text": "We may terminate or suspend your Quora account if you violate any Quora policy or for any other reason.",
+     "expert_level": "High",
+     "company": "Quora"
+    },
+    {
+     "id": "E293",
+     "text": "We may terminate our license to you at any time for any reason.",
+     "expert_level": "High",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "The company can shut down your account at any time without giving you any reason.",
+   "what_it_means": "You could lose your profile, followers, and all your past posts whenever the company decides. They do not need to explain why or prove you broke any rules.",
+   "what_you_can_do": "Download an archive of your data regularly so you do not lose important posts or contacts."
+  },
+  {
+   "id": "F31",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Your access to and use of the Services or any Content are at your own risk.",
+   "start": 24407,
+   "end": 24482,
+   "page": 8,
+   "section": "Ending These Terms > 5. Disclaimers and Limitations of Liability",
+   "chunk_id": "x_terms::c0046",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Shifts all risk regarding access and use of the services to the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause shifts liability by stating access and use of the Services or Content are entirely 'at your own risk'.",
+   "precedents": [
+    {
+     "id": "E268",
+     "text": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, PINTEREST SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM (A) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE; (B) ANY CONDUCT OR CONTENT OF ANY THIRD PARTY ON THE SERVICE, INCLUDING WITHOUT LIMITATION, ANY DEFAMATORY, OFFENSIVE OR ILLEGAL CONDUCT OF OTHER USERS OR THIRD PARTIES; OR (C) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR TRANSMISSIONS OR CONTENT.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E404",
+     "text": "When permitted by law, Snap Group Limited, Snap Inc., and our affiliates, directors, officers, stockholders, employees, licensors, and agents, will not be liable for any indirect, incidental, special, consequential, punitive, or multiple damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from: (a) your use of the Services or inability to use the Services; (b) your access to or inability to access the Services; (c) the conduct or content of other users or third parties on or through the Services; or (d) unauthorized access, use, or alteration of your content, even if Snap Group Limited has been advised of the possibility of such damages.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "If the app damages your phone or you see harmful content, the company is not responsible.",
+   "what_it_means": "You use this platform at your own risk. The company will not pay for any harm caused by viewing content, downloading files, or simply using the platform.",
+   "what_you_can_do": "Be cautious when clicking external links and avoid downloading files from people you do not trust."
+  },
+  {
+   "id": "F32",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "THE LIMITATIONS OF THIS SUBSECTION SHALL APPLY TO ANY THEORY OF LIABILITY, WHETHER BASED ON WARRANTY, CONTRACT, STATUTE, TORT (INCLUDING NEGLIGENCE) OR OTHERWISE, AND WHETHER OR NOT THE X ENTITIES HAVE BEEN INFORMED OF THE POSSIBILITY OF ANY SUCH DAMAGE, AND EVEN IF A REMEDY SET FORTH HEREIN IS FOUND TO HAVE FAILED OF ITS ESSENTIAL PURPOSE.",
+   "start": 26778,
+   "end": 27120,
+   "page": 9,
+   "section": "Limitation of Liability",
+   "chunk_id": "x_terms::c0050",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Applies the limitations of liability to all legal theories and circumstances.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The provision broadly limits liability across 'any theory of liability, whether based on warranty, contract, statute, tort (including negligence) or otherwise'.",
+   "precedents": [
+    {
+     "id": "E241",
+     "text": "The limitations of liability in this Section 4 are part of the basis of the bargain between you and LinkedIn and shall apply to all claims of liability (e.g., warranty, tort, negligence, contract and law) even if LinkedIn or its affiliates has been told of the possibility of any such damage, and even if these remedies fail their essential purpose.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E197",
+     "text": "YOU AGREE THAT THE LIMITATIONS OF LIABILITY SET FORTH IN THIS SECTION WILL SURVIVE ANY TERMINATION OR EXPIRATION OF THIS AGREEMENT AND, TO THE EXTENT PERMITTED BY LAW, WILL APPLY EVEN IF ANY LIMITED REMEDY SPECIFIED HEREIN IS FOUND TO HAVE FAILED OF ITS ESSENTIAL PURPOSE.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You cannot sue the company for damages, even if they were careless and knew harm could happen.",
+   "what_it_means": "The company limits what you can recover in almost every kind of legal claim. Even if they made a mistake or broke a promise, they will not pay for your losses.",
+   "what_you_can_do": "Remember you have very little legal comeback, so avoid using the platform for critical work or money matters."
+  },
+  {
+   "id": "F33",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "IN THE EVENT ANY PORTION OF THESE LIMITATION OF LIABILITY PROVISIONS IS DEEMED UNENFORCEABLE AS A MATTER OF LAW, THAT LIMITATION SHALL INSTEAD BE THE GREATEST LIMITATION PERMITTED BY LAW.",
+   "start": 27121,
+   "end": 27308,
+   "page": 9,
+   "section": "Limitation of Liability",
+   "chunk_id": "x_terms::c0051",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Ensures liability is capped at the maximum extent allowed by law if provisions are unenforceable.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "If any liability limitation is unenforceable, it defaults to the 'greatest limitation permitted by law', functioning as a broad exclusion.",
+   "precedents": [
+    {
+     "id": "E135",
+     "text": "IF ANY OF THE ABOVE PROVISIONS ARE VOID UNDER APPLICABLE LAW, GARMIN'S LIABILITY SHALL BE LIMITED TO THE FULL EXTENT PERMITTED BY LAW.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E143",
+     "text": "SOME STATES DO NOT ALLOW THE EXCLUSION OR LIMITATION OF INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THE ABOVE LIMITATION OR EXCLUSION MAY NOT APPLY TO YOU, IN WHICH CASE SUCH EXCLUSION OR LIMITATION APPLIES TO THE FULLEST EXTENT ALLOWABLE UNDER THE APPLICABLE LAW.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "The company protects itself from paying you as much as the law allows.",
+   "what_it_means": "If a court decides one of the company's rules protecting it from blame is illegal, the company will still limit its responsibility by the maximum amount the law permits.",
+   "what_you_can_do": "Keep your expectations low regarding any financial help or compensation from the platform."
+  },
+  {
+   "id": "F34",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "BY AGREEING TO THESE TERMS OR USING THE SERVICES, YOU AGREE, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THAT THE X ENTITIES ARE NOT RESPONSIBLE OR LIABLE TO YOU OR OTHERS FOR THE ACTIONS OR CONDUCT OF USERS AND THIRD PARTIES ON THE SERVICES, OR FOR ANY CONTENT USERS AND THIRD PARTIES SHARE ON THE SERVICES, INCLUDING OFFENSIVE, DEFAMATORY, ILLEGAL OR OTHER OBJECTIONABLE CONTENT.",
+   "start": 27310,
+   "end": 27698,
+   "page": 9,
+   "section": "Limitation of Liability",
+   "chunk_id": "x_terms::c0051",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for actions, conduct, and content of third parties or users.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability 'to the maximum extent permitted by applicable law' for actions, conduct, or content of third parties and users.",
+   "precedents": [
+    {
+     "id": "E492",
+     "text": "Tinder is not responsible or liable for such third parties' terms or actions.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E296",
+     "text": "YOU AGREE THAT TO THE MAXIMUM EXTENT PERMITTED BY LAW, QUORA ENTITIES WILL NOT BE LIABLE TO YOU UNDER ANY THEORY OF LIABILITY.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "The platform will not take the blame if another user insults, scams, or harasses you.",
+   "what_it_means": "The company is not legally responsible for what other users post or do. If someone breaks the law or posts something offensive that hurts you, you cannot hold the company liable.",
+   "what_you_can_do": "Block or mute abusive accounts and use in-app reporting tools to flag rule-breaking content."
+  },
+  {
+   "id": "F35",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We may revise these Terms from time to time.",
+   "start": 28747,
+   "end": 28791,
+   "page": 9,
+   "section": "Liquidated Damages > 6. General",
+   "chunk_id": "x_terms::c0054",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the provider to unilaterally revise the Terms of Service.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause allows the company to unilaterally 'revise these Terms from time to time'.",
+   "precedents": [
+    {
+     "id": "E282",
+     "text": "We may revise these Terms from time to time and the most current version will always be posted on our website.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E316",
+     "text": "3.1 Skype may make changes to these Terms from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "The company can rewrite the rules at any time without asking for your permission.",
+   "what_it_means": "The terms of service are not fixed. The company can change them whenever it wants, and the new rules will apply to you going forward.",
+   "what_you_can_do": "Check the terms page occasionally to see if rules have changed."
+  },
+  {
+   "id": "F36",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By continuing to access or use the Services after those revisions become effective, you agree to be bound by the revised Terms.",
+   "start": 29056,
+   "end": 29183,
+   "page": 9,
+   "section": "Liquidated Damages > 6. General",
+   "chunk_id": "x_terms::c0054",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Treats continued use as acceptance of revised terms.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The clause stipulates that 'continuing to access or use the Services' constitutes agreement to be bound by revised terms.",
+   "precedents": [
+    {
+     "id": "E283",
+     "text": "By continuing to access or use Pinterest after revisions become effective, you agree to be bound by the new Terms.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E50",
+     "text": "By continuing to use or access the Services after the updates come into effect, you agree to be bound by the revised Terms.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "If you keep opening the app after rules change, you automatically agree to the new terms.",
+   "what_it_means": "You do not need to sign anything or click 'agree' for updated terms to apply. Simply continuing to use the platform means you accept every new change.",
+   "what_you_can_do": "Read update notices when they appear, and stop using the service if you disagree with new rules."
+  },
+  {
+   "id": "F37",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "The laws of the State of Texas, excluding its choice of law provisions, will govern these Terms and any dispute that arises between you and us, notwithstanding any other agreement between you and us to the contrary.",
+   "start": 29237,
+   "end": 29452,
+   "page": 9,
+   "section": "Liquidated Damages > 6. General",
+   "chunk_id": "x_terms::c0055",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Specifies that Texas law governs the agreement and any disputes.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The clause designates 'the laws of the State of Texas' to govern all disputes, displacing the user's local consumer law.",
+   "precedents": [
+    {
+     "id": "E259",
+     "text": "The Communications and these Terms are governed by the laws of the state of California, U.S.A., excluding its conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E498",
+     "text": "For members residing in the EU or European Economic Area or elsewhere where our arbitration agreement is prohibited by law, the laws of Texas, U.S.A., excluding Texas’s conflict of laws rules, will apply to any disputes arising out of or relating to this Agreement or the Service.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Any legal fight will follow Texas state law instead of the laws of your home state or country.",
+   "what_it_means": "You agree that Texas laws control this contract. This means you might lose consumer protections provided by your local home state or country.",
+   "what_you_can_do": "Check your local consumer protection rights before entering into serious disputes with the platform."
+  },
+  {
+   "id": "F38",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "Notwithstanding any other agreement to the contrary, all disputes related to these Terms, the Services, or any patents — including without limitation disputes related to or arising from any Content (whether your or others’ Content), or your or others’ use of the Services or the complete or partial termination thereof — shall be brought and must proceed exclusively in the federal or state courts located in Wichita County or Tarrant County, Texas, United States, and you and we consent to personal jurisdiction in those forums and waive any objection as to inconvenient forum.",
+   "start": 29453,
+   "end": 30031,
+   "page": 9,
+   "section": "Liquidated Damages > 6. General",
+   "chunk_id": "x_terms::c0056",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires disputes to be resolved exclusively in courts located in Texas.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "Disputes 'must proceed exclusively in the federal or state courts located in Wichita County or Tarrant County, Texas', forcing users away from home courts.",
+   "precedents": [
+    {
+     "id": "E165",
+     "text": "Otherwise, all claims arising out of or relating to these terms or the services will be litigated exclusively in the federal or state courts of Santa Clara County, California, USA, and you and Google consent to personal jurisdiction in those courts.",
+     "expert_level": "High",
+     "company": "Google"
+    },
+    {
+     "id": "E260",
+     "text": "All claims and disputes arising out of the Communications or these Terms shall be brought exclusively in the courts of Santa Clara County, California, and you consent to personal jurisdiction in those courts.",
+     "expert_level": "High",
+     "company": "Mozilla"
+    }
+   ],
+   "plain_warning": "If you want to take the company to court, you must travel to Texas at your own expense.",
+   "what_it_means": "You cannot sue the company in your local court. You agree that any court case must happen exclusively in Wichita County or Tarrant County, Texas.",
+   "what_you_can_do": "Consider the high travel and legal costs before thinking about taking legal action against the company."
+  },
+  {
+   "id": "F39",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "If, for any reason, the forum selection clause in the above paragraph is deemed unenforceable as to your dispute, then you and we agree to binding arbitration of the dispute administered by the American Arbitration Association before an arbitrator who shall be a retired federal district or appellate court judge.",
+   "start": 30033,
+   "end": 30346,
+   "page": 10,
+   "section": "Liquidated Damages > 6. General",
+   "chunk_id": "x_terms::c0057",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Mandates binding arbitration if the court forum selection clause is found unenforceable.",
+   "risk_level": "High",
+   "rule_id": "a.high",
+   "rule_text": "Arbitration takes place away from the user's home country or state, or the arbitrator decides by discretion rather than by law.",
+   "reason": "Binding arbitration is imposed and explicitly specified in the context to be conducted in 'Tarrant County, Texas', far from the user's home.",
+   "precedents": [
+    {
+     "id": "E204",
+     "text": "Any Covered Dispute Matter must be asserted individually in binding arbitration administered by the American Arbitration Association (“AAA”) in accordance with its Consumer Arbitration Rules (including utilizing desk, phone or video conference proceedings where appropriate and permitted to mitigate costs of travel).",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E373",
+     "text": "If you and a Disputed Party do not resolve any dispute by informal negotiation or in small claims court, any other effort to resolve the dispute will be conducted exclusively by binding arbitration governed by the United States Federal Arbitration Act (“FAA”).",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "You may have to resolve disputes in private arbitration in Texas instead of going to a normal court.",
+   "what_it_means": "If your case cannot be heard in a Texas court, you must use a private decision-maker in Texas. You give up the right to a normal judge and jury trial.",
+   "what_you_can_do": "Try to solve smaller problems directly through customer support before considering private arbitration."
+  },
+  {
+   "id": "F40",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "The parties agree that any arbitration shall be conducted on an individual basis only, and not as a class, collective, or representative action.",
+   "start": 31364,
+   "end": 31508,
+   "page": 10,
+   "section": "Liquidated Damages > 6. General",
+   "chunk_id": "x_terms::c0059",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires arbitration to be conducted individually and prohibits class proceedings.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause mandates that arbitration proceed on an individual basis only, waiving rights to class, collective, or representative actions.",
+   "precedents": [
+    {
+     "id": "E52",
+     "text": "FOR RESIDENTS OF CERTAIN COUNTRIES, YOU AGREE TO THE ARBITRATION AGREEMENT AND CLASS ACTION WAIVER DESCRIBED IN SECTION 15 TO RESOLVE ANY DISPUTES WITH EA.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E314",
+     "text": "ARBITRATION CLAUSE AND CLASS ACTION WAIVER: If you live in the USA and select Pay by Mobile (see paragraph 20), a binding arbitration clause and class action waiver affects your rights to resolve a dispute with Skype, its corporate affiliates, or other third parties including mobile phone carriers.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "You cannot join a group lawsuit against the company; you must fight your case alone.",
+   "what_it_means": "You waive your right to join class actions. Even if many users suffer the exact same problem, each person must bring their own claim individually.",
+   "what_you_can_do": "Keep personal copies of receipts and important messages in case you ever have to handle a dispute by yourself."
+  },
+  {
+   "id": "F41",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "For such U.S. federal government entities, these Terms and any action related thereto will be governed by the laws of the United States of America (without reference to conflict of laws) and, in the absence of federal law and to the extent permitted under federal law, the laws of the State of Texas (excluding choice of law).",
+   "start": 32804,
+   "end": 33130,
+   "page": 10,
+   "section": "Liquidated Damages > 6. General",
+   "chunk_id": "x_terms::c0062",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Specifies governing law for U.S. federal government entities.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The clause specifies that the laws of the United States and the State of Texas govern disputes involving U.S. federal government entities.",
+   "precedents": [
+    {
+     "id": "E202",
+     "text": "You and We agree that United States federal law including the Federal Arbitration Act, and (to the extent not inconsistent with or pre-empted by federal law) the laws of the State of California, USA, without regard to conflict of laws principles, will govern all Covered Dispute Matters, except as may be expressly provided in the Special Terms.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E278",
+     "text": "These Terms shall be governed by the laws of the State of California, without respect to its conflict of laws principles.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "Disputes involving US government accounts follow US federal and Texas laws.",
+   "what_it_means": "If you are using an account representing the US federal government, federal law and Texas law will govern any disagreement between the government and the company.",
+   "what_you_can_do": "If you run an official government account, check with your agency's administrative office."
+  },
+  {
+   "id": "F42",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By using the Services you agree to be bound by these Terms.",
+   "start": 36360,
+   "end": 36419,
+   "page": 11,
+   "section": "X Terms of Service",
+   "chunk_id": "x_terms::c0068",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Binds users to the terms simply through the use of the services.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "Simply 'using the Services' binds the consumer to the contract terms.",
+   "precedents": [
+    {
+     "id": "E391",
+     "text": "By using the Services, you agree to the Terms.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E51",
+     "text": "BY USING EA SERVICES, YOU AGREE TO THESE TERMS.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E148",
+     "text": "By using our Services, you are agreeing to these terms.",
+     "expert_level": "Medium",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "Just opening or using the service binds you to all of its legal rules.",
+   "what_it_means": "You do not have to click an 'I Agree' button to enter a legal contract. Simply using the app or website counts as accepting all its terms.",
+   "what_you_can_do": "Review the basic platform rules before browsing or signing up."
+  },
+  {
+   "id": "F43",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "In choosing to submit, input, create, generate, post, or display Content on or through the Services, you grant us a worldwide, non-exclusive, royalty-free license (with the right to sublicense) to use, copy, reproduce, process, adapt, modify, publish, transmit, display, upload, download, and distribute such Content, including anything referenced therein, in any and all media or distribution methods now known or later developed, for any purpose.",
+   "start": 38913,
+   "end": 39361,
+   "page": 13,
+   "section": "Austin, TX 78701",
+   "chunk_id": "x_terms::c0073",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants the platform a broad, worldwide, royalty-free license to user content.",
+   "risk_level": "High",
+   "rule_id": "content_license.high",
+   "rule_text": "Users grant a perpetual, irrevocable or sublicensable licence that survives deletion, or lets their content be used in ads without pay.",
+   "reason": "The clause grants a 'worldwide, non-exclusive, royalty-free license (with the right to sublicense)' to reproduce, distribute, and display content 'for any purpose', which includes sublicensing rights.",
+   "precedents": [],
+   "plain_warning": "The company can use, change, and sell rights to your posts anywhere in the world for any reason, without paying you anything.",
+   "what_it_means": "When you post anything on the platform, you give the company complete permission to copy, edit, display, and share it. They can use your work in any way they want, now or in the future, and can let other businesses use it too.",
+   "what_you_can_do": "Do not post personal creations, original art, or private work here if you do not want others to use or profit from them."
+  },
+  {
+   "id": "F44",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "This license authorizes us to make your Content available to the rest of the world and to let others do the same.",
+   "start": 39451,
+   "end": 39564,
+   "page": 13,
+   "section": "Austin, TX 78701",
+   "chunk_id": "x_terms::c0074",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Permits the platform to syndicate and distribute user content globally.",
+   "risk_level": "Low",
+   "rule_id": "content_license.low",
+   "rule_text": "A licence limited to running the service.",
+   "reason": "This sentence merely clarifies that the license allows making content available to others, which is normal and limited to operating a public distribution service.",
+   "precedents": [],
+   "plain_warning": "Anyone in the world can see and share the things you post on the platform.",
+   "what_it_means": "This simply lets the service show your posts to other people across the world and lets those people view and share your public content.",
+   "what_you_can_do": "If you want to control who sees your posts, set your account to private in your account settings."
+  },
+  {
+   "id": "F45",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "You also agree that this license includes the right to analyze text and other information you provide with the view to improve the Services.",
+   "start": 39708,
+   "end": 39848,
+   "page": 13,
+   "section": "Austin, TX 78701",
+   "chunk_id": "x_terms::c0074",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Extends the content license to analyzing user-provided information.",
+   "risk_level": "Low",
+   "rule_id": "content_license.low",
+   "rule_text": "A licence limited to running the service.",
+   "reason": "The clause is explicitly limited to analyzing provided information 'with the view to improve the Services', restricting it to running and enhancing the service.",
+   "precedents": [],
+   "plain_warning": "The company can read and study your posts and data to make their service better.",
+   "what_it_means": "The company uses your posts and text to see how people use the service and to help fix, update, or improve their features.",
+   "what_you_can_do": "Avoid typing sensitive personal details into posts or messages if you do not want them analyzed by computer systems."
+  },
+  {
+   "id": "F46",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "As such, the Services may change from time to time, at our discretion.",
+   "start": 40868,
+   "end": 40938,
+   "page": 14,
+   "section": "Austin, TX 78701 > 4. Using the Services",
+   "chunk_id": "x_terms::c0077",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to modify the services at its discretion.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause states that 'the Services may change from time to time, at our discretion', granting the provider the right to unilaterally alter the service.",
+   "precedents": [
+    {
+     "id": "E377",
+     "text": "We may amend these Terms at any time at our discretion.",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    },
+    {
+     "id": "E313",
+     "text": "Skype may need to change or withdraw the number allocated to you from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "The platform can change how its features work at any time without asking you first.",
+   "what_it_means": "The company can update, alter, or remove features whenever they want. A tool you like using today might look or work differently tomorrow.",
+   "what_you_can_do": "Keep an eye on service updates, and do not rely entirely on any single feature for your essential daily tasks."
+  },
+  {
+   "id": "F47",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We may stop (permanently or temporarily) providing the Services or any features within the Services to you or to users generally.",
+   "start": 40939,
+   "end": 41068,
+   "page": 14,
+   "section": "Austin, TX 78701 > 4. Using the Services",
+   "chunk_id": "x_terms::c0077",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to alter or stop features or services.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The provider reserves the right to 'stop (permanently or temporarily) providing the Services or any features', modifying service provision unilaterally.",
+   "precedents": [
+    {
+     "id": "E398",
+     "text": "That means we may add or remove features, products, or functionalities, and we may also suspend or stop the Services altogether.",
+     "expert_level": "High",
+     "company": "Snap"
+    },
+    {
+     "id": "E233",
+     "text": "We may change, suspend or discontinue any of our Services.",
+     "expert_level": "High",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "The company can suddenly shut down parts of the service or stop everyone from using it.",
+   "what_it_means": "The platform can pause or stop offering certain tools, or close the entire service completely, either for a short time or forever.",
+   "what_you_can_do": "Save copies of your important posts, contacts, and media to your own device so you do not lose them."
+  },
+  {
+   "id": "F48",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We may stop (permanently or temporarily) providing the Services or any features within the Services to you or to users generally.",
+   "start": 40939,
+   "end": 41068,
+   "page": 14,
+   "section": "Austin, TX 78701 > 4. Using the Services",
+   "chunk_id": "x_terms::c0077",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to permanently or temporarily terminate services to users.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The clause allows the provider to 'stop (permanently or temporarily) providing the Services' to users generally or individually without requiring specific reasons or notice.",
+   "precedents": [
+    {
+     "id": "E155",
+     "text": "Google may also stop providing Services to you or add or create new limits to our Services at any time.",
+     "expert_level": "High",
+     "company": "Google"
+    },
+    {
+     "id": "E400",
+     "text": "Our right to terminate these Terms means that we may stop providing you with any Services, or impose new or additional limits on your ability to use the Services.",
+     "expert_level": "High",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "The company can cut off your account at any moment without warning or explanation.",
+   "what_it_means": "The service has the power to ban you or delete your access immediately. They do not have to give you a reason, advance notice, or a way to get your account back.",
+   "what_you_can_do": "Regularly download an archive of your account data and keep backups of any content you care about."
+  },
+  {
+   "id": "F49",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We also retain the right to create limits on use and storage at our sole discretion at any time.",
+   "start": 41069,
+   "end": 41165,
+   "page": 14,
+   "section": "Austin, TX 78701 > 4. Using the Services",
+   "chunk_id": "x_terms::c0077",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to unilaterally impose storage and usage limits.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The phrase 'retain the right to create limits on use and storage at our sole discretion at any time' allows the company to unilaterally alter service limits.",
+   "precedents": [
+    {
+     "id": "E397",
+     "text": "We reserve the right to set storage limits for Memories, and we may change these limits from time to time in our sole discretion.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E95",
+     "text": "We retain the right, in our sole discretion, to implement new elements as part of and/or ancillary to the Service, including changes that may affect the previous mode of operation of the Service or Evernote Software.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "The company can cap how much you can post or store on your account at any time.",
+   "what_it_means": "The service can set new caps on things like how much media you can upload or how many messages you can send whenever they choose.",
+   "what_you_can_do": "Back up your files to personal cloud storage or a hard drive instead of using the platform as a file locker."
+  },
+  {
+   "id": "F50",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We may revise these Terms from time to time.",
+   "start": 47480,
+   "end": 47524,
+   "page": 17,
+   "section": "Liquidated Damages > 6. General",
+   "chunk_id": "x_terms::c0090",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to unilaterally change the terms of service.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The provider reserves the unilateral right to 'revise these Terms from time to time'.",
+   "precedents": [
+    {
+     "id": "E282",
+     "text": "We may revise these Terms from time to time and the most current version will always be posted on our website.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E316",
+     "text": "3.1 Skype may make changes to these Terms from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E49",
+     "text": "We may revise these Terms from time to time to better reflect: (a) changes to the law, (b) new regulatory requirements, or (c) improvements or enhancements made to our Services.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "The company can update the rules of this agreement whenever they decide to.",
+   "what_it_means": "The platform can edit these terms at any time. The rules you agree to today might not be the same rules in place later.",
+   "what_you_can_do": "Check the terms page occasionally or look out for notices about major policy updates."
+  },
+  {
+   "id": "F51",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By continuing to access or use the Services after those revisions become effective, you agree to be bound by the revised Terms.",
+   "start": 47964,
+   "end": 48091,
+   "page": 18,
+   "section": "Liquidated Damages > 6. General",
+   "chunk_id": "x_terms::c0090",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Binds users to modified terms through continued use.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The clause establishes that 'continuing to access or use the Services' constitutes agreement to be bound by revised terms.",
+   "precedents": [
+    {
+     "id": "E283",
+     "text": "By continuing to access or use Pinterest after revisions become effective, you agree to be bound by the new Terms.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E50",
+     "text": "By continuing to use or access the Services after the updates come into effect, you agree to be bound by the revised Terms.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E226",
+     "text": "When you use our Services you agree to all of these terms.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "If you keep opening or using the app after rules change, you automatically agree to the new terms.",
+   "what_it_means": "You do not need to click 'agree' for updated rules to apply to you. Simply continuing to use the service counts as your full agreement to whatever changed.",
+   "what_you_can_do": "When you see an alert about new terms, read them. If you dislike them, stop using the app and close your account."
+  },
+  {
+   "id": "F52",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "To the extent permitted by law, all disputes related to these Terms, the Services, or any patents — including without limitation disputes related to or arising from any Content (whether your or others’ Content), or your or others’ use of the Services or the complete and partial termination thereof — shall be brought and must proceed exclusively before a competent court in Ireland without regard to conflict of law provisions and will be governed by Irish law, notwithstanding any other agreement between you and us to the contrary.",
+   "start": 48132,
+   "end": 48666,
+   "page": 18,
+   "section": "Liquidated Damages > 6. General",
+   "chunk_id": "x_terms::c0091",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Designates exclusive jurisdiction to the courts of Ireland.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "Disputes 'shall be brought and must proceed exclusively before a competent court in Ireland', requiring users residing outside Ireland to litigate in a foreign court.",
+   "precedents": [
+    {
+     "id": "E130",
+     "text": "In all other cases, you agree that the claim must be resolved in a competent court in the Republic of Ireland and that Irish law will govern these Terms and any claim, without regard to conflict of law provisions.",
+     "expert_level": "High",
+     "company": "Facebook"
+    },
+    {
+     "id": "E305",
+     "text": "For any claims for which arbitration is inapplicable, you agree that such claims will be brought in federal or state court in Santa Clara County, California and governed by laws of the state of California and federal law, without regard to any conflict of law provisions.",
+     "expert_level": "High",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "If you have a legal fight with the company, you must travel to a court in Ireland to handle it.",
+   "what_it_means": "You give up the right to take the company to court in your home town or country. Any legal dispute must happen in Ireland under Irish rules, which can be very expensive.",
+   "what_you_can_do": "Keep written records of all your interactions and account issues, and seek guidance from a student legal clinic if a serious problem happens."
+  },
+  {
+   "id": "F53",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "To the extent permitted by law, all disputes related to these Terms, the Services, or any patents — including without limitation disputes related to or arising from any Content (whether your or others’ Content), or your or others’ use of the Services or the complete and partial termination thereof — shall be brought and must proceed exclusively before a competent court in Ireland without regard to conflict of law provisions and will be governed by Irish law, notwithstanding any other agreement between you and us to the contrary.",
+   "start": 48132,
+   "end": 48666,
+   "page": 18,
+   "section": "Liquidated Damages > 6. General",
+   "chunk_id": "x_terms::c0091",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Specifies Irish law as the governing law for disputes.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The agreement specifies that disputes 'will be governed by Irish law', which selects a specific governing law that may differ from the user's home country law while preserving non-derogable local protections.",
+   "precedents": [
+    {
+     "id": "E259",
+     "text": "The Communications and these Terms are governed by the laws of the state of California, U.S.A., excluding its conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    }
+   ],
+   "plain_warning": "Any legal disputes will follow Irish law, even if you live somewhere else.",
+   "what_it_means": "If there is a disagreement between you and the company, the courts will use the laws of Ireland to decide who is right, rather than the laws of your home state or country.",
+   "what_you_can_do": "Check your local consumer protection laws to see if they still protect you when using international online services."
+  },
+  {
+   "id": "F54",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "Without prejudice to the foregoing, you agree that, in its sole discretion, X may bring any claim, cause of action, or dispute we have against you in any competent court in the country in which you reside that has jurisdiction and venue over the claim.",
+   "start": 49715,
+   "end": 49967,
+   "page": 18,
+   "section": "Liquidated Damages > 6. General",
+   "chunk_id": "x_terms::c0093",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants the provider discretion to choose the court of the user's residence.",
+   "risk_level": "Medium",
+   "rule_id": "j.medium",
+   "rule_text": "The provider's courts are named but the user may also sue where they live, or the clause is unclear about it.",
+   "reason": "The clause gives the provider sole discretion to sue the user in the user's country of residence, creating an asymmetrical forum option alongside the exclusive Ireland forum.",
+   "precedents": [
+    {
+     "id": "E129",
+     "text": "If you are a consumer and habitually reside in a Member State of the European Union, the laws of that Member State will apply to any claim, cause of action, or dispute you have against us that arises out of or relates to these Terms or the Facebook Products (\"claim\"), and you may resolve your claim in any competent court in that Member State that has jurisdiction over the claim.",
+     "expert_level": "Low",
+     "company": "Facebook"
+    },
+    {
+     "id": "E130",
+     "text": "In all other cases, you agree that the claim must be resolved in a competent court in the Republic of Ireland and that Irish law will govern these Terms and any claim, without regard to conflict of law provisions.",
+     "expert_level": "High",
+     "company": "Facebook"
+    },
+    {
+     "id": "E164",
+     "text": "Similarly, if the courts in your country will not permit you to consent to the jurisdiction and venue of the courts in Santa Clara County, California, USA, then your local jurisdiction and venue will apply to such disputes related to these terms.",
+     "expert_level": "Low",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "The company can choose to take you to court where you live, even though you cannot do the same to them.",
+   "what_it_means": "While you are forced to go to Ireland to sue the company, the company gives itself the special choice to sue you right in your local area if they want to.",
+   "what_you_can_do": "Follow the platform rules carefully so you do not give the company a reason to make a legal claim against you."
+  }
+ ],
+ "stats": {
+  "words": 8552,
+  "pages": 21,
+  "chunks": 101,
+  "passages_scanned": 75,
+  "coverage": 0.747,
+  "read_spans": [
+   [
+    68,
+    740
+   ],
+   [
+    742,
+    1178
+   ],
+   [
+    1180,
+    2337
+   ],
+   [
+    2339,
+    3782
+   ],
+   [
+    4304,
+    4897
+   ],
+   [
+    4899,
+    5350
+   ],
+   [
+    5372,
+    6491
+   ],
+   [
+    6522,
+    6766
+   ],
+   [
+    7249,
+    7440
+   ],
+   [
+    7454,
+    7885
+   ],
+   [
+    7915,
+    8563
+   ],
+   [
+    9182,
+    9713
+   ],
+   [
+    9715,
+    10508
+   ],
+   [
+    11227,
+    11878
+   ],
+   [
+    11879,
+    13086
+   ],
+   [
+    13586,
+    13869
+   ],
+   [
+    13894,
+    15001
+   ],
+   [
+    15003,
+    15288
+   ],
+   [
+    15289,
+    16038
+   ],
+   [
+    18102,
+    18753
+   ],
+   [
+    19011,
+    19590
+   ],
+   [
+    20248,
+    20676
+   ],
+   [
+    22434,
+    22636
+   ],
+   [
+    22658,
+    23304
+   ],
+   [
+    23306,
+    23806
+   ],
+   [
+    23807,
+    24324
+   ],
+   [
+    24371,
+    24991
+   ],
+   [
+    25799,
+    26518
+   ],
+   [
+    26519,
+    27120
+   ],
+   [
+    27121,
+    27698
+   ],
+   [
+    27720,
+    28269
+   ],
+   [
+    28747,
+    29452
+   ],
+   [
+    29453,
+    30031
+   ],
+   [
+    30033,
+    30697
+   ],
+   [
+    30698,
+    31362
+   ],
+   [
+    31364,
+    31649
+   ],
+   [
+    31651,
+    32129
+   ],
+   [
+    32130,
+    32803
+   ],
+   [
+    32804,
+    33751
+   ],
+   [
+    34229,
+    34735
+   ],
+   [
+    35716,
+    36882
+   ],
+   [
+    36953,
+    37648
+   ],
+   [
+    38342,
+    38735
+   ],
+   [
+    38760,
+    39848
+   ],
+   [
+    39849,
+    40455
+   ],
+   [
+    40456,
+    40811
+   ],
+   [
+    40836,
+    41452
+   ],
+   [
+    41454,
+    42064
+   ],
+   [
+    42065,
+    42815
+   ],
+   [
+    42816,
+    43300
+   ],
+   [
+    43316,
+    43839
+   ],
+   [
+    43875,
+    44338
+   ],
+   [
+    45290,
+    45863
+   ],
+   [
+    45864,
+    46131
+   ],
+   [
+    46459,
+    47008
+   ],
+   [
+    47009,
+    47466
+   ],
+   [
+    47480,
+    48666
+   ],
+   [
+    48667,
+    49314
+   ],
+   [
+    49315,
+    50498
+   ],
+   [
+    50499,
+    51038
+   ],
+   [
+    51039,
+    51648
+   ],
+   [
+    52392,
+    53159
+   ],
+   [
+    53161,
+    53647
+   ]
+  ],
+  "scanner_raw": 57,
+  "verified_exact": 57,
+  "verified_fuzzy": 0,
+  "rejected_quotes": 0,
+  "merged_duplicates": 3,
+  "rejected_examples": [],
+  "not_assessed": 0,
+  "llm_calls": 0,
+  "llm_cached": 10,
+  "seconds": 1.8
+ },
+ "notice": "This report is generated by AI to help you read the terms. It is not legal advice and may miss or misjudge clauses. Every quote is checked against the document; read the original before deciding.",
+ "document_text": "Terms of Service\n\nEffective: October 9, 2026\n\nSummary of our Terms\n\nThese Terms of Service (“Terms”) are part of the User Agreement – a legally binding contract governing your relationship with X. You should read these Terms in full, but here are a few key things you should take away:\n\nYou will see advertising on the platform. In exchange for accessing the Services, X and our third-party providers and partners may display advertising to you.\n\nWhen posting Content and otherwise using the Services, you must comply with this User Agreement and Applicable Law. You are responsible for your use of the Services and your Content. You must comply with the User Agreement, including all applicable policies and rules, and all applicable laws.\n\nYou must abide by the Services’ acceptable use terms. You may not access the Services in any way other than through the currently available, published interfaces that we provide. For example, this means that, except as required by applicable law, you cannot scrape the Services without X’s express written permission, try to work around any technical limitations we impose, or otherwise attempt to disrupt the operation of the Services.\n\nUnless you are a recipient of the X Service in the European Union, EFTA States, or the United Kingdom, any disputes between you and us will be resolved by a court in Texas, based on Texas law except that if the forum selection clause in these Terms is unenforceable for any reason, then the dispute will be arbitrated.\n\nTo the extent permitted by applicable law, you agree to waive any right to bring a class action or other representative action.\n\nWe have broad enforcement rights. X reserves the right to take enforcement actions against you if you do violate these terms, such as, for example, removing your Content, limiting visibility, discontinuing your access to X, or taking legal action. Certain jurisdictions, including the European Union and the United Kingdom, also impose obligations on X to enforce against not only illegal content but also categories of content deemed by law to be “harmful” or “unsafe.” As a result, your Content or account may be subject to restrictions in those jurisdictions. We may also suspend or terminate your account for other reasons, such as prolonged inactivity, risk of legal exposure, or commercial inviability.\n\nThere are intellectual property licenses in these Terms. You retain ownership and rights to any of your Content you post or share, and you provide us with a broad, royalty-free license to make your Content available to the rest of the world and to let others do the same. Conversely, we provide you a license to use the software we provide as part of the Services, such as the X mobile\n\napplication, solely for the purpose of enabling you to use and enjoy the benefit of the Services.\n\nYour use of the Services is at your own risk. We provide the Services on an “AS IS” and “AS AVAILABLE” basis, and we disclaim all warranties, responsibility, and liability to you or others to the extent permitted by law. You may be exposed to offensive or harmful Content posted by other users. The Services may change from time to time, and we may limit or terminate availability of the Services or particular features to you or other users at any time.\n\nYou have remedies and redress mechanisms, but our liability is limited. You have a right to terminate this agreement at any time by deactivating your account and discontinuing use of the Services. Depending on your country of residence, we may not be liable for certain types of damages as described in the agreement, and in any event, our aggregate liability shall not exceed the greater of $100 USD or the amount you paid us, if any, in the past six months for the Services giving rise to the claim. Further, if you believe that your Content has been displayed on the Services in an unauthorized manner that constitutes copyright infringement, the reporting process is detailed in these Terms.\n\nIf you are a recipient of the X Service in the United Kingdom, you may challenge enforcement actions (such as Content removal or account suspension) that breach these Terms by filing a complaint through our internal complaints process or by bringing a claim in a competent court, as provided under the Online Safety Act 2023. You can find details on how to file a complaint here.\n\nIf you are a recipient of the X Service in the European Union, you may challenge certain decisions we make under the Digital Services Act (Regulation (EU) 2022/2065) via our internal process or via out-of-court dispute settlement as described here.\n\nPlease also note that these Terms incorporate our Privacy Policy (https://x.com/privacy) as well as other terms applicable to your use of the Services and your Content. Finally, these Terms may vary depending on where you live, but in any case, you must be at least 13 years old to use X.\n\nIf you live outside the European Union, EFTA States, or the United Kingdom, including if you live in the United States, the X User Agreement comprises these Terms of Service, our Privacy Policy, our Rules and Policies, and all incorporated policies.\n\nIf you live in the European Union, EFTA States, or the United Kingdom, the X User Agreement comprises these Terms of Service, our Privacy Policy, our Rules and Policies, and all incorporated policies.\n\nX Terms of Service\n\nIf you live outside the European Union, EFTA States, or the United Kingdom, including if you live in the United States These Terms of Service (“Terms”) govern your relationship with us and your and other users’ access to and use of, and anything otherwise relating to, our or our corporate affiliates’ services, including our various websites, SMS, APIs, email notifications, applications, buttons, widgets, ads, commerce services, and our other services (collectively, the “Services”), and any information, text, links, graphics, photos, audio, videos, or other materials or arrangements of materials uploaded, downloaded or appearing on the Services (collectively\n\nreferred to as “Content”). By using the Services you agree to be bound by these Terms.\n\nThese Terms are an agreement between you and X Corp., which provides X and the Services, with its principal place of business at 800 W Cesar Chavez St., Austin, TX 78701, USA. The words “we,” “us,” and “our” mean X Corp.\n\n1. Who May Use the Services 2. Privacy 3. Content on the Services 4. Using the Services 5. Disclaimers and Limitations of Liability 6. General\n\n1. Who May Use the Services\n\nYou may use the Services only if you agree to form a binding contract with us and are not a person barred from receiving services under the laws of the applicable jurisdiction. In any case, you must be at least 13 years old to use the Services. If you are (i) accepting these Terms and/or using the Services, which constitutes acceptance of these Terms, or (ii) accepting these Terms in order to authorize the use of the Services on behalf of a minor (being any person under the age of majority in any given country), company, organization, government, or other legal entity, you represent and warrant that you are authorized to do so or, as the case may be, have the authority to bind such minor and/or entity to these Terms. The words “you” and “your” as used in these Terms shall refer either to the person accepting these Terms or such minor (as defined in (i)) and/or the entity referenced in (ii), as applicable.\n\n2. Privacy\n\nOur Privacy Policy (https://x.com/privacy) describes how we handle the information you provide to us when you use the Services. You understand that through your use of the Services you consent to the collection and use (as set forth in the Privacy Policy) of this information, including the transfer of this information to the United States, Ireland, and/or other countries for storage, processing and use by us and our affiliates.\n\n3. Content on the Services\n\nYou are responsible for your use of the Services, including any features that perform autonomous actions, and for any Content, including anything referenced therein, you provide, create, post, or otherwise utilize, including any inputs, prompts, outputs, and/or information obtained or created through the Services.\n\nIt is your responsibility to comply with all applicable laws, rules, policies, and regulations that are applicable to you, autonomous actions on your behalf, or your Content, including on a third party’s or our affiliates’ services. You should only provide, create, or generate Content that you are comfortable sharing with others.\n\nAny use or reliance on any Content or materials posted via the Services or obtained by you through the Services is at your own risk. We do not endorse, support, represent or guarantee the completeness, truthfulness, accuracy, or reliability of any Content or communications posted or otherwise obtained via the Services or endorse any alleged facts or opinions expressed via the Services. You understand that by using the Services, you may be exposed to Content that might be offensive, harmful, inaccurate or otherwise inappropriate, or in some cases, postings that have been mislabeled or are otherwise deceptive.\n\nAll Content, including anything referenced therein, is the sole responsibility\n\nof the person who posted, generated, inputted, or created such Content. We may not monitor or control the Content posted, generated, inputted, or created via the Services, and we cannot take responsibility for such Content.\n\nWe reserve the right to remove Content that violates the User Agreement, including for example, copyright or trademark violations or other intellectual property misappropriation, impersonation, unlawful conduct, or harassment.\n\nCertain jurisdictions, including the European Union and the United Kingdom, impose obligations on us to enforce against categories of content deemed by law to be harmful or unsafe, such as bullying and humiliating content, content that promotes or encourages feeding or eating disorders, as well as content that encourages or makes available knowledge of methods of self-harm and suicide. As a result, your Content may be subject to restrictions as required by these jurisdictions. Information regarding specific policies and the process for reporting or appealing violations can be found in our Help Center (https://help.x.com/rules-and-policies, https://help.x.com/rules-and-policies/x-report-violation#specific-violations, and https://help.x.com/managing-your-account/suspended-x-accounts).\n\nIf you believe that your Content has been copied in a way that constitutes copyright infringement, please report this by visiting our Copyright reporting form (https://help.x.com/forms/ipi) or contacting our designated copyright agent at:\n\nX Corp.\n\nAttn: Copyright Agent\n\n800 W Cesar Chavez St.\n\nAustin, TX 78701\n\nReports: https://help.x.com/forms/ipi\n\nEmail: copyright@x.com\n\nYour Rights and Grant of Rights in the Content\n\nYou retain your rights to any Content, including anything referenced therein, you submit, input, create, generate, post, or display on or through the Services. What’s yours is yours — you own your Content (and your incorporated audio, photos, and videos are considered part of the Content).\n\nIn choosing to submit, input, create, generate, post, or display Content on or through the Services, you grant us a worldwide, non-exclusive, royalty-free license (with the right to sublicense) to use, copy, reproduce, process, adapt, modify, publish, transmit, display, upload, download, and distribute such Content, including anything referenced therein, in any and all media or distribution methods now known or later developed, for any purpose. For clarity, these rights include, for example, curating, transforming, and translating. This license authorizes us to make your Content available to the rest of the world and to let others do the same. You agree that this license includes the right for us to (i) analyze text and other information you provide and to otherwise provide, promote, and improve the Services, including, for example, for use with and training of our machine learning and artificial intelligence models, whether generative or another type; and (ii) to make Content submitted to or through the Services available to other companies, organizations or individuals, including, for example, for improving the Services and the syndication, broadcast, distribution, repost, promotion or publication of such Content on other media and services, subject to our terms and conditions for such Content use. Such\n\nadditional uses by us, or other companies, organizations or individuals, is made with no compensation paid to you with respect to the Content that you submit, post, transmit or otherwise make available through the Services as the use of the Services by you is hereby agreed as being sufficient compensation for the Content and grant of rights herein.\n\nWe have an evolving set of rules for how ecosystem partners can interact with your Content on the Services. These rules exist to enable an open ecosystem with your rights in mind. You understand that we may modify or adapt your Content as it is distributed, syndicated, published, or broadcast by us and our partners and/or make changes to your Content in order to adapt the Content to different media.\n\nYou represent and warrant that you have, or have obtained, all rights, licenses, consents, permissions, power and/or authority necessary to grant the rights granted herein for any Content that you input, submit, create, post, generate, or display on or through the Services. You agree and warrant that such Content does not contain material subject to copyright or other proprietary rights, unless you have obtained the necessary permissions or are otherwise legally entitled to post or otherwise use the material and to grant us the license described above.\n\n4. Using the Services\n\nPlease review our Rules and Policies, which are part of the User Agreement and outline conduct that is prohibited on the Services, as well as categories of content deemed by law to be harmful or unsafe in certain jurisdictions. You may use the Services only in compliance with these Terms and all applicable laws, rules and regulations. X takes enforcement actions when Content or user behavior is in violation of our Rules and Policies or in relation to sensitive media. You can review X’s enforcement options and how you can appeal our enforcement decision here.\n\nThe Services evolve constantly. As such, the Services may change from time to time, at our discretion. We may stop (permanently or temporarily) providing the Services or any features within the Services to you or to users generally. We also retain the right to create limits on use and storage at our sole discretion at any time. We may also remove or refuse to distribute any Content on the Services, limit distribution or visibility of any Content on the service, suspend or terminate users, and reclaim usernames without liability to you.\n\nIn consideration for our granting you access to and use of the Services, you agree that we and our third-party providers and partners may place advertising on the Services or in connection with the display of Content or information from the Services whether submitted by you or others. We also reserve the right to access, read, preserve, and disclose any information as we reasonably believe is necessary to (i) satisfy any applicable law, regulation, legal process or governmental request; (ii) enforce the Terms, including investigation of potential violations hereof; (iii) detect, prevent, or otherwise address fraud, security or technical issues; (iv) respond to user support requests; or (v) protect the rights, property or safety of X, its users and the public. We do not disclose personally-identifying information to third parties except in accordance with our Privacy Policy.\n\nCertain services or features may be offered on X for which additional terms and conditions may apply in connection with your use of those services. By using or paying for any of these additional services, you agree to any additional terms applicable to those services, and those additional terms become part of our agreement with you. If any of the applicable additional terms conflict with these Terms, the additional terms will prevail while you are using those services to which they apply.\n\nIf you use paid features, products, or services of the Services, you agree to the applicable Terms for Paid Services (https://legal.x.com/purchaser-terms).\n\nIf you use developer features, products, or services of the Services, including but not limited to X for Websites (https://docs.x.com/x-for-websites/overview), X Cards (https://docs.x.com/x-ads-api/creatives/reference#cards), Public API (https://docs.x.com/overview), or Sign in with X (https://docs.x.com/fundamentals/authentication/guides/log-in-with-x), you agree to our Developer Agreement (https://docs.x.com/developer-terms/agreement) and Developer Policy (https://docs.x.com/developer-terms/policy). If you want to reproduce, modify, create derivative works, distribute, sell, transfer, publicly display, publicly perform, transmit, or otherwise use the Services or Content on the Services, you must use the interfaces and instructions we provide, except as permitted through the Services, these Terms, or the terms provided on https://docs.x.com/developer-terms. Otherwise, all such actions are strictly prohibited. If you are a security researcher, you are required to comply with the rules of our Vulnerability Reporting Program (https://hackerone.com/x). The requirements set out in the preceding paragraph may not apply to those participating in our Vulnerability Reporting Program.\n\nIf you use advertising features, products, or services of the Services in any way, including but not limited to self-service and managed service offerings, you agree that your use of the advertising features, products, and services as well as your advertisements are subject to the terms of our Master Services Agreement (https://ads.x.com/terms).\n\nYour Account\n\nYou may need to create an account to use the Services. You are responsible for safeguarding your account, so use a strong password and limit its use to this account, and use two-factor authentication via an authenticator app or security key. We cannot and will not be liable for any loss or damage arising from your failure to comply with the above.\n\nYou can control most communications from the Services. We may need to provide you with certain communications, such as service announcements and administrative messages. These communications are considered part of the Services and your account, and you may not be able to opt-out from receiving them. If you added your phone number to your account and you later change or deactivate that phone number, you must update your account information to help prevent us from communicating with anyone who acquires your old number.\n\nYour License to Use the Services\n\nWe give you a personal, worldwide, royalty-free, non-assignable and non-exclusive license to use the software provided to you as part of the Services. This license cannot be assigned, gifted, sold, shared or transferred in any other manner to any other individual or entity without X’s express\n\nwritten consent. This license has the sole purpose of enabling you to use and enjoy the benefit of the Services as provided on X, in the manner permitted by these Terms.\n\nThe Services are protected by copyright, trademark, and other laws of both the United States and other countries. Nothing in the Terms gives you a right to use the X name or Twitter name or any of the X or Twitter trademarks, logos, domain names, other distinctive brand features, and other proprietary rights, and you may not do so without our express written consent. All right, title, and interest in and to the Services (excluding Content provided by users) are and will remain our and our licensors' exclusive property. Any feedback, comments, or suggestions you may provide regarding X, or the Services is entirely voluntary and we will be free to use such feedback, comments or suggestions as we see fit and without any obligation to you.\n\nMisuse of the Services\n\nYou also agree not to misuse the Services, for example, by interfering with them or accessing them using a method other than the interface and the instructions that we provide. You agree that you will not work around any technical limitations in the software provided to you as part of the Services, or reverse engineer, decompile or disassemble the software, except and only to the extent that applicable law expressly permits. You may not do any of the following while accessing or using the Services: (i) access, tamper with, or use non-public areas of the Services, our computer systems, or the technical delivery systems of our providers; (ii) probe, scan, or test the vulnerability of any system or network or breach or circumvent any security or authentication measures; (iii) access or search or attempt to access or search the Services by any means (automated or otherwise) other than through our currently available, published interfaces that are provided by us (and only pursuant to the applicable terms and conditions), unless you have been specifically allowed to do so in a separate agreement with us (NOTE: crawling or scraping the Services in any form, for any purpose without our prior written consent is expressly prohibited); (iv) attempt to circumvent, manipulate, or disable systems and Services, including through \"jailbreaking\", “prompt engineering or injection\", or other methods intended to override or manipulate safety, security or other platform controls;\n\n(v) forge any TCP/IP packet header or any part of the header information in any email or posting; (vi) in any way use the Services to send altered, deceptive or false source-identifying information; (vii) engage in any conduct that violates our Authenticity Policy, including the misuse of X reporting features or forms, or any other conduct that violates our Rules and Policies; or (viii) interfere with, or disrupt, (or attempt to do so), the access of any user, host or network, including, without limitation, sending a virus, overloading, flooding, spamming, mail-bombing the Services, or by scripting the creation of Content in such a manner as to interfere with or create an undue burden on the Services. It is also a violation of these Terms to facilitate or assist others in violating these Terms, including by distributing products or services that enable or encourage violation of these Terms.\n\nEnding These Terms\n\nYou may end your legal agreement with us at any time by deactivating your accounts and discontinuing your use of the Services. See https://help.x.com/managing-your-account/how-to-deactivate-x-account for instructions on how to deactivate your account and the Privacy Policy for more information on what happens to your information.\n\nWe may suspend or terminate your account or cease providing you with all or part of the Services at any time if we reasonably believe: (i) you have violated these Terms or our Rules and Policies; (ii) you create risk or possible legal exposure for us; (iii) your account should be removed due to unlawful conduct;\n\n(iv) your account should be removed due to prolonged inactivity; or (v) our provision of the Services to you is no longer commercially viable. We will make reasonable efforts to notify you by the email address associated with your account or the next time you attempt to access your account, depending on the circumstances. To the extent permitted by law, we may also terminate your account or cease providing you with all or part of the Services for any other reason or no reason at our convenience. In all such cases, the Terms shall terminate, including, without limitation, your license to use the Services, except that the following sections shall continue to apply: 2, 3, 5, 6, and the misuse provisions of Section 4 (“Misuse of the Services”). If you believe your account was terminated in error you can file an appeal following the steps found in our Help Center (https://help.x.com/forms/account-access/appeals). For the avoidance of doubt, these Terms survive the deactivation or termination of your account.\n\n5. Disclaimers and Limitations of Liability\n\nThe Services are Available \"AS-IS\"\n\nYour access to and use of the Services or any Content are at your own risk. You understand and agree that the Services are provided to you on an “AS IS” and “AS AVAILABLE” basis. The “X Entities” refers to X Corp., its parents, affiliates, related companies, officers, directors, employees, agents, representatives, partners, and licensors. Without limiting the foregoing, to the maximum extent permitted under applicable law, THE X ENTITIES DISCLAIM ALL WARRANTIES AND CONDITIONS, WHETHER EXPRESS OR IMPLIED, OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. The X Entities make no warranty or representation and disclaim all responsibility and liability for: (i) the completeness, accuracy, availability, timeliness, security or reliability of the Services or any Content; (ii) any harm to your computer system, loss of data, or other harm that results from your access to or use of the Services or any Content; (iii) the deletion of, or the failure to store or to transmit, any Content and other communications maintained by the Services; and (iv) whether the Services will meet your requirements or be available on an uninterrupted, secure, or error-free basis. No advice or information, whether oral or written, obtained from the X Entities or through the Services, will create any warranty or representation not expressly made herein.\n\nLimitation of Liability\n\nNOTWITHSTANDING ANY OTHER TERMS TO THE CONTRARY, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE X ENTITIES SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, RELIANCE OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM (i) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICES; (ii) ANY CONDUCT OR CONTENT OF ANY USER OR THIRD PARTY ON THE SERVICES, INCLUDING WITHOUT LIMITATION, ANY DEFAMATORY, OFFENSIVE OR ILLEGAL CONDUCT OF OTHER USERS OR THIRD PARTIES; (iii) ANY CONTENT OBTAINED FROM THE SERVICES; OR (iv) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR TRANSMISSIONS OR CONTENT. IN NO EVENT SHALL\n\nTHE AGGREGATE LIABILITY OF THE X ENTITIES EXCEED THE GREATER OF ONE HUNDRED U.S.\n\nDOLLARS (U.S. $100.00) OR THE AMOUNT YOU PAID US, IF ANY, IN THE PAST SIX MONTHS FOR THE SERVICES GIVING RISE TO THE CLAIM. THE LIMITATIONS OF THIS SUBSECTION SHALL APPLY TO ANY THEORY OF LIABILITY, WHETHER BASED ON WARRANTY, CONTRACT, STATUTE, TORT (INCLUDING NEGLIGENCE) OR OTHERWISE, AND WHETHER OR NOT THE X ENTITIES HAVE BEEN INFORMED OF THE POSSIBILITY OF ANY SUCH DAMAGE, AND EVEN IF A REMEDY SET FORTH HEREIN IS FOUND TO HAVE FAILED OF ITS ESSENTIAL PURPOSE. IN THE EVENT ANY PORTION OF THESE LIMITATION OF LIABILITY PROVISIONS IS DEEMED UNENFORCEABLE AS A MATTER OF LAW, THAT LIMITATION SHALL INSTEAD BE THE GREATEST LIMITATION PERMITTED BY LAW.\n\nBY AGREEING TO THESE TERMS OR USING THE SERVICES, YOU AGREE, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THAT THE X ENTITIES ARE NOT RESPONSIBLE OR LIABLE TO YOU OR OTHERS FOR THE ACTIONS OR CONDUCT OF USERS AND THIRD PARTIES ON THE SERVICES, OR FOR ANY CONTENT USERS AND THIRD PARTIES SHARE ON THE SERVICES, INCLUDING OFFENSIVE, DEFAMATORY, ILLEGAL OR OTHER OBJECTIONABLE CONTENT.\n\nLiquidated Damages\n\nProtecting our users’ data and our system resources is important to us. You further agree that, to the extent permitted by applicable law, if you violate the Terms, or you induce or knowingly facilitate others to do so, in addition to all other legal remedies available to us, you will be jointly and severally liable to us for liquidated damages as follows for requesting, viewing, or accessing more than 1,000,000 posts (including reply posts, video posts, image posts, and any other posts) in any 24-hour period - $15,000 USD per 1,000,000 posts. You agree that these amounts are (i) a reasonable estimate of our damages; (ii) not a penalty; and (iii) not otherwise limiting of our ability to recover from you or others under any legal or equitable theory or claim, including but not limited to statutory damages and/or equitable relief. You further agree that repeated violations of these Terms will irreparably harm and entitle us to injunctive and/or other equitable relief, in addition to monetary damages.\n\n6. General\n\nWe may revise these Terms from time to time. The most current version of the Terms, which will always be at https://x.com/tos, will govern our relationship with you. We will try to notify you of material revisions, for example via a service notification or an email to the email associated with your account. By continuing to access or use the Services after those revisions become effective, you agree to be bound by the revised Terms.\n\nGoverning Law; Jurisdiction and Venue; Arbitration. The laws of the State of Texas, excluding its choice of law provisions, will govern these Terms and any dispute that arises between you and us, notwithstanding any other agreement between you and us to the contrary. Notwithstanding any other agreement to the contrary, all disputes related to these Terms, the Services, or any patents — including without limitation disputes related to or arising from any Content (whether your or others’ Content), or your or others’ use of the Services or the complete or partial termination thereof — shall be brought and must proceed exclusively in the federal or state courts located in Wichita County or Tarrant County, Texas, United States, and you and we consent to personal jurisdiction in those forums and waive any objection as to inconvenient forum.\n\nIf, for any reason, the forum selection clause in the above paragraph is deemed unenforceable as to your dispute, then you and we agree to binding arbitration of the dispute administered by the American Arbitration Association before an arbitrator who shall be a retired federal district or appellate court judge. The arbitration shall be conducted in the English language in Tarrant County, Texas, except as required by law. The arbitrator shall have the authority to grant any provisional or permanent remedy or relief that would be available from a court of competent jurisdiction, except that the arbitrator shall be prohibited from granting injunctive relief. The arbitrator’s award shall be final and binding, and the parties waive any right to appeal the award to the maximum extent permitted by law. Except as required by law, the arbitration shall be confidential and neither a party nor the arbitrator may disclose the existence, content, or results of any arbitration hereunder without the prior written consent of all parties. Each party shall bear its own costs of the arbitration, including attorneys’ fees, unless the arbitrator determines that a party’s claims or defenses were frivolous or brought in bad faith, in which case the arbitrator may award costs and reasonable attorneys’ fees to the prevailing party.\n\nThe parties agree that any arbitration shall be conducted on an individual basis only, and not as a class, collective, or representative action. The arbitrator shall have no authority to consolidate claims or to preside over any form of class, collective, or representative proceeding.\n\nFor the avoidance of doubt, the choice of law, forum selection, and arbitration provisions of this section shall apply regardless of whether a dispute or any claims contained therein are based in contract, tort, statute, common law, or otherwise, and the choice of law, forum selection, and arbitration provisions of this section shall apply to pending and future disputes and shall apply to your dispute regardless of when the conduct relating to the dispute arose or occurred. The choice of law, forum selection, and arbitration provisions of this section shall also extend to disputes involving our U.S. corporate affiliates, including but not limited to any U.S. SpaceXAI, Cursor, or SpaceX entities, who are intended third-party beneficiaries of this paragraph and who also consent to jurisdiction and venue in the courts specified in this section and to the arbitration provision in this section.\n\nIf you are a federal, state, or local government entity in the United States using the Services in your official capacity and legally unable to accept the controlling law, jurisdiction or venue clauses above, then those clauses do not apply to you. For such U.S. federal government entities, these Terms and any action related thereto will be governed by the laws of the United States of America (without reference to conflict of laws) and, in the absence of federal law and to the extent permitted under federal law, the laws of the State of Texas (excluding choice of law).\n\nClass Action and Jury Trial Waiver. WHERE PERMITTED BY APPLICABLE LAW, BY ENTERING INTO THESE TERMS, YOU AND X ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER. THE FOREGOING APPLIES TO ALL USERS (BOTH NATURAL PERSONS AND ENTITIES), REGARDLESS OF WHETHER YOU HAVE OBTAINED OR USED THE SERVICE FOR PERSONAL, COMMERCIAL, OR OTHER PURPOSES. TO THE EXTENT PERMITTED BY LAW, YOU ALSO WAIVE THE RIGHT TO PARTICIPATE AS A PLAINTIFF OR\n\nCLASS MEMBER IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, OR REPRESENTATIVE ACTION PROCEEDING AGAINST OUR CORPORATE AFFILIATES, INCLUDING BUT NOT LIMITED TO ANY SPACEXAI, CURSOR, OR SPACEX ENTITY.\n\nLimitations Period. You and X agree that you must initiate any proceeding or action asserting a federal claim within one (1) year of the date of the occurrence of the event or facts giving rise to a dispute that is arising out of or related to these Terms or the Services. You and X agree that you must initiate any proceeding or action asserting a state law claim within two (2) years and one day of the date of the occurrence of the event or facts giving rise to a dispute that is arising out of or related to these Terms or the Services. Otherwise, to the extent permitted by applicable law, you forever waive the right to pursue any claim or cause of action, of any kind or character, based on such events or facts, and such claims or causes of action are permanently barred.\n\nIn the event that any provision of these Terms is held to be invalid or unenforceable, then that provision will be limited or eliminated to the minimum extent necessary, and the remaining provisions of these Terms will remain in full force and effect. Our failure to enforce any right or provision of these Terms will not be deemed a waiver of such right or provision.\n\nThe X User Agreement is written in English but is made available in multiple languages through translations. X strives to make the translations as accurate as possible to the original English version. However, in case of any discrepancies or inconsistencies, the English language version of the X User Agreement shall take precedence. You acknowledge that English shall be the language of reference for interpreting and constructing the terms of the X User Agreement.\n\nIf you have any questions about these Terms, please contact us.\n\nEffective: October 9, 2026\n\nArchive of Previous Terms\n\nX Terms of Service\n\nIf you live in the European Union, EFTA States, or the United Kingdom These Terms of Service (“Terms”) govern your relationship with us and your and other users’ access to and use of, and anything otherwise relating to, our or our corporate affiliates’ services, including our various websites, SMS, APIs, email notifications, applications, buttons, widgets, ads, commerce services, and our other services (collectively, the “Services”), and any information, text, links, graphics, photos, audio, videos, or other materials or arrangements of materials uploaded, downloaded or appearing on the Services (collectively referred to as “Content”). By using the Services you agree to be bound by these Terms.\n\nThese Terms are an agreement between you and X Internet Unlimited Company (Co.\n\nnumber 503351, VAT number IE9803175Q), an Irish company, which provides X and the Services, with its registered office at One Cumberland Place, Fenian Street Dublin 2, D02 AX07, Ireland. The words “we,” “us,” and “our” mean X Internet Unlimited Company.\n\n1. Who May Use the Services 2. Privacy 3. Content on the Services 4. Using the Services 5. Limitations of Liability 6. General\n\n1. Who May Use the Services\n\n2. Privacy\n\n3. Content on the Services\n\nIt is your responsibility to comply with all applicable laws, rules, policies, and regulations that are applicable to you, autonomous actions on your behalf, or your Content, including on a third party’s or affiliates’ services. You should only provide, create, or generate Content that you are comfortable sharing with others.\n\nContent recommendations are made based on a combination of factors: how you engage with the Services, the topics you have indicated that you are interested in, and likes of other users with your similar interests. Adjustments can be made in your settings, and additional information can be found in our Help Center (https://help.x.com/resources/recommender-systems). All Content, including anything referenced therein, is the sole responsibility of the person who posted, generate, inputted, or created such Content. We may not monitor or\n\ncontrol the Content posted, generated, inputted, or created via the Services, and we cannot take responsibility for such Content.\n\nCertain jurisdictions, including the European Union and the United Kingdom, impose obligations on us to enforce against categories of content deemed by law to be harmful or unsafe, such as bullying and humiliating content, content that promotes or encourages feeding or eating disorders, as well as content that encourages or makes available knowledge of methods of self-harm and suicide. As a result, your Content may be subject to restrictions as required by these jurisdictions. Information regarding specific policies and the process for reporting or appealing violations can be found in our Help Center (https://help.x.com/rules-and-policies, https://help.x.com/rules-and-policies/x-report-violation, and https://help.x.com/managing-your-account/suspended-x-accounts).\n\nX Corp.\n\nAttn: Copyright Agent\n\n800 W Cesar Chavez St.\n\nAustin, TX 78701\n\nReports: https://help.x.com/forms/ipi\n\nEmail: copyright@x.com\n\nYour Rights and Grant of Rights in the Content\n\nIn choosing to submit, input, create, generate, post, or display Content on or through the Services, you grant us a worldwide, non-exclusive, royalty-free license (with the right to sublicense) to use, copy, reproduce, process, adapt, modify, publish, transmit, display, upload, download, and distribute such Content, including anything referenced therein, in any and all media or distribution methods now known or later developed, for any purpose. For clarity, these rights include, for example, curating, transforming, and translating. This license authorizes us to make your Content available to the rest of the world and to let others do the same. However, if you have chosen via our features to limit the distribution of your Content to a restricted community, we will respect that choice. You also agree that this license includes the right to analyze text and other information you provide with the view to improve the Services. You agree that this license includes the right for us to (i) provide, promote, and improve the Services, including, for example, for use with and training of our machine learning and artificial intelligence models, whether generative or another type; and (ii) to make Content submitted to or through the Services available to other companies, organizations or individuals, including, for example, for improving the Services and the syndication, broadcast,\n\ndistribution, repost, promotion or publication of such Content on other media and services, subject to our terms and conditions for such Content use. Such additional uses by us, or other companies, organizations or individuals, is made with no compensation paid to you with respect to the Content that you submit, post, transmit or otherwise make available through the Services as the use of the Services by you is hereby agreed as being sufficient compensation for the Content and grant of rights herein.\n\n4. Using the Services\n\nThe Services evolve constantly. As such, the Services may change from time to time, at our discretion. We may stop (permanently or temporarily) providing the Services or any features within the Services to you or to users generally. We also retain the right to create limits on use and storage at our sole discretion at any time. We may also remove or refuse to distribute any Content on the Services, limit distribution or visibility of any Content on the service, suspend or terminate users, and reclaim usernames if it is appropriate, including for the following reasons: (i) protecting the Services or our users;\n\n(ii) compliance with applicable laws or orders from competent authorities; (iii) breach of these Terms or our Rules and Policies or third parties' intellectual property or other rights; (iv) if you or your Content exposes us, other users or any third party to legal or regulatory risk; and/or (v) your prolonged inactivity.\n\nIn consideration for our granting you access to and use of the Services, you agree that we and our third-party providers and partners may place advertising on the Services or in connection with the display of Content or information from the Services whether submitted by you or others. We also reserve the right to access, read, preserve, and disclose any information as we reasonably believe is\n\nnecessary to (i) satisfy any applicable law, regulation, legal process or governmental request; (ii) enforce the Terms, including investigation of potential violations hereof; (iii) detect, prevent, or otherwise address fraud, security or technical issues; (iv) respond to user support requests; or (v) protect the rights, property or safety of X, its users and the public. We do not disclose personally-identifying information to third parties except in accordance with our Privacy Policy.\n\nCertain services or features may be offered on X for which additional terms and conditions may apply in connection with your use of those services. These additional terms are accessible from our sites and applications dedicated to these services or features. By using or paying for any of these additional services, you will have to agree to any additional terms applicable to those services, and those additional terms will then also become part of our agreement with you. If any of the applicable additional terms conflict with these Terms, the additional terms will prevail while you are using those services to which they apply.\n\nYour Account\n\nYou can control most communications from the Services. We may need to provide you with certain communications, such as service announcements and administrative messages. These communications are considered part of the\n\nServices and your account, and you may not be able to opt-out from receiving them. If you added your phone number to your account and you later change or deactivate that phone number, you must update your account information to help prevent us from communicating with anyone who acquires your old number.\n\nYour License to Use the Services\n\nWe give you a personal, worldwide, royalty-free, non-assignable and non-exclusive license to use the software provided to you as part of the Services. This license cannot be assigned, gifted, sold, shared or transferred in any other manner to any other individual or entity without X’s express written consent. This license has the sole purpose of enabling you to use and enjoy the benefit of the Services as provided on X, in the manner permitted by these Terms.\n\nMisuse of the Services\n\n(v) forge any TCP/IP packet header or any part of the header information in any email or posting; (vi) in any way use the Services to send altered, deceptive or false source-identifying information; (vii) engage in any conduct that violates our Authenticity Policy, including the misuse of X reporting features or forms, or any other conduct that violates our Rules and Policies; or (viii) interfere with, or disrupt, (or attempt to do so), the access of any user, host or network, including, without limitation, sending a virus, overloading, flooding, spamming, mail-bombing the Services, or by scripting the creation of Content in such a manner as to interfere with or create an undue burden on the Services. It\n\nis also a violation of these Terms to facilitate or assist others in violating these Terms, including by distributing products or services that enable or encourage violation of these Terms.\n\nEnding These Terms\n\n(iv) your account should be removed due to prolonged inactivity; or (v) our provision of the Services to you is no longer commercially viable. We will make reasonable efforts to notify you by the email address associated with your account or the next time you attempt to access your account, depending on the circumstances. In all such cases, the Terms shall terminate, including, without limitation, your license to use the Services, except that the following sections shall continue to apply: 2, 3, 5, 6, and the misuse provisions of Section 4 (“Misuse of the Services”). If you believe your account was terminated in error you can file an appeal following the steps found in our Help Center (https://help.x.com/forms/account-access/appeals). For the avoidance of doubt, these Terms survive the deactivation or termination of your account.\n\n5. Limitations of Liability\n\nBy using the Services you agree that X Internet Unlimited Company, its parents, affiliates, related companies, officers, directors, employees, agents representatives, partners and licensors, liability is limited to the maximum extent permissible in your country of residence.\n\nLiquidated Damages\n\nProtecting our users’ data and our system resources is important to us. You further agree that, to the extent permitted by applicable law, if you violate the Terms, or you induce or knowingly facilitate others to do so, in addition to all other legal remedies available to us, you will be jointly and severally liable to us for liquidated damages as follows for requesting, viewing, or accessing more than 1,000,000 posts (including reply posts, video posts, image posts, and any other posts) in any 24-hour period - €15,000 EUR per 1,000,000 posts. You agree that these amounts are (i) a reasonable estimate of our damages; (ii) not a penalty; and (iii) not otherwise limiting of our ability to recover from you or others under any legal or equitable theory or claim, including but not limited to statutory damages and/or equitable relief. You further agree that repeated violations of these Terms will irreparably harm and entitle us to injunctive and/or equitable relief, in addition to monetary damages.\n\n6. General\n\nWe may revise these Terms from time to time. The most current version of the Terms, which will always be at https://x.com/tos, will govern our relationship\n\nwith you. Other than for changes addressing new functions or made for legal reasons, we will notify you 30 days in advance of making effective changes to these Terms that impact the rights or obligations of any party to these Terms, for example via a service notification or an email to the email associated with your account. By continuing to access or use the Services after those revisions become effective, you agree to be bound by the revised Terms.\n\nGoverning Law; Jurisdiction and Venue. To the extent permitted by law, all disputes related to these Terms, the Services, or any patents — including without limitation disputes related to or arising from any Content (whether your or others’ Content), or your or others’ use of the Services or the complete and partial termination thereof — shall be brought and must proceed exclusively before a competent court in Ireland without regard to conflict of law provisions and will be governed by Irish law, notwithstanding any other agreement between you and us to the contrary. The choice of Irish law does not deprive you of the protection afforded by provisions that cannot be derogated by agreement under the law of the country where you have your habitual residence. For the avoidance of doubt, the choice of law and forum selection provisions of this paragraph shall apply regardless of whether a dispute or any claims contained therein are based in contract, tort, statute, common law, or otherwise, and the choice of law and forum selection provisions of this paragraph shall apply to pending and future disputes and shall apply to your dispute regardless of when the conduct relating to the dispute arose or occurred. The choice of law and forum selection provisions of this paragraph shall also extend to disputes involving our corporate affiliates based in the European Union, EFTA States, or the United Kingdom, including any SpaceXAI, Cursor, or SpaceX entities, who are intended third-party beneficiaries of this paragraph and who also consent to jurisdiction and venue in the courts specified in this paragraph. Without prejudice to the foregoing, you agree that, in its sole discretion, X may bring any claim, cause of action, or dispute we have against you in any competent court in the country in which you reside that has jurisdiction and venue over the claim.\n\nClass Action and Jury Trial Waiver. WHERE PERMITTED BY APPLICABLE LAW, BY ENTERING INTO THESE TERMS, YOU AND X ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER. THE FOREGOING APPLIES TO ALL USERS (BOTH NATURAL PERSONS AND ENTITIES), REGARDLESS OF WHETHER YOU HAVE OBTAINED OR USED THE SERVICE FOR PERSONAL, COMMERCIAL, OR OTHER PURPOSES. TO THE EXTENT PERMITTED BY LAW, YOU ALSO WAIVE THE RIGHT TO PARTICIPATE AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, OR REPRESENTATIVE ACTION PROCEEDING AGAINST OUR CORPORATE AFFILIATES, INCLUDING BUT NOT LIMITED TO ANY SPACEXAI, CURSOR, OR SPACEX ENTITY.\n\nLimitations Period. You and X agree that you must initiate any proceeding or action within one (1) year of the date of the occurrence of the event or facts giving rise to a dispute that is arising out of or related to these Terms or the Services. Otherwise, to the extent permitted by applicable law, you forever waive the right to pursue any claim or cause of action, of any kind or character, based on such events or facts, and such claims or causes of action are permanently barred.\n\nIn the event that any provision of these Terms is held to be invalid or unenforceable, then that provision will be limited or eliminated to the minimum\n\nextent necessary, and the remaining provisions of these Terms will remain in full force and effect. Our failure to enforce any right or provision of these Terms will not be deemed a waiver of such right or provision.\n\nIf you have any questions about these Terms, please contact us.\n\nEffective: October 9, 2026\n\nArchive of Previous Terms\n\nX platform\n\nX.com\n\nStatus\n\nAccessibility\n\nEmbed a post\n\nPrivacy Center\n\nTransparency Center\n\nDownload the X app\n\nTry Grok.com\n\nX Corp.\n\nAbout the company\n\nCompany news\n\nBrand toolkit\n\nJobs and internships\n\nInvestors\n\nHelp\n\nHelp Center\n\nUsing X\n\nX for creators\n\nAds Help Center\n\nManaging your account\n\nEmail Preference Center\n\nRules and policies\n\nContact us\n\nDeveloper resources\n\nDeveloper home\n\nDocumentation\n\nForums\n\nCommunities\n\nDeveloper blog\n\nEngineering blog\n\nDeveloper terms\n\nBusiness resources\n\nAdvertise\n\nX for business\n\nResources and guides\n\nX for marketers\n\nMarketing insights\n\nBrand inspiration\n\nX Ads Academy\n\n© 2026 X Corp.\n\nCookies\n\nPrivacy\n\nTerms and conditions\n\nPrivacy Policy\n\nPrivacy Settings\n\nPrivacy Center\n\nHelp Center\n\nPolicy Archive\n\nDownload PDF\n\nX Privacy Policy\n\nEffective: January 15, 2026\n\nBefore you scroll, read this\n\nIt’s really hard to make everyone happy with a Privacy Policy. Most people who use X want something short and easy to understand. While we wish we could fit everything you need to know into a post, our regulators ask us to meet our legal obligations by describing them all in a lot of detail.\n\nWith that in mind, we’ve written our Privacy Policy as simply as possible to empower you to make informed decisions when you use X by making sure you understand and have control over the information we collect, how it’s used, and when it’s shared.\n\nSo if you skip reading every word of the Privacy Policy, at least know this:\n\nX is a public platform\n\nLearn what’s viewable & searchable\n\nWe collect some data about you\n\nLearn what we collect & how\n\nAffiliate services may have their own policies\n\nLearn about affiliates\n\nWe use your data to make X better\n\nLearn how we make your info work\n\nYou can control your experience\n\nLearn how to update your settings\n\nIf you have questions about how we use data, just ask\n\nLearn how to contact us"
+}

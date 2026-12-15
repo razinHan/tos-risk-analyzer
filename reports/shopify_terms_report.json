@@ -1,0 +1,2142 @@
+{
+ "doc_id": "shopify_terms",
+ "title": "shopify_terms",
+ "source": "data\\tos_samples\\shopify_terms.txt",
+ "analysed_at": "2026-12-12 19:27",
+ "settings": {
+  "model": "gemini-3.8-flash",
+  "agents": 3,
+  "retrieval": "hybrid(lexical+gemini), top 10 per category",
+  "chunk_tokens": 150,
+  "overlap": 0.15,
+  "thinking": "default"
+ },
+ "grade": "E",
+ "grade_reason": "The terms raise very serious concerns. Based on 4 high-risk areas (Broad licence to your content, Content removal, Jurisdiction, Unilateral termination) and 6 medium-risk areas (Choice of law, Contract by using, Limitation of liability, Privacy included, Sharing or selling personal data, Unilateral change).",
+ "points": 24,
+ "category_levels": {
+  "pinc": "Medium",
+  "use": "Medium",
+  "ter": "High",
+  "ch": "Medium",
+  "cr": "High",
+  "ltd": "Medium",
+  "content_license": "High",
+  "data_sharing": "Medium",
+  "j": "High",
+  "law": "Medium"
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "category": "pinc",
+   "category_name": "Privacy included",
+   "quote": "You must read, agree with and accept all of the terms and conditions contained or expressly referenced in these Terms of Service, including Shopify's Acceptable Use Policy (\"AUP\") and Privacy Policy, and, if applicable, the Supplementary Terms of Service for E.U. Merchants (\"EU Terms\"), the Shopify API License and Terms of Use (\"API Terms\") and the Shopify Data Processing Addendum (\"DPA\") before you may sign up for a Shopify Account or use any Shopify Service.",
+   "start": 1997,
+   "end": 2461,
+   "page": 2,
+   "section": "Terms of Service > 16. General Conditions",
+   "chunk_id": "shopify_terms::c0002",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires acceptance of the Privacy Policy as part of agreeing to the terms.",
+   "risk_level": "Medium",
+   "rule_id": "pinc.medium",
+   "rule_text": "Accepting the terms also counts as accepting the privacy policy.",
+   "reason": "The clause makes accepting the Terms of Service count as agreeing to Shopify's Privacy Policy as a prerequisite to opening an account or using the service.",
+   "precedents": [
+    {
+     "id": "E286",
+     "text": "When you use the Quora platform, you also agree to our Terms of Service, acknowledge our Privacy Policy, and agree to follow our Acceptable Use Policy, Copyright Policy, and Trademark Policy.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    },
+    {
+     "id": "E415",
+     "text": "Your agreement with us includes these Terms and Conditions of Use (“Terms”) and our Privacy Policy. (",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E465",
+     "text": "2.7 By placing an order with us, you agree to and accept these terms, as well as our privacy policy and the terms of website use.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    }
+   ],
+   "plain_warning": "Signing up means you automatically agree to how Shopify collects and shares your personal information.",
+   "what_it_means": "To use Shopify, you must accept their main rules and their Privacy Policy. You cannot sign up without agreeing to let them handle your data according to their policies.",
+   "what_you_can_do": "Read Shopify's Privacy Policy before creating an account so you know what data they collect and how they use it."
+  },
+  {
+   "id": "F2",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By using Shopify or any Shopify services, you are agreeing to these terms.",
+   "start": 2757,
+   "end": 2831,
+   "page": 2,
+   "section": "Terms of Service > 16. General Conditions",
+   "chunk_id": "shopify_terms::c0003",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Binds users to the terms merely by using the services.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The clause states that by using Shopify or any Shopify services, the user agrees to the terms.",
+   "precedents": [
+    {
+     "id": "E148",
+     "text": "By using our Services, you are agreeing to these terms.",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E391",
+     "text": "By using the Services, you agree to the Terms.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E25",
+     "text": "By using our Services, you’re agreeing to be bound by these Terms, our Privacy Policy, and Acceptable Use Policy.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "Simply visiting or using any Shopify tool binds you to their legal rules without any formal signing.",
+   "what_it_means": "You do not need to sign a paper or click a button to enter this contract. Just using Shopify means you accept all of their terms and conditions.",
+   "what_you_can_do": "Review the terms before you start using Shopify. If you do not agree with the rules, stop using the service immediately."
+  },
+  {
+   "id": "F3",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "If you violate Shopify's terms of service we may cancel your service access.",
+   "start": 3026,
+   "end": 3102,
+   "page": 2,
+   "section": "Terms of Service > 1. Account Terms",
+   "chunk_id": "shopify_terms::c0004",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows Shopify to terminate service access if terms are violated.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause specifies a breach of contract ('If you violate Shopify's terms of service') as the specific condition for cancelling service access.",
+   "precedents": [
+    {
+     "id": "E188",
+     "text": "If you have paid for a Premium Service, Grindr will give you at least 30 days’ notice of termination of Your access to the Grindr Services or any User Account unless Your profile content or Your conduct within the Grindr Services violates Our Terms of Service or You have otherwise breached this Agreement, in which case Grindr may suspend or terminate Your access to the Grindr Services or any User Account immediately.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You could lose access to your store and tools if you break any of Shopify's rules.",
+   "what_it_means": "If you break the agreement, Shopify can shut down your account and cut off your access to your online store.",
+   "what_you_can_do": "Read the Acceptable Use Policy carefully to make sure your store and products follow all the rules."
+  },
+  {
+   "id": "F4",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Shopify may reject your application for an Account, or cancel an existing Account, for any reason, at our sole discretion.",
+   "start": 3455,
+   "end": 3577,
+   "page": 2,
+   "section": "Terms of Service > 1. Account Terms",
+   "chunk_id": "shopify_terms::c0004",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows Shopify to cancel accounts for any reason at its sole discretion.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The words 'for any reason, at our sole discretion' allow Shopify to cancel an existing account without needing a specific cause.",
+   "precedents": [
+    {
+     "id": "E183",
+     "text": "Grindr may suspend or terminate any User Account You have with the Grindr Services or Your access to or use of the Grindr Services or any portion thereof, if Grindr believes that Your profile content or Your conduct within the Grindr Services violates Our Terms of Service or you have otherwise breached this Agreement, or for any other reason, in its sole discretion, subject to Sections 11.4 and 11.5 below.",
+     "expert_level": "High",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Shopify can close your store and delete your account at any time without giving you any reason.",
+   "what_it_means": "Shopify has total power over your account. They can deny your sign-up or cancel your active store whenever they want, even if you did nothing wrong.",
+   "what_you_can_do": "Keep regular backups of your store data, customer lists, and product details on your own computer so you do not lose everything."
+  },
+  {
+   "id": "F5",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By using Shop Pay on your Shopify Store, you agree to be bound by the Shop Pay Merchant Terms of Service, as they may be amended by Shopify from time to time.",
+   "start": 10853,
+   "end": 11011,
+   "page": 4,
+   "section": "Terms of Service > 2.4 Shop Pay",
+   "chunk_id": "shopify_terms::c0018",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Binds users to terms and future amendments by using the feature.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "Using Shop Pay counts as agreement to be bound by the Shop Pay Merchant Terms of Service.",
+   "precedents": [
+    {
+     "id": "E251",
+     "text": "By accessing or signing up to receive Communications, you agree to be bound by these Terms.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E391",
+     "text": "By using the Services, you agree to the Terms.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E500",
+     "text": "By accessing or using this Website in any manner, you agree to be bound by the Agreement and represent that you have read and understood its terms.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "Offering Shop Pay in your store means you automatically accept extra rules and any future changes to them.",
+   "what_it_means": "When you turn on Shop Pay, you agree to a separate set of rules for payment processing. Shopify can change these rules over time, and you will be bound by them.",
+   "what_you_can_do": "Look up the Shop Pay Merchant Terms before activating it, and turn off Shop Pay in your settings if you disagree."
+  },
+  {
+   "id": "F6",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "Your continued use of Shop Pay on your Store after the amended Shop Pay Merchant Terms of Service are posted constitutes your agreement to, and acceptance of, the amended Shop Pay Merchant Terms of Service.",
+   "start": 11123,
+   "end": 11329,
+   "page": 5,
+   "section": "Terms of Service > 2.4 Shop Pay",
+   "chunk_id": "shopify_terms::c0018",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Treats continued use as acceptance of amended terms.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The clause provides that continued use of Shop Pay after amendments are posted constitutes acceptance of the amended terms.",
+   "precedents": [
+    {
+     "id": "E92",
+     "text": "If we do update these Terms, you are free to decide whether to accept the updated terms or to stop using our Service (see “How is My Account Closed” below); your continued use of the Service after the effectiveness of that update will be deemed to represent your agreement with, and consent to be bound by, the new Terms.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E258",
+     "text": "Your continued use of our Communications after the effective date of such changes constitutes your acceptance of such changes.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E418",
+     "text": "In some cases, we will notify you in advance, and your continued use of the Service after the changes have been made will constitute your acceptance of the changes.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "If Shopify changes Shop Pay rules, keeping the feature active counts as agreeing to the new terms.",
+   "what_it_means": "Shopify updates their payment rules just by posting them online. If you keep offering Shop Pay to customers after an update, you legally accept the new terms.",
+   "what_you_can_do": "Check the Shop Pay terms page regularly for updates. If you do not like the new terms, disable Shop Pay in payment settings."
+  },
+  {
+   "id": "F7",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "Your continued use of Apple Pay on your Store after the amended Apple Pay Platform Web Merchant Terms are posted constitutes your agreement to, and acceptance of, the amended Apple Pay Platform Web Merchant Terms.",
+   "start": 12788,
+   "end": 13001,
+   "page": 5,
+   "section": "Terms of Service > 2.5 Apple Pay for Safari Account",
+   "chunk_id": "shopify_terms::c0022",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Treats continued use as acceptance of amended terms.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "Continued use of Apple Pay after amended terms are posted constitutes agreement to and acceptance of those amended terms.",
+   "precedents": [
+    {
+     "id": "E230",
+     "text": "Your continued use of our Services after we publish or send a notice about our changes to these terms means that you are consenting to the updated terms as of their effective date.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E258",
+     "text": "Your continued use of our Communications after the effective date of such changes constitutes your acceptance of such changes.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E304",
+     "text": "Your failure to cancel your account, or cease use of the Quora Platform, after receiving notification of the amendment, will constitute your acceptance of the amended terms.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "Keeping Apple Pay active in your store automatically binds you to any new or updated rules they post.",
+   "what_it_means": "Whenever Apple Pay updates its merchant terms, you accept them simply by leaving Apple Pay turned on for your buyers.",
+   "what_you_can_do": "Review the Apple Pay merchant rules periodically. Turn off Apple Pay in your store settings if you do not want to follow the new rules."
+  },
+  {
+   "id": "F8",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "Shopify has the right to control who we make our Services available to and we can modify them at any time.",
+   "start": 17575,
+   "end": 17681,
+   "page": 6,
+   "section": "Terms of Service > 3. Shopify Rights",
+   "chunk_id": "shopify_terms::c0033",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants Shopify the right to modify services at any time.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "Shopify unilaterally reserves the right to modify its services 'at any time'.",
+   "precedents": [
+    {
+     "id": "E225",
+     "text": "We reserve the right to modify, at Our sole discretion, any of the provisions contemplated in this Agreement at any time and for any reason whatsoever, regardless of Your previous approval.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E316",
+     "text": "3.1 Skype may make changes to these Terms from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E473",
+     "text": "We may make changes to this Agreement and to the Service from time to time.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Shopify can change how their platform works or stop serving you at any time.",
+   "what_it_means": "Shopify can alter its features, tools, or services whenever it wants. They can also decide who is allowed to use their platform.",
+   "what_you_can_do": "Keep track of updates to Shopify features and maintain copies of your store setup in case a feature you rely on changes."
+  },
+  {
+   "id": "F9",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "Except where prohibited in these Terms of Service or by applicable law, we reserve the right to modify the Services or any part thereof for any reason, without notice and at any time.",
+   "start": 18298,
+   "end": 18481,
+   "page": 7,
+   "section": "Terms of Service > 3. Shopify Rights",
+   "chunk_id": "shopify_terms::c0034",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows Shopify to unilaterally modify services without notice at any time.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause allows Shopify to unilaterally modify the services or any part thereof 'for any reason, without notice and at any time'.",
+   "precedents": [
+    {
+     "id": "E171",
+     "text": "We reserve the right, at Our discretion, to modify, add, or discontinue the Grindr Services or any portion thereof, at any time, for any reason, and without liability to You except as provided in this Section 6.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E225",
+     "text": "We reserve the right to modify, at Our sole discretion, any of the provisions contemplated in this Agreement at any time and for any reason whatsoever, regardless of Your previous approval.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Features you rely on could change or disappear at any time without any warning.",
+   "what_it_means": "Shopify can modify or remove any part of its services for any reason. In most cases, they do not have to notify you beforehand.",
+   "what_you_can_do": "Check Shopify release notes and announcements often, and avoid relying entirely on a single tool that could suddenly change."
+  },
+  {
+   "id": "F10",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "It is in Shopify's sole discretion to refuse or remove any Materials from any part of the Services, including if we determine in our sole discretion that the goods or services that you offer through the Services, or the Materials uploaded or posted to the Services, violate our AUP or these Terms of Service.",
+   "start": 18483,
+   "end": 18791,
+   "page": 7,
+   "section": "Terms of Service > 3. Shopify Rights",
+   "chunk_id": "shopify_terms::c0035",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows Shopify to remove user materials at its sole discretion.",
+   "risk_level": "High",
+   "rule_id": "cr.high",
+   "rule_text": "Content can be removed at the provider's full discretion, or at any time for any or no reason, or without notice or a chance to retrieve it.",
+   "reason": "Removal is 'in Shopify's sole discretion' generally, with violations introduced only by 'including if', meaning content can be refused or removed at full discretion.",
+   "precedents": [
+    {
+     "id": "E57",
+     "text": "EA may, in its sole discretion, remove, edit or disable UGC for any reason, including if EA reasonably determines that UGC violates this Agreement.",
+     "expert_level": "High",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "Shopify can delete your products, images, or content whenever they want, even if you did not break any clear rules.",
+   "what_it_means": "Shopify decides what stays on their platform. They can remove your items, text, or pictures at their own choice, without needing to prove you broke a rule.",
+   "what_you_can_do": "Save local copies of all your product photos, descriptions, and files so you can quickly rebuild if something is removed."
+  },
+  {
+   "id": "F11",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Verbal or written abuse of any kind (including threats of abuse or retribution) of any Shopify employee, member, or officer will result in immediate Account termination.",
+   "start": 18793,
+   "end": 18962,
+   "page": 7,
+   "section": "Terms of Service > 3. Shopify Rights",
+   "chunk_id": "shopify_terms::c0035",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Permits immediate account termination for verbal or written abuse.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause identifies a specific, defined reason (verbal or written abuse of Shopify personnel) for terminating the account.",
+   "precedents": [
+    {
+     "id": "E423",
+     "text": "You acknowledge and agree that posting any such User Content may result in immediate termination or suspension of your Spotify account.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E480",
+     "text": "The Company may investigate and take any available legal action in response to illegal and/ or unauthorized uses of the Service, including termination of your account.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Your store will be shut down immediately if you insult or threaten any Shopify worker.",
+   "what_it_means": "Shopify has zero tolerance for bad behavior toward its staff. If you are rude, aggressive, or threatening in messages or calls, they will close your account instantly.",
+   "what_you_can_do": "Keep all communication with customer support polite and professional, and save copies of chat logs for your own records."
+  },
+  {
+   "id": "F12",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "For the avoidance of doubt, Shopify is not the seller or merchant of record and has no responsibility for your Store, your Materials, the goods or services you may sell through the Services, or any aspect of the transaction between you and your customer(s).",
+   "start": 21850,
+   "end": 22107,
+   "page": 8,
+   "section": "Terms of Service > 4. Your Responsibilities",
+   "chunk_id": "shopify_terms::c0041",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disclaims responsibility for stores, goods, and transactions.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Shopify broadly disclaims responsibility for the merchant's store, goods, services, and transactions with third-party customers.",
+   "precedents": [
+    {
+     "id": "E382",
+     "text": "Skyscanner has no responsibility whatsoever for any arrangements you make with any third party as a result of your use of our Services or Platforms (including, without limitation, any Travel Provider).",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    },
+    {
+     "id": "E393",
+     "text": "So we cannot—and do not—take responsibility for any content that others provide through the Services.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "You are entirely on your own if a customer is upset, sues, or demands a refund.",
+   "what_it_means": "Shopify provides only the software. You are the actual seller, meaning you are fully responsible for your products, customer orders, shipping, and any disputes that happen.",
+   "what_you_can_do": "Set clear refund policies on your store and keep accurate records of all orders and shipments to handle customer disputes smoothly."
+  },
+  {
+   "id": "F13",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We are not responsible for damages or lawsuits that arise if you break the law, breach this agreement or go against the rights of a third party.",
+   "start": 31884,
+   "end": 32028,
+   "page": 11,
+   "section": "Terms of Service > 7. Limitation of Liability and Indemnification",
+   "chunk_id": "shopify_terms::c0059",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for damages or lawsuits arising from user breaches.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for damages or lawsuits arising from the user breaking the law, breaching the agreement, or violating third-party rights.",
+   "precedents": [
+    {
+     "id": "E69",
+     "text": "IF YOU LIVE IN THE EEA OR SWITZERLAND, EA AND ITS EMPLOYEES, LICENSORS AND BUSINESS PARTNERS WILL NOT BE LIABLE TO YOU FOR ANY LOSSES OR DAMAGES ARISING FROM YOUR ACTIONS OR BREACH OF THIS AGREEMENT, OR WHICH ARISE AS A RESULT OF A THIRD PARTY'S (OR ANY OTHER) ACTS OR OMISSIONS BEYOND OUR CONTROL.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E70",
+     "text": "IF YOU LIVE OUTSIDE THE EEA AND SWITZERLAND, TO THE FULL EXTENT PERMITTED BY APPLICABLE LAW, EA AND ITS EMPLOYEES, LICENSORS AND BUSINESS PARTNERS SHALL NOT BE LIABLE TO YOU FOR ANY LOSSES THAT WERE NOT CAUSED BY EA'S BREACH OF THIS AGREEMENT, OR INDIRECT, INCIDENTIAL, CONSEQUENTIAL, PUNITIVE OR SPECIAL DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "If you get sued or break the law, Shopify will not help you or pay for your legal costs.",
+   "what_it_means": "If your actions lead to legal trouble, like breaking a law or copying someone else's work, you must handle the court cases and costs entirely by yourself.",
+   "what_you_can_do": "Make sure you sell legal goods and only use images and text you own or have permission to use."
+  },
+  {
+   "id": "F14",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We provide no warranties and our liability is limited in the event of errors or interruptions.",
+   "start": 32093,
+   "end": 32187,
+   "page": 11,
+   "section": "Terms of Service > 7. Limitation of Liability and Indemnification",
+   "chunk_id": "shopify_terms::c0059",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Limits liability in the event of errors or service interruptions.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause states that liability is limited in the event of 'errors or interruptions', which broadly restricts liability for service disruptions.",
+   "precedents": [
+    {
+     "id": "E106",
+     "text": "ACCORDINGLY, ONLY THOSE LIABILITY AND OTHER LIMITATIONS WHICH ARE LAWFUL IN YOUR JURISDICTION (IF ANY) WILL APPLY TO YOU AND OUR LIABILITY IS LIMITED TO THE MAXIMUM EXTENT PERMITTED BY LAW.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "If the service goes down or has bugs, Shopify will not pay for any problems it causes you.",
+   "what_it_means": "Shopify does not promise that the service will always work without errors. If the site crashes or stops working, they limit how much responsibility they take for your trouble.",
+   "what_you_can_do": "Keep offline records of your sales and have a backup plan ready in case the website goes offline temporarily."
+  },
+  {
+   "id": "F15",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You expressly understand and agree that, to the extent permitted by applicable laws, Shopify and its suppliers will not be liable for any direct, indirect, incidental, special, consequential or exemplary damages, including but not limited to, damages for loss of profits, goodwill, use, data or other intangible losses arising out of or relating to the use of or inability to use the Service or these Terms of Service (however arising, including negligence).",
+   "start": 32189,
+   "end": 32647,
+   "page": 11,
+   "section": "Terms of Service > 7. Limitation of Liability and Indemnification",
+   "chunk_id": "shopify_terms::c0060",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Broadly limits liability for damages including lost profits and lost data.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for broad types of losses, including 'direct, indirect, incidental, special, consequential or exemplary damages' and 'loss of profits, goodwill, use, data', 'to the extent permitted by applicable laws'.",
+   "precedents": [
+    {
+     "id": "E493",
+     "text": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL TINDER, ITS AFFILIATES, EMPLOYEES, LICENSORS OR SERVICE PROVIDERS BE LIABLE FOR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES, INCLUDING, WITHOUT LIMITATION, LOSS OF PROFITS, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM: (I) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE, (II) THE CONDUCT OR CONTENT OF OTHER MEMBERS OR THIRD PARTIES ON, THROUGH, OR FOLLOWING USE OF THE SERVICE; OR (III) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR CONTENT, EVEN IF TINDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E104",
+     "text": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT EVERNOTE, ITS SUBSIDIARIES, AFFILIATES, SERVICE PROVIDERS, AND LICENSORS, AND OUR AND THEIR RESPECTIVE OFFICERS, EMPLOYEES, AGENTS AND SUCCESSORS SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, COVER OR OTHER INTANGIBLE LOSSES (EVEN IF EVERNOTE HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES) RESULTING FROM: (i) THE USE OR THE INABILITY TO USE THE SERVICE OR TO USE PROMOTIONAL CODES OR EVERNOTE POINTS; (ii) THE COST OF PROCUREMENT OF SUBSTITUTE SERVICES RESULTING FROM ANY DATA, INFORMATION OR SERVICE PURCHASED OR OBTAINED OR MESSAGES RECEIVED OR TRANSACTIONS ENTERED INTO THROUGH OR FROM THE SERVICE; (iii) UNAUTHORIZED ACCESS TO OR THE LOSS, CORRUPTION OR ALTERATION OF YOUR TRANSMISSIONS, CONTENT OR DATA; (iv) STATEMENTS OR CONDUCT OF ANY THIRD PARTY ON OR USING THE SERVICE, OR PROVIDING ANY SERVICES RELATED TO THE OPERATION OF THE SERVICE; (v) EVERNOTE’S ACTIONS OR OMISSIONS IN RELIANCE UPON YOUR BASIC SUBSCRIBER INFORMATION AND ANY CHANGES THERETO OR NOTICES RECEIVED THEREFROM; (vi) YOUR FAILURE TO PROTECT THE CONFIDENTIALITY OF ANY PASSWORDS OR ACCESS RIGHTS TO YOUR ACCOUNT; (vii) THE ACTS OR OMISSIONS OF ANY THIRD PARTY USING OR INTEGRATING WITH THE SERVICE; (viii) ANY ADVERTISING CONTENT OR YOUR PURCHASE OR USE OF ANY ADVERTISED OR OTHER THIRD-PARTY PRODUCT OR SERVICE; (ix) THE TERMINATION OF YOUR ACCOUNT IN ACCORDANCE WITH THE TERMS OF THESE TERMS OF SERVICE; OR (x) ANY OTHER MATTER RELATING TO THE SERVICE.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E268",
+     "text": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, PINTEREST SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM (A) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE; (B) ANY CONDUCT OR CONTENT OF ANY THIRD PARTY ON THE SERVICE, INCLUDING WITHOUT LIMITATION, ANY DEFAMATORY, OFFENSIVE OR ILLEGAL CONDUCT OF OTHER USERS OR THIRD PARTIES; OR (C) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR TRANSMISSIONS OR CONTENT.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "Shopify will not pay you back for lost money, lost data, or missed sales, even if it was their fault.",
+   "what_it_means": "You agree that Shopify and its partners will not cover your business losses. Even if their mistakes cause you to lose profits, customers, or important files, they will not pay you damages.",
+   "what_you_can_do": "Regularly download copies of your customer and order data so you do not rely completely on Shopify's servers."
+  },
+  {
+   "id": "F16",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Your use of the Services is at your sole risk.",
+   "start": 33563,
+   "end": 33609,
+   "page": 11,
+   "section": "Terms of Service > 7. Limitation of Liability and Indemnification",
+   "chunk_id": "shopify_terms::c0062",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Shifts all risk of using the services onto the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The phrase 'Your use of the Services is at your sole risk' broadly limits the provider's liability and shifts full operational risk to the user.",
+   "precedents": [
+    {
+     "id": "E157",
+     "text": "To the extent permitted by law, the total liability of Google and its suppliers and distributors for any claims under these terms, including for any implied warranties, is limited to the amount that you paid us to use the Services (or, if we choose, to supplying you with the Services again).",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E382",
+     "text": "Skyscanner has no responsibility whatsoever for any arrangements you make with any third party as a result of your use of our Services or Platforms (including, without limitation, any Travel Provider).",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    }
+   ],
+   "plain_warning": "You take on all the danger and risk of running your store on their platform by yourself.",
+   "what_it_means": "Shopify places the full responsibility on you for anything that happens when you use their tools. If something fails or hurts your business, it is entirely your problem to solve.",
+   "what_you_can_do": "Test your store settings thoroughly and make sure you understand how the platform works before launching sales."
+  },
+  {
+   "id": "F17",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Shopify is not responsible for any of your tax obligations or liabilities related to the use of Shopify's Services.",
+   "start": 33963,
+   "end": 34078,
+   "page": 11,
+   "section": "Terms of Service > 7. Limitation of Liability and Indemnification",
+   "chunk_id": "shopify_terms::c0063",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disclaims liability for tax obligations associated with using the services.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause explicitly disclaims responsibility for broad liabilities, stating Shopify is 'not responsible for any of your tax obligations or liabilities'.",
+   "precedents": [
+    {
+     "id": "E236",
+     "text": "We cannot always prevent this misuse of our Services, and you agree that we are not responsible for any such misuse.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E349",
+     "text": "(i) your inability to use the Software to contact Emergency Services;",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "You are fully responsible for calculating, collecting, and paying all of your own business taxes.",
+   "what_it_means": "Shopify will not help you or take the blame if you make mistakes on your taxes. You must handle all local, state, or international tax rules yourself.",
+   "what_you_can_do": "Double-check your store tax settings and speak with an accountant to make sure you charge the right tax rates."
+  },
+  {
+   "id": "F18",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "You hereby grant Shopify a non-exclusive, transferable, sub-licensable, royalty-free, worldwide right and license to host, use, distribute, expose, modify, run, copy, store, publicly perform, communicate to the public (including by telecommunication), broadcast, reproduce, make available, display, and translate, and create derivative works of your Materials.",
+   "start": 34868,
+   "end": 35228,
+   "page": 12,
+   "section": "Terms of Service > 8.1 Your Materials",
+   "chunk_id": "shopify_terms::c0065",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants Shopify a broad, transferable, royalty-free license to merchant materials.",
+   "risk_level": "High",
+   "rule_id": "content_license.high",
+   "rule_text": "Users grant a perpetual, irrevocable or sublicensable licence that survives deletion, or lets their content be used in ads without pay.",
+   "reason": "The clause requires users to grant a 'sub-licensable, royalty-free, worldwide right and license' with broad rights including creating derivative works, which survives store removal for outstanding rights.",
+   "precedents": [],
+   "plain_warning": "Shopify can use, copy, change, and show your content worldwide without paying you any money.",
+   "what_it_means": "You give Shopify broad permission to do almost anything with the files, pictures, and text you upload. They can share it, edit it, and let other companies use it to run the service.",
+   "what_you_can_do": "Only upload product images and descriptions that you own and are comfortable sharing widely."
+  },
+  {
+   "id": "F19",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "You agree that Shopify can, at any time, review and delete any or all of the Materials submitted to the Services, although Shopify is not obligated to do so.",
+   "start": 36802,
+   "end": 36959,
+   "page": 12,
+   "section": "Terms of Service > 8.1 Your Materials",
+   "chunk_id": "shopify_terms::c0068",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows Shopify to review and delete submitted materials at any time.",
+   "risk_level": "High",
+   "rule_id": "cr.high",
+   "rule_text": "Content can be removed at the provider's full discretion, or at any time for any or no reason, or without notice or a chance to retrieve it.",
+   "reason": "The clause allows Shopify to 'at any time, review and delete any or all of the Materials' at its discretion without specifying grounds or prior notice.",
+   "precedents": [
+    {
+     "id": "E392",
+     "text": "While we’re not required to do so, we may access, review, screen, and delete your content at any time and for any reason, including if we think your content violates these Terms.",
+     "expert_level": "High",
+     "company": "Snap"
+    },
+    {
+     "id": "E175",
+     "text": "Grindr may require that You delete, or Grindr may delete, any User Content (as defined below) at any time for any reason, or no reason whatsoever.",
+     "expert_level": "High",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Shopify can remove any of your product photos, text, or files at any time without warning you first.",
+   "what_it_means": "Shopify has the right to look through your store materials and delete anything they want. They do not have to give you a reason or tell you beforehand.",
+   "what_you_can_do": "Save original copies of all your images, descriptions, and store designs on your own computer or cloud storage."
+  },
+  {
+   "id": "F20",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "You grant Shopify a non-exclusive, transferable, sub-licensable, royalty-free, worldwide right and license to use the names, trademarks, service marks and logos associated with your Store (\"Your Trademarks\") to operate, provide, and promote the Services and to perform our obligations and exercise our rights under the Terms of Service.",
+   "start": 36961,
+   "end": 37297,
+   "page": 12,
+   "section": "Terms of Service > 8.1 Your Materials",
+   "chunk_id": "shopify_terms::c0069",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants Shopify a broad license to use store trademarks and logos.",
+   "risk_level": "High",
+   "rule_id": "content_license.high",
+   "rule_text": "Users grant a perpetual, irrevocable or sublicensable licence that survives deletion, or lets their content be used in ads without pay.",
+   "reason": "The clause grants a 'transferable, sub-licensable, royalty-free, worldwide right and license' to user trademarks that expressly 'survive any termination of the Terms of Service' to exercise rights or perform obligations.",
+   "precedents": [],
+   "plain_warning": "Shopify can use your brand name and logo freely, even after you close your store.",
+   "what_it_means": "You let Shopify use your trademarks and logos to run and advertise their platform. They can keep using them even if you leave the service, to fulfill old tasks or exercise their rights.",
+   "what_you_can_do": "Make sure your brand name and logo are properly registered and review how Shopify uses them to promote services."
+  },
+  {
+   "id": "F21",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "All transactions transmitted using the POS Equipment are at your own risk.",
+   "start": 42865,
+   "end": 42939,
+   "page": 14,
+   "section": "Terms of Service > 9.3 POS Services",
+   "chunk_id": "shopify_terms::c0079",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Places all risk of POS transactions entirely on the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The statement that 'All transactions transmitted using the POS Equipment are at your own risk' broadly excludes liability for transmission failures or security compromises.",
+   "precedents": [
+    {
+     "id": "E491",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS ACCESSED AT YOUR OWN DISCRETION AND RISK.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E510",
+     "text": "AS A USER OF THIS WEBSITE, INCLUDING INSTANT BOOKING, YOU UNDERSTAND AND AGREE THAT: (1) NEITHER TRIPADVISOR NOR ITS AFFILIATES WILL HAVE ANY LIABILITY TO YOU OR OTHERS FOR ANY UNAUTHORIZED TRANSACTIONS MADE USING YOUR PASSWORD OR ACCOUNT; AND (2) THE UNAUTHORIZED USE OF YOUR PASSWORD OR ACCOUNT COULD CAUSE YOU TO INCUR LIABILITY TO BOTH TRIPADVISOR AND OTHER USERS.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "If a card reader or register fails during a sale, Shopify will not cover any lost money.",
+   "what_it_means": "Using Shopify's in-person checkout hardware is entirely your responsibility. If payments fail to go through or connections drop, Shopify will not pay for your losses.",
+   "what_you_can_do": "Keep a stable internet connection and have a secondary way to accept customer payments in case hardware drops offline."
+  },
+  {
+   "id": "F22",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "Shopify may modify the Theme where it contains, in our sole discretion, an element that violates\n\nthe Shopify AUP or other provisions of the Terms of Service, even if you received the Theme in that condition.",
+   "start": 48203,
+   "end": 48411,
+   "page": 15,
+   "section": "Terms of Service > 9.6 Theme Store",
+   "chunk_id": "shopify_terms::c0090",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Permits Shopify to modify user themes at its sole discretion.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "The clause establishes a specific ground for modification, applying when an element 'violates the Shopify AUP or other provisions of the Terms of Service'.",
+   "precedents": [
+    {
+     "id": "E324",
+     "text": "Further, Skype may in its sole discretion remove such content and/or terminate these Terms and your User Account if you use any content that is in breach of these Terms.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E11",
+     "text": "We reserve the right to adjust, refuse, or remove reviews at our sole discretion insofar it violates our review policy.",
+     "expert_level": "Medium",
+     "company": "Booking"
+    },
+    {
+     "id": "E481",
+     "text": "We may delete any Content, in whole or in part, that in our sole judgment violates this Agreement or may harm the reputation of the Service.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Shopify can change your store's design without asking if they decide it breaks their rules.",
+   "what_it_means": "If your store theme violates Shopify's acceptable use policy or rules, they can edit it. They can do this even if the theme had the rule-breaking issue when you bought it.",
+   "what_you_can_do": "Review Shopify's Acceptable Use Policy before buying or customizing a theme to make sure your design follows the rules."
+  },
+  {
+   "id": "F23",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "If you exceed the rights granted by your purchase of a Theme, the designer may take legal action against you, and, without prejudice to our other rights or remedies, Shopify may take administrative action such as modifying your Store or closing your Store.",
+   "start": 48579,
+   "end": 48835,
+   "page": 16,
+   "section": "Terms of Service > 9.6 Theme Store",
+   "chunk_id": "shopify_terms::c0090",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Permits Shopify to close the merchant's store if theme rights are exceeded.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause specifies a defined breach—if you 'exceed the rights granted by your purchase of a Theme'—as the specific ground for 'modifying your Store or closing your Store'.",
+   "precedents": [
+    {
+     "id": "E480",
+     "text": "The Company may investigate and take any available legal action in response to illegal and/ or unauthorized uses of the Service, including termination of your account.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E126",
+     "text": "We may also suspend or disable your account if you repeatedly infringe other people’s intellectual property rights or where we are required to do so for legal reasons.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    }
+   ],
+   "plain_warning": "If you misuse a store design theme, you could be sued and have your store shut down.",
+   "what_it_means": "If you use a purchased theme in ways you were not allowed to, the theme designer can take you to court. Shopify can also step in to edit or delete your store.",
+   "what_you_can_do": "Check the theme's license rules to see how many stores you can use it on before setting it up."
+  },
+  {
+   "id": "F24",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Without limiting the generality of the preceding sentence, and subject to these Terms of Service and all applicable guidelines and policies, Shopify reserves the right to refuse a Merchant access to or use of all or part of the Shop for any reason and at any time without prior notice.",
+   "start": 54120,
+   "end": 54405,
+   "page": 17,
+   "section": "Terms of Service > 9.8 Shop",
+   "chunk_id": "shopify_terms::c0100",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants Shopify the right to cut off access to the Shop for any reason without notice.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The clause explicitly reserves the right to terminate or refuse access 'for any reason and at any time without prior notice'.",
+   "precedents": [
+    {
+     "id": "E419",
+     "text": "Spotify reserves the right, in its absolute discretion, to determine your eligibility for a Trial, and, subject to applicable laws, to withdraw or to modify a Trial at any time without prior notice and with no liability, to the greatest extent permitted under the law.",
+     "expert_level": "High",
+     "company": "Spotify"
+    },
+    {
+     "id": "E264",
+     "text": "Pinterest may terminate or suspend your right to access or use Pinterest for any reason on appropriate notice.",
+     "expert_level": "High",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E366",
+     "text": "(b) Skype reserves the right to withdraw or change the subscriptions at any time.",
+     "expert_level": "High",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "Shopify can shut down your store or block your account anytime, for any reason, with no warning.",
+   "what_it_means": "Shopify can lock you out of your shop completely whenever they want. They do not need a reason, and they do not have to give you notice before doing it.",
+   "what_you_can_do": "Regularly export your orders, products, and customer contacts so you have backups if your account suddenly closes."
+  },
+  {
+   "id": "F25",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We are not responsible for third party services and partners, so use them at your own risk.",
+   "start": 56828,
+   "end": 56919,
+   "page": 18,
+   "section": "Terms of Service > 9.9 Third Party Services and Third Party Partners",
+   "chunk_id": "shopify_terms::c0105",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disclaims responsibility and places all risk of using third-party services on the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for broad third-party interactions, stating 'We are not responsible for third party services and partners, so use them at your own risk.'",
+   "precedents": [
+    {
+     "id": "E358",
+     "text": "Skype is not responsible for such third party websites or the availability of such websites and does not endorse any content or material on such third party websites.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E103",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS DONE AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER OR OTHER DEVICE OR LOSS OF DATA RESULTING FROM THE DOWNLOAD OR USE OF ANY SUCH MATERIAL.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "If an outside app or partner breaks or loses your money, Shopify will not help you.",
+   "what_it_means": "Shopify is not responsible for any outside companies, tools, or apps you connect to your store. You use these third-party tools at your own risk.",
+   "what_you_can_do": "Read customer reviews and terms for every third-party app before installing it on your store."
+  },
+  {
+   "id": "F26",
+   "category": "data_sharing",
+   "category_name": "Sharing or selling personal data",
+   "quote": "If you choose to use any third party services on the Shopify platform, you consent to us sharing your data (and potentially the data of your customers) to those services.",
+   "start": 56920,
+   "end": 57090,
+   "page": 18,
+   "section": "Terms of Service > 9.9 Third Party Services and Third Party Partners",
+   "chunk_id": "shopify_terms::c0105",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Shares user and customer data with third-party service providers.",
+   "risk_level": "Medium",
+   "rule_id": "data_sharing.medium",
+   "rule_text": "Data is shared with partners or affiliates for stated purposes, or with an opt-out.",
+   "reason": "Data sharing with third parties is tied to the user's affirmative decision ('If you choose to use any third party services') for that stated integration purpose.",
+   "precedents": [],
+   "plain_warning": "When you install outside apps, Shopify will share your info and your customers' personal data with them.",
+   "what_it_means": "If you choose to use third-party services on Shopify, you agree that your store details and customer information can be sent to those other companies so the app can work.",
+   "what_you_can_do": "Check what data an app asks for before installing it, and update your store's privacy policy to tell customers."
+  },
+  {
+   "id": "F27",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Your use of Third Party Services is entirely at your own risk and discretion, and it is your responsibility to read the terms and conditions between you and the Third Party Providers.",
+   "start": 57882,
+   "end": 58065,
+   "page": 18,
+   "section": "Terms of Service > 9.9 Third Party Services and Third Party Partners",
+   "chunk_id": "shopify_terms::c0106",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Shifts the entire risk of using third-party services to the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause disclaims liability by stating that use of third-party services is 'entirely at your own risk and discretion', shifting all associated risks to the user.",
+   "precedents": [
+    {
+     "id": "E491",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS ACCESSED AT YOUR OWN DISCRETION AND RISK.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E382",
+     "text": "Skyscanner has no responsibility whatsoever for any arrangements you make with any third party as a result of your use of our Services or Platforms (including, without limitation, any Travel Provider).",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    },
+    {
+     "id": "E93",
+     "text": "Evernote does not assume any responsibility for, or liability on account of, the actions or omissions of such third party applications or service providers.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "If an outside app or tool causes problems, Shopify will not help or pay for any damage.",
+   "what_it_means": "Using third-party tools or apps with Shopify is completely up to you. You are responsible for reading their rules, and Shopify takes no blame if something goes wrong.",
+   "what_you_can_do": "Check the privacy rules and terms of any outside app before installing it on your store."
+  },
+  {
+   "id": "F28",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You acknowledge that Shopify has no control over Third Party Services or Third Party Providers and will not be responsible or liable to you or anyone else for such Third Party Services or Third Party Providers.",
+   "start": 58337,
+   "end": 58547,
+   "page": 18,
+   "section": "Terms of Service > 9.9 Third Party Services and Third Party Partners",
+   "chunk_id": "shopify_terms::c0107",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for any third-party services or providers.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause provides that Shopify 'will not be responsible or liable to you or anyone else for such Third Party Services or Third Party Providers', broadly excluding liability for third-party actions.",
+   "precedents": [
+    {
+     "id": "E420",
+     "text": "You understand and agree that Spotify does not endorse and is not responsible or liable for the behavior, features, or content of any Third Party Application or for any transaction you may enter into with the provider of any such Third Party Applications.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E193",
+     "text": "You agree that Grindr will not be responsible or liable for any loss or damage of any sort incurred as the result of any such dealings or as the result of the presence of such advertisers on the Grindr Services.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You cannot hold Shopify responsible if an outside app fails, makes mistakes, or harms your business.",
+   "what_it_means": "Shopify does not run or control third-party tools. Because of this, Shopify will not take responsibility if an outside company treats you unfairly or breaks a promise.",
+   "what_you_can_do": "Research third-party developers, read app reviews, and contact the app maker directly if you have issues."
+  },
+  {
+   "id": "F29",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Shopify does not guarantee the availability of Third Party Services and you acknowledge that Shopify may disable access to any Third Party Services at any time in its sole discretion and without notice to you.",
+   "start": 58777,
+   "end": 58986,
+   "page": 19,
+   "section": "Terms of Service > 9.9 Third Party Services and Third Party Partners",
+   "chunk_id": "shopify_terms::c0108",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to cut off access to third-party services at any time without notice.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The phrase 'at any time in its sole discretion and without notice to you' allows Shopify to disable access to services without any warning or justification.",
+   "precedents": [
+    {
+     "id": "E155",
+     "text": "Google may also stop providing Services to you or add or create new limits to our Services at any time.",
+     "expert_level": "High",
+     "company": "Google"
+    },
+    {
+     "id": "E502",
+     "text": "We retain the right at our sole discretion to deny access to anyone to this Website and the services we offer, at any time and for any reason, including, but not limited to, for violation of this Agreement.",
+     "expert_level": "High",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "Shopify can turn off an outside app you rely on at any moment without warning.",
+   "what_it_means": "Shopify does not promise third-party apps will always work. They can block or disconnect any outside tool whenever they want, without telling you first.",
+   "what_you_can_do": "Avoid relying on a single app for critical tasks, and keep backups of data you use with outside tools."
+  },
+  {
+   "id": "F30",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Shopify is not responsible or liable to anyone for discontinuation or suspension of access to, or disablement of, any Third Party Service.",
+   "start": 58987,
+   "end": 59125,
+   "page": 19,
+   "section": "Terms of Service > 9.9 Third Party Services and Third Party Partners",
+   "chunk_id": "shopify_terms::c0108",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability if access to third-party services is disabled or discontinued.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause states Shopify is 'not responsible or liable to anyone for discontinuation or suspension of access to, or disablement of, any Third Party Service', excluding liability for service interruptions.",
+   "precedents": [
+    {
+     "id": "E98",
+     "text": "You agree that we shall not be liable to you or to any third party for any modification, suspension or discontinuance of any part of the Service.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E492",
+     "text": "Tinder is not responsible or liable for such third parties' terms or actions.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "If Shopify shuts down an outside app your store needs, you cannot ask them to pay for lost money.",
+   "what_it_means": "If Shopify turns off or pauses access to an outside app, they will not pay for any trouble or financial losses that causes for your store.",
+   "what_you_can_do": "Make sure your business can still run if an outside tool suddenly stops working."
+  },
+  {
+   "id": "F31",
+   "category": "data_sharing",
+   "category_name": "Sharing or selling personal data",
+   "quote": "If you install or enable a Third Party Service for use with the Services, you grant us permission to share on your behalf, or allow the applicable Third Party Provider to access your data and other Materials and to take any other actions as required for the interoperation of the Third Party Service with the Services.",
+   "start": 59528,
+   "end": 59846,
+   "page": 19,
+   "section": "Terms of Service > 9.9 Third Party Services and Third Party Partners",
+   "chunk_id": "shopify_terms::c0109",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants permission to share user data and materials with third-party providers.",
+   "risk_level": "Medium",
+   "rule_id": "data_sharing.medium",
+   "rule_text": "Data is shared with partners or affiliates for stated purposes, or with an opt-out.",
+   "reason": "The clause allows Shopify to share or grant access to user data with third-party providers for a stated operational purpose: 'as required for the interoperation of the Third Party Service with the Services'.",
+   "precedents": [],
+   "plain_warning": "Installing an outside app allows Shopify to share your business and customer information with that company.",
+   "what_it_means": "When you add an app, you let Shopify pass your store information and files to that outside developer so the app can work properly.",
+   "what_you_can_do": "Only install apps you trust, and review what permissions an app asks for before clicking install."
+  },
+  {
+   "id": "F32",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Shopify is not responsible for any disclosure, modification or deletion of your data or other Materials, or for any corresponding losses or damages you may suffer, as a result of access by a Third Party Service or a Third Party Provider to your data or other Materials.",
+   "start": 60004,
+   "end": 60273,
+   "page": 19,
+   "section": "Terms of Service > 9.9 Third Party Services and Third Party Partners",
+   "chunk_id": "shopify_terms::c0110",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for data loss, alteration, disclosure, or resulting damages caused by third parties.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause broadly excludes liability for 'any disclosure, modification or deletion of your data' and resulting losses caused by third-party access.",
+   "precedents": [
+    {
+     "id": "E268",
+     "text": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, PINTEREST SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM (A) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE; (B) ANY CONDUCT OR CONTENT OF ANY THIRD PARTY ON THE SERVICE, INCLUDING WITHOUT LIMITATION, ANY DEFAMATORY, OFFENSIVE OR ILLEGAL CONDUCT OF OTHER USERS OR THIRD PARTIES; OR (C) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR TRANSMISSIONS OR CONTENT.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E104",
+     "text": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT EVERNOTE, ITS SUBSIDIARIES, AFFILIATES, SERVICE PROVIDERS, AND LICENSORS, AND OUR AND THEIR RESPECTIVE OFFICERS, EMPLOYEES, AGENTS AND SUCCESSORS SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, COVER OR OTHER INTANGIBLE LOSSES (EVEN IF EVERNOTE HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES) RESULTING FROM: (i) THE USE OR THE INABILITY TO USE THE SERVICE OR TO USE PROMOTIONAL CODES OR EVERNOTE POINTS; (ii) THE COST OF PROCUREMENT OF SUBSTITUTE SERVICES RESULTING FROM ANY DATA, INFORMATION OR SERVICE PURCHASED OR OBTAINED OR MESSAGES RECEIVED OR TRANSACTIONS ENTERED INTO THROUGH OR FROM THE SERVICE; (iii) UNAUTHORIZED ACCESS TO OR THE LOSS, CORRUPTION OR ALTERATION OF YOUR TRANSMISSIONS, CONTENT OR DATA; (iv) STATEMENTS OR CONDUCT OF ANY THIRD PARTY ON OR USING THE SERVICE, OR PROVIDING ANY SERVICES RELATED TO THE OPERATION OF THE SERVICE; (v) EVERNOTE’S ACTIONS OR OMISSIONS IN RELIANCE UPON YOUR BASIC SUBSCRIBER INFORMATION AND ANY CHANGES THERETO OR NOTICES RECEIVED THEREFROM; (vi) YOUR FAILURE TO PROTECT THE CONFIDENTIALITY OF ANY PASSWORDS OR ACCESS RIGHTS TO YOUR ACCOUNT; (vii) THE ACTS OR OMISSIONS OF ANY THIRD PARTY USING OR INTEGRATING WITH THE SERVICE; (viii) ANY ADVERTISING CONTENT OR YOUR PURCHASE OR USE OF ANY ADVERTISED OR OTHER THIRD-PARTY PRODUCT OR SERVICE; (ix) THE TERMINATION OF YOUR ACCOUNT IN ACCORDANCE WITH THE TERMS OF THESE TERMS OF SERVICE; OR (x) ANY OTHER MATTER RELATING TO THE SERVICE.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "If an outside app leaks, changes, or erases your data, Shopify will not pay for your losses.",
+   "what_it_means": "Shopify will not take responsibility if a third-party tool loses your files, exposes your private info, or breaks your store data.",
+   "what_you_can_do": "Regularly download and keep your own backups of your store data, products, and customer lists."
+  },
+  {
+   "id": "F33",
+   "category": "data_sharing",
+   "category_name": "Sharing or selling personal data",
+   "quote": "You further agree that Shopify may share your contact details and the background information that you submit via the Services with Third Party Providers.",
+   "start": 61034,
+   "end": 61187,
+   "page": 19,
+   "section": "Terms of Service > 9.9 Third Party Services and Third Party Partners",
+   "chunk_id": "shopify_terms::c0112",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to share contact and background information with third-party providers.",
+   "risk_level": "Medium",
+   "rule_id": "data_sharing.medium",
+   "rule_text": "Data is shared with partners or affiliates for stated purposes, or with an opt-out.",
+   "reason": "Shopify shares user 'contact details and the background information' with third-party providers for the stated purpose of facilitating engagement through the services.",
+   "precedents": [],
+   "plain_warning": "Outside service providers may get your contact details and background info directly from Shopify.",
+   "what_it_means": "You allow Shopify to pass your personal contact details and store background to third-party providers so they can work with you.",
+   "what_you_can_do": "Check what contact details you submit, and read third-party privacy policies to see how they use your info."
+  },
+  {
+   "id": "F34",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Under no circumstances will Shopify be liable for any direct, indirect, incidental, special, consequential, punitive, extraordinary, exemplary or other damages whatsoever, that result from any Third Party Services or your contractual relationship with any Third Party Provider.",
+   "start": 61525,
+   "end": 61802,
+   "page": 19,
+   "section": "Terms of Service > 9.9 Third Party Services and Third Party Partners",
+   "chunk_id": "shopify_terms::c0113",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disclaims liability for all categories of damages arising from third-party services or relationships.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause broadly disclaims liability for 'direct, indirect, incidental, special, consequential, punitive, extraordinary, exemplary or other damages whatsoever' resulting from third parties.",
+   "precedents": [
+    {
+     "id": "E345",
+     "text": "(a) any indirect, special, incidental or consequential damages; or",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E268",
+     "text": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, PINTEREST SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM (A) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE; (B) ANY CONDUCT OR CONTENT OF ANY THIRD PARTY ON THE SERVICE, INCLUDING WITHOUT LIMITATION, ANY DEFAMATORY, OFFENSIVE OR ILLEGAL CONDUCT OF OTHER USERS OR THIRD PARTIES; OR (C) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR TRANSMISSIONS OR CONTENT.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E404",
+     "text": "When permitted by law, Snap Group Limited, Snap Inc., and our affiliates, directors, officers, stockholders, employees, licensors, and agents, will not be liable for any indirect, incidental, special, consequential, punitive, or multiple damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from: (a) your use of the Services or inability to use the Services; (b) your access to or inability to access the Services; (c) the conduct or content of other users or third parties on or through the Services; or (d) unauthorized access, use, or alteration of your content, even if Snap Group Limited has been advised of the possibility of such damages.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "You cannot make Shopify pay for any kind of financial damage caused by an outside app.",
+   "what_it_means": "No matter how badly an outside service messes up or hurts your business, Shopify refuses to cover any of the costs or losses.",
+   "what_you_can_do": "Keep separate records of your agreements with outside app developers in case you need to deal with them directly."
+  },
+  {
+   "id": "F35",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "These limitations will apply even if Shopify has been advised of the possibility of such damages.",
+   "start": 61803,
+   "end": 61900,
+   "page": 19,
+   "section": "Terms of Service > 9.9 Third Party Services and Third Party Partners",
+   "chunk_id": "shopify_terms::c0113",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Maintains liability limitations even if the company was warned of potential damages.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The provision enforces damage limitations 'even if Shopify has been advised of the possibility of such damages', supporting a broad exclusion of liability.",
+   "precedents": [
+    {
+     "id": "E38",
+     "text": "THESE EXCLUSIONS OR LIMITATIONS WILL APPLY REGARDLESS OF WHETHER OR NOT DROPBOX OR ANY OF ITS AFFILIATES HAS BEEN WARNED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "Even if you warned Shopify an outside tool was causing problems, they still will not pay for damages.",
+   "what_it_means": "Shopify will not pay for your losses from third-party tools, even if you or someone else told them ahead of time that harm was likely.",
+   "what_you_can_do": "Do not rely on Shopify to fix third-party errors; remove problematic apps immediately if you spot trouble."
+  },
+  {
+   "id": "F36",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "The foregoing limitations will apply to the fullest extent permitted by applicable law.",
+   "start": 61901,
+   "end": 61988,
+   "page": 19,
+   "section": "Terms of Service > 9.9 Third Party Services and Third Party Partners",
+   "chunk_id": "shopify_terms::c0113",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Enforces liability exclusions to the maximum extent allowed by law.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause limits liability 'to the fullest extent permitted by applicable law', which is standard language under the medium risk rubric.",
+   "precedents": [
+    {
+     "id": "E430",
+     "text": "If you or Spotify terminate the Agreements, or if Spotify suspends your access to the Spotify Service, you agree that Spotify shall have no liability or responsibility to you and Spotify will not refund any amounts that you have already paid, to the fullest extent permitted under applicable law.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E135",
+     "text": "IF ANY OF THE ABOVE PROVISIONS ARE VOID UNDER APPLICABLE LAW, GARMIN'S LIABILITY SHALL BE LIMITED TO THE FULL EXTENT PERMITTED BY LAW.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E143",
+     "text": "SOME STATES DO NOT ALLOW THE EXCLUSION OR LIMITATION OF INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THE ABOVE LIMITATION OR EXCLUSION MAY NOT APPLY TO YOU, IN WHICH CASE SUCH EXCLUSION OR LIMITATION APPLIES TO THE FULLEST EXTENT ALLOWABLE UNDER THE APPLICABLE LAW.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "Shopify will limit its responsibility to you as much as local laws allow.",
+   "what_it_means": "Shopify protects itself from lawsuits and payouts as much as the law possibly permits, leaving you with very few ways to claim money.",
+   "what_you_can_do": "Be aware that your rights depend on local consumer laws, which may override some company limits."
+  },
+  {
+   "id": "F37",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Shopify may discontinue the Beta Services at any time in its sole discretion.",
+   "start": 63592,
+   "end": 63669,
+   "page": 20,
+   "section": "Terms of Service > 9.10 Beta Services",
+   "chunk_id": "shopify_terms::c0117",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Permits the company to terminate beta services at any time.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The clause permits Shopify to 'discontinue the Beta Services at any time in its sole discretion', allowing service termination without restriction, notice, or reason.",
+   "precedents": [
+    {
+     "id": "E502",
+     "text": "We retain the right at our sole discretion to deny access to anyone to this Website and the services we offer, at any time and for any reason, including, but not limited to, for violation of this Agreement.",
+     "expert_level": "High",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E155",
+     "text": "Google may also stop providing Services to you or add or create new limits to our Services at any time.",
+     "expert_level": "High",
+     "company": "Google"
+    },
+    {
+     "id": "E233",
+     "text": "We may change, suspend or discontinue any of our Services.",
+     "expert_level": "High",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "Shopify can shut down experimental features whenever they want without telling you beforehand.",
+   "what_it_means": "If you try out early or test features called Beta Services, Shopify can cancel or remove them completely at any time without any notice.",
+   "what_you_can_do": "Never rely on beta features for daily business tasks, and always have an alternate way to work."
+  },
+  {
+   "id": "F38",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Shopify will have no liability for any harm or damage arising out of or in connection with a Beta Service.",
+   "start": 63670,
+   "end": 63776,
+   "page": 20,
+   "section": "Terms of Service > 9.10 Beta Services",
+   "chunk_id": "shopify_terms::c0117",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes all liability for harm or damage connected to beta services.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause provides that Shopify will have 'no liability for any harm or damage arising out of or in connection with a Beta Service', broadly eliminating liability for that service category.",
+   "precedents": [
+    {
+     "id": "E458",
+     "text": "The Company will not be responsible for any damage to such items howsoever caused.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E72",
+     "text": "THIS LIMITATION APPLIES TO ANY CLAIM ARISING OUT OF OR RELATED TO THIS LICENSE OR EA SERVICE, WHETHER BASED IN CONTRACT, TORT, STATUTE, STRICT LIABILITY OR OTHERWISE.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E386",
+     "text": "Subject to these Terms and to the extent permitted by law, our maximum aggregate liability to you arising out of or in connection with these Terms or your access to, use of, or inability to access or use, our Services or Platforms shall be limited to the sum of £100 (one hundred pounds sterling).",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    }
+   ],
+   "plain_warning": "You cannot get any compensation from Shopify if an experimental feature breaks your store or loses you money.",
+   "what_it_means": "Because test features are experimental, Shopify takes zero responsibility if they crash, damage your store, or disrupt your sales.",
+   "what_you_can_do": "Test beta tools on a spare test store first rather than using them directly on your live shop."
+  },
+  {
+   "id": "F39",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "Shopify may change or not release a final or commercial version of a Beta Service in our sole discretion.",
+   "start": 63844,
+   "end": 63949,
+   "page": 20,
+   "section": "Terms of Service > 9.10 Beta Services",
+   "chunk_id": "shopify_terms::c0117",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to unilaterally modify or withhold final releases of beta services.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "Shopify reserves the unilateral right to 'change or not release a final or commercial version of a Beta Service in our sole discretion'.",
+   "precedents": [
+    {
+     "id": "E4",
+     "text": "Membership levels may vary and may be subject to change, at the sole discretion of Booking.com.",
+     "expert_level": "Medium",
+     "company": "Booking"
+    },
+    {
+     "id": "E397",
+     "text": "We reserve the right to set storage limits for Memories, and we may change these limits from time to time in our sole discretion.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "Test features might change completely or never become official products that you can keep using.",
+   "what_it_means": "Shopify does not promise that an experimental tool will ever be finished or released. They can change how it works or scrap it entirely.",
+   "what_you_can_do": "Plan your long-term store setup using only official, finished tools rather than experimental ones."
+  },
+  {
+   "id": "F40",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "Shopify reserves the right (but not the obligation) to remove or edit Feedback of Third Party Services or Third Party Providers, but does not regularly inspect posted Feedback.",
+   "start": 68979,
+   "end": 69155,
+   "page": 22,
+   "section": "Terms of Service > 10. Feedback and Reviews",
+   "chunk_id": "shopify_terms::c0128",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to delete or edit user reviews and feedback.",
+   "risk_level": "High",
+   "rule_id": "cr.high",
+   "rule_text": "Content can be removed at the provider's full discretion, or at any time for any or no reason, or without notice or a chance to retrieve it.",
+   "reason": "Shopify 'reserves the right (but not the obligation) to remove or edit Feedback', reserving unfettered discretion to remove or edit content without specifying required grounds or advance notice.",
+   "precedents": [
+    {
+     "id": "E294",
+     "text": "We have the right but not the obligation to refuse to distribute any content on the Quora Platform or to remove content.",
+     "expert_level": "High",
+     "company": "Quora"
+    },
+    {
+     "id": "E506",
+     "text": "Although TripAdvisor has no obligation to screen, edit or monitor any of the Content posted to or distributed through any Interactive Area, TripAdvisor reserves the right, and has absolute discretion, to remove, screen, translate or edit without notice any Content posted or stored on this Website at any time and for any reason, or to have such actions performed by third parties on its behalf, and you are solely responsible for creating backup copies of and replacing any Content you post or store on this Website at your sole cost and expense.",
+     "expert_level": "High",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "Shopify can change or delete reviews and feedback you post about third-party services whenever it wants, without warning.",
+   "what_it_means": "Shopify has the power to edit or take down any review you write about outside services. They do not have to check every review, and they do not have to explain why they deleted yours.",
+   "what_you_can_do": "Save a personal copy of any important reviews or notes you write before you submit them online."
+  },
+  {
+   "id": "F41",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "Posting content that constitutes an infringement of others' legal rights violates our Acceptable Use Policy and the content can be removed and/or your Store may be terminated at our discretion.",
+   "start": 69370,
+   "end": 69563,
+   "page": 22,
+   "section": "Terms of Service > 11. Intellectual Property Infringement",
+   "chunk_id": "shopify_terms::c0128",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to remove content deemed infringing at its discretion.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "The clause identifies a specific condition for removing content, namely that 'Posting content that constitutes an infringement of others' legal rights violates our Acceptable Use Policy'.",
+   "precedents": [
+    {
+     "id": "E324",
+     "text": "Further, Skype may in its sole discretion remove such content and/or terminate these Terms and your User Account if you use any content that is in breach of these Terms.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E94",
+     "text": "If we find that any shared Content in your account violates our Terms of Service (including by violating another person’s intellectual property or privacy rights), we reserve the right to un-share or take down such content.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "If you post content that belongs to someone else without permission, Shopify can remove it immediately.",
+   "what_it_means": "If you use pictures, logos, or text that belong to someone else, you break the rules. When this happens, Shopify can delete those items from your store.",
+   "what_you_can_do": "Only upload your own photos, text, and designs, or get written permission before using anyone else's work."
+  },
+  {
+   "id": "F42",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Posting content that constitutes an infringement of others' legal rights violates our Acceptable Use Policy and the content can be removed and/or your Store may be terminated at our discretion.",
+   "start": 69370,
+   "end": 69563,
+   "page": 22,
+   "section": "Terms of Service > 11. Intellectual Property Infringement",
+   "chunk_id": "shopify_terms::c0128",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to terminate user stores at its discretion for suspected infringement.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause specifies a particular reason for store termination, providing that termination may occur if a user posts content that 'constitutes an infringement of others' legal rights' in violation of the Acceptable Use Policy.",
+   "precedents": [
+    {
+     "id": "E324",
+     "text": "Further, Skype may in its sole discretion remove such content and/or terminate these Terms and your User Account if you use any content that is in breach of these Terms.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E253",
+     "text": "We may suspend or terminate your access to our Communications at any time for any reason, including, but not limited to, if we reasonably believe: (i) you have violated these Terms, our Acceptable Use Policy, or other relevant policy; (ii) you create risk or possible legal exposure for us; or (iii) our provision of the Communications to you is no longer commercially viable.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    }
+   ],
+   "plain_warning": "Shopify can shut down your entire store if you use content that infringes on someone else's legal rights.",
+   "what_it_means": "If you copy brand names, images, or products owned by someone else, Shopify can close your store completely.",
+   "what_you_can_do": "Check all your product listings carefully to make sure you have the right to sell and display every item."
+  },
+  {
+   "id": "F43",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "Any dispute or claim relating to the Services or these Terms of Service can only be brought in the courts listed in the table below.",
+   "start": 72009,
+   "end": 72141,
+   "page": 23,
+   "section": "Terms of Service > 13. Shopify Contracting Party and Forum",
+   "chunk_id": "shopify_terms::c0132",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Restricts dispute resolution exclusively to the specified jurisdiction's courts.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "The clause states disputes 'can only be brought in the courts listed in the table below', restricting users to specified forums that may be far from where they reside.",
+   "precedents": [
+    {
+     "id": "E434",
+     "text": "Further, you and Spotify agree to the jurisdiction of the courts listed below to resolve any dispute, claim, or controversy that arises in connection with the Agreements (and any non-contractual disputes/claims arising out of or in connection with them). (",
+     "expert_level": "High",
+     "company": "Spotify"
+    },
+    {
+     "id": "E23",
+     "text": "Any dispute arising out of these general terms and conditions and our services shall exclusively be submitted to the competent courts in Amsterdam, the Netherlands.",
+     "expert_level": "High",
+     "company": "Booking"
+    },
+    {
+     "id": "E42",
+     "text": "You and Dropbox agree that any judicial proceeding to resolve claims relating to these Terms or the Services will be brought in the federal or state courts of San Francisco County, California, subject to the mandatory arbitration provisions below.",
+     "expert_level": "High",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "You can only take Shopify to court in specific locations chosen by them, which may be far from your home.",
+   "what_it_means": "If you have a serious problem with Shopify, you cannot sue them in your local court. You must travel or hire help in the exact city or region they pick.",
+   "what_you_can_do": "Look up the court list in these terms before signing up, and consider whether traveling there to handle disputes is realistic."
+  },
+  {
+   "id": "F44",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "Those courts have exclusive jurisdiction, and each party agrees to that jurisdiction and will not object to it.",
+   "start": 72142,
+   "end": 72253,
+   "page": 23,
+   "section": "Terms of Service > 13. Shopify Contracting Party and Forum",
+   "chunk_id": "shopify_terms::c0132",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Mandates exclusive court jurisdiction and waives objections to the chosen forum.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "Specifying that designated courts have 'exclusive jurisdiction' and that users agree 'not [to] object to it' forces users to litigate outside their home jurisdiction.",
+   "precedents": [
+    {
+     "id": "E410",
+     "text": "You and Snap Group Limited consent to the exclusive jurisdiction of those courts.",
+     "expert_level": "High",
+     "company": "Snap"
+    },
+    {
+     "id": "E435",
+     "text": "In some cases, that jurisdiction will be “exclusive”, meaning that no other countries’ courts can preside over the matter; have jurisdiction; in other cases, the jurisdiction is “non-exclusive”, meaning that other countries’ courts may have jurisdiction as well.",
+     "expert_level": "High",
+     "company": "Spotify"
+    },
+    {
+     "id": "E309",
+     "text": "that any such party submits to the sole and exclusive jurisdiction of the Courts of the Republic of Ireland and to the application of the law in that jurisdiction (except as otherwise provided by mandatory consumer law provisions), including any party accessing such information or facilities on their own behalf or on behalf of others.",
+     "expert_level": "High",
+     "company": "Ryanair"
+    }
+   ],
+   "plain_warning": "You give up your right to argue that a court far from your home is unfair or inconvenient.",
+   "what_it_means": "You agree that only the courts picked by Shopify have the authority to hear your legal case. You promise never to ask a local court to take over.",
+   "what_you_can_do": "Check where these courts are located and be aware that handling any legal fight there will cost extra time and money."
+  },
+  {
+   "id": "F45",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We may terminate your account at any time.",
+   "start": 74331,
+   "end": 74373,
+   "page": 23,
+   "section": "Courts of Ireland > 14. Term and Termination",
+   "chunk_id": "shopify_terms::c0136",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Permits the company to end user accounts at any time.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The phrase 'We may terminate your account at any time' allows Shopify to end the user's account at will without requiring any reason or notice.",
+   "precedents": [
+    {
+     "id": "E478",
+     "text": "Tinder may terminate your account at any time without notice if it believes that you have violated this Agreement.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E223",
+     "text": "Grindr may only terminate Your account if You breach this Agreement or violate the law.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E482",
+     "text": "If we feel that your behavior towards any of our customer care representatives or other employees is at any time threatening or offensive, we reserve the right to immediately terminate your account.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Shopify can close your account and shut down your business at any time, for any reason, without notice.",
+   "what_it_means": "Shopify has the right to end your account whenever they want. They do not have to give you a reason or any advance warning before closing your store.",
+   "what_you_can_do": "Regularly download and back up your customer lists, sales records, and product details to your own computer."
+  },
+  {
+   "id": "F46",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Without limiting any other remedies, we may suspend or terminate your Account or the Terms of Service for any reason, without notice and at any time (unless otherwise required by law), including if we suspect that you (by conviction, settlement, insurance or escrow investigation, or otherwise) have engaged in fraudulent activity in connection with the use of the Services.",
+   "start": 74756,
+   "end": 75130,
+   "page": 24,
+   "section": "Courts of Ireland > 14. Term and Termination",
+   "chunk_id": "shopify_terms::c0137",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants the company the right to suspend or terminate accounts for any reason without notice.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The clause explicitly states Shopify can suspend or terminate accounts 'for any reason, without notice and at any time'.",
+   "precedents": [
+    {
+     "id": "E139",
+     "text": "We may suspend or terminate your account and your ability to use any Garmin Site or portion thereof for failure to comply with these Terms of Use or any special terms related to a particular service.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E265",
+     "text": "We may terminate or suspend your access immediately and without notice if we have a good reason, including any violation of our Community Guidelines.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E188",
+     "text": "If you have paid for a Premium Service, Grindr will give you at least 30 days’ notice of termination of Your access to the Grindr Services or any User Account unless Your profile content or Your conduct within the Grindr Services violates Our Terms of Service or You have otherwise breached this Agreement, in which case Grindr may suspend or terminate Your access to the Grindr Services or any User Account immediately.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Shopify can pause or delete your account immediately for any reason, or if they suspect fraud, without telling you first.",
+   "what_it_means": "The company can kick you off their platform at any moment without warning. They can do this for any reason at all, including if they simply think you broke rules or committed fraud.",
+   "what_you_can_do": "Keep backups of your store data and maintain clear records of your sales and payments to prove your business is honest."
+  },
+  {
+   "id": "F47",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We reserve the right, in our sole and absolute discretion, to update or change any portion of the Terms of Service at any time.",
+   "start": 76559,
+   "end": 76686,
+   "page": 24,
+   "section": "Courts of Ireland > 15. Modifications",
+   "chunk_id": "shopify_terms::c0140",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to unilaterally alter the terms at any time.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "Shopify reserves the right in its 'sole and absolute discretion, to update or change any portion of the Terms of Service at any time'.",
+   "precedents": [
+    {
+     "id": "E225",
+     "text": "We reserve the right to modify, at Our sole discretion, any of the provisions contemplated in this Agreement at any time and for any reason whatsoever, regardless of Your previous approval.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E397",
+     "text": "We reserve the right to set storage limits for Memories, and we may change these limits from time to time in our sole discretion.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E54",
+     "text": "From time to time, EA may update, change or modify an EA Service, Content or Entitlements, without notice to you.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "Shopify can change any part of these terms whenever it wants without asking for your approval.",
+   "what_it_means": "The company can rewrite the rules of your contract at any point. They have full control over when and how these updates happen.",
+   "what_you_can_do": "Check the terms page periodically to see if the rules for running your store have changed."
+  },
+  {
+   "id": "F48",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "However, Shopify may make changes that materially adversely affect your use of the Services or your rights under the Terms of Service at any time and with immediate effect (i) for legal, regulatory, fraud and abuse prevention, or security reasons; or (ii) to restrict products or activities that we deem unsafe, inappropriate, or offensive.",
+   "start": 77005,
+   "end": 77345,
+   "page": 24,
+   "section": "Courts of Ireland > 15. Modifications",
+   "chunk_id": "shopify_terms::c0141",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to immediately modify terms and user rights without advance notice under stated conditions.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "Shopify can unilaterally make changes that 'materially adversely affect your use of the Services or your rights' at 'any time and with immediate effect'.",
+   "precedents": [
+    {
+     "id": "E473",
+     "text": "We may make changes to this Agreement and to the Service from time to time.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E316",
+     "text": "3.1 Skype may make changes to these Terms from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E228",
+     "text": "We may make changes to the Contract.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "Shopify can make sudden rule changes that hurt your business right away, without giving you time to prepare.",
+   "what_it_means": "Shopify can change rules immediately if they believe it involves safety, legal issues, or bad behavior. These fast changes can limit your rights or hurt your store.",
+   "what_you_can_do": "Keep an eye on Shopify announcements and make sure your products follow all safety and legal guidelines."
+  },
+  {
+   "id": "F49",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "Shopify may change the Fees for the Services from time-to-time.",
+   "start": 77861,
+   "end": 77924,
+   "page": 25,
+   "section": "Courts of Ireland > 15. Modifications",
+   "chunk_id": "shopify_terms::c0142",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to change pricing and fees over time.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause permits Shopify to unilaterally modify service fees 'from time-to-time'.",
+   "precedents": [
+    {
+     "id": "E173",
+     "text": "We reserve the right at any time to charge fees for access to all or portions of the Grindr Services and change any such pricing at any time provided that any changes will not affect the fees for any Premium Services that You have already paid for.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E313",
+     "text": "Skype may need to change or withdraw the number allocated to you from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E316",
+     "text": "3.1 Skype may make changes to these Terms from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "The price you pay for Shopify's services can go up at any time.",
+   "what_it_means": "Shopify has the right to raise its prices or add new fees whenever it chooses.",
+   "what_you_can_do": "Watch your monthly billing statements closely so you notice any price hikes right away."
+  },
+  {
+   "id": "F50",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Shopify will not be liable to you or to any third party for any modification, price change, suspension or discontinuance of the Services (or any part thereof).",
+   "start": 78135,
+   "end": 78294,
+   "page": 25,
+   "section": "Courts of Ireland > 15. Modifications",
+   "chunk_id": "shopify_terms::c0143",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for changes, price adjustments, or discontinuing the service.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Liability is broadly excluded for 'any modification, price change, suspension or discontinuance of the Services'.",
+   "precedents": [
+    {
+     "id": "E98",
+     "text": "You agree that we shall not be liable to you or to any third party for any modification, suspension or discontinuance of any part of the Service.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E185",
+     "text": "You agree that any termination of Your access to the Grindr Services or any User Account You may have or portion thereof may be effected without prior notice (except as provided in Section 11.4 below), and You agree that Grindr will not be liable to You or any third party for any such termination and refunds will only be given where expressly provided in this Agreement (including Section 11.5 below).",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E171",
+     "text": "We reserve the right, at Our discretion, to modify, add, or discontinue the Grindr Services or any portion thereof, at any time, for any reason, and without liability to You except as provided in this Section 6.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You cannot make Shopify pay for money you lose if they change prices, pause services, or shut down features.",
+   "what_it_means": "If Shopify raises fees, alters a tool you rely on, or stops working, they will not pay you back for lost sales or damaged business.",
+   "what_you_can_do": "Have a plan for how your business will operate if Shopify experiences downtime or changes a tool you use."
+  },
+  {
+   "id": "F51",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "The Terms of Service will be governed by and interpreted in accordance with the laws of the Province of Ontario and the laws of Canada applicable therein, without regard to principles of conflicts of laws.",
+   "start": 79782,
+   "end": 79987,
+   "page": 25,
+   "section": "Courts of Ireland > 16. General Conditions",
+   "chunk_id": "shopify_terms::c0147",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Specifies Ontario and Canadian law as the governing law of the contract.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The clause establishes that the laws of the Province of Ontario and Canada govern the agreement, which will be foreign law for users outside Ontario and Canada.",
+   "precedents": [
+    {
+     "id": "E47",
+     "text": "These Terms will be governed by California law except for its conflicts of laws principles.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E278",
+     "text": "These Terms shall be governed by the laws of the State of California, without respect to its conflict of laws principles.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "Canadian laws apply to this agreement, even if you live in another country.",
+   "what_it_means": "Any legal questions or conflicts about your account will follow the rules of Ontario, Canada, instead of the laws of your home state or country.",
+   "what_you_can_do": "Keep in mind that consumer laws from your own area might not protect you under this contract."
+  }
+ ],
+ "stats": {
+  "words": 13412,
+  "pages": 27,
+  "chunks": 154,
+  "passages_scanned": 75,
+  "coverage": 0.461,
+  "read_spans": [
+   [
+    1125,
+    1888
+   ],
+   [
+    1889,
+    2607
+   ],
+   [
+    2608,
+    2879
+   ],
+   [
+    2899,
+    3577
+   ],
+   [
+    6017,
+    6385
+   ],
+   [
+    6410,
+    7050
+   ],
+   [
+    10853,
+    11329
+   ],
+   [
+    11330,
+    11531
+   ],
+   [
+    12788,
+    13169
+   ],
+   [
+    15568,
+    15734
+   ],
+   [
+    17005,
+    17176
+   ],
+   [
+    17575,
+    18481
+   ],
+   [
+    18483,
+    19064
+   ],
+   [
+    21850,
+    22413
+   ],
+   [
+    28930,
+    29765
+   ],
+   [
+    30234,
+    30956
+   ],
+   [
+    30957,
+    31834
+   ],
+   [
+    31884,
+    32647
+   ],
+   [
+    32649,
+    33370
+   ],
+   [
+    33371,
+    33961
+   ],
+   [
+    33963,
+    34313
+   ],
+   [
+    34360,
+    34723
+   ],
+   [
+    34745,
+    35440
+   ],
+   [
+    35992,
+    36959
+   ],
+   [
+    36961,
+    37496
+   ],
+   [
+    40489,
+    41162
+   ],
+   [
+    41590,
+    41824
+   ],
+   [
+    41825,
+    42522
+   ],
+   [
+    42542,
+    42997
+   ],
+   [
+    45806,
+    46052
+   ],
+   [
+    48203,
+    48835
+   ],
+   [
+    51130,
+    51869
+   ],
+   [
+    54120,
+    54658
+   ],
+   [
+    54660,
+    55186
+   ],
+   [
+    55188,
+    55854
+   ],
+   [
+    56341,
+    56775
+   ],
+   [
+    56828,
+    57452
+   ],
+   [
+    57453,
+    58065
+   ],
+   [
+    58066,
+    58755
+   ],
+   [
+    58757,
+    59295
+   ],
+   [
+    59296,
+    59846
+   ],
+   [
+    59848,
+    60922
+   ],
+   [
+    60924,
+    61523
+   ],
+   [
+    61525,
+    62326
+   ],
+   [
+    63507,
+    63949
+   ],
+   [
+    63979,
+    64505
+   ],
+   [
+    64507,
+    64890
+   ],
+   [
+    64892,
+    65532
+   ],
+   [
+    65534,
+    65768
+   ],
+   [
+    65786,
+    67094
+   ],
+   [
+    67095,
+    67462
+   ],
+   [
+    68979,
+    69742
+   ],
+   [
+    69777,
+    70558
+   ],
+   [
+    71855,
+    72253
+   ],
+   [
+    72348,
+    72773
+   ],
+   [
+    73985,
+    74563
+   ],
+   [
+    74565,
+    75267
+   ],
+   [
+    75901,
+    76238
+   ],
+   [
+    76259,
+    76686
+   ],
+   [
+    76687,
+    77345
+   ],
+   [
+    77346,
+    78294
+   ],
+   [
+    78320,
+    78790
+   ],
+   [
+    78791,
+    79226
+   ],
+   [
+    79782,
+    80439
+   ],
+   [
+    80440,
+    81012
+   ],
+   [
+    81195,
+    81689
+   ],
+   [
+    83144,
+    83432
+   ]
+  ],
+  "scanner_raw": 54,
+  "verified_exact": 54,
+  "verified_fuzzy": 0,
+  "rejected_quotes": 0,
+  "merged_duplicates": 3,
+  "rejected_examples": [],
+  "not_assessed": 0,
+  "llm_calls": 10,
+  "llm_cached": 0,
+  "seconds": 547.8
+ },
+ "notice": "This report is generated by AI to help you read the terms. It is not legal advice and may miss or misjudge clauses. Every quote is checked against the document; read the original before deciding.",
+ "document_text": "Terms of Service\n\n1. Account Terms\n\n2. Account Activation\n\n3. Shopify Rights\n\n4. Your Responsibilities\n\n5. Payment of Fees and Taxes\n\n6. Confidentiality\n\n7. Limitation of Liability and Indemnification\n\n8. Intellectual Property and Your Materials\n\n9. Additional Services\n\n10. Feedback and Reviews\n\n11. Intellectual Property Infringement\n\n12. Privacy and Data Protection\n\n13. Shopify Contracting Party and Forum\n\n14. Term and Termination\n\n15. Modifications\n\n16. General Conditions\n\nLast updated on: October 20, 2026\n\nWelcome to Shopify! By signing up for a Shopify Account (as defined in Section\n\n1) or by using any Shopify Services (as defined below), you are agreeing to be bound by the following terms and conditions (the \"Terms of Service\").\n\nAs used in these Terms of Service, \"we\", \"us\", \"our\" and \"Shopify\" means the applicable Shopify Contracting Party (as defined in Section 13 below), and \"you\" means the Shopify User (if registering for or using a Shopify Service as an individual), or the business employing the Shopify User (if registering for or using a Shopify Service as a business) and any of its affiliates.\n\nShopify provides a complete commerce platform that enables merchants to unify their commerce activities. Among other features, this platform includes a range of tools for merchants to build and customize online stores, sell in multiple places (including web, mobile, social media, online marketplaces and other online locations (\"Online Services\") and in person (\"POS Services\")), manage products, inventory, payments, fulfillment, shipping, business operations, marketing and advertising, and engage with existing and potential customers. Any such service or services offered by Shopify are referred to in these Terms of Services as the \"Service(s)\". Any new features or tools which are added to the current Services will also be subject to the Terms of Service. You can review the current version of the Terms of Service at any time at https://shopify.com/legal/terms.\n\nYou must read, agree with and accept all of the terms and conditions contained or expressly referenced in these Terms of Service, including Shopify's Acceptable Use Policy (\"AUP\") and Privacy Policy, and, if applicable, the Supplementary Terms of Service for E.U. Merchants (\"EU Terms\"), the Shopify API License and Terms of Use (\"API Terms\") and the Shopify Data Processing Addendum (\"DPA\") before you may sign up for a Shopify Account or use any Shopify Service.\n\nEveryday language summaries are provided for convenience only and appear in bold near each section, but these summaries are not legally binding. Please read the Terms of Service, including any document referred to in these Terms of Service, for the complete picture of your legal requirements. By using Shopify or any Shopify services, you are agreeing to these terms. Be sure to occasionally check back for updates.\n\n1. Account Terms\n\nYou are responsible for your Account, the Materials you upload to the Shopify Service and the operation of your Shopify Store. If you violate Shopify's terms of service we may cancel your service access. If we need to reach you, we will communicate via the Primary Email Address.\n\nTo access and use the Services, you must register for a Shopify account (\"Account\"). To complete your Account registration, you must provide us with your full legal name, business address, phone number, a valid email address, and any other information indicated as required. Shopify may reject your application for an Account, or cancel an existing Account, for any reason, at our sole discretion.\n\nYou must be the older of: (i) 18 years, or (ii) at least the age of majority in the jurisdiction where you reside and from which you use the Services to open an Account.\n\nYou confirm that you are receiving any Services provided by Shopify for the purposes of carrying on a business activity and not for any personal, household or family purpose.\n\nYou acknowledge that Shopify will use the email address you provide on opening an Account or as updated by you from time to time as the primary method for\n\ncommunication with you (\"Primary Email Address\"). You must monitor the Primary Email Address you provide to Shopify and your Primary Email Address must be capable of both sending and receiving messages. Your email communications with Shopify can only be authenticated if they come from your Primary Email Address.\n\nWhere you have opted in to additional communications channels, such as WhatsApp messaging, Shopify may also use those channels to send you communications related to your Account, use of the Services, and other communications you have consented to receive.\n\nYou are responsible for keeping your password secure. Shopify cannot and will not be liable for any loss or damage from your failure to maintain the security of your Account and password. We may request additional security measures at any time and reserve the right to adjust these requirements at our discretion.\n\nTechnical support in respect of the Services is only provided to Shopify Users.\n\nQuestions about the Terms of Service should be sent to Shopify Support.\n\nYou agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Services, or access to the Services without the express written permission by Shopify.\n\nYou agree not to work around, bypass, or circumvent any of the technical limitations of the Services, including to process orders outside Shopify's Checkout, use any tool to enable features or functionalities that are otherwise disabled in the Services, or decompile, disassemble or otherwise reverse engineer the Services.\n\nYou agree not to access the Services or monitor any material or information from the Services using any robot, spider, scraper, or other automated means.\n\nYou understand that your Materials may be transferred unencrypted and involve\n\n(a) transmissions over various networks; and (b) changes to conform and adapt to technical requirements of connecting networks or devices. \"Materials\" means Your Trademarks, copyright content, any products or services you sell through the Services (including description and price), and any photos, images, videos, graphics, written content, audio files, code, information, product reviews, or other business content and data provided or made available by you or on your behalf to Shopify or its affiliates.\n\n2. Account Activation\n\nOnly one person can be the \"Store Owner\", usually the person signing up for the Shopify Service. The Store Owner is responsible for the Account, is bound by these Terms of Service and is responsible for the actions of others accessing the Account. If you sign up on behalf of your employer, your employer is the Store Owner responsible for your Account.\n\nWe automatically create certain accounts for you to accept payments. You are responsible for activating and deactivating these accounts and complying with their terms, which may be with various third parties, including but not limited to PayPal, Apple Pay, Google Payment and Shop Pay. Any domain you purchase through us will automatically renew unless you opt out.\n\n2.1 Store Owner\n\nSubject to Section 2.1.2, the person signing up for the Service by opening an Account will be the contracting party (\"Store Owner\") for the purposes of our Terms of Service and will be the person who is authorized to use any corresponding Account we may provide to the Store Owner in connection with the Service. You are responsible for ensuring that the name of the Store Owner (including the legal name of the company that owns the Store, if applicable) is\n\nclearly visible on the Store's website.\n\nIf you are signing up for the Services on behalf of your employer, your employer will be the Store Owner. If you are signing up for the Services on behalf of your employer, then you must use your employer-issued email address and you represent and warrant that you have the authority to bind your employer to our Terms of Service.\n\nYour Shopify Store can only be associated with one Store Owner. A Store Owner may have multiple Shopify Stores. You agree to use Shopify Checkout for your store. \"Store\" means the online store (whether hosted by Shopify or on a third party website), or any storefront built on top of the Storefront API) or physical retail location(s) associated with the Account.\n\n2.2 Staff Accounts\n\nBased on your Shopify pricing plan, you can create one or more staff accounts (\"Staff Accounts\") allowing other people to access the Account. Each Staff Account must include a full legal name and a valid email account. With Staff Accounts, the Store Owner can set permissions and let other people work in their Account while determining the level of access by Staff Accounts to specific business information (for example, you can limit Staff Account access to sales information on the Reports page or prevent Staff Accounts from changing general store settings).\n\nThe Store Owner is responsible for: (a) ensuring its employees, agents and subcontractors, including via Staff Accounts, comply with these Terms of Service; and (b) any breach of these Terms of Service by the Store Owner's employees, agents or subcontractors. The Store Owner acknowledges and agrees that Store Owner will be responsible for the performance of all of its obligations under the Agreement, regardless of whether it sublicenses or subcontracts any such obligations to any third party, including but not limited to any affiliates or subsidiaries of Store Owner.\n\nThe Store Owner and the users under Staff Accounts are each referred to as a \"Shopify User\".\n\n2.3 PayPal Express Checkout and Shopify Payments Accounts Upon completion of sign up for the Service, Shopify will create a PayPal Express Checkout account on your behalf, using your Primary Email Address. Depending on your location, Shopify may also create a Shopify Payments account on your behalf.\n\nYou acknowledge that PayPal Express Checkout and/or Shopify Payments will be your default payments gateway(s) and that it is your sole responsibility as the Store Owner to activate and maintain these accounts. If you do not wish to keep either of the payment accounts active, it is your responsibility to deactivate them. For the avoidance of doubt, PayPal Express Checkout is a Third Party Service, as defined in Section 9.9 of these Terms of Service.\n\n2.4 Shop Pay\n\nUpon completion of sign up for the Service, if you have been enrolled in Shopify Payments, Shop Pay will automatically appear as an accelerated checkout option on your checkout page. If you do not wish for Shop Pay to appear on your Store, it is your responsibility to remove it by managing your accelerated checkouts in your Shopify administrative console.\n\nIf your customers have enabled Shop Pay, customers may purchase goods and services from your Shopify Store using Shop Pay.\n\nBy using Shop Pay on your Shopify Store, you agree to be bound by the Shop Pay Merchant Terms of Service, as they may be amended by Shopify from time to time.\n\nIf Shopify amends the Shop Pay Merchant Terms of Service, amendments are effective as of the date of posting. Your continued use of Shop Pay on your Store after the amended Shop Pay Merchant Terms of Service are posted constitutes your agreement to, and acceptance of, the amended Shop Pay Merchant Terms of Service. If you do not agree to any changes to the Shop Pay Merchant Terms of Service, it is your responsibility to remove Shop Pay by managing your accelerated checkouts in your Shopify administrative console.\n\n2.5 Apple Pay for Safari Account\n\nUpon completion of sign up for the Service, Shopify will create an Apple Pay for Safari (\"Apple Pay\") account on your behalf, using the URL(s) and business name associated with your Account. Depending on your location, Shopify may activate your Apple Pay account on your behalf, otherwise you will be required to activate your Apple Pay account within your Account admin. If you do not wish to keep your Apple Pay account active, it is your responsibility to deactivate it.\n\nFor the avoidance of doubt, Apple Pay is a Third Party Service, as defined in Section 9.9 of these Terms of Service.\n\nIf you use an Apple Pay supported payment gateway and your customers have enabled Apple Pay on their device, customers may purchase goods and services from your Store using Apple Pay.\n\nBy using Apple Pay on your Store, you are agreeing to be bound by the Apple Pay Platform Web Merchant Terms and Conditions, as they may be amended by Apple from time to time. If Apple amends the Apple Pay Platform Web Merchant Terms and Conditions, the amended and restated version will be posted here:\n\nhttps://shopify.com/legal/apple-pay. Such amendments to the Apple Pay Platform Web Merchant Terms are effective as of the date of posting. Your continued use of Apple Pay on your Store after the amended Apple Pay Platform Web Merchant Terms are posted constitutes your agreement to, and acceptance of, the amended Apple Pay Platform Web Merchant Terms. If you do not agree to any changes to the Apple Pay Platform Web Merchant Terms, de-activate your Apple Pay account and do not continue to use Apple Pay on your Store.\n\n2.6 Google Pay\n\nUpon completion of sign up for the Service, if you have been enrolled in Shopify Payments, Shopify will also create a Google Pay account on your behalf. If you do not wish to keep your Google Pay account active, it is your responsibility to deactivate it. For the avoidance of doubt, Google Pay is a Third Party Service, as defined in Section 9.9 of these Terms of Service.\n\nIf you use a Google Pay supported payment gateway and your customers have enabled Google Pay, customers may purchase goods and services from your Store using Google Pay.\n\nBy using Google Pay on your Store, you are agreeing to be bound by the Google Pay API Terms of Service, as they may be amended by Google from time to time. If Google amends the Google Pay API Terms of Service, the amended and restated version will be posted here:\n\nhttps://payments.developers.google.com/terms/sellertos. Such amendments to the Google Pay API Terms of Service are effective as of the date of posting. Your continued use of Google Pay on your Store after the amended Google Pay API Terms of Service are posted constitutes your agreement to, and acceptance of, the amended Google Pay API Terms of Service. If you do not agree to any changes to the Google Pay API Terms of Service, deactivate your Google Pay account and do not continue to use Google Pay on your Store.\n\n2.7 Meta Pay\n\nUpon completion of sign up for the Service, if you have been enrolled in Shopify Payments, Shopify will also create a Meta Pay account on your behalf. If you do not wish to keep your Meta Pay account active, it is your responsibility to deactivate it. For the avoidance of doubt, Meta Pay is a Third Party Service, as defined in Section 9.9 of these Terms of Service.\n\nIf you use a Meta Pay supported payment gateway and your customers have enabled Meta Pay, customers may purchase goods and services from your Store using Meta Pay.\n\nBy using Meta Pay on your Store, you are agreeing to be bound by the Meta Pay Merchant Terms and Conditions, as they may be amended by Meta from time to time.\n\nIf Meta amends the Meta Pay Merchant Terms and Conditions, such amendments will be effective as of the date of posting by Meta. Your continued use of Meta Pay on your Store after the amended Meta Pay Merchant Terms and Conditions are posted constitutes your agreement to, and acceptance of, the amended Meta Pay Merchant Terms and Conditions. If you do not agree to any changes to the Meta Pay Merchant Terms and Conditions, de-activate your Meta Pay account and do not continue to use Meta Pay on your Store.\n\n2.8 Amazon Pay\n\nUpon completion of sign up for the Service, if you have been enrolled in Shopify Payments and you have enabled Amazon Pay within your Shopify Admin, Shopify will also create an Amazon Pay account on your behalf. If you do not wish to keep your Amazon Pay account active, it is your responsibility to deactivate it. For the avoidance of doubt, Amazon Pay is a Third Party Service, as defined in Section 9.9 of these Terms of Service.\n\nIf you use an Amazon Pay supported payment gateway and your customers have enabled Amazon Pay, customers may purchase goods and services from your Store using Amazon Pay.\n\nBy using Amazon Pay on your Store, you are agreeing to be bound by the Amazon Payments, Inc. Customer Agreement, as it may be amended by Amazon from time to time. If Amazon amends the Amazon Payments, Inc. Customer Agreement, the amended and restated version will be posted here: Amazon Payments, Inc. Customer Agreement. Such amendments to the Amazon Payments, Inc. Customer Agreement are effective as of the date of posting. Your continued use of Amazon Pay on your Store after the amended Amazon Payments, Inc. Customer Agreement is posted constitutes your agreement to, and acceptance of, the amended Amazon Payments, Inc. Customer Agreement. If you do not agree to any changes to the Amazon Payments, Inc. Customer Agreement, deactivate your Amazon Pay account and do not continue to use Amazon Pay on your Store.\n\n2.9 Domain Names\n\nUpon purchasing a domain name through Shopify, domain registration will be preset to automatically renew each year so long as your Shopify Account remains active, unless you do not have a valid payment method associated with your Account. You acknowledge that it is your sole responsibility to deactivate the auto-renewal function should you choose to do so.\n\n3. Shopify Rights\n\nShopify has the right to control who we make our Services available to and we can modify them at any time. We also have the right to refuse or remove\n\nMaterials from any part of the Services, including your Store. We may offer our services to your competitors, but we will never share your confidential information with them in doing so. In the event of an ownership dispute over a Shopify Account, we can freeze a Shopify Account or transfer it to the rightful owner, as determined by us.\n\nThe Services have a range of features and functionalities. Not all Services or features will be available to all Merchants at all times and we are under no obligation to make any Services or features available in any jurisdiction.\n\nExcept where prohibited in these Terms of Service or by applicable law, we reserve the right to modify the Services or any part thereof for any reason, without notice and at any time.\n\nIt is in Shopify's sole discretion to refuse or remove any Materials from any part of the Services, including if we determine in our sole discretion that the goods or services that you offer through the Services, or the Materials uploaded or posted to the Services, violate our AUP or these Terms of Service.\n\nVerbal or written abuse of any kind (including threats of abuse or retribution) of any Shopify employee, member, or officer will result in immediate Account termination.\n\nWe reserve the right to provide our Services to your competitors and make no promise of exclusivity. You further acknowledge and agree that Shopify employees and contractors may also be Shopify customers or merchants and that they may compete with you, although they may not use your Confidential Information (as defined in Section 6) in doing so.\n\nIn the event of a dispute regarding Account ownership, we reserve the right to request documentation to determine or confirm Account ownership. Documentation may include, but is not limited to, a scanned copy of your business license, government issued photo ID, the last four digits of the credit card on file, or confirmation of your status as an employee of an entity.\n\nShopify reserves the right to determine, in our sole discretion, rightful Account ownership and transfer an Account to the rightful Store Owner. If we are unable to reasonably determine the rightful Store Owner, without prejudice to our other rights and remedies, Shopify reserves the right to temporarily suspend or disable an Account until resolution has been determined between the disputing parties.\n\n4. Your Responsibilities\n\nYou are responsible for your Shopify Store, the goods or services you sell, and your relationship with your customers, not us. If you access the Shopify API, your use of the Shopify API is subject to the API Terms.\n\nYou acknowledge and agree to provide public-facing contact information, terms of service, a refund policy, and shipping policies (including order fulfilment timelines) on your Shopify Store. Public-facing contact information should include your name, address, telephone number, and email address. You should inform your customers if you use a third-party supplier.\n\nYou acknowledge and agree that the Services are not a marketplace, and any\n\ncontract of sale made through the Services is directly and only between you and the customer. You are the seller or merchant of record for all sales through the Services. You are responsible for the creation and operation of your Shopify Store, your Materials, the goods and services that you may sell through the Services, and all aspects of the transactions between you and your customer(s).\n\nThis includes, but is not limited to, authorizing the charge to the customer in respect of the customer's purchase, determining and collecting taxes, refunds, returns, fulfilling any sales or customer service, fraudulent transactions, required legal disclosures, regulatory compliance, alleged or actual violation of applicable laws (including but not limited to consumer protection laws in any jurisdiction where you offer products or services for sale), or your breach of these Terms of Service. You are responsible for your Store, your Materials (including any Materials you create using Shopify's services and tools), and the goods and services you sell through the Services. For the avoidance of doubt, Shopify is not the seller or merchant of record and has no responsibility for your Store, your Materials, the goods or services you may sell through the Services, or any aspect of the transaction between you and your customer(s).\n\nYou represent and warrant that you will comply with all applicable laws, rules, regulations, and rights of third parties in your use of any of the Service and your performance of obligations under the Terms of Service.\n\nThe API Terms govern your access to and use of the Shopify API (as defined therein). You are solely responsible for the activity that occurs using your API Credentials (as defined in the API Terms) and for keeping your API Credentials secure.\n\nYou agree to use Shopify Checkout for any sales associated with your online store. \"Shopify Checkout\" means Shopify's checkout experience that allows Customers to enter their shipping information and payment details after adding item(s) to their cart and before placing an order, including checkouts that occur through the Shopify Checkout API.\n\n5. Payment of Fees and Taxes\n\nA valid payment method (such as a credit card) must remain on file to pay all service fees, including the subscription, transaction and additional fees required for all stores. You will be billed for your Subscription Fees every 30 days. Any Transaction Fees or Additional Fees will be charged to your payment method. If we are unable to process payment of Fees using your payment method, we may make subsequent attempts to process payment of Fees using your payment method. If payment of Fees is unsuccessful within 28 days of our initial attempt to process payment, Shopify may freeze your store. You are responsible for all taxes relating to your Store or use of the Services. You may be required to remit Taxes to Shopify or to self-remit to your local taxing authority. No refunds.\n\nYou will pay the Fees applicable to your subscription to Online Service and/or POS Services (\"Subscription Fees\") and any other applicable fees, including but not limited to applicable fees relating to the value of sales made through your Store when using all payment providers other than Shopify Payments (\"Transaction Fees\"), and any fees relating to your purchase or use of any products or services such as Shopify Payments, POS Equipment, shipping, apps, Themes, domain names, Shopify App Store, or Third Party Services (\"Additional Fees\"). Together,\n\nthe Subscription Fees, Transaction Fees and the Additional Fees are referred to as the \"Fees\".\n\nYou must keep a valid payment method on file with us to pay for all incurred and recurring Fees. Shopify will charge applicable Fees to any valid payment method that you authorize (\"Authorized Payment Method\"), and Shopify will continue to charge the Authorized Payment Method for applicable Fees until the Services are terminated, and any and all outstanding Fees have been paid in full. Unless otherwise indicated, all Fees and other charges are in U.S. dollars, and all payments will be in U.S. currency.\n\nSubscription Fees are paid in advance and will be billed in 30 day intervals (each such date, a \"Billing Date\"). Transaction Fees and Additional Fees will be charged from time to time at Shopify's discretion. You will be charged on each Billing Date for all outstanding Fees that have not previously been charged.\n\nFees will appear on an invoice, which will be sent to the Store Owner via the Primary Email Address provided. As well, an invoice will appear on the Account page of your Store's administrative console. Users have approximately two weeks to bring up and settle any issues with the billing of Subscription Fees.\n\nIf we are not able to process payment of Fees using an Authorized Payment Method, we may make subsequent attempts to process payment using any Authorized Payment Method. If we are unable to successfully process payment of Fees using an Authorized Payment Method within 28 days of our initial attempt, we may suspend and revoke access to your Account and the Services. Your Account will be reactivated upon your payment of any outstanding Fees, plus the Fees applicable to your next billing cycle. You may not be able to access your Account or your storefront during any period of suspension. If the outstanding Fees remain unpaid for 60 days following the date of suspension, Shopify reserves the right to terminate your Account in accordance with Section 14.\n\nAll Fees are exclusive of applicable federal, provincial, state, local or other governmental sales, goods and services (including Goods and Sales Tax under the Goods and Services Tax Act, Chapter 117A of Singapore), harmonized or other taxes, fees or charges now in force or enacted in the future (\"Taxes\").\n\nYou are responsible for all applicable Taxes that arise from or as a result of your subscription to or purchase of Shopify's products and services. To the extent that Shopify charges these Taxes, they are calculated using the tax rates that apply based on the billing address you provide to us. Such amounts are in addition to the Fees for such products and services and will be billed to your Authorized Payment Method. If you are exempt from payment of such Taxes, you must provide us with evidence of your exemption, which in some jurisdictions includes an original certificate that satisfies applicable legal requirements attesting to tax-exempt status. Tax exemption will only apply from and after the date we receive evidence satisfactory to Shopify of your exemption. If you are not charged Taxes by Shopify, you are responsible for determining if Taxes are payable, and if so, self-remitting Taxes to the appropriate tax authorities in your jurisdiction.\n\nFor the avoidance of doubt, all sums payable by you to Shopify under these Terms of Service will be paid free and clear of any deductions or withholdings whatsoever. Other than Taxes charged by Shopify to you and remitted to the appropriate tax authorities on your behalf, any deductions or withholdings that\n\nare required by law will be borne by you and paid separately to the relevant taxation authority. Shopify will be entitled to charge the full amount of Fees stipulated under these Terms of Service to your Authorized Payment Method ignoring any such deduction or withholding that may be required.\n\nYou are solely responsible for determining, collecting, withholding, reporting, and remitting applicable taxes, duties, fees, surcharges and additional charges that arise from or as a result of any sale on your Shopify Store or your use of the Services. The Services are not a marketplace. Any contract of sale made through the Services is directly between you and the customer.\n\nYou must maintain an accurate location in the administrative console of your Shopify Store. If you change jurisdictions you must promptly update your location in the administrative console.\n\nShopify does not provide refunds.\n\nYour access to and use of any tax-related tools that Shopify offers to you (\"Shopify Tax\") is subject to the Shopify Tax Terms of Service.\n\n6. Confidentiality\n\nBoth you and Shopify agree to use the Confidential Information of the other only to perform the obligations in these Terms of Service. Confidential Information must be protected and respected.\n\n\"Confidential Information\" will include, but will not be limited to, any and all information associated with a party's business and not publicly known, including specific business information, technical processes and formulas, software, customer lists, prospective customer lists, names, addresses and other information regarding customers and prospective customers, product designs, sales, costs (including any relevant processing fees), price lists, and other unpublished financial information, business plans and marketing data, and any other confidential and proprietary information, whether or not marked as confidential or proprietary. Shopify's Confidential Information includes all information that you receive relating to us, or to the Services, that is not known to the general public including information related to our security program and practices.\n\nEach party agrees to use the other party's Confidential Information solely as necessary for performing its obligations under these Terms of Service and in accordance with any other obligations in these Terms of Service including this Section 6. Each party agrees that it will take all reasonable steps, at least substantially equivalent to the steps it takes to protect its own proprietary information, to prevent the duplication, disclosure or use of any such Confidential Information, other than (i) by or to its employees, agents and subcontractors who must have access to such Confidential Information to perform such party's obligations hereunder, who each will treat such Confidential Information as provided herein, and who are each subject to obligations of confidentiality to such party that are at least as stringent as those contained herein; or (ii) as required by any law, regulation, or order of any court of proper jurisdiction over the parties and the subject matter contained in these Terms of Service, provided that, if legally permitted, the receiving party will give the disclosing party prompt written notice and use commercially reasonable\n\nefforts to ensure that such disclosure is accorded confidential treatment.\n\nConfidential Information will not include any information that the receiving party can prove: (A) was already in the public domain, or was already known by or in the possession of the receiving party, at the time of disclosure of such information; (B) is independently developed by the receiving party without use of or reference to the other party's Confidential Information, and without breaching any provisions of these Terms of Service; or (C) is thereafter rightly obtained by the receiving party from a source other than the disclosing party without breaching any provision of these Terms of Service.\n\n7. Limitation of Liability and Indemnification\n\nWe are not responsible for damages or lawsuits that arise if you break the law, breach this agreement or go against the rights of a third party. The Service is provided on an \"as is\" and \"as available\" basis. We provide no warranties and our liability is limited in the event of errors or interruptions.\n\nYou expressly understand and agree that, to the extent permitted by applicable laws, Shopify and its suppliers will not be liable for any direct, indirect, incidental, special, consequential or exemplary damages, including but not limited to, damages for loss of profits, goodwill, use, data or other intangible losses arising out of or relating to the use of or inability to use the Service or these Terms of Service (however arising, including negligence).\n\nYou agree to indemnify and hold us and (as applicable) our parent, subsidiaries, affiliates, Shopify partners, officers, directors, agents, employees, and suppliers harmless from any claim or demand, including reasonable attorneys' fees, made by any third party due to or arising out of (a) your breach of these Terms of Service or the documents it incorporates by reference (including the AUP); (b) or your violation of any law or the rights of a third party; or (c) any aspect of the transaction between you and your Customer, including but not limited to refunds, fraudulent transactions, alleged or actual violation of applicable laws (including but not limited to Federal and State consumer protection laws), or your breach of the Terms of Service.\n\nYou will be responsible for any breach of the Terms of Service by your affiliates, agents or subcontractors and will be liable as if it were your own breach.\n\nYour use of the Services is at your sole risk. The Services are provided on an \"as is\" and \"as available\" basis without any warranty or condition, express, implied or statutory.\n\nShopify does not warrant that the Services will be uninterrupted, timely, secure, or error-free.\n\nShopify does not warrant that the results that may be obtained from the use of the Services will be accurate or reliable.\n\nShopify is not responsible for any of your tax obligations or liabilities related to the use of Shopify's Services.\n\nShopify does not warrant that the quality of any products, services, information, or other materials purchased or obtained by you through the Services will meet your expectations, or that any errors in the Services will be corrected.\n\n8. Intellectual Property and Your Materials\n\nAnything you upload remains yours (if it was yours) and is your responsibility, but Shopify can use and publish the things you upload. Anything uploaded to Shopify remains the property and responsibility of its initial owner. However,\n\nShopify will receive a license of materials published through our platform that we may use to operate and promote our Services.\n\n8.1 Your Materials\n\nWe do not take ownership of the Materials that you provide to Shopify; however, we do require a license to your Materials. You hereby grant Shopify a non-exclusive, transferable, sub-licensable, royalty-free, worldwide right and license to host, use, distribute, expose, modify, run, copy, store, publicly perform, communicate to the public (including by telecommunication), broadcast, reproduce, make available, display, and translate, and create derivative works of your Materials. We may, for example, use our rights under this license to operate, provide, evaluate, enhance, improve, and promote the Services and to perform our obligations and exercise our rights under the Terms of Service. As part of providing the Services, Shopify may list, combine, feature, and promote your Materials, Store, and Your Trademarks in any channel operated by Shopify or Shopify partners. You represent, warrant, and agree that you have all necessary\n\n(a) rights in the Materials to grant this license, and (b) rights and consents to make available to Shopify to use or process any Materials or information collected from or about an individual associated with such Materials that is subject to protection under applicable data privacy laws or regulations.\n\nYou irrevocably waive any and all moral rights you may have in the Materials in favour of Shopify and agree that this waiver may be invoked by anyone who obtains rights in the materials through Shopify, including anyone to whom Shopify may transfer or grant (including by way of license or sublicense) any rights in the Materials.\n\nIf you owned the Materials before providing them to Shopify then, despite uploading them to your Shopify Store they remain yours, subject to any rights or licenses granted in the Terms of Service or elsewhere. You can remove your Shopify Store at any time by deleting your Account. Removing your Shopify Store does not terminate any rights or licenses granted to the Materials that Shopify requires to exercise any rights or perform any obligations that arose during the Term.\n\nYou agree that Shopify can, at any time, review and delete any or all of the Materials submitted to the Services, although Shopify is not obligated to do so.\n\nYou grant Shopify a non-exclusive, transferable, sub-licensable, royalty-free, worldwide right and license to use the names, trademarks, service marks and logos associated with your Store (\"Your Trademarks\") to operate, provide, and promote the Services and to perform our obligations and exercise our rights under the Terms of Service. This license will survive any termination of the Terms of Service solely to the extent that Shopify requires the license to exercise any rights or perform any obligations that arose during the Term.\n\n8.2 Shopify Intellectual Property\n\nYou agree that you may not use any trademarks, logos, or service marks of Shopify, whether registered or unregistered, including but not limited to the word mark SHOPIFY, the word mark SHOP, the word mark SHOP PAY, and the \"S\" and shopping bag design mark (\"Shopify Trademarks\") unless you are authorized to do so by Shopify in writing. You agree not to use or adopt any marks that may be considered confusing with the Shopify Trademarks. You agree that any variations or misspellings of the Shopify Trademarks would be considered confusing with the Shopify Trademarks.\n\nYou agree not to purchase, register, or use search engine or other pay-per-click keywords (such as Google Ads), trademarks, email addresses, social media names,\n\nor domain names (including without limitation top-level domains, sub-domains, and page URLs) that use or include Shopify or Shopify Trademarks or that use or include any terms that may be confusing with the Shopify Trademarks.\n\nYou acknowledge and agree that the Terms of Service do not give you any right to implement Shopify patents.\n\n9. Additional Services\n\n9.1 Scope\n\nShopify may make available certain services, products, applications and tools, in addition to the Services, including but not limited to, Shopify Payments, Shopify Capital, Shopify Shipping, point-of-sale (POS) services and equipment, and the services outlined in this Section 9 (collectively, \"Additional Services\"). Your use of, and access to, any Additional Services is subject to these Terms or, in some cases, may be subject to additional and separate fees, terms, and policies (the \"Additional Service Terms\").\n\n9.2 Enhanced Services\n\nEnhanced Services are powered by Shopify Network Intelligence, which securely uses your customer data alongside data from other merchants and from Shopify to protect, grow, and improve your business. When you receive Shopify Enhanced Services, you should ensure you meet privacy requirements wherever you do business - check out our tools to help with that or visit the Shopify Help Center to learn more. You have a choice over how your customer data is used by Shopify for Enhanced Services and you can disable Shopify Network Intelligence anytime in Settings > Customer Privacy.\n\nCertain Additional Services help protect, grow, and improve your business and the businesses of other Shopify merchants through enhanced features that incorporate data and information from customer interactions with Your Store, with other Merchants, and with Shopify, such as advanced product and Store customization, analytics, and advertising services (the \"Enhanced Services\").\n\nYou may disable the setting that powers Enhanced Services (\"Shopify Network Intelligence\") here, which prevents us from using additional customer Personal Data for Enhanced Services going forward. A list of Shopify apps and features that require Shopify Network Intelligence to be enabled is available here and may be updated from time to time.\n\nTo provide the Enhanced Services, Shopify can use Personal Data from your customers' interactions and transactions with Your Store, with other Merchants, and with Shopify.\n\nFurther, when Shopify provides the Enhanced Services to help grow and improve your business and the businesses of other Shopify merchants by placing or delivering advertising for stores and products based on customer Personal Data from interactions with Your Store, with other Merchants and with Shopify, this may constitute a \"share\" or \"targeted advertising\" under privacy laws in certain US states, for which you must provide your customers residing in those jurisdictions with a right to opt-out. This may also trigger additional obligations if you are based in the EEA or UK or when you interact with customers in the EEA or UK, as set forth in Appendix E of our Data Processing Addendum.\n\nYou agree, represent, and warrant that if you receive Enhanced Services from Shopify, you will comply with all requirements that apply to your customer Personal Data under Applicable Data Protection Law and as set forth in Appendix\n\nE of our Data Processing Addendum.\n\nIf you receive Enhanced Services, you are required to include a link to Shopify's Consumer Privacy Policy in your privacy policy, and to post a link to your privacy policy prominently in your Store. The content of your terms of service and privacy policy must also (i) disclose that your Store is hosted by Shopify, and Shopify collects and processes your customers' Personal Data, for purposes including but not limited to, providing the Enhanced Services, (ii) include notice that information submitted by customers to the Store(s) will be shared with Shopify as well as third parties that may be located in other countries, in order to provide services to such users, including but not limited to the Enhanced Services, and (iii) include a link to the method by which customers may opt out or object to Shopify processing their data for certain use cases, depending on their jurisdiction here.\n\n9.3 POS Services\n\nIf you use our POS Services, you must use the same payment processor that you use for the Online Services. You can cancel your POS Services at any time and still keep your Online Services active. While we take data security very seriously, we can't guarantee that all transmissions using the POS Equipment are 100% secure. All transactions transmitted using the POS Equipment are at your own risk. Remember that the POS equipment is purchased, not leased. Our POS Equipment return policy applies to all POS equipment, except Chip & Swipe Reader, Swipe (Audio Jack) and physical gift cards In addition to the terms applicable to Services generally, the following terms apply to your access and use of the POS Services. The POS Services include the Shopify POS software (\"POS Software\"), the Shopify POS website, located at https://shopify.com/pos, programs, documentation, apps, tools, internet-based services and components, Shopify's POS hardware (\"POS Equipment\") and any updates thereto provided to you by Shopify.\n\nAccess to and use of the POS Services requires that you have an active and valid Account.\n\nIf your POS Services are enabled with Shopify Payments, you cannot concurrently use any other payment processing service. The payment gateway used for your POS Services must be the same as that used for your Online Services, if applicable.\n\nYou can terminate your POS Services without terminating your Account or any other Services you subscribe to, and in such case, you will continue to be billed, and will pay for, the Services (other than the terminated POS Services).\n\nYou agree to use the POS Services in accordance with all procedures that may be provided by Shopify from time to time.\n\nWhile the POS Services use encryption technology, and the law generally prohibits third parties from monitoring transmission, we cannot guarantee security with respect to the connection to the POS Services, and we will not be liable for any unauthorized access to or use of data transmitted via the POS Services.\n\nPOS Equipment is purchased, and not leased. Purchase of the POS Equipment is subject to the POS Equipment Agreement, POS Equipment Agreement and Return Policy, applicable to your country. Upon payment by you for the POS Equipment, and confirmation to you of shipment of the POS equipment, you will acquire ownership of and title to the hardware components of the POS Equipment, and you will be licensed to access and use all POS Software installed in the POS Equipment (and any updates thereto), on a limited, non-exclusive, revocable, non-sublicensable, non-transferable basis, solely for the purposes of using the\n\nPOS Services. Returns and refunds are not available for the Chip & Swipe Reader, Swipe (Audio Jack) and physical gift cards purchased from the Shopify Hardware Store.\n\nThe Fees for POS Services will be determined based on the number of locations at which you are using the POS Services. Locations are defined by business address and are used for associating orders with a specific business address. Locations are added through the Shopify web administrative console associated with your Account. The number of locations using POS Services will also be detected by us and billed accordingly as part of your regular billing cycle. In the event of any discrepancy between the number of locations added by you through the Shopify web administrative console and the number of locations detected by Shopify, the number of locations detected by Shopify will be deemed to be correct.\n\n9.4 Shopify Shipping\n\nIf you use Shopify Shipping, you must comply with the Shopify Shipping Terms of Service.\n\nYou can purchase shipping labels from within your Shopify administrative console (\"Shopify Shipping\") for delivery of goods purchased from you. Your use of Shopify Shipping is subject to the Shopify Shipping Terms of Service.\n\n9.5 SMS Messaging\n\nWhen you use our SMS Services, you have to comply with our terms, the acceptable use policies of the SMS providers, and the law.\n\nThe Services allow you to send certain communications to your customers by short message service (SMS) messaging, including order confirmation and marketing messages (the \"SMS Services\"). You will only use the SMS Services in compliance with these Terms of Service and the laws of the jurisdiction from which you send messages and in which your messages are received. The SMS Services use third party providers, and your use is subject to Twilio's Acceptable Use Policy, which may be amended from time to time.\n\n9.6 Theme Store\n\nYou can purchase our Themes to use for one Store at a time. You are free to modify our Themes, but do not infringe upon the intellectual property rights of others, including the designer. For Theme-related problems, contact the designer. Note that Themes may disappear over time and are subject to change.\n\nYou may establish the appearance of your Shopify Store with a design template from Shopify's Theme Store (a \"Theme\"). If you download a Theme, you are licensed to use it for a single Store only. You are free to transfer a Theme to a second one of your own Stores if you close your first Store. To initiate a transfer of a Theme to a second one of your Stores, please contact Shopify Support. You are not permitted to transfer or sell a Theme to any other person's Store on Shopify or elsewhere. Multiple Stores require multiple downloads and each download is subject to the applicable fee. Shopify gives no assurance that a particular Theme will remain available for additional downloads.\n\nYou may modify the Theme to suit your Store. Shopify may add or modify the footer in a Theme that refers to Shopify at its discretion. Shopify may modify the Theme where it contains, in our sole discretion, an element that violates\n\nthe Shopify AUP or other provisions of the Terms of Service, even if you received the Theme in that condition. Shopify may modify the Theme to reflect technical changes and updates as required.\n\nThe intellectual property rights of the Theme remain the property of the designer. If you exceed the rights granted by your purchase of a Theme, the designer may take legal action against you, and, without prejudice to our other rights or remedies, Shopify may take administrative action such as modifying your Store or closing your Store.\n\nTechnical support for a Theme is the responsibility of the designer, and Shopify accepts no responsibility to provide such support. Shopify may be able to help you contact the designer.\n\nIt is the responsibility of the user, and not Shopify, to ensure that the installation of a new theme does not overwrite or damage the current or preexisting theme, or UI, of the user.\n\n9.7 Shopify Email\n\nBy using the Email Services, you agree that Shopify may use certain tools to ensure the content of the emails sent through the service is safe and compliant with our policies.\n\nYou may generate or send email from your Account using the Shopify email services (the \"Email Services\"). In addition to the terms applicable to the Services generally (including Shopify's Acceptable Use Policy, and Privacy Policy), the following terms apply to your access and use of the Email Services:\n\nShopify employs certain controls to scan the content of emails you deliver using the Email Services prior to delivery (\"Content Scanning\"). Such Content Scanning is intended to limit spam, phishing, or other malicious content that contravenes these Terms of Service, or Shopify's Acceptable Use Policy (collectively, \"Threats\"). By using the Email Services, you explicitly grant Shopify the right to employ such Content Scanning. Shopify does not warrant that the Email Services will be free from Threats, and each Shopify merchant is responsible for all content generated by their respective Stores.\n\nBY GENERATING OR SENDING EMAIL THROUGH THE EMAIL SERVICES, YOU AGREE TO COMPLY WITH THE FOLLOWING REQUIREMENTS (THE \"EMAIL SERVICES REQUIREMENTS\"). SHOPIFY, OR ITS THIRD PARTY PROVIDERS, MAY SUSPEND OR TERMINATE YOUR ACCESS TO AND USE OF THE EMAIL SERVICES IF YOU DO NOT COMPLY WITH THE EMAIL SERVICES REQUIREMENTS.\n\nYour use of the Email Services must comply with all applicable laws. Examples of applicable laws include laws relating to spam or unsolicited commercial email (\"UCE\"), privacy, security, obscenity, defamation, intellectual property, pornography, terrorism, homeland security, gambling, child protection, and other applicable laws. It is your responsibility to know and understand the laws applicable to your use of the Email Services and the emails you generate or send through the Email Services.\n\nYour use of the Email Services must comply with Shopify's Privacy Policy. It is your responsibility to read and understand the Privacy Policy applicable to your use of the Email Services and the emails you generate or send through the Email Services.\n\nYour use of the Email Services must follow all applicable guidelines established by Shopify. The guidelines below are examples of practices that may violate the Email Services Requirements when generating, or sending emails through the Email Services:\n\nusing non-permission based email lists (i.e., lists in which each recipient has not explicitly granted permission to receive emails from you by affirmatively\n\nopting-in to receive those emails);\n\nusing purchased or rented email lists;\n\nusing third party email addresses, domain names, or mail servers without proper permission;\n\nsending emails to non-specific addresses (e.g., webmaster@domain.com or info@domain.com);\n\nsending emails that result in an unacceptable number of spam or UCE complaints (even if the emails themselves are not actually spam or UCE);\n\nfailing to include a working \"unsubscribe\" link in each email that allows the recipient to remove themselves from your mailing list;\n\nfailing to comply with any request from a recipient to be removed from your mailing list within 10 days of receipt of the request;\n\nfailing to include in each email a link to the then-current privacy policy applicable to that email;\n\ndisguising the origin or subject matter of any email or falsifying or manipulating the originating email address, subject line, headers, or transmission path information for any email;\n\nfailing to include in each email your valid physical mailing address or a link to that information; or including \"junk mail,\" \"chain letters,\" \"pyramid schemes,\" incentives (e.g., coupons, discounts, awards, or other incentives) or other material in any email that encourages a recipient to forward the Email to another recipient.\n\nIf you or a customer knows of or suspects any violations of the Email Services Requirements, please visit Shopify's Help Center. Shopify will determine compliance with the Email Services Requirements in its discretion.\n\nShopify's Email Services utilize Third Party Providers, including SendGrid (a Twilio Company). Your use of the Email Services is subject to Twilio's Acceptable Use Policy.\n\n9.8 Shop\n\nShop is a sales channel that is only available to Eligible Merchants and will display Materials from your Shopify Store. If you do not wish for your Materials to be available in Shop, it is your responsibility to manage or deactivate this Service.\n\nShop is a Shopify application that is available to Eligible Merchants (defined below) (\"Shop\", more details here) to engage with customers that use Shop (each, a \"Shop User\"). Shop Users' use of Shop is subject to Shopify's Consumer Terms of Service and Consumer Privacy Policy.\n\nYour use of Shop is deemed to be a part of the Services, and all terms applicable to the Services apply. Without limiting the generality of the preceding sentence, and subject to these Terms of Service and all applicable guidelines and policies, Shopify reserves the right to refuse a Merchant access to or use of all or part of the Shop for any reason and at any time without prior notice. Only those Merchants who meet all merchant requirements and do not sell any prohibited products, as outlined in the Shop Merchant Guidelines (as may be amended from time to time), are eligible to access and use the Shop Services (\"Eligible Merchants\").\n\nWe may display your Materials, including product or service listings, Your Trademarks and any other content, data, or information from your Shopify Store on Shop. While Shop enables Shop Users to shop natively, the transaction is completed on your Shopify Store. For clarity and avoidance of doubt, Section 7 (Limitation of Liability and Indemnification) and Section 8 (Intellectual\n\nProperty) apply to the use of your Materials on Shop and your responsibility for your Materials and purchases made through your Shopify Store.\n\nYour Materials and your use of Shop must comply at all times with our Shop App Merchant Guidelines, these Terms of Service, the Additional Terms, all other applicable policies and guidelines, and applicable law.\n\nAs in other areas of the Service, Shopify is not obligated to intervene in any dispute arising between you and your customers (including Shop Users).\n\nFor more information about how we display content on Shop, see our Shop App help documentation.\n\nIf you do not wish for your Materials to be available in Shop, it is your responsibility to manage or deactivate this Service. If you have the Shop merchant channel installed, please see instructions here. If you do not yet have the Shop merchant channel installed on your Shopify Store, install it here. If the Shop merchant channel is not currently supported in your country, please contact support to remove your Materials from Shop.\n\nShop Users who purchase from your Shopify Store are able to view, manage, and track orders from your Shopify Store in Shop. You authorize Shopify to connect information about, or related to, Shop Users' purchases from your Store with their Shop account. Shopify may use certain information about your customers (including email address, phone number, purchase information and/or payment information) to support the processing and fulfilling of orders (e.g. order tracking), servicing Shop User accounts, and processing payments (e.g. enabling faster checkouts). Information connected with a Shop User's Shop Account is subject to the Consumer Terms of Service and Consumer Privacy Policy.\n\n9.9 Third Party Services and Third Party Partners\n\nWe are not responsible for third party services and partners, so use them at your own risk. If you choose to use any third party services on the Shopify platform, you consent to us sharing your data (and potentially the data of your customers) to those services. If you use third party services you agree that we do not provide a warranty, so get advice beforehand.\n\nShopify may provide you with access to or enable third party software, applications (\"Apps\"), products, services or website links (collectively, \"Third Party Services\") for your consideration or use, including via the Shopify App Store or Partner Directory. Such Third Party Services are made available only as a convenience, and your purchase, access or use of any such Third Party Services is solely between you and the applicable third party services provider (\"Third Party Provider\"). In addition to these Terms of Service, you also agree to be bound by the additional service-specific terms applicable to services you purchase from, or that are provided by, Third Party Providers.\n\nYour use of Third Party Services is entirely at your own risk and discretion, and it is your responsibility to read the terms and conditions between you and the Third Party Providers. In some instances, Shopify may receive a revenue share from Third Party Providers that Shopify recommends to you or that you otherwise engage.\n\nWe do not provide any warranties or make representations to you with respect to Third Party Services or Third Party Providers. You acknowledge that Shopify has no control over Third Party Services or Third Party Providers and will not be responsible or liable to you or anyone else for such Third Party Services or Third Party Providers. The availability of Third Party Services, or the integration or enabling of such Third Party Services with the Services does not constitute or imply an endorsement, authorization, sponsorship, or affiliation\n\nby or with Shopify. Shopify does not guarantee the availability of Third Party Services and you acknowledge that Shopify may disable access to any Third Party Services at any time in its sole discretion and without notice to you. Shopify is not responsible or liable to anyone for discontinuation or suspension of access to, or disablement of, any Third Party Service. Shopify strongly recommends that you seek specialist advice before using or relying on Third Party Services or Third Party Providers to ensure they will meet your needs. In particular, tax calculators should be used for reference only and not as a substitute for independent tax advice, when assessing whether a good or service is taxable or the correct tax rates you should charge to your customers.\n\nIf you install or enable a Third Party Service for use with the Services, you grant us permission to share on your behalf, or allow the applicable Third Party Provider to access your data and other Materials and to take any other actions as required for the interoperation of the Third Party Service with the Services.\n\nAny exchange of data or other Materials or other interaction between you and the Third Party Provider is solely between you and such Third Party Provider.\n\nShopify is not responsible for any disclosure, modification or deletion of your data or other Materials, or for any corresponding losses or damages you may suffer, as a result of access by a Third Party Service or a Third Party Provider to your data or other Materials.\n\nGoogle Maps is a Third Party Service that is used within the Services. Your use of the Services is subject to your acceptance of the Google Maps and Earth Enterprise Universal Acceptable Use Policy, Google Maps and Google Earth Additional Terms of Service and Google Privacy Policy as it may be amended by Google from time to time.\n\nYou acknowledge and agree that: (i) by submitting a request for assistance or other information for Third Party Services, you consent to being contacted by one or more Third Party Providers at the Primary Email Address (or such other email address provided by you) as well as the applicable user email address; and\n\n(ii) Shopify may receive email communications including replies that you exchange with Third Party Providers. You further agree that Shopify may share your contact details and the background information that you submit via the Services with Third Party Providers. You may choose to allow Third Party Providers access to certain parts of your Admin and control their access levels.\n\nThe relationship between you and any Third Party Provider is strictly between you and such Third Party Provider, and Shopify is not obligated to intervene in any dispute arising between you and a Third Party Provider.\n\nUnder no circumstances will Shopify be liable for any direct, indirect, incidental, special, consequential, punitive, extraordinary, exemplary or other damages whatsoever, that result from any Third Party Services or your contractual relationship with any Third Party Provider. These limitations will apply even if Shopify has been advised of the possibility of such damages. The foregoing limitations will apply to the fullest extent permitted by applicable law.\n\nYou agree to indemnify and hold us and (as applicable) our parent, subsidiaries, affiliates, Shopify partners, officers, directors, agents, employees, and suppliers harmless from any claim or demand, including reasonable attorneys' fees, arising out of your use of a Third Party Service or your relationship with a Third Party Provider.\n\n9.10 Beta Services\n\nBeta Services may be offered from time to time. They are not a part of the regular Services, and they might have errors or change at any time. You use Beta\n\nServices at your own risk, and we are not responsible for any losses or harm that might come from using a Beta Service. You may be required to keep your participation in the Beta Services confidential.\n\nFrom time to time, Shopify may, in its sole discretion, invite you to use, on a trial basis, pre-release or beta features that are in development and not yet available to all merchants (\"Beta Services\"). Beta Services are not part of the Services, and Beta Services may be subject to additional terms and conditions, which Shopify will provide to you prior to your use of the Beta Services. Such Beta Services and all associated conversations and materials relating thereto will be considered Shopify Confidential Information and subject to the confidentiality provisions in this agreement. Without limiting the generality of the foregoing, you agree that you will not make any public statements or otherwise disclose your participation in the Beta Services without Shopify's prior written consent. Shopify makes no representations or warranties that the Beta Services will function. Shopify may discontinue the Beta Services at any time in its sole discretion. Shopify will have no liability for any harm or damage arising out of or in connection with a Beta Service. The Beta Services may not work in the same way as a final version. Shopify may change or not release a final or commercial version of a Beta Service in our sole discretion.\n\n9.11 Shopify Pixel Manager\n\nThe Shopify Pixel Manager enables you or a third party to track customer events by adding pixels to your Shopify Store. If you use the Shopify Pixel Manager, you are responsible for obtaining all necessary consents from store visitors and customers whose events you track.\n\nShopify allows you to add pixels to your Shopify Store to enable you or a third party to track customer events (the \"Shopify Pixel Manager\"). You may manage your pixels from within the user interface in the administrative console of your Shopify Store.\n\nIn addition to the terms applicable to your use of the Services generally (including these Terms of Service, Shopify's Acceptable Use Policy, and Privacy Policy), the following terms apply to your access to and use of the Shopify Pixel Manager; a. You will comply with all applicable laws and obtain all necessary consents from every site visitor and customer whose events you track;\n\nb. If you provide Shopify with any data collected using pixels, including names, email addresses, phone numbers, or other data that personally identifies an individual, you will obtain all necessary rights and consents prior to providing Shopify with the foregoing information; c. You agree that Shopify may disable any pixels that Shopify identifies as malicious, in Shopify's sole discretion;\n\nand d. You will not, and will not allow any third parties to, use pixels; i. to engage in or promote any unlawful, infringing, defamatory or otherwise harmful activity; or ii. to disable, interfere with or circumvent any aspect of the Services.\n\nShopify may collect information associated with the Shopify Pixel Manager, such as how pixels are used, and how and what scripts are added. Shopify may use this data to improve, maintain, protect and develop the Shopify Pixel Manager.\n\n9.12 Audiences\n\nAdditional rules apply if you use Shopify Audiences.\n\nIf you use Shopify Audiences, your use is subject to the Shopify Audiences Terms and Conditions.\n\n9.13 Shopify Checkout Extensibility\n\nIf you use Checkout Extensions, you're responsible for your own compliance, which could include getting all necessary consents from your customers and website visitors. Shopify can disable extensions at any time, particularly if the extension is identified as contravening these Terms of Service.\n\nShopify allows you to use extensions to customize your checkout (\"Shopify Checkout Extensibility\"). In addition to the terms applicable to your use of the Services generally, the following terms apply to your access to and use of Shopify Checkout Extensibility: a. You are responsible for your selection and use of extensions, and will comply with all applicable laws and obtain all necessary consents from every site visitor and customer whose events you track through the use of such extensions; b. If you provide Shopify with any data collected using extensions, you will obtain all necessary rights and consents prior to providing Shopify with the foregoing information; c. You agree that Shopify may disable any extensions that Shopify identifies as contravening these Terms of Service, in Shopify's sole discretion; and d. You will not, and will not allow any third parties to, use extensions; i. to engage in or promote any unlawful, infringing, defamatory or otherwise harmful activity; or ii. to disable, interfere with or circumvent any aspect of the Services.\n\nShopify may collect information associated with Shopify Checkout Extensibility in accordance with the Privacy Policy.\n\n9.14 Agentic Storefronts\n\nAdditional rules apply if you use Agentic Storefronts services.\n\nIf you use Shopify Agentic Storefronts, your use is subject to the Agentic Storefronts Supplemental Terms of Service.\n\n10. Feedback and Reviews\n\nWe welcome customer feedback but are under no obligation to ensure that ideas and suggestions regarding our Services or the services of third parties remain confidential and we can use the feedback in any way we want.\n\nShopify welcomes any ideas and/or suggestions regarding improvements or additions to the Services. Under no circumstances will any disclosure of any idea, suggestion or related material or any review of the Services, Third Party Services or any Third Party Provider (collectively, \"Feedback\") to Shopify be subject to any obligation of confidentiality or expectation of compensation. By submitting Feedback to Shopify (whether submitted directly to Shopify or posted on any Shopify hosted forum or page), you waive any and all rights in the Feedback and that Shopify is free to implement and use the Feedback if desired, as provided by you or as modified by Shopify, without obtaining permission or license from you or from any third party. Any reviews of a Third Party Service\n\nor Third Party Provider that you submit to Shopify must be accurate to the best of your knowledge, and must not be illegal, obscene, threatening, defamatory, invasive of privacy, infringing of intellectual property rights, or otherwise injurious to third parties or objectionable. Shopify reserves the right (but not the obligation) to remove or edit Feedback of Third Party Services or Third Party Providers, but does not regularly inspect posted Feedback.\n\n11. Intellectual Property Infringement\n\nShopify respects intellectual property rights and you should too.\n\nShopify respects the valid intellectual property rights of others and we expect Merchants to do the same. Posting content that constitutes an infringement of others' legal rights violates our Acceptable Use Policy and the content can be removed and/or your Store may be terminated at our discretion. If you believe content on our platform infringes your intellectual property rights, you can report it here. You can also learn more about our intellectual property policies here.\n\n12. Privacy and Data Protection\n\nShopify's use and collection of your personal information is governed by our Merchant Privacy Policy. Shopify's use and collection of customer personal information is further governed by these Terms, our Data Processing Addendum, and our Consumer Privacy Policy. Shopify's Services comply with PCI DSS.\n\nShopify is firmly committed to protecting the privacy of your personal information and the personal information of your customers.\n\nShopify's collection, use, disclosure and processing of Your Customer Personal Data (as defined in the Data Processing Addendum) is subject to these Terms, our Data Processing Addendum, and our Consumer Privacy Policy.\n\nShopify's collection, use, disclosure and processing of your personal information is governed by our Merchant Privacy Policy.\n\nShopify complies with applicable Payment Card Industry Data Security Standards (\"PCI DSS\") in its provision of the Services to you. You can review Shopify's current PCI DSS Attestation of Compliance here. Where the Services involve Shopify storing, processing or transmitting \"Account Data\" (as defined under PCI DSS) on your behalf, Shopify acknowledges that it is responsible for securing such Account Data in accordance with the applicable PCI DSS requirements. If you store, process or transmit Account Data, you must also ensure that you are at all times compliant with PCI DSS, and agree to provide Shopify with documentation evidencing your compliance with PCI DSS upon request. You agree not to impair the security of Account Data, including, without limitation, by:\n\na. modifying, bypassing or circumventing the technical limitations of the Services; b. using third-party proxies or other interventions that impair the security of Account Data; or c. using the Services otherwise in violation of these Terms of Service. To the extent that you impair the security of Account Data, Shopify cannot ensure PCI DSS compliance and is not responsible for the security of Account Data. Information on PCI DSS can be found on the PCI Council's website.\n\n13. Shopify Contracting Party and Forum\n\nContracting Party. You are contracting with the Shopify Contracting Party or Parties below, based on the billing address of your Store.\n\nForum Selection. Any dispute or claim relating to the Services or these Terms of Service can only be brought in the courts listed in the table below. Those courts have exclusive jurisdiction, and each party agrees to that jurisdiction and will not object to it.\n\nMerchant Billing Address Region Shopify Contracting Party/Parties\n\nRegistered Office\n\nForum\n\nUnited States or Canada Shopify Inc., a Canadian corporation 151 O'Connor\n\nStreet, Ground floor, Ottawa, Ontario, K2P 2L8, Canada\n\nCourts of the Province\n\nof Ontario, Canada\n\nShopify Technology (USA) Inc., a Nevada corporation\n\nShopify Technology\n\n(USA): 85 10th Ave, Suite 800, New York, NY 10011, USA.\n\nShopify Payment Activities Inc., a Canadian corporation, for Regulated Payment\n\nServices, as defined Section 13.4 below.\n\n151 O'Connor Street, Ground\n\nfloor, Ottawa, Ontario, K2P 2L8, Canada\n\nAsia Pacific (including Australia, New Zealand, China, Japan, and Singapore) Shopify Commerce Singapore Pte. Ltd, a corporation formed under the laws of\n\nSingapore\n\n77 Robinson Road, #13-00 Robinson 77, Singapore 068896\n\nCourts\n\nof Singapore\n\nAll other jurisdictions (including EMEA, Europe, the Middle East, Africa, South\n\nAmerica, the Caribbean, and Mexico)\n\nShopify International Limited, a private\n\ncompany limited by shares incorporated in Ireland under registration number\n\n560279 (VAT number IE 3347697KH)\n\nThe Sidings, 4th Floor, Grand Canal\n\nQuay, Dublin D02 E7K8, Ireland\n\nCourts of Ireland\n\nBilling and Collection. Shopify Inc. may act as the billing agent for Shopify Technology (USA) Inc. and/or another Shopify Contracting Party, including to collect and remit Fees and remit taxes in some jurisdictions, as applicable.\n\nRegulated Payment Services (Canada). The Shopify Contracting Party shall be Shopify Payment Activities Inc., solely with respect to any aspect of the Services that are payment activities regulated under the Canadian Retail Payment Activities Act (\"Regulated Payment Services\").\n\n14. Term and Termination\n\nTo initiate a termination, you must contact Support. Shopify will respond with specific information regarding the termination process for your account. Once termination is confirmed, domains purchased through Shopify will no longer be automatically renewed. If you cancel in the middle of your billing cycle, you'll have one last email invoice.\n\nWe may terminate your account at any time.\n\nThe term of these Terms of Service will begin on the date of your completed registration for use of a Service and continue until terminated by us or by you, as provided below (the \"Term\").\n\nYou may cancel your Account and terminate the Terms of Service at any time by contacting Shopify Support and then following the specific instructions indicated to you in Shopify's response.\n\nWithout limiting any other remedies, we may suspend or terminate your Account or the Terms of Service for any reason, without notice and at any time (unless otherwise required by law), including if we suspect that you (by conviction, settlement, insurance or escrow investigation, or otherwise) have engaged in fraudulent activity in connection with the use of the Services. Termination of the Terms of Service will be without prejudice to any rights or obligations which arose prior to the date of termination.\n\nUpon termination of the Services by either party for any reason:\n\nShopify will cease providing you with the Services and you will no longer be able to access your Account;\n\nunless otherwise provided in the Terms of Service, you will not be entitled to any refunds of any Fees, pro rata or otherwise;\n\nany outstanding balance owed to Shopify for your use of the Services through the effective date of such termination will immediately become due and payable in full; and your Shopify Store will be taken offline.\n\nIf you purchased a domain name through Shopify, upon cancellation your domain will no longer be automatically renewed. Following termination, it will be your sole responsibility to handle all matters related to your domain with the domain provider.\n\nIf there are any outstanding Fees owed by you at the date of termination of the Service, you will receive one final invoice via email. Once that invoice has been paid in full, you will not be charged again.\n\n15. Modifications\n\nIf we make a material change to the Terms of Service that adversely affects your rights under the Terms of Service or your use of our Services in a material way, we will notify you in advance (unless the change relates to legal requirements or to prevent abuse of our Services, among other things).\n\nWe reserve the right, in our sole and absolute discretion, to update or change any portion of the Terms of Service at any time. We will provide you with reasonable advance notice of changes to the Terms of Service that materially adversely affect your use of the Services or your rights under the Terms of Service by sending an email to the Primary Email Address, providing notice through the Shopify administrative console, or by similar means. However, Shopify may make changes that materially adversely affect your use of the Services or your rights under the Terms of Service at any time and with immediate effect (i) for legal, regulatory, fraud and abuse prevention, or security reasons; or (ii) to restrict products or activities that we deem unsafe, inappropriate, or offensive. Unless we indicate otherwise in our notice (if applicable), any changes to the Terms of Service will be effective immediately upon posting of such updated terms at this location. Your continued access to or use of the Services after we provide such notice, if applicable, or after we post such updated terms, constitutes your acceptance of the changes and\n\nconsent to be bound by the Terms of Service as amended. If you do not agree to the amended Terms of Service, you must stop accessing and using the Services.\n\nShopify may change the Fees for the Services from time-to-time. We will provide you with 30 days advanced notice prior to any changes in Fees by sending an email to the Primary Email Account, providing notice through the Shopify administrative console, or by similar means. Shopify will not be liable to you or to any third party for any modification, price change, suspension or discontinuance of the Services (or any part thereof).\n\n16. General Conditions\n\nThe Terms of Service, including the documents it incorporates by reference, constitute the entire agreement between you and Shopify and govern your use of the Services and your Account, superseding any prior agreements between you and Shopify (including, but not limited to, any prior versions of the Terms of Service).\n\nThe failure of Shopify to exercise or enforce any right or provision of the Terms of Service will not constitute a waiver of such right or provision. If any provision of the Terms of Service, including all terms and conditions and other documents it incorporates by reference, is held by a court of competent jurisdiction to be contrary to law, such provision will be changed and interpreted so as to best accomplish the objectives of the original provision to the fullest extent allowed by law, and the remaining provision of the Terms of Service will remain in full force and effect.\n\nSave for Shopify and its affiliates, you or anyone accessing Shopify Services pursuant to these Terms of Service, unless otherwise provided in these Terms of Service, no person or entity who is not a party to these Terms of Service will have any right to enforce any term of these Terms of Service, regardless of whether such person or entity has been identified by name, as a member of a class or as answering a particular description. For the avoidance of doubt, this will not affect the rights of any permitted assignee or transferee of these Terms.\n\nThe Terms of Service will be governed by and interpreted in accordance with the laws of the Province of Ontario and the laws of Canada applicable therein, without regard to principles of conflicts of laws. The United Nations Convention on Contracts for the International Sale of Goods will not apply to these Terms of Service.\n\nThe Terms of Service may be available in languages other than English. To the extent of any inconsistencies or conflicts between these English Terms of Service and Shopify's Terms of Service available in another language, the most current English version of the Terms of Service at https://www.shopify.com/legal/aup will prevail. Any disputes arising out of these Terms of Service will be resolved in English unless otherwise determined by Shopify (acting in its sole discretion) or as required by applicable law.\n\nAll the terms and provisions of the Terms of Service will be binding upon and inure to the benefit of the parties to the Terms of Service and to their respective heirs, successors, permitted assigns and legal representatives.\n\nShopify will be permitted to assign these Terms of Service without notice to you or consent from you. You will have no right to assign or otherwise transfer the\n\nTerms of Service, or any of your rights or obligations hereunder, to any third party without Shopify's prior written consent, to be given or withheld in Shopify's sole discretion.\n\nIf any provision, or portion of the provision, in these Terms of Service is, for any reason, held to be invalid, illegal or unenforceable in any respect, then such invalidity, illegality or unenforceability will not affect any other provision (or the unaffected portion of the provision) of the Terms of Service, and the Terms of Service will be construed as if such invalid, illegal or unenforceable provision, or portion of the provision, had never been contained within the Terms of Service.\n\nOn termination, all related rights and obligations under the Terms of Service immediately terminate, except that (a) you will remain responsible for performing all of your obligations in connection with transactions entered into before termination and for any liabilities that accrued before or as a result of termination; and Sections 1 (Account Terms), 5 (Payment of Fees and Taxes), 6 (Confidentiality), 7 (Limitation of Liability and Indemnification), 8.1 (Your Materials), 9.9(8)-(10) (Third Party Services and Third Party Providers), 10 (Feedback and Reviews), 12 (Privacy and Data Protection), 13 (Shopify Contracting Party), 14 (Term and Termination), 15(1) (Modifications), and 16 (General Conditions) will survive the termination or expiration of these Terms of Service.\n\nShopify Inc. 151 O'Connor Street, Ground floor Ottawa, ON K2P 2L8 Canada Shopify What is Shopify?\n\nShopify Editions\n\nCareers\n\nInvestors\n\nNewsroom\n\nSustainability\n\nEcosystem\n\nDeveloper Docs\n\nTheme Store\n\nApp Store\n\nPartners\n\nAffiliates\n\nResources\n\nBlog\n\nCompare Shopify\n\nGuides\n\nFree Tools\n\nChangelog\n\nSupport\n\nShopify Help Center\n\nCommunity Forum\n\nHire a Partner\n\nService Status\n\nMalaysia | English\n\nTerms of Service\n\nLegal\n\nPrivacy Policy\n\nSitemap\n\nYour Privacy ChoicesCalifornia Consumer Privacy Act (CCPA) Opt-Out Icon\n\nShopify\n\nStart for free\n\nPrivacy Policy\n\nShopify Privacy Policy\n\nUpdated July 7, 2026\n\nPrivacy Policy\n\nHow Shopify handles your data\n\nIntroduction\n\nOur values\n\nWhy we process your information\n\nYour rights over your information\n\nWhere we send your information\n\nHow long do we retain your information\n\nOur use of Machine Learning\n\nHow we protect your information\n\nHow we use \"cookies\" and other tracking technologies\n\nHow you can reach us"
+}

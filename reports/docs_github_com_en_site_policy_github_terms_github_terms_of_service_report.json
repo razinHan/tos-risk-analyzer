@@ -1,0 +1,1525 @@
+{
+ "doc_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service",
+ "title": "docs_github_com_en_site_policy_github_terms_github_terms_of_service",
+ "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+ "analysed_at": "2026-12-12 19:16",
+ "settings": {
+  "model": "gemini-3.8-flash",
+  "agents": 3,
+  "retrieval": "hybrid(lexical+gemini), top 10 per category",
+  "chunk_tokens": 150,
+  "overlap": 0.15,
+  "thinking": "default"
+ },
+ "grade": "D",
+ "grade_reason": "The terms are uneven, with important issues. Based on 2 high-risk areas (Jurisdiction, Unilateral termination) and 7 medium-risk areas (Broad licence to your content, Choice of law, Content removal, Contract by using, Limitation of liability, Privacy included, Unilateral change).",
+ "points": 20,
+ "category_levels": {
+  "use": "Medium",
+  "ltd": "Medium",
+  "cr": "Medium",
+  "content_license": "Medium",
+  "pinc": "Medium",
+  "ch": "Medium",
+  "ter": "High",
+  "law": "Medium",
+  "j": "High"
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "If you are a government User or otherwise accessing or using any GitHub Service in a government capacity, this Government Amendment to GitHub Terms of Service applies to you, and you agree to its provisions.",
+   "start": 12172,
+   "end": 12379,
+   "page": 1,
+   "section": "B. Account Terms > 5. Additional Terms",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0021",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It binds government users to an amendment simply by accessing or using the service.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "Accessing or using any GitHub Service in a government capacity automatically binds the user to the Government Amendment.",
+   "precedents": [
+    {
+     "id": "E391",
+     "text": "By using the Services, you agree to the Terms.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E500",
+     "text": "By accessing or using this Website in any manner, you agree to be bound by the Agreement and represent that you have read and understood its terms.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E89",
+     "text": "In exchange for being enabled to use the Service, you agree to abide by these Terms.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "If you use GitHub for government work, you automatically agree to extra government terms without signing them separately.",
+   "what_it_means": "Using GitHub on behalf of a public agency binds you and your agency to special government rules automatically.",
+   "what_you_can_do": "Check with your department or IT administrator before using your personal or school GitHub account for public sector projects."
+  },
+  {
+   "id": "F2",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We are not responsible for any public display or misuse of Your Content.",
+   "start": 13926,
+   "end": 13998,
+   "page": 1,
+   "section": "D. User-Generated Content > 1. Responsibility for User-Generated Content",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0025",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It disclaims liability for any public display or misuse of user content.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause broadly excludes GitHub's responsibility for any public display or misuse of user-generated content.",
+   "precedents": [
+    {
+     "id": "E236",
+     "text": "We cannot always prevent this misuse of our Services, and you agree that we are not responsible for any such misuse.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E235",
+     "text": "You agree that we are not responsible for others’ (including other Members’) content or information.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E422",
+     "text": "Spotify is not responsible for User Content nor does it endorse any opinion contained in any User Content.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "If someone steals, copies, or misuses code you post publicly, GitHub will not help you or take any blame.",
+   "what_it_means": "GitHub is not legally responsible if someone grabs your work from their site and uses it in ways you dislike.",
+   "what_you_can_do": "Keep sensitive code in private repositories, and add a clear software license to public projects so people know the rules."
+  },
+  {
+   "id": "F3",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "We may refuse or remove User-Generated Content that violates applicable law or our terms and policies.",
+   "start": 14030,
+   "end": 14132,
+   "page": 1,
+   "section": "D. User-Generated Content > 2. GitHub May Remove Content",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0026",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It allows the provider to refuse or delete user content.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "The clause states specific conditions for refusing or removing content, namely violations of applicable law or GitHub's terms and policies.",
+   "precedents": [
+    {
+     "id": "E151",
+     "text": "We may review content to determine whether it is illegal or violates our policies, and we may remove or refuse to display content that we reasonably believe violates our policies or the law.",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E263",
+     "text": "This includes User Content that we believe violates these Terms, our Community Guidelines, or any other policies.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "GitHub can delete your code, projects, or comments if they decide you broke the law or their site rules.",
+   "what_it_means": "GitHub reserves the right to take down any files or text you upload if they violate local laws or company policies.",
+   "what_you_can_do": "Always keep local backups of your repositories on your own computer so you do not lose important work."
+  },
+  {
+   "id": "F4",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "You grant us and other Users the licenses in Sections D.4–D.8.",
+   "start": 14474,
+   "end": 14536,
+   "page": 1,
+   "section": "D. User-Generated Content > 3. Ownership and License Grants",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0027",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It requires users to grant licenses to the provider and other users.",
+   "risk_level": "Medium",
+   "rule_id": "content_license.medium",
+   "rule_text": "A broad worldwide licence that ends when the content or account is deleted.",
+   "reason": "The clause grants broad licenses under Sections D.4–D.8 to GitHub and other users, which end when the content is removed.",
+   "precedents": [],
+   "plain_warning": "GitHub and other users get permission to view, copy, and run your shared content until you delete it.",
+   "what_it_means": "By sharing projects on GitHub, you let both GitHub and other people use your work under specific platform rules.",
+   "what_you_can_do": "Read the site permissions carefully and delete any projects you no longer want others to view or copy."
+  },
+  {
+   "id": "F5",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates.",
+   "start": 14846,
+   "end": 15205,
+   "page": 1,
+   "section": "D. User-Generated Content > 4. License Grant to Us",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0028",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It grants the provider broad rights to use and copy user content, including for AI model training.",
+   "risk_level": "Medium",
+   "rule_id": "content_license.medium",
+   "rule_text": "A broad worldwide licence that ends when the content or account is deleted.",
+   "reason": "Grants GitHub and its affiliates a broad license to use content to develop AI and machine learning models, extending beyond merely operating the service.",
+   "precedents": [],
+   "plain_warning": "GitHub and its partner companies can use your code to train and improve artificial intelligence tools.",
+   "what_it_means": "You give GitHub and its affiliates rights to read, copy, and process your content to build AI and machine learning models.",
+   "what_you_can_do": "Check your account settings to see if you can opt out of data collection for AI features."
+  },
+  {
+   "id": "F6",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "This license includes the right to do things like copy it to our database and make backups; show it to you and other Users; parse it into a search index or otherwise analyze it on our servers; share it with other Users; and perform it, in case Your Content is something like music or video.",
+   "start": 15206,
+   "end": 15496,
+   "page": 1,
+   "section": "D. User-Generated Content > 4. License Grant to Us",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0028",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It specifies broad rights granted to the provider regarding user content.",
+   "risk_level": "Low",
+   "rule_id": "content_license.low",
+   "rule_text": "A licence limited to running the service.",
+   "reason": "The clause specifies permissions (backups, parsing, search indexing, displaying) that are strictly limited to running and providing the service.",
+   "precedents": [],
+   "plain_warning": "GitHub makes technical copies, backups, and search indexes of your files so the website can run properly.",
+   "what_it_means": "GitHub only uses these permissions to run the service, like showing your files to visitors and creating search results.",
+   "what_you_can_do": "You do not need to do anything. This is standard technical permission needed to display your files online."
+  },
+  {
+   "id": "F7",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "To the extent this agreement is not enforceable by applicable law, you grant GitHub the rights we need to use Your Content without attribution and to make reasonable adaptations of Your Content as necessary to render the Website and provide the Service.",
+   "start": 17556,
+   "end": 17809,
+   "page": 1,
+   "section": "D. User-Generated Content > 7. Moral Rights",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0033",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It grants the provider rights to adapt and use user content without attribution.",
+   "risk_level": "Low",
+   "rule_id": "content_license.low",
+   "rule_text": "A licence limited to running the service.",
+   "reason": "The license grant is explicitly limited to reasonable adaptations and use without attribution 'as necessary to render the Website and provide the Service.'",
+   "precedents": [],
+   "plain_warning": "GitHub can adapt how your files look on their site without always putting your name next to every piece.",
+   "what_it_means": "This legal backup ensures GitHub can reformat and display your content properly even if local laws question standard agreements.",
+   "what_you_can_do": "No action is needed. This just lets GitHub format your code and pages correctly on screens."
+  },
+  {
+   "id": "F8",
+   "category": "pinc",
+   "category_name": "Privacy included",
+   "quote": "All use of the GitHub API is subject to these Terms of Service and the GitHub Privacy Statement.",
+   "start": 24927,
+   "end": 25023,
+   "page": 1,
+   "section": "H. API Terms",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0047",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It makes using the API constitute acceptance of the privacy policy.",
+   "risk_level": "Medium",
+   "rule_id": "pinc.medium",
+   "rule_text": "Accepting the terms also counts as accepting the privacy policy.",
+   "reason": "Using the GitHub API counts as acceptance of the GitHub Privacy Statement alongside the Terms of Service.",
+   "precedents": [
+    {
+     "id": "E415",
+     "text": "Your agreement with us includes these Terms and Conditions of Use (“Terms”) and our Privacy Policy. (",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E286",
+     "text": "When you use the Quora platform, you also agree to our Terms of Service, acknowledge our Privacy Policy, and agree to follow our Acceptable Use Policy, Copyright Policy, and Trademark Policy.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    },
+    {
+     "id": "E465",
+     "text": "2.7 By placing an order with us, you agree to and accept these terms, as well as our privacy policy and the terms of website use.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    }
+   ],
+   "plain_warning": "Connecting an app or tool to GitHub means you automatically accept GitHub's data collection and privacy rules.",
+   "what_it_means": "Using developer tools to interact with GitHub ties your data and usage directly to their full privacy statement.",
+   "what_you_can_do": "Read GitHub's Privacy Statement to understand what data their API collects when you run scripts or build apps."
+  },
+  {
+   "id": "F9",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "All use of the GitHub API is subject to these Terms of Service and the GitHub Privacy Statement.",
+   "start": 24927,
+   "end": 25023,
+   "page": 1,
+   "section": "H. API Terms",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0047",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It binds users to the terms of service solely through the use of the API.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "Using the GitHub API is treated as agreement to be bound by the Terms of Service.",
+   "precedents": [
+    {
+     "id": "E286",
+     "text": "When you use the Quora platform, you also agree to our Terms of Service, acknowledge our Privacy Policy, and agree to follow our Acceptable Use Policy, Copyright Policy, and Trademark Policy.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    },
+    {
+     "id": "E89",
+     "text": "In exchange for being enabled to use the Service, you agree to abide by these Terms.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E226",
+     "text": "When you use our Services you agree to all of these terms.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "Just running code or tools that connect to GitHub binds you to their complete terms of service contract.",
+   "what_it_means": "You enter a binding contract simply by using GitHub's developer interface, even without clicking an 'I agree' button.",
+   "what_you_can_do": "Review GitHub's main terms before writing or running scripts that make calls to their servers."
+  },
+  {
+   "id": "F10",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By accessing or using the Services, you also agree to the GitHub Additional Product Terms.",
+   "start": 25578,
+   "end": 25668,
+   "page": 1,
+   "section": "I. GitHub Additional Product Terms",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0048",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It binds users to additional terms merely by accessing or using the services.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "'By accessing or using the Services, you also agree' makes use of the service count as acceptance of the Additional Product Terms.",
+   "precedents": [
+    {
+     "id": "E391",
+     "text": "By using the Services, you agree to the Terms.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E51",
+     "text": "BY USING EA SERVICES, YOU AGREE TO THESE TERMS.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E148",
+     "text": "By using our Services, you are agreeing to these terms.",
+     "expert_level": "Medium",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "Using any GitHub tool binds you to extra hidden rules for specific features without asking you first.",
+   "what_it_means": "When you use different parts of GitHub, you automatically agree to extra product-specific rules on top of general terms.",
+   "what_you_can_do": "Check the Additional Product Terms page whenever you start using a new feature, like Actions, Packages, or Copilot."
+  },
+  {
+   "id": "F11",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "You also grant GitHub and its Affiliates a license to collect and use your Inputs and Outputs to develop, train and improve artificial intelligence and machine learning models and technologies including those that power AI Features, unless (a) you opt out through your account settings, or (b) your use of the Service is governed by a GitHub Customer Agreement or volume licensing agreement.",
+   "start": 26647,
+   "end": 27038,
+   "page": 1,
+   "section": "J. AI Features, Training, and Your Data > 3. Development and Improvement Using Your Input and Output",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0051",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants GitHub and its affiliates a broad license to use input and output to train and improve AI models.",
+   "risk_level": "Medium",
+   "rule_id": "content_license.medium",
+   "rule_text": "A broad worldwide licence that ends when the content or account is deleted.",
+   "reason": "Grants GitHub and its affiliates a broad license to use inputs and outputs for AI and machine learning training, subject to an opt-out mechanism.",
+   "precedents": [],
+   "plain_warning": "Anything you type into GitHub AI tools or receive back can be used to train future AI models.",
+   "what_it_means": "GitHub and related companies study your prompts and AI results to improve their systems, unless you turn it off.",
+   "what_you_can_do": "Go to your GitHub account settings right away and turn off the option that allows data sharing for AI training."
+  },
+  {
+   "id": "F12",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "Beta Previews may not be supported and may be changed at any time without notice.",
+   "start": 29210,
+   "end": 29291,
+   "page": 1,
+   "section": "K. Beta Previews > 1. Subject to Change",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0057",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows GitHub to modify beta previews at any time without advance notice.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "'may be changed at any time without notice' allows GitHub to modify Beta Previews unilaterally without prior notice.",
+   "precedents": [
+    {
+     "id": "E330",
+     "text": "Skype may change the charges payable for the purchase of such Products at any time without any notice to you.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E54",
+     "text": "From time to time, EA may update, change or modify an EA Service, Content or Entitlements, without notice to you.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E426",
+     "text": "Spotify and/or the owners of any Content may, from time to time, remove any such Content without notice to the extent permitted by applicable law.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "Experimental or beta features can stop working, break, or change suddenly without any warning from GitHub.",
+   "what_it_means": "GitHub can alter or shut down test features whenever they want, and they do not promise technical support for them.",
+   "what_you_can_do": "Avoid relying on beta features for critical class projects or final submissions where sudden changes could cause problems."
+  },
+  {
+   "id": "F13",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "By using a Beta Preview, you use it at your own risk.",
+   "start": 29424,
+   "end": 29477,
+   "page": 1,
+   "section": "K. Beta Previews > 1. Subject to Change",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0057",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Shifts all risk of using beta previews entirely onto the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Stating that you use Beta Previews 'at your own risk' broadly excludes liability for any issues, data loss, or damages arising from their use.",
+   "precedents": [
+    {
+     "id": "E491",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS ACCESSED AT YOUR OWN DISCRETION AND RISK.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E103",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS DONE AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER OR OTHER DEVICE OR LOSS OF DATA RESULTING FROM THE DOWNLOAD OR USE OF ANY SUCH MATERIAL.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "If a test feature breaks or deletes your work, the company will not compensate you for the damage.",
+   "what_it_means": "Early access or beta features are experimental. If you choose to try them out and something goes wrong, you are on your own.",
+   "what_you_can_do": "Do not test experimental tools on important projects. Always back up your code before turning on beta features."
+  },
+  {
+   "id": "F14",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "GitHub has the right to suspend or terminate your access to all or any part of the Website at any time, with or without cause, with or without notice, effective immediately.",
+   "start": 37071,
+   "end": 37244,
+   "page": 1,
+   "section": "M. Cancellation and Termination > 3. GitHub May Terminate",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0073",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows GitHub to terminate or suspend access to the service at any time without cause or notice.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The clause allows GitHub to suspend or terminate access 'at any time, with or without cause, with or without notice, effective immediately.'",
+   "precedents": [
+    {
+     "id": "E264",
+     "text": "Pinterest may terminate or suspend your right to access or use Pinterest for any reason on appropriate notice.",
+     "expert_level": "High",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E265",
+     "text": "We may terminate or suspend your access immediately and without notice if we have a good reason, including any violation of our Community Guidelines.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "The company can lock or delete your account at any second without warning you or giving a reason.",
+   "what_it_means": "You could suddenly lose access to all your repositories and account tools. The company does not have to explain why or let you know beforehand.",
+   "what_you_can_do": "Keep local copies of all your code and project files on your personal computer or a separate backup drive."
+  },
+  {
+   "id": "F15",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "GitHub reserves the right to refuse service to anyone for any reason at any time.",
+   "start": 37245,
+   "end": 37326,
+   "page": 1,
+   "section": "M. Cancellation and Termination > 3. GitHub May Terminate",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0073",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Gives GitHub the right to deny service to anyone for any reason.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The phrase 'refuse service to anyone for any reason at any time' allows termination or denial of service without notice or cause.",
+   "precedents": [
+    {
+     "id": "E293",
+     "text": "We may terminate our license to you at any time for any reason.",
+     "expert_level": "High",
+     "company": "Quora"
+    },
+    {
+     "id": "E366",
+     "text": "(b) Skype reserves the right to withdraw or change the subscriptions at any time.",
+     "expert_level": "High",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "The platform can reject you or close your account whenever they want, for any reason at all.",
+   "what_it_means": "The company has the right to stop serving any user at any point without needing a specific justification.",
+   "what_you_can_do": "Avoid relying on a single platform for critical work. Maintain your code repositories in multiple independent locations."
+  },
+  {
+   "id": "F16",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You assume full responsibility and risk of loss resulting from your downloading and/or use of files, information, content or other material obtained from the Service.",
+   "start": 39712,
+   "end": 39878,
+   "page": 1,
+   "section": "O. Disclaimer of Warranties",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0078",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Shifts all responsibility and risk of loss from using content or files to the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Requiring the user to assume 'full responsibility and risk of loss' from downloading or using materials broadly disclaims liability for data loss or damage.",
+   "precedents": [
+    {
+     "id": "E103",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS DONE AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER OR OTHER DEVICE OR LOSS OF DATA RESULTING FROM THE DOWNLOAD OR USE OF ANY SUCH MATERIAL.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E491",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS ACCESSED AT YOUR OWN DISCRETION AND RISK.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "If a file you download from the site harms your computer or causes lost work, you bear the cost.",
+   "what_it_means": "You are completely responsible for anything you download or use from the service, even if it contains errors or causes problems on your machine.",
+   "what_you_can_do": "Scan downloaded files for viruses and test external code in a safe environment before running it on your main setup."
+  },
+  {
+   "id": "F17",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You understand and agree that we will not be liable to you or any third party for any loss of profits, use, goodwill, or data, or for any incidental, indirect, special, consequential or exemplary damages, however arising, that result from",
+   "start": 40135,
+   "end": 40373,
+   "page": 1,
+   "section": "P. Limitation of Liability",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0079",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for indirect, special, consequential damages and lost profits or data.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for broad categories of damages, including 'loss of profits, use, goodwill, or data' as well as indirect and consequential damages.",
+   "precedents": [
+    {
+     "id": "E254",
+     "text": "EXCEPT AS REQUIRED BY LAW, MOZILLA AND THE INDEMNIFIED PARTIES WILL NOT BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES ARISING OUT OF OR IN ANY WAY RELATING TO THESE TERMS OR THE USE OF OR INABILITY TO USE THE COMMUNICATIONS, INCLUDING WITHOUT LIMITATION DIRECT AND INDIRECT DAMAGES FOR LOSS OF GOODWILL, WORK STOPPAGE, LOST PROFITS, LOSS OF DATA, AND COMPUTER FAILURE OR MALFUNCTION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES AND REGARDLESS OF THE THEORY (CONTRACT, TORT, OR OTHERWISE) UPON WHICH SUCH CLAIM IS BASED.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E345",
+     "text": "(a) any indirect, special, incidental or consequential damages; or",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E297",
+     "text": "WITHOUT LIMITING THE FOREGOING, YOU AGREE THAT, TO THE MAXIMUM EXTENT PERMITTED BY LAW, QUORA ENTITIES SPECIFICALLY WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR EXEMPLARY DAMAGES, LOSS OF PROFITS, BUSINESS INTERRUPTION, REPUTATIONAL HARM, OR LOSS OF DATA (EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES OR SUCH DAMAGES ARE FORESEEABLE) ARISING OUT OF OR IN ANY WAY CONNECTED WITH YOUR USE OF, OR INABILITY TO USE, THE QUORA PLATFORM.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "You cannot make the company pay for lost money, lost data, or missed business opportunities caused by their platform.",
+   "what_it_means": "The platform will not cover major side-effect damages, such as lost profits or ruined reputations, even if a site problem caused them.",
+   "what_you_can_do": "Regularly export and save your project data independently so business or academic work is not interrupted by site trouble."
+  },
+  {
+   "id": "F18",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "- the use, disclosure, or display of your User-Generated Content;",
+   "start": 40375,
+   "end": 40440,
+   "page": 1,
+   "section": "P. Limitation of Liability",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0079",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for claims resulting from the use, display, or disclosure of user content.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Excluding liability for damages resulting from 'the use, disclosure, or display of your User-Generated Content' limits liability for broad types of content-related losses.",
+   "precedents": [
+    {
+     "id": "E422",
+     "text": "Spotify is not responsible for User Content nor does it endorse any opinion contained in any User Content.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E191",
+     "text": "If at any time Grindr chooses, in its sole discretion, to monitor User Content, Grindr nonetheless assumes no responsibility for the content of the User Content, no obligation to modify or remove any inappropriate User Content, and no responsibility for the conduct of the User submitting User Content.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "The company will not pay you if sharing or showing your content on the site leads to harm or financial loss.",
+   "what_it_means": "If your uploaded content is displayed, shared, or leaked, the platform will not be responsible for any damages or problems that follow.",
+   "what_you_can_do": "Check repository privacy settings carefully before uploading, and never commit private keys, passwords, or sensitive personal data."
+  },
+  {
+   "id": "F19",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "- your use or inability to use the Service;",
+   "start": 40442,
+   "end": 40485,
+   "page": 1,
+   "section": "P. Limitation of Liability",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0079",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for damages arising from using or being unable to use the service.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Limiting liability for damages arising from 'your use or inability to use the Service' broadly excludes responsibility for service interruptions and outages.",
+   "precedents": [
+    {
+     "id": "E349",
+     "text": "(i) your inability to use the Software to contact Emergency Services;",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E491",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS ACCESSED AT YOUR OWN DISCRETION AND RISK.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E493",
+     "text": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL TINDER, ITS AFFILIATES, EMPLOYEES, LICENSORS OR SERVICE PROVIDERS BE LIABLE FOR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES, INCLUDING, WITHOUT LIMITATION, LOSS OF PROFITS, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM: (I) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE, (II) THE CONDUCT OR CONTENT OF OTHER MEMBERS OR THIRD PARTIES ON, THROUGH, OR FOLLOWING USE OF THE SERVICE; OR (III) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR CONTENT, EVEN IF TINDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "If the site crashes or goes down during a critical deadline, you cannot hold the company responsible for your losses.",
+   "what_it_means": "The company is not legally responsible for any money or opportunities you lose when the service stops working or becomes unavailable.",
+   "what_you_can_do": "Keep local git clones of your work so you can continue coding even when the website is temporarily offline."
+  },
+  {
+   "id": "F20",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "- any modification, price change, suspension or discontinuance of the Service;",
+   "start": 40487,
+   "end": 40565,
+   "page": 1,
+   "section": "P. Limitation of Liability",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0079",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for any changes, price changes, or discontinuation of the service.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Excluding liability for 'any modification, price change, suspension or discontinuance of the Service' covers broad operational changes and service disruptions.",
+   "precedents": [
+    {
+     "id": "E98",
+     "text": "You agree that we shall not be liable to you or to any third party for any modification, suspension or discontinuance of any part of the Service.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E355",
+     "text": "(i) any product or service provided by a third party under their own terms of service, including without limitation, Skype WiFi;",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "You cannot seek compensation if the company raises prices, changes how tools work, or shuts down a service you rely on.",
+   "what_it_means": "The company can alter features, increase fees, or discontinue parts of the platform at will without paying for any resulting trouble.",
+   "what_you_can_do": "Avoid building workflows that rely entirely on one proprietary tool, and watch for official site announcements about updates."
+  },
+  {
+   "id": "F21",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "- the Service generally or the software or systems that make the Service available;",
+   "start": 40567,
+   "end": 40650,
+   "page": 1,
+   "section": "P. Limitation of Liability",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0080",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for issues with the service or its underlying systems.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Disclaiming liability for damages resulting from 'the Service generally or the software or systems' broadly eliminates responsibility for general system failures.",
+   "precedents": [
+    {
+     "id": "E355",
+     "text": "(i) any product or service provided by a third party under their own terms of service, including without limitation, Skype WiFi;",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E196",
+     "text": "YOU ACKNOWLEDGE AND AGREE THAT, TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, UNDER NO CIRCUMSTANCES, INCLUDING NEGLIGENCE, WILL GRINDR (WHICH INCLUDES, FOR PURPOSES OF THIS SECTION 18, ITS AFFILIATES, CONTRACTORS, EMPLOYEES, AGENTS, OR THIRD-PARTY LICENSORS OR SUPPLIERS) BE LIABLE TO YOU FOR ANY SPECIAL, INDIRECT, INCIDENTAL, PUNITIVE, RELIANCE, CONSEQUENTIAL, OR EXEMPLARY DAMAGES RELATED TO OR RESULTING FROM: (A) YOUR USE OF THE GRINDR SERVICES; (B) OUR DISCLOSURE, DISPLAY, OR MAINTENANCE OF YOUR LOCATION INFORMATION; (C) YOUR USE OR INABILITY TO USE THE GRINDR SERVICES; (D) THE GRINDR SERVICES GENERALLY (INCLUDING THE GRINDR SOFTWARE) OR SYSTEMS THAT MAKE THE GRINDR SERVICES AVAILABLE; OR (E) ANY OTHER INTERACTIONS WITH GRINDR OR ANY OTHER USER OF THE GRINDR SERVICES, EVEN IF GRINDR OR A GRINDR AUTHORIZED REPRESENTATIVE HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "If system bugs or platform server crashes damage your project, the company does not have to pay for the fallout.",
+   "what_it_means": "The service makes no financial promises regarding the overall health or stability of the software and servers that keep it running.",
+   "what_you_can_do": "Use automated local backups and version control so a server failure never wipes out your only copy."
+  },
+  {
+   "id": "F22",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "- unauthorized access to or alterations of your transmissions or data;",
+   "start": 40652,
+   "end": 40722,
+   "page": 1,
+   "section": "P. Limitation of Liability",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0080",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for unauthorized access to or alteration of user data or transmissions.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Excluding liability for 'unauthorized access to or alterations of your transmissions or data' limits the company's liability for data breaches and broad data losses.",
+   "precedents": [
+    {
+     "id": "E268",
+     "text": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, PINTEREST SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM (A) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE; (B) ANY CONDUCT OR CONTENT OF ANY THIRD PARTY ON THE SERVICE, INCLUDING WITHOUT LIMITATION, ANY DEFAMATORY, OFFENSIVE OR ILLEGAL CONDUCT OF OTHER USERS OR THIRD PARTIES; OR (C) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR TRANSMISSIONS OR CONTENT.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E493",
+     "text": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL TINDER, ITS AFFILIATES, EMPLOYEES, LICENSORS OR SERVICE PROVIDERS BE LIABLE FOR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES, INCLUDING, WITHOUT LIMITATION, LOSS OF PROFITS, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM: (I) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE, (II) THE CONDUCT OR CONTENT OF OTHER MEMBERS OR THIRD PARTIES ON, THROUGH, OR FOLLOWING USE OF THE SERVICE; OR (III) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR CONTENT, EVEN IF TINDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E404",
+     "text": "When permitted by law, Snap Group Limited, Snap Inc., and our affiliates, directors, officers, stockholders, employees, licensors, and agents, will not be liable for any indirect, incidental, special, consequential, punitive, or multiple damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from: (a) your use of the Services or inability to use the Services; (b) your access to or inability to access the Services; (c) the conduct or content of other users or third parties on or through the Services; or (d) unauthorized access, use, or alteration of your content, even if Snap Group Limited has been advised of the possibility of such damages.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "If a hacker breaks into your account or alters your data, the company will not pay for the damages.",
+   "what_it_means": "The platform avoids liability for security incidents, data breaches, or unauthorized tampering with your transmissions and files.",
+   "what_you_can_do": "Enable two-factor authentication, choose strong unique passwords, and review active login sessions frequently."
+  },
+  {
+   "id": "F23",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "- statements or conduct of any third party on the Service;",
+   "start": 40724,
+   "end": 40782,
+   "page": 1,
+   "section": "P. Limitation of Liability",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0080",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disclaims liability for third-party conduct or statements on the platform.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Excluding liability for 'statements or conduct of any third party' shields the provider from liability for third-party actions on the platform.",
+   "precedents": [
+    {
+     "id": "E295",
+     "text": "QUORA MAKES NO PROMISES WITH RESPECT TO, AND EXPRESSLY DISCLAIMS ALL LIABILITY FOR: (i) CONTENT POSTED BY ANY USER OR THIRD PARTY; (ii) ANY THIRD-PARTY WEBSITE, THIRD-PARTY PRODUCT, OR THIRD-PARTY SERVICE LISTED ON OR ACCESSIBLE TO YOU THROUGH THE QUORA PLATFORM, INCLUDING AN INTEGRATED SERVICE PROVIDER OR PROFESSIONAL CONTRIBUTOR; (iii) THE QUALITY OR CONDUCT OF ANY THIRD PARTY YOU ENCOUNTER IN CONNECTION WITH YOUR USE OF THE QUORA PLATFORM; OR (iv) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR CONTENT.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    },
+    {
+     "id": "E353",
+     "text": "(v)conduct of third party Emergency Services operatives and calling centres to which you may be connected.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E355",
+     "text": "(i) any product or service provided by a third party under their own terms of service, including without limitation, Skype WiFi;",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "The platform is not responsible if other users harass you, scam you, or break promises on the site.",
+   "what_it_means": "You cannot hold the company liable for the bad behavior, offensive comments, or harmful actions of other people using the service.",
+   "what_you_can_do": "Block abusive accounts and report harmful behavior to platform support through the built-in reporting tools."
+  },
+  {
+   "id": "F24",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "- any other user interactions that you input or receive through your use of the Service; or",
+   "start": 40784,
+   "end": 40875,
+   "page": 1,
+   "section": "P. Limitation of Liability",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0080",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disclaims liability for interactions between users on the platform.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Disclaiming liability for damages caused by 'any other user interactions' broadly excludes responsibility for harm caused by third parties or other users.",
+   "precedents": [
+    {
+     "id": "E491",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS ACCESSED AT YOUR OWN DISCRETION AND RISK.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E103",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS DONE AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER OR OTHER DEVICE OR LOSS OF DATA RESULTING FROM THE DOWNLOAD OR USE OF ANY SUCH MATERIAL.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E493",
+     "text": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL TINDER, ITS AFFILIATES, EMPLOYEES, LICENSORS OR SERVICE PROVIDERS BE LIABLE FOR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES, INCLUDING, WITHOUT LIMITATION, LOSS OF PROFITS, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM: (I) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE, (II) THE CONDUCT OR CONTENT OF OTHER MEMBERS OR THIRD PARTIES ON, THROUGH, OR FOLLOWING USE OF THE SERVICE; OR (III) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR CONTENT, EVEN IF TINDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "If interactions with other users lead to arguments, disputes, or losses, the company will not cover the costs.",
+   "what_it_means": "The company stays out of user conflicts and will not pay for any harm resulting from messages, collaborations, or shared projects.",
+   "what_you_can_do": "Be cautious when collaborating with strangers online, and set clear contribution rules for your public projects."
+  },
+  {
+   "id": "F25",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "- any other matter relating to the Service.",
+   "start": 40877,
+   "end": 40920,
+   "page": 1,
+   "section": "P. Limitation of Liability",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0080",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Broadly excludes liability for any other matters relating to the service.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Acts as a catch-all limitation excluding liability for 'any other matter relating to the Service', covering broad and unspecified situations.",
+   "precedents": [
+    {
+     "id": "E104",
+     "text": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT EVERNOTE, ITS SUBSIDIARIES, AFFILIATES, SERVICE PROVIDERS, AND LICENSORS, AND OUR AND THEIR RESPECTIVE OFFICERS, EMPLOYEES, AGENTS AND SUCCESSORS SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, COVER OR OTHER INTANGIBLE LOSSES (EVEN IF EVERNOTE HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES) RESULTING FROM: (i) THE USE OR THE INABILITY TO USE THE SERVICE OR TO USE PROMOTIONAL CODES OR EVERNOTE POINTS; (ii) THE COST OF PROCUREMENT OF SUBSTITUTE SERVICES RESULTING FROM ANY DATA, INFORMATION OR SERVICE PURCHASED OR OBTAINED OR MESSAGES RECEIVED OR TRANSACTIONS ENTERED INTO THROUGH OR FROM THE SERVICE; (iii) UNAUTHORIZED ACCESS TO OR THE LOSS, CORRUPTION OR ALTERATION OF YOUR TRANSMISSIONS, CONTENT OR DATA; (iv) STATEMENTS OR CONDUCT OF ANY THIRD PARTY ON OR USING THE SERVICE, OR PROVIDING ANY SERVICES RELATED TO THE OPERATION OF THE SERVICE; (v) EVERNOTE’S ACTIONS OR OMISSIONS IN RELIANCE UPON YOUR BASIC SUBSCRIBER INFORMATION AND ANY CHANGES THERETO OR NOTICES RECEIVED THEREFROM; (vi) YOUR FAILURE TO PROTECT THE CONFIDENTIALITY OF ANY PASSWORDS OR ACCESS RIGHTS TO YOUR ACCOUNT; (vii) THE ACTS OR OMISSIONS OF ANY THIRD PARTY USING OR INTEGRATING WITH THE SERVICE; (viii) ANY ADVERTISING CONTENT OR YOUR PURCHASE OR USE OF ANY ADVERTISED OR OTHER THIRD-PARTY PRODUCT OR SERVICE; (ix) THE TERMINATION OF YOUR ACCOUNT IN ACCORDANCE WITH THE TERMS OF THESE TERMS OF SERVICE; OR (x) ANY OTHER MATTER RELATING TO THE SERVICE.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E269",
+     "text": "IN NO EVENT SHALL PINTEREST'S AGGREGATE LIABILITY FOR ALL CLAIMS RELATING TO THE SERVICE EXCEED ONE HUNDRED U.S. DOLLARS (U.S. $100.00).",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E494",
+     "text": "IN NO EVENT WILL TINDER’S AGGREGATE LIABILITY TO YOU FOR ALL CLAIMS RELATING TO THE SERVICE EXCEED THE GREATER OF THE AMOUNT PAID, IF ANY, BY YOU TO TINDER FOR THE SERVICE AND USD100 WHILE YOU HAVE AN ACCOUNT.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "You cannot make GitHub pay for almost anything bad that happens while using their site.",
+   "what_it_means": "This catch-all rule protects GitHub from blame. If anything else goes wrong while you are using the service, they are not responsible for your losses.",
+   "what_you_can_do": "Keep regular local backups of your code and files so you do not rely solely on GitHub."
+  },
+  {
+   "id": "F26",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Our liability is limited whether or not we have been informed of the possibility of such damages, and even if a remedy set forth in this Agreement is found to have failed of its essential purpose.",
+   "start": 40922,
+   "end": 41118,
+   "page": 1,
+   "section": "P. Limitation of Liability",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0080",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Maintains liability limitations even if warned of potential damage or if remedies fail.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause broadly limits liability even if informed of the possibility of damages or if a remedy fails of its essential purpose.",
+   "precedents": [
+    {
+     "id": "E199",
+     "text": "YOU AGREE THAT THE LIMITATIONS OF LIABILITY SET FORTH IN THIS SECTION WILL SURVIVE ANY TERMINATION OR EXPIRATION OF THIS AGREEMENT AND, TO THE EXTENT PERMITTED BY LAW, WILL APPLY EVEN IF ANY LIMITED REMEDY SPECIFIED HEREIN IS FOUND TO HAVE FAILED OF ITS ESSENTIAL PURPOSE.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E197",
+     "text": "YOU AGREE THAT THE LIMITATIONS OF LIABILITY SET FORTH IN THIS SECTION WILL SURVIVE ANY TERMINATION OR EXPIRATION OF THIS AGREEMENT AND, TO THE EXTENT PERMITTED BY LAW, WILL APPLY EVEN IF ANY LIMITED REMEDY SPECIFIED HEREIN IS FOUND TO HAVE FAILED OF ITS ESSENTIAL PURPOSE.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E241",
+     "text": "The limitations of liability in this Section 4 are part of the basis of the bargain between you and LinkedIn and shall apply to all claims of liability (e.g., warranty, tort, negligence, contract and law) even if LinkedIn or its affiliates has been told of the possibility of any such damage, and even if these remedies fail their essential purpose.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "GitHub will not pay for damages, even if you warned them about a problem beforehand.",
+   "what_it_means": "GitHub limits how much money it owes you for mistakes or losses. This rule applies even if they knew about the danger or could not fix the issue properly.",
+   "what_you_can_do": "Make sure your critical projects have alternative hosting options in case things go wrong."
+  },
+  {
+   "id": "F27",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We will have no liability for any failure or delay due to matters beyond our reasonable control.",
+   "start": 41119,
+   "end": 41215,
+   "page": 1,
+   "section": "P. Limitation of Liability",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0081",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for delays or failures caused by events outside GitHub's control.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause completely excludes liability for any failure or delay caused by events beyond reasonable control.",
+   "precedents": [
+    {
+     "id": "E447",
+     "text": "Terravision is not liable for circumstances beyond their reasonable control.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E453",
+     "text": "In the event of any failure by the Company to fulfil its obligations due to a circumstance beyond its reasonable control, the passenger shall be entitled to a refund of their ticket price but the Company shall have no additional liability beyond this.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E440",
+     "text": "Terravision is not liable for circumstances beyond its reasonable control such as heavy traffic or traffic accidents.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    }
+   ],
+   "plain_warning": "If GitHub goes down because of outside problems, you cannot hold them responsible.",
+   "what_it_means": "GitHub is not legally responsible for delays or outages caused by things out of its reasonable control, like major power cuts or natural disasters.",
+   "what_you_can_do": "Check GitHub's status page during outages and maintain local copies of your repositories."
+  },
+  {
+   "id": "F28",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "If you have a dispute with one or more Users, you agree to release GitHub from any and all claims, demands and damages (actual and consequential) of every kind and nature, known and unknown, arising out of or in any way connected with such disputes.",
+   "start": 41405,
+   "end": 41654,
+   "page": 1,
+   "section": "Q. Release and Indemnification",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0081",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Releases GitHub from all claims and damages resulting from disputes between users.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Requires users to release GitHub from any and all claims, demands, and damages resulting from disputes with other users.",
+   "precedents": [
+    {
+     "id": "E297",
+     "text": "WITHOUT LIMITING THE FOREGOING, YOU AGREE THAT, TO THE MAXIMUM EXTENT PERMITTED BY LAW, QUORA ENTITIES SPECIFICALLY WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR EXEMPLARY DAMAGES, LOSS OF PROFITS, BUSINESS INTERRUPTION, REPUTATIONAL HARM, OR LOSS OF DATA (EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES OR SUCH DAMAGES ARE FORESEEABLE) ARISING OUT OF OR IN ANY WAY CONNECTED WITH YOUR USE OF, OR INABILITY TO USE, THE QUORA PLATFORM.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    },
+    {
+     "id": "E254",
+     "text": "EXCEPT AS REQUIRED BY LAW, MOZILLA AND THE INDEMNIFIED PARTIES WILL NOT BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES ARISING OUT OF OR IN ANY WAY RELATING TO THESE TERMS OR THE USE OF OR INABILITY TO USE THE COMMUNICATIONS, INCLUDING WITHOUT LIMITATION DIRECT AND INDIRECT DAMAGES FOR LOSS OF GOODWILL, WORK STOPPAGE, LOST PROFITS, LOSS OF DATA, AND COMPUTER FAILURE OR MALFUNCTION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES AND REGARDLESS OF THE THEORY (CONTRACT, TORT, OR OTHERWISE) UPON WHICH SUCH CLAIM IS BASED.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E517",
+     "text": "SUBJECT TO THE FOREGOING, YOU USE THIS WEBSITE AT YOUR OWN RISK AND IN NO EVENT SHALL THE TRIPADVISOR MEDIA GROUP COMPANIES (OR THEIR OFFICERS, DIRECTORS AND AFFILIATES) BE LIABLE FOR ANY DIRECT, INDIRECT, PUNITIVE, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL LOSSSES OR DAMAGES OR ANY LOSS OF INCOME, PROFITS, GOODWILL, DATA, CONTRACTS, USE OF MONEY, OR LOSS OR DAMAGES ARISING FROM OR CONNTECTED IN ANY WAY TO BUSINESS INTERRUPTION OF ANY TYPE ARISING OUT OF, OR IN ANY WAY CONNECTED WITH, YOUR ACCESS TO, DISPLAY OF OR USE OF THIS WEBSITE OR WITH THE DELAY OR INABILITY TO ACCESS, DISPLAY OR USE THIS WEBSITE (INCLUDING, BUT NOT LIMITED TO, YOUR RELIANCE UPON REVIEWS AND OPINIONS APPEARING ON THIS WEBSITE; ANY COMPUTER VIRUSES, INFORMATION, SOFTWARE, LINKED SITES, PRODUCTS, AND SERVICES OBTAINED THROUGH THIS WEBSITE; OR OTHERWISE ARISING OUT OF THE ACCESS TO, DISPLAY OF OR USE OF THIS WEBSITE) WHETHER BASED ON A THEORY OF NEGLIGENCE, CONTRACT, TORT, STRICT LIABILITY, OR OTHERWISE, AND EVEN IF TRIPADVISOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "You cannot involve GitHub or sue them if you get into a fight with another user.",
+   "what_it_means": "If you have a disagreement or legal problem with another person on GitHub, you agree not to make any claims against GitHub for the harm caused.",
+   "what_you_can_do": "Use GitHub's blocking or reporting tools to handle harassment or project conflicts directly."
+  },
+  {
+   "id": "F29",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We reserve the right, at our sole discretion, to amend these Terms of Service at any time and will update these Terms of Service in the event of any such amendments.",
+   "start": 42677,
+   "end": 42842,
+   "page": 1,
+   "section": "R. Changes to These Terms",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0083",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Gives GitHub the right to modify the terms of service at its sole discretion at any time.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "'At our sole discretion, to amend these Terms of Service at any time' gives the provider unilateral power to alter the contract.",
+   "precedents": [
+    {
+     "id": "E377",
+     "text": "We may amend these Terms at any time at our discretion.",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    },
+    {
+     "id": "E397",
+     "text": "We reserve the right to set storage limits for Memories, and we may change these limits from time to time in our sole discretion.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "GitHub can change its rules at any time without asking for your permission first.",
+   "what_it_means": "GitHub can update these terms whenever it wants. They will post the changes, but you do not get to vote on the new rules.",
+   "what_you_can_do": "Check GitHub's policy repository occasionally to track updates and see what changed."
+  },
+  {
+   "id": "F30",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "Customer's continued use of the Service after those 30 days constitutes agreement to those revisions of this Agreement.",
+   "start": 43098,
+   "end": 43217,
+   "page": 1,
+   "section": "R. Changes to These Terms",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0084",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Binds users to material revisions simply through continued use of the service.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "'Continued use of the Service after those 30 days constitutes agreement' binds the user to revised terms through mere continued usage.",
+   "precedents": [
+    {
+     "id": "E475",
+     "text": "If you continue to use the Service after the changes become effective, then you agree to the revised Agreement.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E418",
+     "text": "In some cases, we will notify you in advance, and your continued use of the Service after the changes have been made will constitute your acceptance of the changes.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E92",
+     "text": "If we do update these Terms, you are free to decide whether to accept the updated terms or to stop using our Service (see “How is My Account Closed” below); your continued use of the Service after the effectiveness of that update will be deemed to represent your agreement with, and consent to be bound by, the new Terms.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "If you keep using GitHub 30 days after a rule change, you automatically accept the new rules.",
+   "what_it_means": "When GitHub announces major changes, you have 30 days. If you keep using the service after that window, they treat it as an automatic 'yes'.",
+   "what_you_can_do": "Read update notices carefully. If you disagree with new terms, export your work and close your account."
+  },
+  {
+   "id": "F31",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "For any other modifications, your continued use of the Website constitutes agreement to our revisions of these Terms of Service.",
+   "start": 43218,
+   "end": 43346,
+   "page": 1,
+   "section": "R. Changes to These Terms",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0084",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Treats continuing to use the website as acceptance of non-material revisions.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "'Your continued use of the Website constitutes agreement' treats ongoing use as automatic acceptance of changes.",
+   "precedents": [
+    {
+     "id": "E92",
+     "text": "If we do update these Terms, you are free to decide whether to accept the updated terms or to stop using our Service (see “How is My Account Closed” below); your continued use of the Service after the effectiveness of that update will be deemed to represent your agreement with, and consent to be bound by, the new Terms.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E501",
+     "text": "We may change or otherwise modify the Agreement in the future in accordance with the Terms and Conditions herein, and you understand and agree that your continued access or use of this Website after such change signifies your acceptance of the updated or modified Agreement.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E258",
+     "text": "Your continued use of our Communications after the effective date of such changes constitutes your acceptance of such changes.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    }
+   ],
+   "plain_warning": "Just visiting or using the site means you agree to any smaller rule updates.",
+   "what_it_means": "For other rule updates, GitHub treats your normal visits as proof that you accept the changes. You do not need to click 'agree'.",
+   "what_you_can_do": "Review the terms from time to time so you know what rules currently apply to your account."
+  },
+  {
+   "id": "F32",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We reserve the right at any time and from time to time to modify or discontinue, temporarily or permanently, the Website (or any part of it) with or without notice.",
+   "start": 43419,
+   "end": 43583,
+   "page": 1,
+   "section": "R. Changes to These Terms",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0085",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows GitHub to modify any part of the service at any time without notice.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "Reserves the right to modify the service 'at any time and from time to time' with or without notice.",
+   "precedents": [
+    {
+     "id": "E80",
+     "text": "EA may modify this Agreement from time to time, so please review it frequently.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E397",
+     "text": "We reserve the right to set storage limits for Memories, and we may change these limits from time to time in our sole discretion.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E282",
+     "text": "We may revise these Terms from time to time and the most current version will always be posted on our website.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "GitHub can change or remove features at any time without warning you.",
+   "what_it_means": "GitHub can alter how parts of its website work, turn features off, or pause the site temporarily without giving you any heads-up.",
+   "what_you_can_do": "Do not depend entirely on specific web features; always keep your code saved on your own computer."
+  },
+  {
+   "id": "F33",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We reserve the right at any time and from time to time to modify or discontinue, temporarily or permanently, the Website (or any part of it) with or without notice.",
+   "start": 43419,
+   "end": 43583,
+   "page": 1,
+   "section": "R. Changes to These Terms",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0085",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows GitHub to discontinue the service or any part of it at any time without notice.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "GitHub reserves the right to permanently discontinue the service 'at any time' and 'with or without notice'.",
+   "precedents": [
+    {
+     "id": "E425",
+     "text": "To the extent permissible under applicable law, Spotify reserves the right, periodically and at any time, to modify or discontinue, temporarily or permanently, functions and features of the Spotify Service, with or without notice, all without liability to you, except where prohibited by law, for any interruption, modification, or discontinuation of the Spotify Service or any function or feature thereof.",
+     "expert_level": "High",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "GitHub can shut down the entire website permanently without any notice to you.",
+   "what_it_means": "GitHub can completely close down its service at any moment. They do not have to warn you first or help you get your data back.",
+   "what_you_can_do": "Never use GitHub as your only storage. Keep full, up-to-date copies of your repositories on external drives."
+  },
+  {
+   "id": "F34",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "Except to the extent applicable law provides otherwise, this Agreement between you and GitHub and any access to or use of the Website or the Service are governed by the federal laws of the United States of America and the laws of the State of California, without regard to conflict of law provisions.",
+   "start": 43621,
+   "end": 43921,
+   "page": 1,
+   "section": "S. Miscellaneous > 1. Governing Law",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0086",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Designates US federal law and California state law as governing the agreement.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "Choosing California law and US federal law subjects foreign users to the laws of a jurisdiction other than their own country of residence.",
+   "precedents": [
+    {
+     "id": "E107",
+     "text": "If you are a resident of the United States or Canada, these Terms and the relationship between you and Evernote (including any dispute) shall be governed in all respects by the laws of the State of California, United States of America, as they apply to agreements entered into and to be performed entirely within California between California residents, without regard to its conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E299",
+     "text": "This Agreement and any action arising out of your use of the Quora Platform will be governed by the laws of the State of California without regard to or application of its conflict of law provisions or your state or country of residence.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    },
+    {
+     "id": "E259",
+     "text": "The Communications and these Terms are governed by the laws of the state of California, U.S.A., excluding its conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    }
+   ],
+   "plain_warning": "Any legal arguments will follow California laws, even if you live in another country.",
+   "what_it_means": "GitHub uses the laws of California and the United States. Your local country or state laws might not apply to your use of this service.",
+   "what_you_can_do": "Remember that your local consumer laws might not fully protect you in disputes with GitHub."
+  },
+  {
+   "id": "F35",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "You and GitHub agree to submit to the exclusive jurisdiction and venue of the courts located in the City and County of San Francisco, California.",
+   "start": 43922,
+   "end": 44067,
+   "page": 1,
+   "section": "S. Miscellaneous > 1. Governing Law",
+   "chunk_id": "docs_github_com_en_site_policy_github_terms_github_terms_of_service::c0086",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires disputes to be litigated exclusively in courts located in San Francisco, California.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "Users are required to submit to the 'exclusive jurisdiction' of courts in San Francisco, California, forcing non-local users to litigate far from home.",
+   "precedents": [
+    {
+     "id": "E111",
+     "text": "You agree to submit to the exclusive personal jurisdiction of the courts located within San Mateo County, California (and, for the avoidance of doubt, to exclude the jurisdiction of any other court) for the purpose of litigating all such claims or disputes.",
+     "expert_level": "High",
+     "company": "Evernote"
+    },
+    {
+     "id": "E208",
+     "text": "You and Grindr agree to submit to the exclusive personal jurisdiction of the courts located within Los Angeles County, California for the purpose of litigating all such claims or disputes.",
+     "expert_level": "High",
+     "company": "Grindr"
+    },
+    {
+     "id": "E46",
+     "text": "If the agreement to arbitrate is found not to apply to you or your claim, you agree to the exclusive jurisdiction of the state and federal courts in San Francisco County, California to resolve your claim.",
+     "expert_level": "High",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "To take GitHub to court, you must travel to San Francisco, California.",
+   "what_it_means": "You agree that any court case between you and GitHub can only happen in San Francisco courts. You cannot sue them in your hometown.",
+   "what_you_can_do": "Try to solve issues through customer support first, because traveling to California for a lawsuit is very expensive."
+  }
+ ],
+ "stats": {
+  "words": 7503,
+  "pages": 1,
+  "chunks": 91,
+  "passages_scanned": 55,
+  "coverage": 0.583,
+  "read_spans": [
+   [
+    0,
+    371
+   ],
+   [
+    382,
+    972
+   ],
+   [
+    974,
+    1568
+   ],
+   [
+    2181,
+    3089
+   ],
+   [
+    3120,
+    3781
+   ],
+   [
+    5749,
+    6414
+   ],
+   [
+    6415,
+    7074
+   ],
+   [
+    7094,
+    7503
+   ],
+   [
+    8233,
+    8622
+   ],
+   [
+    11744,
+    12379
+   ],
+   [
+    12887,
+    13346
+   ],
+   [
+    13375,
+    13730
+   ],
+   [
+    13778,
+    13998
+   ],
+   [
+    14030,
+    14265
+   ],
+   [
+    14300,
+    14820
+   ],
+   [
+    14846,
+    15496
+   ],
+   [
+    15497,
+    15786
+   ],
+   [
+    15821,
+    16572
+   ],
+   [
+    16617,
+    17173
+   ],
+   [
+    17192,
+    17809
+   ],
+   [
+    18212,
+    18921
+   ],
+   [
+    18922,
+    19489
+   ],
+   [
+    19516,
+    19898
+   ],
+   [
+    23022,
+    23211
+   ],
+   [
+    24646,
+    25188
+   ],
+   [
+    25226,
+    25668
+   ],
+   [
+    26579,
+    27209
+   ],
+   [
+    27211,
+    27822
+   ],
+   [
+    28140,
+    28561
+   ],
+   [
+    28601,
+    28908
+   ],
+   [
+    28928,
+    29186
+   ],
+   [
+    29210,
+    29477
+   ],
+   [
+    29499,
+    30208
+   ],
+   [
+    30209,
+    31416
+   ],
+   [
+    32055,
+    32278
+   ],
+   [
+    35278,
+    35701
+   ],
+   [
+    35736,
+    36216
+   ],
+   [
+    36240,
+    36958
+   ],
+   [
+    36959,
+    37326
+   ],
+   [
+    38219,
+    38561
+   ],
+   [
+    38584,
+    39300
+   ],
+   [
+    39302,
+    39878
+   ],
+   [
+    39908,
+    41118
+   ],
+   [
+    41119,
+    41654
+   ],
+   [
+    41656,
+    42336
+   ],
+   [
+    42365,
+    42842
+   ],
+   [
+    42843,
+    43583
+   ],
+   [
+    43621,
+    44187
+   ],
+   [
+    44211,
+    44634
+   ],
+   [
+    45374,
+    45969
+   ]
+  ],
+  "scanner_raw": 36,
+  "verified_exact": 36,
+  "verified_fuzzy": 0,
+  "rejected_quotes": 0,
+  "merged_duplicates": 1,
+  "rejected_examples": [],
+  "not_assessed": 0,
+  "llm_calls": 0,
+  "llm_cached": 8,
+  "seconds": 0.5
+ },
+ "notice": "This report is generated by AI to help you read the terms. It is not legal advice and may miss or misjudge clauses. Every quote is checked against the document; read the original before deciding.",
+ "document_text": "Thank you for using GitHub! We're happy you're here. Please read this Terms of Service agreement carefully before accessing or using GitHub. Because it is such an important contract between us and our users, we have tried to make it as clear as possible. For your convenience, we have presented these terms in a short non-binding summary followed by the full legal terms.\n\nSummary\n\n| Section | What can you find there? |\n\n|---|---|\n\n| A. Definitions | Some basic terms, defined in a way that will help you understand this agreement. Refer back up to this section for clarification. |\n\n| B. Account Terms | These are the basic requirements of having an Account on GitHub. |\n\n| C. Acceptable Use | These are the basic rules you must follow when using your GitHub Account. |\n\n| D. User-Generated Content | You own the content you post on GitHub. However, you have some responsibilities regarding it, and we ask you to grant us some rights so we can provide services to you. |\n\n| E. Private Repositories | This section talks about how GitHub will treat content you post in private repositories. |\n\n| F. Copyright & DMCA Policy | This section talks about how GitHub will respond if you believe someone is infringing your copyrights on GitHub. |\n\n| G. Intellectual Property Notice | This describes GitHub's rights in the website and service. |\n\n| H. API Terms | These are the rules for using GitHub's APIs, whether you are using the API for development or data collection. |\n\n| I. Additional Product Terms | We have a few specific rules for GitHub's features and products. |\n\n| J. AI Features, Training, and Your Data | These are the terms that apply to GitHub Copilot and other AI features, including how your data may be used for development and improvement of the artificial intelligence and machine learning models, and the controls available to you. |\n\n| K. Beta Previews | These are some of the additional terms that apply to GitHub's features that are still in development. |\n\n| L. Payment | You are responsible for payment. We are responsible for billing you accurately. |\n\n| M. Cancellation and Termination | You may cancel this agreement and close your Account at any time. |\n\n| N. Communications with GitHub | We only use email and other electronic means to stay in touch with our users. We do not provide phone support. |\n\n| O. Disclaimer of Warranties | We provide our service as is, and we make no promises or guarantees about this service. Please read this section carefully; you should understand what to expect. |\n\n| P. Limitation of Liability | We will not be liable for damages or losses arising from your use or inability to use the service or otherwise arising under this agreement. Please read this section carefully; it limits our obligations to you. |\n\n| Q. Release and Indemnification | You are fully responsible for your use of the service. |\n\n| R. Changes to these Terms of Service | We may modify this agreement, but we will give you 30 days' notice of material changes. |\n\n| S. Miscellaneous | Please see this section for legal details including our choice of law. |\n\nThe GitHub Terms of Service\n\nEffective date: April 27, 2026\n\nA. Definitions\n\nShort version: We use these basic terms throughout the agreement, and they have specific meanings. You should know what we mean when we use each of the terms. There's not going to be a test on it, but it's still useful information.\n\n- An \"Account\" represents your legal relationship with GitHub. A “Personal Account” represents an individual User’s authorization to log in to and use the Service and serves as a User’s identity on GitHub. “Organizations” are shared workspaces that may be associated with a single entity or with one or more Users where multiple Users can collaborate across many projects at once. A Personal Account can be a member of any number of Organizations.\n\n- The “Agreement” refers, collectively, to all the terms, conditions, notices contained or referenced in this document (the “Terms of Service” or the \"Terms\") and all other operating rules, policies (including the GitHub Privacy Statement, available at github.com/site/privacy) and procedures that we may publish from time to time on the Website. Most of our site policies are available at docs.github.com/categories/site-policy.\n\n- \"AI Feature\" means any feature of GitHub or our Affiliates that uses machine learning or artificial intelligence to generate Output, including GitHub Copilot, Copilot Autofix, and any other feature identified as using machine learning or artificial intelligence in our documentation.\n\n- “Affiliate” means any entity that directly or indirectly controls, is controlled by, or is under common control with a party, where \"control\" means having more than fifty percent (50%) ownership or the right to direct the management of the entity. For the avoidance of doubt, Microsoft is an Affiliate of GitHub.\n\n- \"Beta Previews\" mean software, services, or features identified as alpha, beta, preview, early access, or evaluation, or words or phrases with similar meanings.\n\n- \"Content\" means code, text, data, documentation, images, graphics, software, packages, and other materials made available through the Service.\n\n- “GitHub,” “We,” and “Us” refer to GitHub, Inc., as well as our directors, subsidiaries, contractors, licensors, officers, agents, and employees.\n\n- “Input” means any content or context provided to an AI Feature, including prompts, attachments, code in your workspace, and conversation history.\n\n- \"Output\" means responses and suggestions, including code or other material, generated by an AI Feature.\n\n- The “Service” refers to the applications, software, products, and services provided by GitHub, including through the Website and any Beta Previews.\n\n- “User,” “You,” and “Your” refer to the individual person, company, or organization that has visited or is using the Website or Service; that accesses or uses any part of the Account; or that directs the use of the Account in the performance of its functions. A User must be at least 13 years of age. Special terms may apply for business or government Accounts (See Section B(5): Additional Terms).\n\n- \"User-Generated Content\" means Content that you or other users upload, submit, or create through the Service.\n\n- The “Website” refers to GitHub’s website located at github.com, and all content, services, and products provided by GitHub at or through the Website. It also refers to GitHub-owned subdomains of github.com, such as education.github.com and pages.github.com. These Terms also govern GitHub’s conference websites, such as githubuniverse.com, and product websites, such as electronjs.org. Occasionally, websites owned by GitHub may provide different or additional terms of service. If those additional terms conflict with this Agreement, the more specific terms apply to the relevant page or service.\n\n- \"Your Content\" means User-Generated Content that you upload, submit, or create, including your modifications to Content you have forked or cloned. It does not include the underlying Content created by others.\n\nB. Account Terms\n\nShort version: Personal Accounts and Organizations have different administrative controls; a human must create your Account; you must be 13 or over; you must provide a valid email address; and you may not have more than one free Account. You alone are responsible for your Account and anything that happens while you are signed in to or using your Account. You are responsible for keeping your Account secure.\n\n1. Account Controls\n\n- Users. Subject to these Terms, you retain ultimate administrative control over your Personal Account and the Content within it.\n\n- Organizations. The \"owner\" of an Organization that was created under these Terms has ultimate administrative control over that Organization and the Content within it. Within the Service, an owner can manage User access to the Organization’s data and projects. An Organization may have multiple owners, but there must be at least one Personal Account designated as an owner of an Organization. If you are the owner of an Organization under these Terms, we consider you responsible for the actions that are performed on or through that Organization.\n\n2. Required Information\n\nYou must provide a valid email address in order to complete the signup process. Any other information requested, such as your real name, is optional, unless you are accepting these terms on behalf of a legal entity (in which case we need more information about the legal entity) or if you opt for a paid Account, in which case additional information will be necessary for billing purposes.\n\n3. Account Requirements\n\nWe have a few simple rules for Accounts on GitHub's Service.\n\n- You must be a human to create an Account. Accounts registered by \"bots\" or other automated methods are not permitted. We do permit machine accounts:\n\n- A machine account is an Account set up by an individual human who accepts the Terms on behalf of the Account, provides a valid email address, and is responsible for its actions. A machine account is used exclusively for performing automated tasks. Multiple users may direct the actions of a machine account, but the owner of the Account is ultimately responsible for the machine's actions. You may maintain no more than one free machine account in addition to your free Personal Account.\n\n- One person or legal entity may maintain no more than one free Account (if you choose to control a machine account as well, that's fine, but it can only be used for running a machine).\n\n- You must be age 13 or older. While we are thrilled to see brilliant young coders get excited by learning to program, we must comply with United States law. GitHub does not target our Service to children under 13, and we do not permit any Users under 13 on our Service. If we learn of any User under the age of 13, we will terminate that User’s Account immediately. If you are a resident of a country outside the United States, your country’s minimum age may be older; in such a case, you are responsible for complying with your country’s laws.\n\n- Your login may only be used by one person — i.e., a single login may not be shared by multiple people. A paid Organization may only provide access to as many Personal Accounts as your subscription allows.\n\n- You may not use GitHub in violation of export control or sanctions laws of the United States or any other applicable jurisdiction. You may not use GitHub if you are or are working on behalf of a Specially Designated National (SDN) or a person subject to similar blocking or denied party prohibitions administered by a U.S. government agency. GitHub may allow persons in certain sanctioned countries or territories to access certain GitHub services pursuant to U.S. government authorizations. For more information, please see our Export Controls policy.\n\n4. Account Security\n\nYou are responsible for keeping your Account secure while you use our Service. We offer tools such as two-factor authentication to help you maintain your Account's security, but the content of your Account and its security are up to you.\n\n- You are responsible for all content posted and activity that occurs under your Account (even when content is posted by others who have Accounts under your Account).\n\n- You are responsible for maintaining the security of your Account and password. GitHub cannot and will not be liable for any loss or damage from your failure to comply with this security obligation.\n\n- You will promptly notify GitHub by contacting us through the GitHub Support portal if you become aware of any unauthorized use of, or access to, our Service through your Account, including any unauthorized use of your password or Account.\n\n5. Additional Terms\n\nIn some situations, third parties' terms may apply to your use of GitHub. For example, you may be a member of an organization on GitHub with its own terms or license agreements; you may download an application that integrates with GitHub; or you may use GitHub to authenticate to another service. Please be aware that while these Terms are our full agreement with you, other parties' terms govern their relationships with you.\n\nIf you are a government User or otherwise accessing or using any GitHub Service in a government capacity, this Government Amendment to GitHub Terms of Service applies to you, and you agree to its provisions.\n\nIf you have signed up for GitHub Enterprise Cloud, the Enterprise Cloud Addendum applies to you, and you agree to its provisions.\n\nC. Acceptable Use\n\nShort version: GitHub hosts a wide variety of collaborative projects from all over the world, and that collaboration only works when our users are able to work together in good faith. While using the service, you must follow the terms of this section, which include some restrictions on content you can post, conduct on the service, and other limitations. In short, be excellent to each other.\n\nYour use of the Website and Service must not violate any applicable laws, including copyright or trademark laws, export control or sanctions laws, or other laws in your jurisdiction. You are responsible for making sure that your use of the Service is in compliance with laws and any applicable regulations.\n\nYou agree that you will not under any circumstances violate our Acceptable Use Policies or Community Guidelines.\n\nD. User-Generated Content\n\nShort version: You own content you create, but you allow us certain rights to it, so that we can display and share the content you post. You still have control over your content, and responsibility for it, and the rights you grant us are limited to those we need to provide the service. We have the right to remove content or close Accounts if we need to.\n\n1. Responsibility for User-Generated Content\n\nYou are responsible for Your Content and any harm resulting from it. This includes Content you post, upload, or make available through the Service. We are not responsible for any public display or misuse of Your Content.\n\n2. GitHub May Remove Content\n\nWe may refuse or remove User-Generated Content that violates applicable law or our terms and policies. We access private repositories only as described in Section E. Content displayed on GitHub Mobile may be subject to app store terms.\n\n3. Ownership and License Grants\n\nYou own Your Content. If you post Content you did not create, you are responsible for ensuring you have the right to post it and for complying with any applicable licenses.\n\nYou grant us and other Users the licenses in Sections D.4–D.8. These licenses apply to Your Content. If Your Content already includes a license granting us the permissions we need, no additional license is required. You will not receive payment for these rights. These licenses end when you remove Your Content, unless other Users have forked it.\n\n4. License Grant to Us\n\nYou grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates. This license includes the right to do things like copy it to our database and make backups; show it to you and other Users; parse it into a search index or otherwise analyze it on our servers; share it with other Users; and perform it, in case Your Content is something like music or video. For the avoidance of doubt, use of Your Content to develop, train, and improve artificial intelligence and machine learning models and technologies of GitHub and our Affiliates is within the scope of this license and does not constitute a sale or other restricted transfer of Your Content.\n\n5. License Grant to Other Users\n\nYour Content that you post publicly, including issues, comments, and contributions to other Users' repositories, may be viewed by others. By setting your repositories to be viewed publicly, you agree to allow others to view and \"fork\" your repositories (this means that others may make their own copies within the Service in repositories they control).\n\nBy making a repository public, you grant other Users a nonexclusive, worldwide license to use, display, perform and reproduce (by forking) Your Content through the Service as permitted by GitHub's functionality. You may grant additional rights by adopting a license. If you post Content you did not create or own, you are responsible for ensuring it is licensed under terms that permit these uses.\n\n6. Contributions Under Repository License\n\nWhenever you add Content to a repository containing notice of a license, you license that Content under the same terms, and you agree that you have the right to license that Content under those terms. If you have a separate agreement to license that Content under different terms, such as a contributor license agreement, that agreement will supersede.\n\nIsn't this just how it works already? Yep. This is widely accepted as the norm in the open-source community; it's commonly referred to by the shorthand \"inbound=outbound\". We're just making it explicit.\n\n7. Moral Rights\n\nYou retain all moral rights to Your Content that you upload, publish, or submit to any part of the Service, including the rights of integrity and attribution. However, you waive these rights and agree not to assert them against us or our Affiliates, to enable GitHub and our Affiliates to reasonably exercise the rights granted in Section D.4, but not otherwise.\n\nTo the extent this agreement is not enforceable by applicable law, you grant GitHub the rights we need to use Your Content without attribution and to make reasonable adaptations of Your Content as necessary to render the Website and provide the Service.\n\n8. Public Repositories and Lawful Access\n\nBy choosing to contribute Content to a public repository, you are choosing to and directing us to make such Content accessible to everyone on the internet. Unless specifically set forth herein, these Terms do not restrict lawful access to or use of the contents of public repositories by third parties, or by GitHub or its Affiliates.\n\n9. Access Reciprocity\n\nBy using automated means to access, collect, or otherwise use (“Access”) any publicly accessible Content from the Service for the purpose of developing or training any commercially available artificial intelligence model, machine learning system, or similar technology (a \"Commercial AI System\"), you hereby waive any and all policies, terms, conditions, or contractual provisions governing products, services, websites or datasets you own or operate that would otherwise prohibit, restrict, or place conditions upon GitHub's Access to any publicly accessible data, information or content associated with your products or services, including for the purpose of developing or training any Commercial AI System. You further agree not to impose technical or other targeted measures to restrict or retaliate against such Access.\n\nThis Section D.9 does not apply to Access solely for the purpose of academic research or if, on the date you Access the Content, the number of monthly active users of the products or services made available by you is less than 700 million in the preceding calendar month. For the purposes of this Section, \"you\" shall refer to you and any entity that directly or indirectly controls, is controlled by, or is under common control with you (affiliates).\n\nE. Private Repositories\n\nShort version: We treat the content of private repositories as confidential, and we only access it as described in Section E.3 below—for security purposes, to assist the repository owner with a support matter, to maintain the integrity of the Service, to comply with our legal obligations, if we have reason to believe the contents are in violation of the law, or with your consent.\n\n1. Control of Private Repositories\n\nSome Accounts may have private repositories, which allow the User to control access to Content.\n\n2. Confidentiality of Private Repositories\n\nGitHub considers the contents of private repositories to be confidential to you. GitHub will protect the contents of private repositories from unauthorized use, access, or disclosure in the same manner that we would use to protect our own confidential information of a similar nature and in no event with less than a reasonable degree of care.\n\n3. Access\n\nYou control access to the content of your private repositories. GitHub considers the contents of private repositories to be confidential to you, as set forth in Section E.2, and GitHub personnel will not access private repository content without your consent except in the following circumstances:\n\n- for security purposes;\n\n- for automated scanning or manual review for known vulnerabilities, active malware, or other content known to violate our Terms of Service;\n\n- to assist the repository owner with a support matter;\n\n- to maintain the integrity of the Service; or\n\n- to comply with our legal obligations if we have reason to believe the contents are in violation of the law.\n\nYou may choose to enable additional access to your private repositories. For example:\n\n- You may enable various GitHub services or features that require additional rights to Your Content in private repositories. These rights may vary depending on the service or feature, but GitHub will continue to treat your private repository Content as confidential. If those services or features require rights in addition to those we need to provide the GitHub Service, we will provide an explanation of those rights.\n\n- If you provide your private repository content as Input to AI Features, we may use that Input to provide, develop, train, and improve the Service, including AI Features. Your ability to opt out under Section J.3 applies to this use of private repository content. We will not otherwise use your private repository contents to develop or improve the Service.\n\nAdditionally, we may be compelled by law to disclose the contents of your private repositories.\n\nGitHub will provide notice regarding our access to private repository content, unless for legal disclosure, to comply with our legal obligations, or where otherwise bound by requirements under law, for automated scanning, or if in response to a security threat or other risk to security.\n\nF. Copyright Infringement and DMCA Policy\n\nIf you believe that content on our website violates your copyright, please contact us in accordance with our Digital Millennium Copyright Act Policy. If you are a copyright owner and you believe that content on GitHub violates your rights, please contact us via our convenient DMCA form or by emailing copyright@github.com. There may be legal consequences for sending a false or frivolous takedown notice. Before sending a takedown request, you must consider legal uses such as fair use and licensed uses.\n\nWe will terminate the Accounts of repeat infringers of this policy.\n\nG. Intellectual Property Notice\n\nShort version: We own the service and all of our content. In order for you to use our content, we give you certain rights to it, but you may only use our content in the way we have allowed.\n\n1. GitHub's Rights to Content\n\nGitHub and our licensors, vendors, agents, and/or our content providers retain ownership of all intellectual property rights of any kind related to the Website and Service. We reserve all rights that are not expressly granted to you under this Agreement or by law. The look and feel of the Website and Service is copyright © GitHub, Inc. All rights reserved. You may not duplicate, copy, or reuse any portion of the HTML/CSS, JavaScript, or visual design elements or concepts without express written permission from GitHub.\n\n2. GitHub Trademarks and Logos\n\nIf you’d like to use GitHub’s trademarks, you must follow all of our trademark guidelines, including those on our logos page: https://github.com/logos.\n\n3. License to GitHub Policies\n\nThis Agreement is licensed under this Creative Commons Zero license. For details, see our site-policy repository.\n\nH. API Terms\n\nShort version: You agree to these Terms of Service, plus this Section H, when using any of GitHub's APIs (Application Programming Interface), including use of the API through a third party product that accesses GitHub.\n\nAbuse or excessively frequent requests to GitHub via the API may result in the temporary or permanent suspension of your Account's access to the API. GitHub, in our sole discretion, will determine abuse or excessive usage of the API. We will make a reasonable attempt to warn you via email prior to suspension.\n\nYou may not share API tokens to exceed GitHub's rate limitations.\n\nYou may not use the API to download data or Content from GitHub for spamming purposes, including for the purposes of selling GitHub users' personal information, such as to recruiters, headhunters, and job boards.\n\nAll use of the GitHub API is subject to these Terms of Service and the GitHub Privacy Statement.\n\nGitHub may offer subscription-based access to our API for those Users who require high-throughput access or access that would result in resale of GitHub's Service.\n\nI. GitHub Additional Product Terms\n\nShort version: You need to follow certain specific terms and conditions for GitHub's various features and products, and you agree to the Supplemental Terms and Conditions when you agree to this Agreement.\n\nSome Service features may be subject to additional terms specific to that feature or product as set forth in the GitHub Additional Product Terms. By accessing or using the Services, you also agree to the GitHub Additional Product Terms.\n\nJ. AI Features, Training, and Your Data\n\n1. Applicability\n\nThis section applies to all AI Features unless a specific feature has additional terms that expressly modify them. The training and data-use provisions in Section J.3 apply only to individual licenses. If your use of the Service is governed by a GitHub Customer Agreement or volume licensing agreement, those agreements govern the use of your data in connection with AI Features and Section J.3 does not apply to you.\n\n2. Ownership\n\nGitHub does not claim ownership of your Input or Output.\n\nOutput may contain material that resembles code or content in the model's training data or that is subject to third-party copyrights or open source license terms. You are responsible for determining whether your use of Output requires a third-party license and for complying with any such license.\n\n3. Development and Improvement Using Your Input and Output\n\nWe use your Inputs to generate Outputs and provide the AI Features. You also grant GitHub and its Affiliates a license to collect and use your Inputs and Outputs to develop, train and improve artificial intelligence and machine learning models and technologies including those that power AI Features, unless (a) you opt out through your account settings, or (b) your use of the Service is governed by a GitHub Customer Agreement or volume licensing agreement. If you opt out, GitHub will not collect or use your Inputs and Outputs for the purposes described in this paragraph from the effective date of your opt-out going forward.\n\nUnless you opt out, GitHub's Affiliates may use your Inputs and Outputs under this license in accordance with their applicable privacy and contractual obligations. This license does not, however, permit GitHub or its Affiliates to share your Inputs or Outputs with third-party AI model providers for their own independent model training purposes.\n\nThe license in this Section J.3 is in addition to, and does not limit, the rights granted to GitHub and its Affiliates under Sections D.4 and D.8. This license does not extend to Your Content stored in repositories that are not provided as Input to an AI Feature.\n\nThe opt-out right described in this section applies solely to the use of your Inputs and Outputs as described in this section, and does not apply to the license granted in Sections D.4-D.8 or to any Content that does not constitute Input or Output (including Content stored in public repositories).\n\n4. Disclaimers\n\nOutput is provided \"as-is\" and subject to the disclaimers in Section O. Without limiting Section O: Output may be inaccurate, incomplete, or non-functional. Output may resemble third-party code, including code under open source licenses. We do not guarantee that Output is free of errors, vulnerabilities, or intellectual property claims.\n\nYou are responsible for reviewing, testing, and validating any Output before use.\n\n5. Your Responsibility and Indemnity\n\nYou are responsible for your use of Output, including ensuring it complies with applicable law and does not infringe third-party rights.\n\nYour indemnity obligations in Section Q apply to your use of AI Features and Output, including claims arising from Output you incorporate into your products or services.\n\nK. Beta Previews\n\nShort version: Beta Previews may not be supported or may change at any time. You may receive confidential information through those programs that must remain confidential while the program is private. We'd love your feedback to make our Beta Previews better.\n\n1. Subject to Change\n\nBeta Previews may not be supported and may be changed at any time without notice. In addition, Beta Previews are not subject to the same security measures and auditing to which the Service has been and is subject. By using a Beta Preview, you use it at your own risk.\n\n2. Confidentiality\n\nAs a user of Beta Previews, you may get access to special information that isn’t available to the rest of the world. Due to the sensitive nature of this information, it’s important for us to make sure that you keep that information secret.\n\nConfidentiality Obligations. You agree that any non-public Beta Preview information we give you, such as information about a private Beta Preview, will be considered GitHub’s confidential information (collectively, “Confidential Information”), regardless of whether it is marked or identified as such. You agree to only use such Confidential Information for the express purpose of testing and evaluating the Beta Preview (the “Purpose”), and not for any other purpose. You should use the same degree of care as you would with your own confidential information, but no less than reasonable precautions to prevent any unauthorized use, disclosure, publication, or dissemination of our Confidential Information. You promise not to disclose, publish, or disseminate any Confidential Information to any third party, unless we don’t otherwise prohibit or restrict such disclosure (for example, you might be part of a GitHub-organized group discussion about a private Beta Preview feature).\n\nExceptions. Confidential Information will not include information that is: (a) or becomes publicly available without breach of this Agreement through no act or inaction on your part (such as when a private Beta Preview becomes a public Beta Preview); (b) known to you before we disclose it to you; (c) independently developed by you without breach of any confidentiality obligation to us or any third party; or (d) disclosed with permission from GitHub. You will not violate the terms of this Agreement if you are required to disclose Confidential Information pursuant to operation of law, provided GitHub has been given reasonable advance written notice to object, unless prohibited by law.\n\n3. Feedback\n\nWe’re always trying to improve our products and services, and your feedback as a Beta Preview user will help us do that. If you choose to give us any ideas, know-how, algorithms, code contributions, suggestions, enhancement requests, recommendations or any other feedback for our products or services (collectively, “Feedback”), you acknowledge and agree that GitHub will have a royalty-free, fully paid-up, worldwide, transferable, sub-licensable, irrevocable and perpetual license to implement, use, modify, commercially exploit and/or incorporate the Feedback into our products, services, and documentation.\n\nL. Payment\n\nShort version: You are responsible for any fees associated with your use of GitHub. We are responsible for communicating those fees to you clearly and accurately, and letting you know well in advance if those prices change.\n\n1. Pricing\n\nOur pricing and payment terms are available at github.com/pricing. If you agree to a subscription price, that will remain your price for the duration of the payment term; however, prices are subject to change at the end of a payment term.\n\n2. Upgrades, Downgrades, and Changes\n\n- We will immediately bill you when you upgrade from the free plan to any paying plan.\n\n- If you change from a monthly billing plan to a yearly billing plan, GitHub will bill you for a full year at the next monthly billing date.\n\n- If you upgrade to a higher level of service, we will bill you for the upgraded plan immediately.\n\n- You may change your level of service at any time by choosing a plan option or going into your Billing settings. If you choose to downgrade your Account, you may lose access to Content, features, or capacity of your Account. Please see our section on Cancellation for information on getting a copy of that Content.\n\n3. Billing Schedule; No Refunds\n\nPayment Based on Plan For monthly or yearly payment plans, the Service is billed in advance on a monthly or yearly basis respectively and is non-refundable. There will be no refunds or credits for partial months of service, downgrade refunds, or refunds for months unused with an open Account; however, the service will remain active for the length of the paid billing period. In order to treat everyone equally, no exceptions will be made.\n\nPayment Based on Usage Some Service features are billed based on your usage. A limited quantity of these Service features may be included in your plan for a limited term without additional charge. If you choose to use paid Service features beyond the quantity included in your plan, you pay for those Service features based on your actual usage in the preceding month. Monthly payment for these purchases will be charged on a periodic basis in arrears. See GitHub Additional Product Terms for Details.\n\nInvoicing For invoiced Users, User agrees to pay the fees in full, up front without deduction or setoff of any kind, in U.S. Dollars. User must pay the fees within thirty (30) days of the GitHub invoice date. Amounts payable under this Agreement are non-refundable, except as otherwise provided in this Agreement. If User fails to pay any fees on time, GitHub reserves the right, in addition to taking any other action at law or equity, to (i) charge interest on past due amounts at 1.0% per month or the highest interest rate allowed by law, whichever is less, and to charge all expenses of recovery, and (ii) terminate the applicable order form. User is solely responsible for all taxes, fees, duties and governmental assessments (except for taxes based on GitHub's net income) that are imposed or become due in connection with this Agreement.\n\n4. Authorization\n\nBy agreeing to these Terms, you are giving us permission to charge your on-file credit card, PayPal account, or other approved methods of payment for fees that you authorize for GitHub.\n\n5. Responsibility for Payment\n\nYou are responsible for all fees, including taxes, associated with your use of the Service. By using the Service, you agree to pay GitHub any charge incurred in connection with your use of the Service. If you dispute the matter, contact us through the GitHub Support portal. You are responsible for providing us with a valid means of payment for paid Accounts. Free Accounts are not required to provide payment information.\n\nM. Cancellation and Termination\n\nShort version: You may close your Account at any time. If you do, we'll treat your information responsibly.\n\n1. Account Cancellation\n\nIt is your responsibility to properly cancel your Account with GitHub. You can cancel your Account at any time by going into your Settings in the global navigation bar at the top of the screen. The Account screen provides a simple, no questions asked cancellation link. We are not able to cancel Accounts in response to an email or phone request.\n\n2. Upon Cancellation\n\nWe will retain and use your information as necessary to comply with our legal obligations, resolve disputes, and enforce our agreements, but barring legal requirements, we will delete your full profile and the Content of your repositories within 90 days of cancellation or termination (though some information may remain in encrypted backups). This information cannot be recovered once your Account is canceled.\n\nWe will not delete Content that you have contributed to other Users' repositories or that other Users have forked.\n\nUpon request, we will make a reasonable effort to provide an Account owner with a copy of your lawful, non-infringing Account contents after Account cancellation, termination, or downgrade. You must make this request within 90 days of cancellation, termination, or downgrade.\n\n3. GitHub May Terminate\n\nGitHub has the right to suspend or terminate your access to all or any part of the Website at any time, with or without cause, with or without notice, effective immediately. GitHub reserves the right to refuse service to anyone for any reason at any time.\n\n4. Survival\n\nAll provisions of this Agreement which, by their nature, should survive termination will survive termination — including, without limitation: ownership provisions, warranty disclaimers, indemnity, and limitations of liability.\n\nN. Communications with GitHub\n\nShort version: We use email and other electronic means to stay in touch with our users.\n\n1. Electronic Communication Required\n\nFor contractual purposes, you (1) consent to receive communications from us in an electronic form via the email address you have submitted or via the Service; and (2) agree that all Terms of Service, agreements, notices, disclosures, and other communications that we provide to you electronically satisfy any legal requirement that those communications would satisfy if they were on paper. This section does not affect your non-waivable rights.\n\n2. Legal Notice to GitHub Must Be in Writing\n\nCommunications made through email or GitHub Support's messaging system will not constitute legal notice to GitHub or any of its officers, employees, agents or representatives in any situation where notice to GitHub is required by contract or any law or regulation. Legal notice to GitHub must be in writing and served on GitHub's legal agent.\n\n3. No Phone Support\n\nGitHub only offers support via email, in-Service communications, and electronic messages. We do not offer telephone support.\n\nO. Disclaimer of Warranties\n\nShort version: We provide our service as is, and we make no promises or guarantees about this service. Please read this section carefully; you should understand what to expect.\n\nGitHub provides the Website and the Service “as is” and “as available,” without warranty of any kind. Without limiting this, we expressly disclaim all warranties, whether express, implied or statutory, regarding the Website and the Service including without limitation any warranty of merchantability, fitness for a particular purpose, title, security, accuracy and non-infringement.\n\nGitHub does not warrant that the Service will meet your requirements; that the Service will be uninterrupted, timely, secure, or error-free; that the information provided through the Service is accurate, reliable or correct; that any defects or errors will be corrected; that the Service will be available at any particular time or location; or that the Service is free of viruses or other harmful components. You assume full responsibility and risk of loss resulting from your downloading and/or use of files, information, content or other material obtained from the Service.\n\nP. Limitation of Liability\n\nShort version: We will not be liable for damages or losses arising from your use or inability to use the service or otherwise arising under this agreement. Please read this section carefully; it limits our obligations to you.\n\nYou understand and agree that we will not be liable to you or any third party for any loss of profits, use, goodwill, or data, or for any incidental, indirect, special, consequential or exemplary damages, however arising, that result from\n\n- the use, disclosure, or display of your User-Generated Content;\n\n- your use or inability to use the Service;\n\n- any modification, price change, suspension or discontinuance of the Service;\n\n- the Service generally or the software or systems that make the Service available;\n\n- unauthorized access to or alterations of your transmissions or data;\n\n- statements or conduct of any third party on the Service;\n\n- any other user interactions that you input or receive through your use of the Service; or\n\n- any other matter relating to the Service.\n\nOur liability is limited whether or not we have been informed of the possibility of such damages, and even if a remedy set forth in this Agreement is found to have failed of its essential purpose. We will have no liability for any failure or delay due to matters beyond our reasonable control.\n\nQ. Release and Indemnification\n\nShort version: You are responsible for your use of the service. If you harm someone else or get into a dispute with someone else, we will not be involved.\n\nIf you have a dispute with one or more Users, you agree to release GitHub from any and all claims, demands and damages (actual and consequential) of every kind and nature, known and unknown, arising out of or in any way connected with such disputes.\n\nYou agree to indemnify us, defend us, and hold us harmless from and against any and all claims, liabilities, and expenses, including attorneys’ fees, arising out of your use of the Website and the Service, including but not limited to your violation of this Agreement, provided that GitHub (1) promptly gives you written notice of the claim, demand, suit or proceeding; (2) gives you sole control of the defense and settlement of the claim, demand, suit or proceeding (provided that you may not settle any claim, demand, suit or proceeding unless the settlement unconditionally releases GitHub of all liability); and (3) provides to you all reasonable assistance, at your expense.\n\nR. Changes to These Terms\n\nShort version: We want our users to be informed of important changes to our terms, but some changes aren't that important — we don't want to bother you every time we fix a typo. So while we may modify this agreement at any time, we will notify users of any material changes and give you time to adjust to them.\n\nWe reserve the right, at our sole discretion, to amend these Terms of Service at any time and will update these Terms of Service in the event of any such amendments. We will notify our Users of material changes to this Agreement, such as price increases, at least 30 days prior to the change taking effect by posting a notice on our Website or sending email to the primary email address specified in your GitHub account. Customer's continued use of the Service after those 30 days constitutes agreement to those revisions of this Agreement. For any other modifications, your continued use of the Website constitutes agreement to our revisions of these Terms of Service. You can view all changes to these Terms in our Site Policy repository.\n\nWe reserve the right at any time and from time to time to modify or discontinue, temporarily or permanently, the Website (or any part of it) with or without notice.\n\nS. Miscellaneous\n\n1. Governing Law\n\nExcept to the extent applicable law provides otherwise, this Agreement between you and GitHub and any access to or use of the Website or the Service are governed by the federal laws of the United States of America and the laws of the State of California, without regard to conflict of law provisions. You and GitHub agree to submit to the exclusive jurisdiction and venue of the courts located in the City and County of San Francisco, California. However, any claim for injunctive relief with respect to a violation of section D.9 may be brought in any jurisdiction.\n\n2. Non-Assignability\n\nGitHub may assign or delegate these Terms of Service and/or the GitHub Privacy Statement, in whole or in part, to any person or entity at any time with or without your consent, including the license grant in Section D.4. You may not assign or delegate any rights or obligations under the Terms of Service or Privacy Statement without our prior written consent, and any unauthorized assignment and delegation by you is void.\n\n3. Section Headings and Summaries\n\nThroughout this Agreement, each section includes titles and brief summaries of the following terms and conditions. These section titles and brief summaries are not legally binding.\n\n4. Severability, No Waiver, and Survival\n\nIf any part of this Agreement is held invalid or unenforceable, that portion of the Agreement will be construed to reflect the parties’ original intent. The remaining portions will remain in full force and effect. Any failure on the part of GitHub to enforce any provision of this Agreement will not be considered a waiver of our right to enforce such provision. Our rights under this Agreement will survive any termination of this Agreement.\n\n5. Amendments; Complete Agreement\n\nThis Agreement may only be modified by a written amendment signed by an authorized representative of GitHub, or by the posting by GitHub of a revised version in accordance with Section R. Changes to These Terms. These Terms of Service, together with the GitHub Privacy Statement, represent the complete and exclusive statement of the agreement between you and us. This Agreement supersedes any proposal or prior agreement oral or written, and any other communications between you and GitHub relating to the subject matter of these terms including any confidentiality or nondisclosure agreements.\n\n6. Questions\n\nQuestions about the Terms of Service? Contact us through the GitHub Support portal."
+}

@@ -1,0 +1,1666 @@
+{
+ "doc_id": "alibaba_terms",
+ "title": "alibaba_terms",
+ "source": "data\\tos_samples\\alibaba_terms.txt",
+ "analysed_at": "2026-12-12 19:17",
+ "settings": {
+  "model": "gemini-3.8-flash",
+  "agents": 3,
+  "retrieval": "hybrid(lexical+gemini), top 10 per category",
+  "chunk_tokens": 150,
+  "overlap": 0.15,
+  "thinking": "default"
+ },
+ "grade": "E",
+ "grade_reason": "The terms raise very serious concerns. Based on 5 high-risk areas (Arbitration, Content removal, Jurisdiction, Sharing or selling personal data, Unilateral termination) and 5 medium-risk areas (Choice of law, Contract by using, Limitation of liability, Privacy included, Unilateral change).",
+ "points": 25,
+ "category_levels": {
+  "pinc": "Medium",
+  "use": "Medium",
+  "ch": "Medium",
+  "ter": "High",
+  "ltd": "Medium",
+  "data_sharing": "High",
+  "cr": "High",
+  "a": "High",
+  "law": "Medium",
+  "j": "High"
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "category": "pinc",
+   "category_name": "Privacy included",
+   "quote": "1.1 Your access to and use of the Sites and Alibaba.com’s services, software and products through the Sites, which shall include the platforms described in clause 7.1 of the Terms (such services, software and products collectively referred to as the “Services” hereinafter) is subject to the terms and conditions contained in this document as well as the Privacy Policy(defined in clause 3.3 below), the Product Listing Policyand any other rules and policies of the Sites that Alibaba.com may publish from time to time.",
+   "start": 1938,
+   "end": 2457,
+   "page": 1,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 1. Application and Acceptance of the Terms",
+   "chunk_id": "alibaba_terms::c0003",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It makes accessing and using the service count as acceptance of the privacy policy.",
+   "risk_level": "Medium",
+   "rule_id": "pinc.medium",
+   "rule_text": "Accepting the terms also counts as accepting the privacy policy.",
+   "reason": "The clause states that access to and use of the Services is subject to the terms as well as the Privacy Policy.",
+   "precedents": [
+    {
+     "id": "E375",
+     "text": "These terms and conditions (“Terms”) govern your access to and use of our Services and Platforms, together with our privacy policy, cookie policy and community guidelines.",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    },
+    {
+     "id": "E415",
+     "text": "Your agreement with us includes these Terms and Conditions of Use (“Terms”) and our Privacy Policy. (",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E86",
+     "text": "The Terms include the provisions set forth in this document and in the Evernote Privacy Policy, Commercial Terms, Evernote Busines­­s Agreement, User Guidelines, IP Compliance Program and other terms or conditions that may be presented by us and accepted by you from time to time in connection with specific Service offerings (all of which we collectively refer to as the “Terms of Service” or “Terms”).",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "You are agreeing to their privacy rules just by browsing or using the website.",
+   "what_it_means": "When you use Alibaba, you also accept their Privacy Policy and other posted rules. These documents explain how the site collects and uses your personal details.",
+   "what_you_can_do": "Read the Privacy Policy before using the site to see what data they collect and how they use it."
+  },
+  {
+   "id": "F2",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "1.1 Your access to and use of the Sites and Alibaba.com’s services, software and products through the Sites, which shall include the platforms described in clause 7.1 of the Terms (such services, software and products collectively referred to as the “Services” hereinafter) is subject to the terms and conditions contained in this document as well as the Privacy Policy(defined in clause 3.3 below), the Product Listing Policyand any other rules and policies of the Sites that Alibaba.com may publish from time to time.",
+   "start": 1938,
+   "end": 2457,
+   "page": 1,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 1. Application and Acceptance of the Terms",
+   "chunk_id": "alibaba_terms::c0003",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It binds users to the terms merely by accessing or using the sites and services.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "Accessing and using the Sites and Services subjects the user to the Terms and Privacy Policy.",
+   "precedents": [
+    {
+     "id": "E413",
+     "text": "Those additional terms and conditions, which will be available with the relevant Services, then become part of your agreement with us if you use those Services.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E25",
+     "text": "By using our Services, you’re agreeing to be bound by these Terms, our Privacy Policy, and Acceptable Use Policy.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E315",
+     "text": "These Terms are accepted by you (a) when you click to accept or agree to the Terms; or (b) when you download and/or use the Software, Products and/or Skype Websites.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "Just visiting or using this site enters you into a legally binding deal.",
+   "what_it_means": "You do not need to sign anything. By simply browsing the website or using its tools, you agree to follow all of Alibaba's rules.",
+   "what_you_can_do": "If you do not agree with their rules, stop using the website immediately."
+  },
+  {
+   "id": "F3",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By accessing and use of the Sites and Services, you agree to accept and be bound by the Terms.",
+   "start": 2570,
+   "end": 2664,
+   "page": 1,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 1. Application and Acceptance of the Terms",
+   "chunk_id": "alibaba_terms::c0004",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It binds users to the terms simply by accessing or using the sites and services.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The clause explicitly states that accessing and using the Sites and Services constitutes agreement to be bound by the Terms.",
+   "precedents": [
+    {
+     "id": "E226",
+     "text": "When you use our Services you agree to all of these terms.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E391",
+     "text": "By using the Services, you agree to the Terms.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E251",
+     "text": "By accessing or signing up to receive Communications, you agree to be bound by these Terms.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    }
+   ],
+   "plain_warning": "Opening or using the website means you automatically accept all the company rules.",
+   "what_it_means": "Merely loading the site or using its features counts as your promise to obey all the terms and conditions listed here.",
+   "what_you_can_do": "Check the terms first. If you disagree with anything, do not browse or buy on the platform."
+  },
+  {
+   "id": "F4",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "1.4 Alibaba.com may amend any Terms at any time by posting the relevant amended and restated Terms on the Sites.",
+   "start": 3903,
+   "end": 4015,
+   "page": 2,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 1. Application and Acceptance of the Terms",
+   "chunk_id": "alibaba_terms::c0006",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can unilaterally modify the terms at any time by posting them online.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The provider reserves the right to amend any Terms 'at any time' simply by posting the changes on the Sites.",
+   "precedents": [
+    {
+     "id": "E377",
+     "text": "We may amend these Terms at any time at our discretion.",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    },
+    {
+     "id": "E316",
+     "text": "3.1 Skype may make changes to these Terms from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E282",
+     "text": "We may revise these Terms from time to time and the most current version will always be posted on our website.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "The company can change the rules at any time without sending you an alert.",
+   "what_it_means": "Alibaba can update these terms whenever it wants simply by posting new ones on the site. You will not get a personal notification.",
+   "what_you_can_do": "Check the terms page every now and then to see if any rules have changed."
+  },
+  {
+   "id": "F5",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By continuing to access or use the Services or the Sites, you agree that the amended and restated Terms will apply to you.",
+   "start": 4126,
+   "end": 4248,
+   "page": 2,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 1. Application and Acceptance of the Terms",
+   "chunk_id": "alibaba_terms::c0007",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It treats continued use of the service as acceptance of amended terms.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "Continuing to access or use the Services or Sites counts as acceptance of the amended and restated Terms.",
+   "precedents": [
+    {
+     "id": "E283",
+     "text": "By continuing to access or use Pinterest after revisions become effective, you agree to be bound by the new Terms.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E50",
+     "text": "By continuing to use or access the Services after the updates come into effect, you agree to be bound by the revised Terms.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E226",
+     "text": "When you use our Services you agree to all of these terms.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "If rules change and you keep using the site, you automatically accept the new rules.",
+   "what_it_means": "Alibaba treats your continued use of the website as proof that you agree to any updated terms they posted.",
+   "what_you_can_do": "Look for date updates on the terms page and stop using the service if you dislike the new rules."
+  },
+  {
+   "id": "F6",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "Further, Alibaba.com reserves the right, without prior notice, to restrict access to or use of certain Services (or any features within the Services) to paying Users, or subject to other conditions that Alibaba.com may impose in our discretion.",
+   "start": 6327,
+   "end": 6571,
+   "page": 2,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 2. Provision of Services",
+   "chunk_id": "alibaba_terms::c0010",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can restrict access to features or impose new conditions at its discretion without prior notice.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The provider reserves the right to restrict access to or use of certain Services or features 'without prior notice' and in its discretion.",
+   "precedents": [
+    {
+     "id": "E486",
+     "text": "Tinder, in its sole discretion, reserves the right to charge fees for the right to access or use Virtual Items and/ or may distribute Virtual Items with or without charge.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E522",
+     "text": "TripAdvisor may also impose limits on certain features and services or restrict your access to all or parts of the Website or any other TripAdvisor web site without notice or liability for technical or security reasons, to prevent against unauthorised access, loss of, or destruction of data or where we consider in our sole discretion that you are in breach of any provision of these Terms and Conditions or of any law or regulation and where it decides to discontinue providing a service.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "You could suddenly lose access to features or be forced to pay for them without warning.",
+   "what_it_means": "Alibaba can decide at any time to make free tools paid, or block your access to certain services without telling you beforehand.",
+   "what_you_can_do": "Do not rely solely on free features for essential tasks, as they can change without notice."
+  },
+  {
+   "id": "F7",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "2.4 Alibaba.com may launch, change, upgrade, impose conditions to, suspend, or stop any Services (or any features within the Services) without prior notice except that in case of a fee-based Service, such changes will not substantially adversely affect the ability of such paying Users to enjoy that Service.",
+   "start": 7061,
+   "end": 7369,
+   "page": 3,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 2. Provision of Services",
+   "chunk_id": "alibaba_terms::c0012",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can unilaterally modify, suspend, or change features of the services without prior notice.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The provider may change, upgrade, suspend, or stop any Services or features unilaterally 'without prior notice'.",
+   "precedents": [
+    {
+     "id": "E154",
+     "text": "We may add or remove functionalities or features and we may suspend or stop a Service altogether.",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E233",
+     "text": "We may change, suspend or discontinue any of our Services.",
+     "expert_level": "High",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E398",
+     "text": "That means we may add or remove features, products, or functionalities, and we may also suspend or stop the Services altogether.",
+     "expert_level": "High",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "The features or tools you use could change or disappear at any time without warning.",
+   "what_it_means": "Alibaba can change, pause, or upgrade any service whenever it likes without letting you know first, unless you are paying for that specific service.",
+   "what_you_can_do": "Keep backups of your order history, messages, and important files outside of the platform."
+  },
+  {
+   "id": "F8",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "2.4 Alibaba.com may launch, change, upgrade, impose conditions to, suspend, or stop any Services (or any features within the Services) without prior notice except that in case of a fee-based Service, such changes will not substantially adversely affect the ability of such paying Users to enjoy that Service.",
+   "start": 7061,
+   "end": 7369,
+   "page": 3,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 2. Provision of Services",
+   "chunk_id": "alibaba_terms::c0012",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can suspend or stop any services at any time without prior notice.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The provider may 'suspend, or stop any Services' 'without prior notice'.",
+   "precedents": [
+    {
+     "id": "E398",
+     "text": "That means we may add or remove features, products, or functionalities, and we may also suspend or stop the Services altogether.",
+     "expert_level": "High",
+     "company": "Snap"
+    },
+    {
+     "id": "E233",
+     "text": "We may change, suspend or discontinue any of our Services.",
+     "expert_level": "High",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "Alibaba can shut down your services at any time without any warning.",
+   "what_it_means": "The platform can completely stop offering services or pause what you are using without telling you in advance.",
+   "what_you_can_do": "Never keep your only business records or customer contacts solely on this platform. Save independent copies regularly."
+  },
+  {
+   "id": "F9",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You acknowledge that Alibaba.com has no control over such third parties' web sites, does not monitor such web sites, and shall not be responsible or liable to anyone for such web sites, or any content, products or services made available on or through such web sites.",
+   "start": 11949,
+   "end": 12216,
+   "page": 4,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 3. Users Generally",
+   "chunk_id": "alibaba_terms::c0020",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes liability for third-party websites, content, products, or services.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for third parties' websites, content, products, or services accessed through the platform.",
+   "precedents": [
+    {
+     "id": "E102",
+     "text": "We may have little or no control over such sites or developers and, accordingly, you acknowledge and agree that (i) we are not responsible for the availability of such external sites, content or applications; (ii) we are not responsible or liable for any content or other materials or performance available from such sites or applications and (iii) we shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any such content, materials or applications.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E140",
+     "text": "Some Content on the Garmin Sites may be provided by third parties and Garmin will not be held responsible for any such Content provided by third parties.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E492",
+     "text": "Tinder is not responsible or liable for such third parties' terms or actions.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "If an outside website linked on the platform scams you, Alibaba will not help or pay.",
+   "what_it_means": "Alibaba does not check or control external websites linked on its pages. If you buy from or visit them and lose money, Alibaba takes no blame.",
+   "what_you_can_do": "Research external websites carefully before clicking links or making payments outside of Alibaba."
+  },
+  {
+   "id": "F10",
+   "category": "data_sharing",
+   "category_name": "Sharing or selling personal data",
+   "quote": "5.4 Upon becoming a Member, you consent to the inclusion of the contact information about you in our database and authorize Alibaba.com and our affiliates to share the contact information with other Users or otherwise use your personal information in accordance with the Privacy Policy.",
+   "start": 19863,
+   "end": 20149,
+   "page": 6,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 5. Member’s Responsibilities",
+   "chunk_id": "alibaba_terms::c0033",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "It authorizes the provider to share user contact information with other users.",
+   "risk_level": "High",
+   "rule_id": "data_sharing.high",
+   "rule_text": "Personal data can be sold or shared with advertisers or third parties without a way to opt out.",
+   "reason": "Becoming a Member authorizes the provider to share the user's contact information with other Users (third parties) without providing an opt-out mechanism.",
+   "precedents": [],
+   "plain_warning": "Other users can see your contact details, and you cannot opt out if you sign up.",
+   "what_it_means": "When you create an account, Alibaba adds your contact info to a database and can share it with other members and partners.",
+   "what_you_can_do": "Consider using a dedicated business email and phone number rather than your private personal contact details."
+  },
+  {
+   "id": "F11",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "If Member’s failure to do so results in delay in, or suspension or termination of, the provision of any Service, Alibaba.com shall not be obliged to extend the relevant service period nor be liable for any loss or damages arising out of or in connection with such delay, suspension or termination.",
+   "start": 25100,
+   "end": 25397,
+   "page": 7,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 5. Member’s Responsibilities",
+   "chunk_id": "alibaba_terms::c0043",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider limits liability for any loss or damages resulting from delay, suspension, or termination of service.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for 'any loss or damages' arising out of delay, suspension, or termination of the Services.",
+   "precedents": [
+    {
+     "id": "E98",
+     "text": "You agree that we shall not be liable to you or to any third party for any modification, suspension or discontinuance of any part of the Service.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E134",
+     "text": "GARMIN SHALL NOT BE LIABLE FOR (1) ANY INACCURACY, ERROR IN OR FAILURE OF THE SOFTWARE; (2) ANY LOSS OR DAMAGE (INCLUDING WITHOUT LIMITATION ANY CONSEQUENTIAL, INDIRECT, INCIDENTAL, SPECIAL OR EXEMPLARY DAMAGES) ARISING FROM ANY DOWNLOAD OR USE MADE OF THE SOFTWARE, OR OCCASIONED BY ANY SUCH INACCURACY, ERROR OR FAILURE OF THE SOFTWARE.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E169",
+     "text": "We will not be liable for any loss, damages, liability, expenses or attorneys’ fees that You may incur as a result of someone else using Your password or account, either with or without Your knowledge.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You cannot recover money or damages if service delays or shutdowns cause you losses.",
+   "what_it_means": "If your access gets delayed or shut down because you missed a step, Alibaba will not give you extra time or pay for your lost money.",
+   "what_you_can_do": "Complete all required account steps promptly and keep records of all your interactions and deadlines."
+  },
+  {
+   "id": "F12",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "If a product is not permitted to be possessed, sold, purchased, exported, imported or manufactured in one or more country/regions, Sites reserve the right to remove the listing of such product from, OR STOP THE SALE OF ANY SUCH PRODUCT IN, those country/regions.",
+   "start": 30410,
+   "end": 30672,
+   "page": 8,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 5.15 Each Member represents, warrants and agrees that",
+   "chunk_id": "alibaba_terms::c0051",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider reserves the right to remove product listings from the platform.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "Removal of product listings is tied to specific conditions, namely where a product is not legally permitted in relevant countries or regions.",
+   "precedents": [
+    {
+     "id": "E11",
+     "text": "We reserve the right to adjust, refuse, or remove reviews at our sole discretion insofar it violates our review policy.",
+     "expert_level": "Medium",
+     "company": "Booking"
+    },
+    {
+     "id": "E138",
+     "text": "We reserve the right, but disclaim any obligation or responsibility, to refuse to post or communicate or remove any User Submission from any Garmin Site that violates these Terms of Use (including the Rules of Conduct).",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "Your product listings could be taken down if they are illegal in certain countries.",
+   "what_it_means": "Alibaba will delete listings or block sales of items that are forbidden by law in any country or region where they are traded.",
+   "what_you_can_do": "Check local import and sales laws for every country you plan to sell or ship to."
+  },
+  {
+   "id": "F13",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "If Alibaba.com reasonably believes that any of your conduct violates or threatens to violate any applicable laws and regulations, Alibaba.com may, at its sole discretion, at any time take action as it may deem appropriate in light of the circumstances, including, but not limited to, terminating the provision of Services to you, closing relevant purchase orders, and terminating your accounts, while reserving all rights it may have regarding any non-compliant actions or conduct of its members.",
+   "start": 31781,
+   "end": 32277,
+   "page": 9,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 5.15 Each Member represents, warrants and agrees that",
+   "chunk_id": "alibaba_terms::c0054",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Terminates the member's account and access to services at its discretion.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The provider may terminate accounts or services 'at its sole discretion, at any time' without prior notice if it reasonably believes conduct threatens to violate laws.",
+   "precedents": [
+    {
+     "id": "E502",
+     "text": "We retain the right at our sole discretion to deny access to anyone to this Website and the services we offer, at any time and for any reason, including, but not limited to, for violation of this Agreement.",
+     "expert_level": "High",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E183",
+     "text": "Grindr may suspend or terminate any User Account You have with the Grindr Services or Your access to or use of the Grindr Services or any portion thereof, if Grindr believes that Your profile content or Your conduct within the Grindr Services violates Our Terms of Service or you have otherwise breached this Agreement, or for any other reason, in its sole discretion, subject to Sections 11.4 and 11.5 below.",
+     "expert_level": "High",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Alibaba can immediately shut down your account and cancel your orders without warning.",
+   "what_it_means": "If the company thinks you might be breaking any law, it can instantly delete your account and cancel your pending orders without giving you a chance to explain.",
+   "what_you_can_do": "Save copies of all receipts and invoices, and contact customer support immediately if your account is closed."
+  },
+  {
+   "id": "F14",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "6.1 Alibaba.com reserves the right in our sole discretion to remove, modify or reject any User Content (in whole or in part) that you submit to, post or display on the Sites which we reasonably believe (i) violates any applicable laws and regulations, (ii) violates the Terms hereunder, (iii) could subject Alibaba.com or our affiliates to liability, (iv) infringes any Third Party Rights, (v) could harm the interests of our Members, third party or Alibaba.com or our affiliates, or (vi) is otherwise found inappropriate in Alibaba.com’s sole discretion.",
+   "start": 32303,
+   "end": 32858,
+   "page": 9,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 6. Breaches by Members",
+   "chunk_id": "alibaba_terms::c0055",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows Alibaba.com to remove, modify, or reject user content at its sole discretion.",
+   "risk_level": "High",
+   "rule_id": "cr.high",
+   "rule_text": "Content can be removed at the provider's full discretion, or at any time for any or no reason, or without notice or a chance to retrieve it.",
+   "reason": "Alibaba reserves the right to remove, modify, or reject content in its 'sole discretion', including whenever it is 'otherwise found inappropriate in Alibaba.com’s sole discretion', without requiring prior notice or providing a way to retrieve the content.",
+   "precedents": [
+    {
+     "id": "E504",
+     "text": "TripAdvisor nevertheless reserves the right for any reason in its sole discretion to remove without notice any User Messages and/or Site Content.",
+     "expert_level": "High",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E421",
+     "text": "In all cases, Spotify reserves the right to remove or disable access to any User Content for any or no reason, including but not limited to, User Content that, in Spotify’s sole discretion, violates the Agreements.",
+     "expert_level": "High",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "Alibaba can delete or change anything you post at any time without warning if they decide they do not like it.",
+   "what_it_means": "Alibaba has full control over your posts. If they think your content breaks rules, hurts others, or is simply inappropriate, they can edit or remove it right away without telling you first.",
+   "what_you_can_do": "Always save backup copies of your photos, product details, and messages on your own computer before posting them."
+  },
+  {
+   "id": "F15",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Alibaba.com shall not be liable for damages or results arising from such disclosure, and Member agrees not to bring any action or claim against Alibaba.com for such disclosure.",
+   "start": 35865,
+   "end": 36041,
+   "page": 10,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 6. Breaches by Members",
+   "chunk_id": "alibaba_terms::c0061",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for damages resulting from disclosures to authorities or third parties.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause completely excludes Alibaba's liability for damages or results arising from disclosing member details to authorities or third parties, and bars the member from bringing any claim.",
+   "precedents": [
+    {
+     "id": "E98",
+     "text": "You agree that we shall not be liable to you or to any third party for any modification, suspension or discontinuance of any part of the Service.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E134",
+     "text": "GARMIN SHALL NOT BE LIABLE FOR (1) ANY INACCURACY, ERROR IN OR FAILURE OF THE SOFTWARE; (2) ANY LOSS OR DAMAGE (INCLUDING WITHOUT LIMITATION ANY CONSEQUENTIAL, INDIRECT, INCIDENTAL, SPECIAL OR EXEMPLARY DAMAGES) ARISING FROM ANY DOWNLOAD OR USE MADE OF THE SOFTWARE, OR OCCASIONED BY ANY SUCH INACCURACY, ERROR OR FAILURE OF THE SOFTWARE.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "If Alibaba shares your personal information with others, you cannot take them to court or ask for money for any harm caused.",
+   "what_it_means": "If Alibaba gives your details to authorities or other companies, they will not pay for any trouble or losses this causes you. You also agree not to make any legal claims against them for sharing it.",
+   "what_you_can_do": "Only share account details and personal info that you are comfortable having disclosed if an issue comes up."
+  },
+  {
+   "id": "F16",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "6.5 Alibaba.com may, at any time and in our reasonable discretion, impose limitations on, suspend or terminate the Member’s use of any Service or the Sites without being liable to the Member if Alibaba.com has received notice that the Member is in breach of any agreement or undertaking with any affiliate of Alibaba.com including without limitation Taobao, Alipay, China Yahoo! and such breach involves or is reasonably suspected to involve dishonest or fraudulent activities.",
+   "start": 36043,
+   "end": 36520,
+   "page": 10,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 6. Breaches by Members",
+   "chunk_id": "alibaba_terms::c0061",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability to the member when terminating or suspending service.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Liability is excluded for broad consequences, stating Alibaba can limit, suspend, or terminate services 'without being liable to the Member' if notified of suspected dishonest breaches involving affiliates.",
+   "precedents": [
+    {
+     "id": "E493",
+     "text": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL TINDER, ITS AFFILIATES, EMPLOYEES, LICENSORS OR SERVICE PROVIDERS BE LIABLE FOR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES, INCLUDING, WITHOUT LIMITATION, LOSS OF PROFITS, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM: (I) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE, (II) THE CONDUCT OR CONTENT OF OTHER MEMBERS OR THIRD PARTIES ON, THROUGH, OR FOLLOWING USE OF THE SERVICE; OR (III) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR CONTENT, EVEN IF TINDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Alibaba can freeze your account without paying for your losses if an affiliate company suspects you of dishonest activity.",
+   "what_it_means": "If another connected company like Taobao or Alipay claims you broke their rules or acted dishonestly, Alibaba can suspend or close your account. They will not be responsible for any money or business you lose.",
+   "what_you_can_do": "Follow the rules carefully on all connected services like Alipay and keep proof of your honest transactions."
+  },
+  {
+   "id": "F17",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "6.5 Alibaba.com may, at any time and in our reasonable discretion, impose limitations on, suspend or terminate the Member’s use of any Service or the Sites without being liable to the Member if Alibaba.com has received notice that the Member is in breach of any agreement or undertaking with any affiliate of Alibaba.com including without limitation Taobao, Alipay, China Yahoo! and such breach involves or is reasonably suspected to involve dishonest or fraudulent activities.",
+   "start": 36043,
+   "end": 36520,
+   "page": 10,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 6. Breaches by Members",
+   "chunk_id": "alibaba_terms::c0061",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Suspends or terminates user access if informed of an alleged breach with an affiliate.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The clause allows Alibaba to suspend or terminate service 'at any time' without requiring any advance notice to the member.",
+   "precedents": [
+    {
+     "id": "E429",
+     "text": "Spotify may terminate the Agreements or suspend your access to the Spotify Service at any time, including in the event of your actual or suspected unauthorised use of the Spotify Service and/or Content, or non-compliance with the Agreements.",
+     "expert_level": "High",
+     "company": "Spotify"
+    },
+    {
+     "id": "E12",
+     "text": "Booking.com and the Trip Provider are each entitled to terminate their relationship for whatever reason (including in the event of breach of contract or (filing for) bankruptcy) with due observance of the relevant notice period as agreed between both parties.",
+     "expert_level": "High",
+     "company": "Booking"
+    }
+   ],
+   "plain_warning": "Alibaba can instantly shut down or restrict your account at any time without giving you any advance notice.",
+   "what_it_means": "Alibaba can close your account or block your access immediately whenever they suspect dishonest behavior on connected apps. You might lose access to your account and orders without any warning beforehand.",
+   "what_you_can_do": "Keep regular records of your sales, receipts, and client contacts outside Alibaba so a sudden shutdown does not stop your work."
+  },
+  {
+   "id": "F18",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "6.7 Each Member further agrees that Alibaba.com is not responsible, and shall have no liability to you or anyone else for any User Content or other material transmitted through the Sites or Services, including fraudulent, untrue, misleading, inaccurate, defamatory, offensive or illicit material and that the risk of damage from such User Content or other material rests entirely with the Member.",
+   "start": 37094,
+   "end": 37490,
+   "page": 10,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 6. Breaches by Members",
+   "chunk_id": "alibaba_terms::c0063",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disclaims liability for user content and places all risk of damage on the member.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for broad types of content and third-party conduct, shifting all risk of damage from illicit, defamatory, or fraudulent material entirely onto the member.",
+   "precedents": [
+    {
+     "id": "E422",
+     "text": "Spotify is not responsible for User Content nor does it endorse any opinion contained in any User Content.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E191",
+     "text": "If at any time Grindr chooses, in its sole discretion, to monitor User Content, Grindr nonetheless assumes no responsibility for the content of the User Content, no obligation to modify or remove any inappropriate User Content, and no responsibility for the conduct of the User submitting User Content.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E189",
+     "text": "You understand that when using the Grindr Services, You will be exposed to User Content from a variety of sources, and that Grindr is not responsible for the accuracy, usefulness, safety, or intellectual property rights of or relating to such User Content.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "If another user scams, insults, or misleads you on the site, Alibaba will not pay for your losses.",
+   "what_it_means": "Alibaba does not take responsibility for what other users post or send. If someone posts false information, offensive messages, or tries to cheat you, you take on the entire risk yourself.",
+   "what_you_can_do": "Check seller reviews and verify product details carefully before sending money or placing large orders."
+  },
+  {
+   "id": "F19",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "8.3 Any material downloaded or otherwise obtained through the Sites or Services is done at each User's sole discretion and risk and each User is solely responsible for any damage to its own or to Alibaba.com’s computer system(s) or any loss of data that may result from the download of any such material.",
+   "start": 44627,
+   "end": 44931,
+   "page": 12,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 8. Limitation of Liability",
+   "chunk_id": "alibaba_terms::c0075",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Shifts all responsibility for data loss or damage resulting from downloads onto the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for damage to computer systems and loss of data resulting from downloaded material, placing all risk solely on the user.",
+   "precedents": [
+    {
+     "id": "E103",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS DONE AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER OR OTHER DEVICE OR LOSS OF DATA RESULTING FROM THE DOWNLOAD OR USE OF ANY SUCH MATERIAL.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E491",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS ACCESSED AT YOUR OWN DISCRETION AND RISK.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "If a download from the site harms your computer or deletes your data, Alibaba will not fix it or pay you.",
+   "what_it_means": "Downloading files or material from the site is done completely at your own risk. If a download gives your computer a virus, breaks your system, or wipes your files, you are completely on your own.",
+   "what_you_can_do": "Use updated antivirus software on your device and scan files before opening or downloading them from the site."
+  },
+  {
+   "id": "F20",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "In no event shall Alibaba.com or our affiliates be held liable for any such services or products.",
+   "start": 45287,
+   "end": 45384,
+   "page": 12,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 8. Limitation of Liability",
+   "chunk_id": "alibaba_terms::c0076",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes all liability for third-party products and services offered on the sites.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause broadly disclaims all liability for services or products provided by independent third parties available through the sites.",
+   "precedents": [
+    {
+     "id": "E439",
+     "text": "Although the information contained on this site is as updated and correct as possible, Terravision may not be held liable for losses or damages, direct or indirect, due to this information.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    }
+   ],
+   "plain_warning": "If an outside seller or service provider gives you broken items or bad service, Alibaba is not responsible.",
+   "what_it_means": "Alibaba provides a place where other businesses offer goods and services. If an outside company fails to deliver, provides faulty items, or causes you trouble, Alibaba will not take the blame or refund you directly.",
+   "what_you_can_do": "Research third-party sellers, read their terms and reviews, and use protected payment options when buying."
+  },
+  {
+   "id": "F21",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "8.8 Notwithstanding any of the foregoing provisions, the aggregate liability of Alibaba.com, our employees, agents, affiliates, representatives or anyone acting on our behalf with respect to each User for all claims arising from the access to or use of the Sites or Services during any calendar year shall be limited to the greater of (a) the amount of fees the User has paid to Alibaba.com in exchange for the access to or use of the Site or Services during the calendar year and (b) the maximum amount permitted under the applicable law.",
+   "start": 48659,
+   "end": 49198,
+   "page": 13,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 8. Limitation of Liability",
+   "chunk_id": "alibaba_terms::c0083",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Caps Alibaba.com's total annual liability to the amount of fees paid or the statutory maximum.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause limits total aggregate liability to the greater of fees paid by the user during the calendar year or the maximum amount permitted by applicable law.",
+   "precedents": [
+    {
+     "id": "E386",
+     "text": "Subject to these Terms and to the extent permitted by law, our maximum aggregate liability to you arising out of or in connection with these Terms or your access to, use of, or inability to access or use, our Services or Platforms shall be limited to the sum of £100 (one hundred pounds sterling).",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    }
+   ],
+   "plain_warning": "The most money you can ever get back from Alibaba for any problem is capped at the fees you paid them that year.",
+   "what_it_means": "Even if Alibaba makes a major mistake that costs you a lot of money, the total amount they will ever pay you is limited. You cannot get more than the fees you paid them that year, unless the law forces more.",
+   "what_you_can_do": "Keep records of all fees you pay to Alibaba each year in case you need to calculate potential refunds."
+  },
+  {
+   "id": "F22",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "8.9 The limitations and exclusions of liability to you under the Terms shall apply to the maximum extent permitted by law and shall apply whether or not Alibaba.com has been advised of or should have been aware of the possibility of any such losses arising.",
+   "start": 49508,
+   "end": 49765,
+   "page": 13,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 8. Limitation of Liability",
+   "chunk_id": "alibaba_terms::c0084",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Specifies that liability exclusions apply even if the provider was aware of potential damages.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The limitations and exclusions of liability are applied 'to the maximum extent permitted by law', covering damages even if Alibaba was advised of the possibility of loss.",
+   "precedents": [
+    {
+     "id": "E106",
+     "text": "ACCORDINGLY, ONLY THOSE LIABILITY AND OTHER LIMITATIONS WHICH ARE LAWFUL IN YOUR JURISDICTION (IF ANY) WILL APPLY TO YOU AND OUR LIABILITY IS LIMITED TO THE MAXIMUM EXTENT PERMITTED BY LAW.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E296",
+     "text": "YOU AGREE THAT TO THE MAXIMUM EXTENT PERMITTED BY LAW, QUORA ENTITIES WILL NOT BE LIABLE TO YOU UNDER ANY THEORY OF LIABILITY.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    },
+    {
+     "id": "E135",
+     "text": "IF ANY OF THE ABOVE PROVISIONS ARE VOID UNDER APPLICABLE LAW, GARMIN'S LIABILITY SHALL BE LIMITED TO THE FULL EXTENT PERMITTED BY LAW.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "Alibaba will not pay for your damages even if they already knew that something might go wrong.",
+   "what_it_means": "Alibaba limits its legal responsibility as much as the law allows. This applies even if you warned them about a problem beforehand or if they should have known that a loss could happen to you.",
+   "what_you_can_do": "Avoid relying on Alibaba for critical business tasks without having your own backup plan or insurance."
+  },
+  {
+   "id": "F23",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "Illegal content will be removed from the Sites.",
+   "start": 54363,
+   "end": 54410,
+   "page": 15,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 11.1 Legal Notices",
+   "chunk_id": "alibaba_terms::c0093",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "States that illegal content will be removed from the service.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "The clause states a clear condition for removing content, specifically that the content is illegal.",
+   "precedents": [
+    {
+     "id": "E151",
+     "text": "We may review content to determine whether it is illegal or violates our policies, and we may remove or refuse to display content that we reasonably believe violates our policies or the law.",
+     "expert_level": "Medium",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "Alibaba will take down your posts or listings if they break the law.",
+   "what_it_means": "Alibaba actively removes any material that violates legal rules. If your post, product listing, or message is against the law, they will take it down from the website.",
+   "what_you_can_do": "Make sure your products and posts follow local and international laws before listing them online."
+  },
+  {
+   "id": "F24",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "11.1.5 We reserve the right to suspend Services to any User who violates the rules of Alibaba.com available at our “Rules Center”.",
+   "start": 54412,
+   "end": 54542,
+   "page": 15,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 11.1 Legal Notices",
+   "chunk_id": "alibaba_terms::c0093",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Suspends services to users who violate platform rules.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause states a specific reason for suspension, namely violating Alibaba's platform rules available at its 'Rules Center'.",
+   "precedents": [
+    {
+     "id": "E27",
+     "text": "If you don’t pay for your Paid Account on time, we reserve the right to suspend it or reduce your storage to free space levels.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E342",
+     "text": "We reserve the right to cancel User Accounts that have been inactive for more than one (1) year.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "Alibaba can suspend your account if you break any rules listed in their Rules Center.",
+   "what_it_means": "Alibaba has specific guidelines in their Rules Center. If you do not follow these rules, they have the right to pause or stop your ability to use the site and its services.",
+   "what_you_can_do": "Visit Alibaba's Rules Center and read through the guidelines to make sure your account stays in good standing."
+  },
+  {
+   "id": "F25",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "User and Alibaba.com agree that arbitration pursuant to this clause [12] of the Terms shall be the sole and exclusive remedy for any Dispute.",
+   "start": 60934,
+   "end": 61075,
+   "page": 16,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 11.2.5 Measures and Protections Against Misuse Alibaba.com maintains policies",
+   "chunk_id": "alibaba_terms::c0103",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Makes arbitration the sole and exclusive remedy for resolving any dispute.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause mandates binding arbitration as the sole and exclusive remedy for resolving any dispute between the user and Alibaba.",
+   "precedents": [
+    {
+     "id": "E45",
+     "text": "You and Dropbox agree to resolve any claims relating to these Terms or the Services through final and binding arbitration by a single arbitrator, except as set forth under Exceptions to Agreement to Arbitrate below.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E496",
+     "text": "The exclusive means of resolving any dispute or claim arising out of or relating to this Agreement (including any alleged breach thereof) or the Service shall be BINDING ARBITRATION administered by JAMS under the JAMS Streamlined Arbitration Rules & Procedures, except as modified by our Arbitration Procedures.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "You cannot sue Alibaba in a regular court; you must use a private dispute resolver instead.",
+   "what_it_means": "If you have a serious disagreement with Alibaba, you give up your right to go to a normal court. Instead, any conflict must be handled through private arbitration, where an independent person makes a final decision.",
+   "what_you_can_do": "If a conflict comes up, gather all your written records and consider reaching out to consumer support groups first."
+  },
+  {
+   "id": "F26",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "12.2 Before referring a Dispute to arbitration, such User and Alibaba.com agree first to try and settle the Dispute through negotiation.",
+   "start": 61077,
+   "end": 61213,
+   "page": 16,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 11.2.5 Measures and Protections Against Misuse Alibaba.com maintains policies",
+   "chunk_id": "alibaba_terms::c0103",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires mandatory negotiations prior to bringing a dispute to arbitration.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause sets a mandatory pre-arbitration step, requiring parties to try to settle any dispute through negotiation before proceeding to arbitration.",
+   "precedents": [
+    {
+     "id": "E373",
+     "text": "If you and a Disputed Party do not resolve any dispute by informal negotiation or in small claims court, any other effort to resolve the dispute will be conducted exclusively by binding arbitration governed by the United States Federal Arbitration Act (“FAA”).",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E83",
+     "text": "If you and EA cannot resolve a Dispute informally, you or EA may elect to have the Dispute finally and exclusively resolved by binding arbitration.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E275",
+     "text": "If Pinterest hasn’t been able to resolve the dispute with you informally, we each agree to resolve any claim, dispute, or controversy (excluding claims for injunctive or other equitable relief) arising out of or in connection with or relating to these Terms through binding arbitration or (for qualifying claims) in small claims court.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "You must try to talk through your dispute with Alibaba before starting any formal arbitration case.",
+   "what_it_means": "Before you can take a dispute to a private arbitrator, both you and Alibaba must first try to work things out through friendly discussion. You cannot skip straight to legal arbitration.",
+   "what_you_can_do": "Keep clear, written notes of all customer service chats and emails to show you tried to solve the issue informally."
+  },
+  {
+   "id": "F27",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "If settlement is not reached within 30 days after service of a written notice of the Dispute in accordance with clause 11.1 of the Terms, the Dispute shall be referred to and finally resolved by arbitration.",
+   "start": 61214,
+   "end": 61421,
+   "page": 16,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 11.2.5 Measures and Protections Against Misuse Alibaba.com maintains policies",
+   "chunk_id": "alibaba_terms::c0104",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Mandates that unresolved disputes must be submitted to arbitration.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause mandates that unresolved disputes 'shall be referred to and finally resolved by arbitration', establishing mandatory binding arbitration.",
+   "precedents": [
+    {
+     "id": "E83",
+     "text": "If you and EA cannot resolve a Dispute informally, you or EA may elect to have the Dispute finally and exclusively resolved by binding arbitration.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E496",
+     "text": "The exclusive means of resolving any dispute or claim arising out of or relating to this Agreement (including any alleged breach thereof) or the Service shall be BINDING ARBITRATION administered by JAMS under the JAMS Streamlined Arbitration Rules & Procedures, except as modified by our Arbitration Procedures.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E373",
+     "text": "If you and a Disputed Party do not resolve any dispute by informal negotiation or in small claims court, any other effort to resolve the dispute will be conducted exclusively by binding arbitration governed by the United States Federal Arbitration Act (“FAA”).",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "You cannot sue Alibaba in court if you cannot settle your problem within 30 days.",
+   "what_it_means": "If you and Alibaba cannot fix a disagreement within 30 days, you must use a private decision-maker called an arbitrator instead of going to a regular court.",
+   "what_you_can_do": "Keep written records of all communication with customer support in case you need to resolve a dispute later."
+  },
+  {
+   "id": "F28",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "The arbitration shall be administered by the Hong Kong International Arbitration Centre (HKIAC) under the HKIAC Administered Arbitration Rules in force when the Notice of Arbitration is submitted.",
+   "start": 61422,
+   "end": 61618,
+   "page": 16,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 11.2.5 Measures and Protections Against Misuse Alibaba.com maintains policies",
+   "chunk_id": "alibaba_terms::c0104",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Specifies administration by the Hong Kong International Arbitration Centre.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause specifies that arbitration is administered by the HKIAC under its rules, setting the administering institution and procedural rules.",
+   "precedents": [
+    {
+     "id": "E496",
+     "text": "The exclusive means of resolving any dispute or claim arising out of or relating to this Agreement (including any alleged breach thereof) or the Service shall be BINDING ARBITRATION administered by JAMS under the JAMS Streamlined Arbitration Rules & Procedures, except as modified by our Arbitration Procedures.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Any dispute will be managed by a private arbitration organization in Hong Kong under its specific rules.",
+   "what_it_means": "A specific organization in Hong Kong, the HKIAC, will oversee your dispute. Their private process and rules will decide how your case is handled.",
+   "what_you_can_do": "Look up the basic HKIAC rules online before starting a claim so you know what to expect."
+  },
+  {
+   "id": "F29",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "The seat of arbitration shall be Hong Kong.",
+   "start": 61691,
+   "end": 61734,
+   "page": 16,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 11.2.5 Measures and Protections Against Misuse Alibaba.com maintains policies",
+   "chunk_id": "alibaba_terms::c0104",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Sets the seat of arbitration to Hong Kong.",
+   "risk_level": "High",
+   "rule_id": "a.high",
+   "rule_text": "Arbitration takes place away from the user's home country or state, or the arbitrator decides by discretion rather than by law.",
+   "reason": "'The seat of arbitration shall be Hong Kong' mandates that arbitration takes place in Hong Kong, away from the home country of international users.",
+   "precedents": [
+    {
+     "id": "E85",
+     "text": "For residents outside the United States, arbitration shall be initiated in the County of San Mateo, State of California, United States of America, and you and EA agree to submit to the personal jurisdiction of that court, in order to compel arbitration, to stay proceeding pending arbitration, or to confirm, modify, vacate or enter judgment on the award entered by the arbitrator.",
+     "expert_level": "High",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "You may have to travel to Hong Kong or pay high travel and hearing costs to resolve a legal dispute.",
+   "what_it_means": "Your legal dispute officially takes place in Hong Kong. This means Hong Kong law oversees the process, and you might have to handle your case there.",
+   "what_you_can_do": "Consider the high cost of resolving problems overseas before making large or risky purchases on the platform."
+  },
+  {
+   "id": "F30",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "Without prejudice to the law governing the remainder of the Terms, any Additional Agreement, any statutory claim, or any other aspect of the merits of the Dispute, the law applicable to this clause [12] (Agreement to Arbitrate) of the Terms shall be Hong Kong law.",
+   "start": 62067,
+   "end": 62331,
+   "page": 17,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 11.2.5 Measures and Protections Against Misuse Alibaba.com maintains policies",
+   "chunk_id": "alibaba_terms::c0105",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Applies Hong Kong law to govern the arbitration agreement clause.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The clause selects Hong Kong law to govern the arbitration agreement, applying a foreign law to users outside Hong Kong.",
+   "precedents": [
+    {
+     "id": "E109",
+     "text": "If you reside outside of the United States, Canada, and Brazil, these Terms and the relationship between you and Evernote (including any dispute) shall be governed in all respects by the laws of Switzerland and shall be considered to have been made and accepted in Switzerland, without regard to conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "Hong Kong laws decide whether your agreement to arbitrate is valid, not the laws of your home country.",
+   "what_it_means": "The rules about how disputes are settled follow Hong Kong law. Your local consumer protection laws might not apply to this part of the agreement.",
+   "what_you_can_do": "Keep copies of these terms and check if consumer protection groups in your area can help with overseas claims."
+  },
+  {
+   "id": "F31",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "12.4 ALL DISPUTES MUST BE SUBMITTED TO ARBITRATION IN AN INDIVIDUAL CAPACITY AND NOT AS A CLAIMANT OR CLASS MEMBER IN ANY PURPORTED CLASS, REPRESENTATIVE, OR COLLECTIVE ARBITRATION.",
+   "start": 62333,
+   "end": 62514,
+   "page": 17,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 11.2.5 Measures and Protections Against Misuse Alibaba.com maintains policies",
+   "chunk_id": "alibaba_terms::c0105",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Prohibits class, collective, or representative arbitrations.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause requires disputes to be submitted 'in an individual capacity and not as a claimant or class member', imposing a class action waiver.",
+   "precedents": [
+    {
+     "id": "E52",
+     "text": "FOR RESIDENTS OF CERTAIN COUNTRIES, YOU AGREE TO THE ARBITRATION AGREEMENT AND CLASS ACTION WAIVER DESCRIBED IN SECTION 15 TO RESOLVE ANY DISPUTES WITH EA.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E167",
+     "text": "IN PARTICULAR, THE ARBITRATION AGREEMENT IN THAT SECTION WILL, WITH LIMITED EXCEPTIONS, REQUIRE DISPUTES BETWEEN YOU AND US TO BE SUBMITTED TO BINDING AND FINAL ARBITRATION, UNLESS YOU OPT OUT.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You cannot team up with other users to share costs and challenge Alibaba together.",
+   "what_it_means": "You must handle any dispute entirely on your own. You are not allowed to join a group case, even if many other people have the exact same problem.",
+   "what_you_can_do": "Try to resolve any payment or order issues directly with the seller and platform support first."
+  },
+  {
+   "id": "F32",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "USER AND ALIBABA.COM HEREBY WAIVE ALL RIGHTS TO HAVE ANY DISPUTE BE BROUGHT, HEARD, ADMINISTERED, RESOLVED OR ARBITRATED ON A CLASS, COLLECTIVE, REPRESENTATIVE OR MASS ACTION BASIS.",
+   "start": 62515,
+   "end": 62696,
+   "page": 17,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 11.2.5 Measures and Protections Against Misuse Alibaba.com maintains policies",
+   "chunk_id": "alibaba_terms::c0106",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Waives the right to participate in any class, collective, or mass action dispute resolution.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause provides that users 'waive all rights' to have disputes resolved or arbitrated on a 'class, collective, representative or mass action basis'.",
+   "precedents": [
+    {
+     "id": "E314",
+     "text": "ARBITRATION CLAUSE AND CLASS ACTION WAIVER: If you live in the USA and select Pay by Mobile (see paragraph 20), a binding arbitration clause and class action waiver affects your rights to resolve a dispute with Skype, its corporate affiliates, or other third parties including mobile phone carriers.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E204",
+     "text": "Any Covered Dispute Matter must be asserted individually in binding arbitration administered by the American Arbitration Association (“AAA”) in accordance with its Consumer Arbitration Rules (including utilizing desk, phone or video conference proceedings where appropriate and permitted to mitigate costs of travel).",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You give up your right to join any group or mass legal claim against the company.",
+   "what_it_means": "You agree not to participate in any group case or mass action against Alibaba. Every customer must fight their case by themselves.",
+   "what_you_can_do": "Save all receipts, invoices, and chat logs so you have proof if you ever need to make your own claim."
+  },
+  {
+   "id": "F33",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "13.7 THIS AGREEMENT SHALL BE GOVERNED BY THE LAWS OF THE PEOPLE’S REPUBLIC OF CHINA (“PRC”) IF YOU CONTRACT WITH HANGZHOU ALIBABA ADVERTISING CO., LTD ACCORDING TO PARAGRAPH 2.1, AND THE PARTIES TO THIS AGREEMENT HEREBY SUBMIT TO THE EXCLUSIVE JURISDICTION OF THE YUHANG BASIC PEOPLE’S COURT OF HANGZHOU, PRC.",
+   "start": 65289,
+   "end": 65598,
+   "page": 17,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 13. General Provisions",
+   "chunk_id": "alibaba_terms::c0111",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Selects the exclusive jurisdiction of the Yuhang Basic People's Court of Hangzhou, PRC.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "The clause forces users contracting with the Hangzhou entity to submit to the 'exclusive jurisdiction of the Yuhang Basic People’s Court of Hangzhou, PRC', away from their home country.",
+   "precedents": [
+    {
+     "id": "E115",
+     "text": "You agree to submit to the exclusive personal jurisdiction of the courts located within Zurich, Switzerland (and, for the avoidance of doubt, to exclude the jurisdiction of any other court) for the purpose of litigating all such claims or disputes.",
+     "expert_level": "High",
+     "company": "Evernote"
+    },
+    {
+     "id": "E361",
+     "text": "18.9 These Terms other than paragraph 20.3 shall be governed by and interpreted in accordance with the laws of Luxembourg and shall be subject to the jurisdiction of the courts of the district of Luxembourg.",
+     "expert_level": "High",
+     "company": "Skype"
+    },
+    {
+     "id": "E464",
+     "text": "Applicable law Any ticket sold or arrangement entered into on behalf of the passenger is on the condition that the laws of England shall apply to the contract arising and to the determination of the rights and liabilities of the respective parties and that no action or other proceedings shall be brought by either party in relation to the contract or for damages independent of such contract except in a court of competent jurisdiction in England.",
+     "expert_level": "High",
+     "company": "Terravision"
+    }
+   ],
+   "plain_warning": "You must go to a local court in Hangzhou, China, if you have a legal fight with this specific Alibaba company.",
+   "what_it_means": "If your contract is with Alibaba's Hangzhou company, you can only bring a court case in Hangzhou, China. You cannot use your local courts back home.",
+   "what_you_can_do": "Check which Alibaba company you are dealing with on your order receipt before completing big orders."
+  },
+  {
+   "id": "F34",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "13.7 THIS AGREEMENT SHALL BE GOVERNED BY THE LAWS OF THE PEOPLE’S REPUBLIC OF CHINA (“PRC”) IF YOU CONTRACT WITH HANGZHOU ALIBABA ADVERTISING CO., LTD ACCORDING TO PARAGRAPH 2.1, AND THE PARTIES TO THIS AGREEMENT HEREBY SUBMIT TO THE EXCLUSIVE JURISDICTION OF THE YUHANG BASIC PEOPLE’S COURT OF HANGZHOU, PRC.",
+   "start": 65289,
+   "end": 65598,
+   "page": 17,
+   "section": "PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY! > 13. General Provisions",
+   "chunk_id": "alibaba_terms::c0111",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Selects the laws of the People's Republic of China to govern the agreement.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The clause specifies that the agreement is governed by the laws of the People's Republic of China, which is a foreign law for international users.",
+   "precedents": [
+    {
+     "id": "E278",
+     "text": "These Terms shall be governed by the laws of the State of California, without respect to its conflict of laws principles.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E524",
+     "text": "This Website is operated by a U.S. entity and this Agreement is governed by the laws of the Commonwealth of Massachusetts, USA.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "Chinese laws will control your agreement instead of your own country's consumer laws.",
+   "what_it_means": "If you deal with Alibaba's Hangzhou company, the laws of mainland China decide your legal rights and duties under this contract.",
+   "what_you_can_do": "Save copies of your transactions and be aware that local consumer rights from your country might not protect you."
+  },
+  {
+   "id": "F35",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "THIS AGREEMENT SHALL BE GOVERNED BY LAWS OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION (“HONG KONG”) WITHOUT REGARD TO ITS CONFLICT OF LAW PROVISIONS AND THE RESOLUTION OF ANY DISPUTE AS DEFINED IN CLAUSE 12 SHALL BE SUBJECT TO ARBITRATION IN ACCORDANCE WITH THAT CLAUSE.",
+   "start": 65681,
+   "end": 65953,
+   "page": 18,
+   "section": "IF YOUR CONTRACT IS WITH ALIBABA.COM SINGAPORE E-COMMERCE PRIVATE LIMITED, THEN",
+   "chunk_id": "alibaba_terms::c0112",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Mandates arbitration in accordance with clause 12 for resolving disputes.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause mandates that dispute resolution 'shall be subject to arbitration in accordance with' clause 12, making arbitration compulsory.",
+   "precedents": [
+    {
+     "id": "E205",
+     "text": "You and We agree that the arbitrator, and not any federal, international, state, or local court or agency, shall have exclusive authority to resolve any dispute relating to the interpretation, applicability, enforceability or formation of this Agreement, including any claim that all or any part of this Agreement is void or voidable or a particular claim is subject to arbitration.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E496",
+     "text": "The exclusive means of resolving any dispute or claim arising out of or relating to this Agreement (including any alleged breach thereof) or the Service shall be BINDING ARBITRATION administered by JAMS under the JAMS Streamlined Arbitration Rules & Procedures, except as modified by our Arbitration Procedures.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "You give up the right to go to a regular court and must use private arbitration instead.",
+   "what_it_means": "Any serious legal dispute between you and Alibaba must go through private arbitration rather than a public judge and jury.",
+   "what_you_can_do": "Keep track of all customer support chats to try to solve issues early before arbitration becomes necessary."
+  },
+  {
+   "id": "F36",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "THIS AGREEMENT SHALL BE GOVERNED BY LAWS OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION (“HONG KONG”) WITHOUT REGARD TO ITS CONFLICT OF LAW PROVISIONS AND THE RESOLUTION OF ANY DISPUTE AS DEFINED IN CLAUSE 12 SHALL BE SUBJECT TO ARBITRATION IN ACCORDANCE WITH THAT CLAUSE.",
+   "start": 65681,
+   "end": 65953,
+   "page": 18,
+   "section": "IF YOUR CONTRACT IS WITH ALIBABA.COM SINGAPORE E-COMMERCE PRIVATE LIMITED, THEN",
+   "chunk_id": "alibaba_terms::c0112",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Selects the laws of Hong Kong to govern the agreement.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The agreement is governed by the laws of Hong Kong without regard to conflict of law provisions, applying a foreign jurisdiction's law.",
+   "precedents": [
+    {
+     "id": "E109",
+     "text": "If you reside outside of the United States, Canada, and Brazil, these Terms and the relationship between you and Evernote (including any dispute) shall be governed in all respects by the laws of Switzerland and shall be considered to have been made and accepted in Switzerland, without regard to conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E259",
+     "text": "The Communications and these Terms are governed by the laws of the state of California, U.S.A., excluding its conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    }
+   ],
+   "plain_warning": "Hong Kong law governs your contract, meaning your home country's laws may not protect you.",
+   "what_it_means": "This contract follows the laws of Hong Kong. If a dispute happens, the rules of Hong Kong will be used to decide who is right.",
+   "what_you_can_do": "Read the platform's return and refund policies carefully before buying so you understand how disputes are normally settled."
+  },
+  {
+   "id": "F37",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "13.8 To the fullest extent permitted by applicable law, USER AND ALIBABA.COM agree that any dispute, as defined in clause 12, regardless of which alibaba.com entity you contract with pursuant to clause 2.1, shall be resolved on an individual basis.",
+   "start": 65955,
+   "end": 66203,
+   "page": 18,
+   "section": "IF YOUR CONTRACT IS WITH ALIBABA.COM SINGAPORE E-COMMERCE PRIVATE LIMITED, THEN",
+   "chunk_id": "alibaba_terms::c0112",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires all disputes to be resolved strictly on an individual basis.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause provides that any dispute 'shall be resolved on an individual basis', precluding group or collective actions.",
+   "precedents": [
+    {
+     "id": "E83",
+     "text": "If you and EA cannot resolve a Dispute informally, you or EA may elect to have the Dispute finally and exclusively resolved by binding arbitration.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E407",
+     "text": "If you are using the Services on behalf of a business (rather than for your personal use), you and Snap Group Limited agree that to the extent permitted by law, all claims and disputes between us arising out of or relating to these Terms or the use of the Services will be finally settled under the LCIA Arbitration Rules, which are incorporated by reference into this clause.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "You are forced to settle any legal claim alone, no matter which Alibaba company you deal with.",
+   "what_it_means": "You must handle any dispute on your own. You cannot join together with other customers who suffered the same problem to share costs.",
+   "what_you_can_do": "Keep your own organized records of all purchases and messages in case you must make an individual claim."
+  },
+  {
+   "id": "F38",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Neither uSER nor ALIBABA.COM shall bring or participate in any class action, class arbitration, private attorney general action, or any other representative proceeding against the other party.",
+   "start": 66204,
+   "end": 66396,
+   "page": 18,
+   "section": "IF YOUR CONTRACT IS WITH ALIBABA.COM SINGAPORE E-COMMERCE PRIVATE LIMITED, THEN",
+   "chunk_id": "alibaba_terms::c0112",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Waives the right to bring or participate in class actions or representative proceedings.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause states that neither party shall participate in any 'class action, class arbitration, private attorney general action, or any other representative proceeding'.",
+   "precedents": [
+    {
+     "id": "E276",
+     "text": "You agree that, by agreeing to these Terms of Service, the U.S. Federal Arbitration Act governs the interpretation and enforcement of this provision, and that you and Pinterest are each waiving the right to a trial by jury or to participate in a class action.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E314",
+     "text": "ARBITRATION CLAUSE AND CLASS ACTION WAIVER: If you live in the USA and select Pay by Mobile (see paragraph 20), a binding arbitration clause and class action waiver affects your rights to resolve a dispute with Skype, its corporate affiliates, or other third parties including mobile phone carriers.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E52",
+     "text": "FOR RESIDENTS OF CERTAIN COUNTRIES, YOU AGREE TO THE ARBITRATION AGREEMENT AND CLASS ACTION WAIVER DESCRIBED IN SECTION 15 TO RESOLVE ANY DISPUTES WITH EA.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "You cannot join a class action lawsuit or let someone else represent you against Alibaba.",
+   "what_it_means": "You promise not to take part in group lawsuits, group arbitrations, or cases where one person represents many users against Alibaba.",
+   "what_you_can_do": "Save all order details and try resolving issues directly through Alibaba's Trade Assurance or customer support."
+  },
+  {
+   "id": "F39",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "By entering into THE TERMS OR ANY ADDITIONAL AGREEMENT, USER AND ALIBABA.COM each waive the right to participate in a class or representative action, whether in court or IN arbitration.",
+   "start": 66397,
+   "end": 66582,
+   "page": 18,
+   "section": "IF YOUR CONTRACT IS WITH ALIBABA.COM SINGAPORE E-COMMERCE PRIVATE LIMITED, THEN",
+   "chunk_id": "alibaba_terms::c0113",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Waives the right to take part in representative or class actions in court or arbitration.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "Users 'waive the right to participate in a class or representative action, whether in court or IN arbitration', waiving collective dispute resolution.",
+   "precedents": [
+    {
+     "id": "E276",
+     "text": "You agree that, by agreeing to these Terms of Service, the U.S. Federal Arbitration Act governs the interpretation and enforcement of this provision, and that you and Pinterest are each waiving the right to a trial by jury or to participate in a class action.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E52",
+     "text": "FOR RESIDENTS OF CERTAIN COUNTRIES, YOU AGREE TO THE ARBITRATION AGREEMENT AND CLASS ACTION WAIVER DESCRIBED IN SECTION 15 TO RESOLVE ANY DISPUTES WITH EA.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "By agreeing to the terms, you give up your right to join any group lawsuit or group arbitration.",
+   "what_it_means": "You give up the right to team up with other buyers in court or arbitration. You can only fight for yourself alone.",
+   "what_you_can_do": "Check if Alibaba's internal dispute center can resolve your problem before thinking about legal steps."
+  }
+ ],
+ "stats": {
+  "words": 10287,
+  "pages": 18,
+  "chunks": 114,
+  "passages_scanned": 64,
+  "coverage": 0.546,
+  "read_spans": [
+   [
+    1938,
+    2569
+   ],
+   [
+    2570,
+    2757
+   ],
+   [
+    2759,
+    4015
+   ],
+   [
+    4016,
+    4518
+   ],
+   [
+    4520,
+    5276
+   ],
+   [
+    5304,
+    6571
+   ],
+   [
+    6573,
+    8264
+   ],
+   [
+    8266,
+    8621
+   ],
+   [
+    8623,
+    9398
+   ],
+   [
+    9399,
+    9654
+   ],
+   [
+    11200,
+    11837
+   ],
+   [
+    11838,
+    12429
+   ],
+   [
+    13068,
+    13669
+   ],
+   [
+    13671,
+    14530
+   ],
+   [
+    14531,
+    15580
+   ],
+   [
+    16538,
+    17209
+   ],
+   [
+    19107,
+    19487
+   ],
+   [
+    19488,
+    20149
+   ],
+   [
+    20151,
+    20852
+   ],
+   [
+    21078,
+    21913
+   ],
+   [
+    21914,
+    22177
+   ],
+   [
+    22179,
+    22881
+   ],
+   [
+    23814,
+    24514
+   ],
+   [
+    24516,
+    25099
+   ],
+   [
+    25100,
+    25712
+   ],
+   [
+    27763,
+    28007
+   ],
+   [
+    30043,
+    30672
+   ],
+   [
+    31275,
+    31780
+   ],
+   [
+    31781,
+    32277
+   ],
+   [
+    32303,
+    32858
+   ],
+   [
+    32860,
+    33584
+   ],
+   [
+    33585,
+    34028
+   ],
+   [
+    35232,
+    35864
+   ],
+   [
+    35865,
+    36520
+   ],
+   [
+    36521,
+    37092
+   ],
+   [
+    37094,
+    37748
+   ],
+   [
+    43329,
+    44625
+   ],
+   [
+    44627,
+    45384
+   ],
+   [
+    47361,
+    48109
+   ],
+   [
+    48110,
+    48657
+   ],
+   [
+    48659,
+    49765
+   ],
+   [
+    49785,
+    50575
+   ],
+   [
+    51175,
+    52388
+   ],
+   [
+    54363,
+    54542
+   ],
+   [
+    57208,
+    57904
+   ],
+   [
+    59353,
+    59875
+   ],
+   [
+    59877,
+    60670
+   ],
+   [
+    60671,
+    61213
+   ],
+   [
+    61214,
+    61894
+   ],
+   [
+    61896,
+    62514
+   ],
+   [
+    62515,
+    62696
+   ],
+   [
+    63272,
+    63942
+   ],
+   [
+    65215,
+    65598
+   ],
+   [
+    65681,
+    66396
+   ],
+   [
+    66397,
+    66834
+   ]
+  ],
+  "scanner_raw": 39,
+  "verified_exact": 39,
+  "verified_fuzzy": 0,
+  "rejected_quotes": 0,
+  "merged_duplicates": 0,
+  "rejected_examples": [],
+  "not_assessed": 0,
+  "llm_calls": 0,
+  "llm_cached": 8,
+  "seconds": 1.8
+ },
+ "notice": "This report is generated by AI to help you read the terms. It is not legal advice and may miss or misjudge clauses. Every quote is checked against the document; read the original before deciding.",
+ "document_text": "Part A: New version -updated on 11 March 2026, effective as of 17 March 2026\n\n1. Application and Acceptance of the Terms\n\n2. Provision of Services\n\n3. Users Generally\n\n4. Member Accounts\n\n5. Member’s Responsibilities\n\n6. Breaches by Members\n\n7. Transactions Between Buyers and Sellers\n\n8. Limitation of Liability\n\n9. Force Majeure\n\n10. Intellectual Property Rights\n\n11. Notices\n\n12. Agreement to Arbitrate Applicable to Users Contracting with Alibaba.comSingapore E-Commerce Private Limited(“Agreement to Arbitrate”)\n\n13. General Provisions\n\nPLEASE READ THESE TERMS AND CONDITIONS CAREFULLY!\n\nWelcome to www.alibaba.com! These Terms of Use describe the terms and conditions applicable to your access and use of the websites, mobile sites, mobile applications and other portals owned, operated, branded or made available by Alibaba.com (defined below) from time to time which relate to the Alibaba e-commerce platform including but not limited to the web and mobile-optimized versions of the websites identified by the uniform resource locator “www.alibaba.com” and the mobile applications of the Alibaba.com e-commerce platform (the “Sites”).\n\nThis document is a legally binding agreement between you as the user(s) of the Sites (referred to as “you”, “your” or “User” hereinafter) and the Alibaba.com contracting entity determined in accordance with clause 2.1 below (referred to as “we”, “our” or “Alibaba.com” hereinafter).\n\nThe Sites are not designed for, and do not target, end users.\n\nThe Sites are structured, operated and intended as a wholesale-only business-to-business marketplace platform and are designed to facilitate wholesale trade between suppliers and resellers.\n\nAll products available on the platform are offered for wholesale purposes. By accessing the Sites, you represent that you are a professional reseller and that all purchases will be made solely for that purpose.\n\n1. Application and Acceptance of the Terms\n\n1.1 Your access to and use of the Sites and Alibaba.com’s services, software and products through the Sites, which shall include the platforms described in clause 7.1 of the Terms (such services, software and products collectively referred to as the “Services” hereinafter) is subject to the terms and conditions contained in this document as well as the Privacy Policy(defined in clause 3.3 below), the Product Listing Policyand any other rules and policies of the Sites that Alibaba.com may publish from time to time. This document and such other rules and policies of the Sites are collectively referred to below as the “Terms”. By accessing and use of the Sites and Services, you agree to accept and be bound by the Terms. Please do not access or use the Services or the Sites if you do not accept all of the Terms.\n\n1.2 You may not access or use the Services or the Sites and may not accept the Terms if (a) you are not of legal age, for example, UNDER 18 YEARS OLD IF YOU ARE IN THE EUROPEAN UNION (EU) AND THE EUROPEAN ECONOMIC AREA (EEA), to form a binding contract with Alibaba.com, or (b) you are not permitted to receive any Services under the laws of Hong Kong or other countries/regions including the country/region in which you are resident or from which you access and use the , Services and the Sites or (c) you will not use the Sites in your role as\n\nwholesaler and reseller. You acknowledge that the Sites and the Services are not intended for end users or consumers.\n\n1.3. You expressly acknowledge and represent that: (i) the Sites constitute a wholesale-only marketplace platform; (ii) the Services are designed for business-to-business wholesale transactions ; (iii) you are purchasing products solely for the purpose of resale to third parties; and (iv) you are not an end user acquiring products for personal, industrial or professional use. Such representation is made solely by you and shall not independently be verified by Alibaba.com.\n\n1.4 Alibaba.com may amend any Terms at any time by posting the relevant amended and restated Terms on the Sites. Alibaba.com will inform you of any material change to the Terms by posting the relevant changes on the Sites. By continuing to access or use the Services or the Sites, you agree that the amended and restated Terms will apply to you.\n\n1.5 If Alibaba.com has posted or provided a translation of the English language version of the Terms, you agree that the translation is provided for convenience only and that the English language version will govern your access to and use of the Services or the Sites.\n\n1.6 You may be required to enter into separate agreement(s), whether online or offline, with Alibaba.com or our affiliate for any Service (or features within the Services) (each an \"Additional Agreement\", including, but not limited to, Agreement on Use of the Complaint Center, Alibaba.com Membership Terms & Conditions, Business Identity Terms & Conditions, Instant Message Service Agreement, and other related agreements.). If there is any conflict or inconsistency between the Terms and an Additional Agreement, the Additional Agreement shall take precedence over the Terms only in relation to that Service (or feature within the Service) concerned.\n\n1.7 The Terms may not otherwise be modified except in writing by an authorized officer of Alibaba.com.\n\n2. Provision of Services\n\n2.1 If you are a registered member of any of the Sites, and you are from mainland China, you are contracting with Hangzhou Alibaba Advertising Co., Ltd.\n\nIf you are a registered member of any of the Sites, and either (a) you are from a place outside mainland China; or (b) you access and use the Alibaba Sites from any of the Relevant Jurisdictions, you are contracting with Alibaba.com Singapore E-Commerce Private Limited (incorporated in Singapore with Company Reg. No. 200720572D). and/or ALIBABA.COM GLOBAL SUPPLIER SERVICES PTE.\n\n( )\n\nLTD. incorporated in Singapore with Company Reg. No.202326380Z .As some or part of the Services may be supported and provided by affiliates of Alibaba.uk, Alibaba.uk may delegate some of the Services to its affiliates. “Relevant Jurisdictions” shall mean the Russian Federation, Azerbaijan, Armenia, Belarus, Georgia, Kazakhstan, Kyrgyzstan, Moldova, Turkmenistan, Tajikistan and Uzbekistan.\n\n2.2 You must register as a member on the Sites in order to access and use some Services. Further, Alibaba.com reserves the right, without prior notice, to restrict access to or use of certain Services (or any features within the Services) to paying Users, or subject to other conditions that Alibaba.com may impose in our discretion.\n\n2.3 Services (or any features within the Services) may vary for different regions and countries. No warranty or representation is given that a particular Service or feature or function thereof or the same type and extent of the Service or features and functions thereof will be available for Users.\n\nAlibaba.com may in our sole discretion limit, deny or create different levels of access to and use of any Services (or any features within the Services) with\n\nrespect to different Users.\n\n2.4 Alibaba.com may launch, change, upgrade, impose conditions to, suspend, or stop any Services (or any features within the Services) without prior notice except that in case of a fee-based Service, such changes will not substantially adversely affect the ability of such paying Users to enjoy that Service.\n\n2.5 Some Services (or part thereof) may be provided by Alibaba.com’s affiliates on behalf of Alibaba.com.\n\n2.6 Promotion Services provided by Alibaba.com pursuant to the terms hereunder shall include: 1) Top Ranking and Sponsored Listing; 2) services that benefit, promote, support, whether directly or indirectly, the business of User, the User’s brand, product, store, logo, trademark, service mark, User Content (as defined in clause 3.8 of the Terms) and/or derivative work using the User Content on software, applications, tools, browser extensions and/or platforms operated and/or controlled by Alibaba.com (“Alibaba Channels”) and/or on software, applications, channels, platforms, websites and/or any other forms of media that are operated and/or controlled by third parties (“Third Party Channels”); and 3) any such other services as may be announced by Alibaba.com from time to time.\n\nAlibaba.com shall be entitled to, at its sole discretion, determine whether the Promotion Services or any part thereof will be available to you.\n\n3. Users Generally\n\n3.1 As a condition of your access to and use of the Sites or Services, you agree that you will comply with all applicable laws and regulations when accessing or using the Sites or Services.\n\n3.2 YYou agree that (a) you will not copy, reproduce, download, re-publish, sell, distribute or resell any Services or any information, text, images, graphics, video clips, sound, directories, files, databases or listings, etc available on or through the Sites (the “Site Content”); (b) you will not copy, reproduce, download, compile or otherwise use any Site Content for the purposes of operating a business that competes with Alibaba.com, or otherwise commercially exploiting the Site Content. Systematic retrieval of Site Content from the Sites to create or compile, directly or indirectly, a collection, compilation, database or directory (whether through robots, spiders, automatic devices or manual processes) without written permission from Alibaba.com is prohibited. Use of any content or materials on the Sites for any purpose not expressly permitted in the Terms is prohibited; and (c) you acknowledge that Alibaba.com is committed to enhancing the user service experience in a compliant, secure, and trustworthy manner. Accordingly, you agree that to safeguard the transaction security and data security of Alibaba.com, and to maintain its normal operating order and the legitimate rights and interests of relevant parties, no third-party AI agent or automated program may access, invoke, or operate any of Alibaba.com's relevant products and services (including but not limited to account login and management, claiming and use of promotions, searching, browsing, or obtaining of information on products or services, placing orders, payment, and reviews, after-sales service and rights protection, and store opening and store-operation-related activities) without the prior, express written permission of Alibaba.com and/or its affiliates and without completing the necessary security and compliance assessment. No third-party AI agent or automated program may conceal or misrepresent its identity or authorization status; where security-verification mechanisms such as CAPTCHAs or bot-detection mechanisms are triggered, it shall respond and cooperate truthfully, and shall not evade or breach such verification mechanisms or security measures through circumvention, cracking, or any other means. For any conduct that disregards or violates the foregoing requirements, we reserve\n\nthe right to take necessary technical restrictions and risk-disposal measures in accordance with applicable laws and regulations, platform agreements, and rules, and reserve the right to pursue, in accordance with law, the liability of, and losses caused by, the relevant parties.\n\n3.3 To know how we and our affiliates use and protect your personal information when using the relevant Site, please review our privacy policy at the following link: Alibaba.com Privacy Policy.\n\n3.3.1 To know how we and our affiliates provide product recommendation results when you use the relevant Site, please review our Product Recommendation Rules at the following link: Product Recommendation Rules .\n\n3.4 Alibaba.com may allow Users to access to content, products or services offered by third parties through hyperlinks (in the form of word link, banners, channels or otherwise), API or otherwise to such third parties' web sites. You are cautioned to read such web sites' terms and conditions and/or privacy policies before using the Sites. You acknowledge that Alibaba.com has no control over such third parties' web sites, does not monitor such web sites, and shall not be responsible or liable to anyone for such web sites, or any content, products or services made available on or through such web sites.\n\n3.5 You agree not to undertake any action to undermine the integrity of the computer systems or networks of Alibaba.com and/or any other User nor to gain unauthorized access to such computer systems or networks.\n\n3.6 You agree not to undertake any action which may undermine the integrity of Alibaba.com’s feedback system, such as leaving positive feedback for yourself using secondary Member IDs or through third parties or by leaving unsubstantiated negative feedback for another User.\n\n3.7 You agree that (a) \"Automatic Receiving Translation\" function will be automatically enabled, whereby instant messages received on the Sites will be translated automatically, unless you disable such function in your account settings; (b) The automatically translated content is generated based on technical tools and is provided for reference purposes only. We make no warranties, whether express or implied, as to the accuracy, completeness, timeliness, or suitability of the translated content; (c) The translated content is for reference only. In the event of any inconsistency or ambiguity between the translated content and the original language content, the original language version (original text) shall prevail; (d) You shall solely assume any misunderstanding, transaction risks, disputes, or losses arising from the use of or reliance on the automatically translated content, and we shall not be held responsible or liable for any such occurrences.\n\n3.8 By posting or displaying any logos, trademarks, service marks, brands, description/information in the product listings, and any other information, content or material on the Sites (any of such information, content or material, collectively referred to as“User Content”) or providing any User Content to Alibaba.com and/or its affiliates and their respective representative(s), and to the extent permitted under applicable laws, you grant an irrevocable, perpetual, worldwide, royalty-free, and sub-licensable (through multiple tiers) license to Alibaba.com and/or its affiliates and their respective representative(s) to display, transmit, distribute, reproduce, publish, duplicate, adapt, modify, edit, translate, create derivative works using the User Content, remove any part of it (including, without limitation, the watermark or mark the User Content bears), and otherwise use any or all of the User Content in any form, media, or technology now known or not currently known in any manner, on the Sites, Alibaba Channels and/or Third Party Channels and for any purpose which may be beneficial, whether directly or indirectly, to Alibaba.com, the operation of the Sites, the provision of any Services and Promotion Services and/or the business\n\nof the User. You confirm and warrant to Alibaba.com that you have all the rights, power and authority necessary to grant the above license and the User Content and use of such User Content (including derivative works) by Alibaba.com and/or its affiliates under such license is free from any infringement or violation of any Third Party Rights (as defined in clause 5.5 of the Terms). To the maximum extent permitted by law, you waive your right to enforce your Intellectual Property Rights in the User Content against Alibaba.com and/or its affiliates, assignees or sub-licensees in connection with use of such User Content in connection with the Services. Information that is protected under data protection laws will only be used and kept in compliance with those laws.\n\n4. Member Accounts\n\n4.1 User must be registered on the Sites to access or use some Services (a registered User is also referred to as a “Member” below). Except with Alibaba.com’s approval, one User may only register one member account on the Sites. Alibaba.com may cancel or terminate a User’s member account if Alibaba.com has reasons to suspect that the User has concurrently registered or is in control of two or more member accounts. Further, Alibaba.com may reject User’s application for registration for any reason.\n\n4.2 Upon registration on the Sites, Alibaba.com shall assign an account and issue a member ID and password (the latter shall be chosen by a registered User during registration) to each registered User. An account may have a web-based email account with limited storage space for the Member to send or receive emails.\n\n4.3 A set of Member ID and password is unique to a single account. Each Member shall be solely responsible for maintaining the confidentiality and security of your Member ID and password and for all use of and activities that occur under your account (whether such use or activities are authorized or not). No Member may share, assign, or permit the use of your Member account, ID or password by another person, even to other individuals within the Member’s own business entity (where applicable). Member agrees to notify Alibaba.com immediately if you become aware of any unauthorized use of your password or your account or any other breach of security of your account.\n\n4.4 Member agrees that all use of the Sites and Services, and all activities that occur under your account (including without limitation, posting any company or product information, clicking to accept any Additional Agreements or rules, subscribing to or making any payment for any services, sending emails using the email account or sending SMS) will be deemed to have been authorized by the Member.\n\n4.5 Member acknowledges that sharing of your account with other persons, or allowing multiple users outside of your business entity to use your account (collectively, \"multiple use\"), may cause irreparable harm to Alibaba.com or other Users of the Sites. Member shall indemnify Alibaba.com, our affiliates, directors, employees, agents and representatives against any loss or damages (including but not limited to loss of profits) suffered as a result of the multiple use of your account. Member also agrees that in case of the multiple use of your account or Member’s failure to maintain the security of your account, Alibaba.com shall not be liable for any loss or damages arising from such a breach and shall have the right to suspen d or terminate Member’s account without liability to the Member.\n\n5. Member’s Responsibilities\n\n5.1 Each Member represents, warrants and agrees that (a) you have full power and authority to accept the Terms, to grant the license and authorization and to perform the obligations hereunder; (b) your access and use the Sites and Services will be for wholesale business purposes, specifically for the resale to\n\nthird parties; and (c) for Members who are business entities, the address you provide when registering is the principal place of business of your business entity. For purposes of this provision, a branch or liaison office will not be considered a separate entity and your principal place of business will be deemed to be that of your head office.\n\n5.2. Each Member represents and warrants that it is a wholesaler or reseller and does not qualify as an end user acquiring products for end or final use.\n\n5.3 Member will be required to provide information or material about your entity, business or products/services as part of the registration process on the Sites for your access to and use of any Service or the member account. Each Member represents, warrants and agrees that (a) such information and material whether submitted during the registration process or thereafter throughout the continuation of the use of the Sites or Service is true, accurate, current and complete, and (b) you will maintain and promptly amend all information and material to keep it true, accurate, current and complete.\n\n5.4 Upon becoming a Member, you consent to the inclusion of the contact information about you in our database and authorize Alibaba.com and our affiliates to share the contact information with other Users or otherwise use your personal information in accordance with the Privacy Policy.\n\n5.5 Each Member represents, warrants and agrees that (a) you shall be solely responsible for obtaining all necessary third party licenses and permissions regarding any User Content that you submit, post or display; (b) any User Content that you submit, post or display does not infringe or violate any of the copyright, patent, trademark, trade name, trade secrets or any other personal or proprietary rights of any third party (“Third Party Rights”); and (c) you have the right and authority to sell, trade, distribute or export or offer to sell, trade, distribute or export the products or services described in the User Content and such sale, trade, distribution or export or offer does not violate ;\n\nany Third Party Right and (d) neither the Member nor any of its related persons, have been banned or removed from any major e-commerce platforms, or otherwise implicated in selling counterfeit or pirated products online.\n\n5.6 Each Member further represents, warrants and agrees that the User Content that you submit, post or display shall: a) be true, accurate, complete and lawful; b) not be false, misleading or deceptive; c) not contain information that is defamatory, libelous, threatening or harassing, obscene, objectionable, offensive, sexually explicit or harmful to minors; d) not contain information that is discriminatory or promotes discrimination based on race, sex, religion, nationality, disability, sexual orientation or age; e) not violate the Product Listing Policy, other Terms or any applicable Additional Agreements; f) not violate any applicable laws and regulations (including without limitation those governing export control, consumer protection, unfair competition, price gouging or false advertising, environmental protection (not selling mercury and other hazardous chemical substances)) or promote any activities which may violate any applicable laws and regulations; g) not contain any link directly or indirectly to any other web Sites which includes any content that may violate the Terms.\n\n5.7 Each Member further represents, warrants and agrees that you shall/are: a) carry on your activities on the Sites in compliance with any applicable laws and regulations; b) conduct your business transactions with other users of the Sites in good faith; c) carry on your activities in accordance with the Terms and any applicable Additional Agreements; d) not use the Services or Sites to defraud any person or entity (including without limitation sale of stolen items, use of stolen credit/debit cards); e) not impersonate any person or entity, misrepresent yourself or your affiliation with any person or entity; f) not engage in spamming or phishing; g) not engage in any other unlawful activities\n\n(including without limitation those which would constitute a criminal offence, give rise to civil liability, etc) or encourage or abet any unlawful activities;\n\nh) not involve attempts to copy, reproduce, exploit or expropriate Alibaba.com’s various proprietary directories, databases and listings; i) not involve any computer viruses or other destructive devices and codes that have the effect of damaging, interfering with, intercepting or expropriating any software or hardware system, data or personal information; j) not involve any scheme to undermine the integrity of the data, systems or networks used by Alibaba.com and/or any user of the Sites or gain unauthorized access to such data, systems or networks; k) not, and your director(s), officer(s), controlling party/ies, affiliates and legal jurisdiction in which any of the foregoing persons or entities is organized or has operations are not, persons or entities that are subject to any economic or fraud sanctions of any governmental, international or regulatory entities; and l) not engage in any activities that would otherwise create any liability for Alibaba.com or our affiliates.\n\n5.8 Member may not use the Sites, Services or member account to engage in activities which are identical or similar to Alibaba.com’s e-commerce marketplace business.\n\n5.9 If Member provides a business referee, Member represents, warrants and agrees that you have obtained all necessary consents, approvals and waivers from such referee to (a) act as your business referee; (b) post and publish their contact details and information, reference letters and comments on their behalf;\n\nand (c) that third parties may contact such business referees to support claims or statements made about you. You further warrant and agree that all reference letters and comments are true and accurate and third parties may contact the business referees without the need to obtain your consent.\n\n5.10 Member agrees to provide all necessary information, materials and approval, and render all reasonable assistance and cooperation necessary for Alibaba.com’s provision of the Services, evaluating whether Member has breached the Terms and/or handling any complaint against the Member. If Member’s failure to do so results in delay in, or suspension or termination of, the provision of any Service, Alibaba.com shall not be obliged to extend the relevant service period nor be liable for any loss or damages arising out of or in connection with such delay, suspension or termination.\n\n5.11 Member acknowledges and agrees that Alibaba.com reserves the right to, but shall not be required to actively monitor or exercise any editorial control whatsoever over the content of any message or material or information (including User Content) created, obtained or accessible through the Services or Sites.\n\nAlibaba.com does not endorse, verify or otherwise certify the contents of any comments or other material or information (including User Content) created, submitted, posted, displayed or otherwise made by any Member. Each Member is solely responsible for the contents of their communications and may be held legally liable or accountable for the content of their comments or other material or information 5.12 Members expressly represent that they do not qualify as end users within the meaning of applicable product safety, consumer protection, or market surveillance regulations in any jurisdiction, including but not limited to regulations that define end users as entities acquiring products for industrial or professional use. Members are resellers engaged in wholesale and reseller activities. Any acquisition of products contrary to this is prohibited and constitutes a material breach of the Terms. Member represents and warrants that any telephone number that Member submits or otherwise provides to Alibaba.com is the Member's business telephone number used for business and commercial purposes and that the Member is authorized to submit such number to Alibaba.com, and\n\nspecifically disclaims that such telephone number is subject to any rules or laws governing calls or texts messages to a residential telephone subscriber or to a personal or residential telephone number.\n\n5.13 Member acknowledges and agrees that the Sites and Services constitute a wholesale-only marketplace platform and may only be used by:\n\n(a) businesses and their authorized representatives engaged in wholesale and resale activities; and (b) not by consumers or end users. Members further acknowledge that the Sites and Services’ features including minimum order quantities, volume-based pricing structures, customized product offerings, and quotation-based transaction mechanisms, are inherently designed to facilitate wholesale trade between professional resellers rather than retail sales to end users and shall not be construed as end user functionalities.\n\n5.14 Member acknowledges and agrees that each Member is solely responsible for observing applicable laws and regulations in its respective jurisdictions to ensure that all access and use of the Site and Services are in compliance with the same.\n\n5.15 Each Member represents, warrants and agrees that\n\n(a) you and your affiliates shall comply with applicable laws and regulations in conducting your respective business (including without limitation applicable laws and regulations with respect to product safety, intellectual property rights, data privacy, consumer protection, product or regulatory certification, import and export control, unfair competition, price gouging, false advertising, labor, environment, health and safety, anti-bribery and anti-money laundering);\n\n(b) you and your affiliates are not the subject of any trade restrictions, sanctions or other legal restrictions enacted or proposed to be enacted by any country, international organization or jurisdiction (\"Relevant Subjects\");\n\n(c) you and your affiliates are not offering products or services that would likely trigger any international trade restrictions, sanctions or other legal restrictions by any Relevant Subjects;\n\n(d) neither you, or any of your parent companies or affiliates, directly or indirectly, deals with, or provides any funds, goods or services to Relevant Subjects;\n\n(e) you will at all times comply with all applicable export control and sanctions laws and regulations with regard to products, services, software and technologies in using the Services, including sanctions resolutions, laws and regulations enacted and enforced by the UN Security Council, the People's Republic of China, the United States of America, and any other country;\n\n(f) If you and your affiliates are a Seller of products which require a warning under California Health & Safety Code Section 25249.6 (a \"Proposition 65 Warning”) you (i) will promptly display a Proposition 65 Warning on the product detail page as required under the relevant law; (ii) authorize Alibaba.com to display a Proposition 65 Warning on your behalf; and (iii) will only revise or remove a Proposition 65 Warning for a product when the prior warning needs to be modified or is no longer legally required, as the case may be; and\n\n(g) You and your affiliates are responsible for your products' compliance with the laws and regulations of the local country/region, the country/region of destination and other applicable international conventions, including but not limited to labour laws and standards, such as the Forced Labour Convention, 1930 and the Abolition of Forced Labour Convention, 1957. If a product is not permitted to be possessed, sold, purchased, exported, imported or manufactured in one or more country/regions, Sites reserve the right to remove the listing of such product from, OR STOP THE SALE OF ANY SUCH PRODUCT IN, those country/regions.\n\n(h) you certify and commit that the products and services that you offer to the Users in the EU comply with the applicable rules of EU law.\n\n(i) Before completing any purchase transaction through the Sites, you shall be required to confirm through the platform interface that: (a) you are acting in a professional capacity as a wholesaler/reseller; (b) the products are being purchased for wholesale and resale purposes; (c) you are not an end user acquiring products for industrial, professional, or personal use; and (d) you understand and accept that the platform is a wholesale-only marketplace.\n\n(j) Such confirmations do not constitute a legal determination or verification of your status or intended wholesale or resale use and shall not impose any obligation on Alibaba.com to independently verify or establish the same.\n\nAlibaba.com acts solely as an intermediary service provider and has no obligation to monitor, verify, or validate information provided by Members in this respect.\n\nIf, at any time, you fail to meet any of the above requirements, you should stop using the Services immediately. If Alibaba.com reasonably believes that any of your conduct violates or threatens to violate any applicable laws and regulations, Alibaba.com may, at its sole discretion, at any time take action as it may deem appropriate in light of the circumstances, including, but not limited to, terminating the provision of Services to you, closing relevant purchase orders, and terminating your accounts, while reserving all rights it may have regarding any non-compliant actions or conduct of its members.\n\n6. Breaches by Members\n\n6.1 Alibaba.com reserves the right in our sole discretion to remove, modify or reject any User Content (in whole or in part) that you submit to, post or display on the Sites which we reasonably believe (i) violates any applicable laws and regulations, (ii) violates the Terms hereunder, (iii) could subject Alibaba.com or our affiliates to liability, (iv) infringes any Third Party Rights, (v) could harm the interests of our Members, third party or Alibaba.com or our affiliates, or (vi) is otherwise found inappropriate in Alibaba.com’s sole discretion.\n\n6.2 If any Member breaches any Terms, or if Alibaba.com has reasonable grounds to believe that a Member is in breach of any Terms, Alibaba.com shall have the right to take such disciplinary actions as it deems appropriate, including without limitation: (i) suspending or terminating the Member’s account and any and all accounts determined to be related to such account by Alibaba.com in its sole discretion without liability for any losses or damages arising out of or in connection with such suspension or termination; (ii) restricting, downgrading, suspending or terminating the subscription of, access to, or current or future use of any Service; (iii) removing any product listings or other User Content that the Member has submitted, posted or displayed, or imposing restrictions on the number of product listings or User Content that the Member may post or display; (iv) imposing other restrictions on the Member’s use of any features or functions of any Service as Alibaba.com may consider appropriate in its sole discretion; and (v) any other corrective actions, discipline or penalties as Alibaba.com may deem necessary or appropriate in its sole discretion.\n\n6.3 Without limiting the generality of the provisions of the Terms, a Member would be considered as being in breach of the Terms in any of the following circumstances: a) upon complaint or claim from any third party, Alibaba.com has reasonable grounds to believe that such Member has willfully or materially failed to perform your contract with such third party including without limitation where a Member who supplies products or services using the Sites and Services has failed to deliver any items ordered by such third party after receipt of the purchase price, or where the items such Member has delivered\n\nmaterially fail to meet the terms and descriptions outlined in your contract with such third party, b) Alibaba.com has reasonable grounds to suspect that such Member has used a stolen credit card or other false or misleading information in any transaction with a counter party, c) Alibaba.com has reasonable grounds to suspect that any information provided by the Member is not current or complete or is untrue, inaccurate, or misleading, or d) Alibaba.com believes that the Member’s actions may cause financial loss or legal liability to Alibaba.com or our affiliates or any other Users.\n\n6.4 Alibaba.com reserves the right to cooperate fully with governmental or regulatory authorities, law enforcement bodies, private investigators and/or injured third parties in the investigation of any suspected criminal or civil wrongdoing. Further, to the extent permitted by applicable laws and policies, Alibaba.com may disclose the Member's identity, contact information and/or information regarding the Member's account(s), transactions or activities carried out on or via the Site, if requested by a government, regulatory or law enforcement body or an injured third party, or as a result of a subpoena or other legal action. Alibaba.com shall not be liable for damages or results arising from such disclosure, and Member agrees not to bring any action or claim against Alibaba.com for such disclosure.\n\n6.5 Alibaba.com may, at any time and in our reasonable discretion, impose limitations on, suspend or terminate the Member’s use of any Service or the Sites without being liable to the Member if Alibaba.com has received notice that the Member is in breach of any agreement or undertaking with any affiliate of Alibaba.com including without limitation Taobao, Alipay, China Yahoo! and such breach involves or is reasonably suspected to involve dishonest or fraudulent activities. Alibaba.com reserves the right to, but shall not be required to investigate such breach or request confirmation from the Member.\n\n6.6 Each Member agrees to indemnify Alibaba.com, our affiliates, directors, employees, agents and representatives and to hold them harmless, from any and all damages, losses, claims and liabilities (including legal costs on a full indemnity basis) which may arise from your submission, posting or display of any User Content, from your access to or use of the Sites or Services, or from your breach of the Terms or any Additional Agreements.\n\n6.7 Each Member further agrees that Alibaba.com is not responsible, and shall have no liability to you or anyone else for any User Content or other material transmitted through the Sites or Services, including fraudulent, untrue, misleading, inaccurate, defamatory, offensive or illicit material and that the risk of damage from such User Content or other material rests entirely with the Member. Alibaba.com reserves the right, at our own expense, to assume the exclusive defense and control of any matter otherwise subject to indemnification by the Member, in which event the Member shall cooperate with Alibaba.com in asserting any available defenses.\n\n7. Transactions Between Buyers and Sellers\n\n7.1 Through the Sites, Alibaba.com provides electronic web-based wholesale marketplace platforms designed for exchanging information between wholesale suppliers and resellers of products and services. The Sites facilitate business-to-business wholesale transactions through features including minimum order quantities, volume-based pricing, customized product offerings, and quotation-based negotiation mechanisms. Sites do not operate retail platforms and do not target end users or consumers. Alibaba.com additionally provides electronic web-based transaction platforms for Members to place, accept, conclude, manage and fulfill orders for the provision of products and services online within the Sites subject to the terms of the Transaction Services Agreement. However, for any Services, Alibaba.com does not represent either the\n\nseller or the buyer in specific transactions. Alibaba.com does not control and is not liable or responsible for the quality, safety, lawfulness or availability of the products or services offered for sale on the Sites, the ability of the sellers to complete a sale or the ability of buyers to complete a purchase.\n\n7.2 Users are hereby made aware that there may be risks of dealing with people acting under false pretenses. Alibaba.com uses several techniques to verify the accuracy of certain information our paying Users provide us when they register for a paying membership service on the Sites. However, because user verification on the Internet is difficult, Alibaba.com cannot and does not confirm each User's purported identity (including, without limitation, paying Members). We encourage you to use various means, as well as common sense, to evaluate with whom you are dealing.\n\n7.3 Buyers and sellers accessing or using the Sites or Services shall assume the risks of conducting any purchase and sale transactions in connection with or through the Sites or Services. Buyer and sellers accessing or using the Site or Services shall also fully assume all risks of liability or harm of any kind arising out of or in connection with any subsequent activity relating to the products or services that are the subject of the transactions on the Sites.\n\nExamples of such risks shall include, but are not limited to, mis-representation of products and services, fraudulent schemes, unsatisfactory product quality, failure to meet specifications, defective or dangerous products, unlawful products, delay or default in delivery or payment, cost mis-calculations, breach of warranty, breach of contract, transportation accidents, the risk that the manufacture, importation, export, distribution, offer, display, purchase, sale and/or use of products or services offered or displayed on the Sites may violate or may be asserted to violate Third Party Rights, and the risk that Users may incur costs of defense or other costs in connection with third parties’ assertion of Third Party Rights, or in connection with any claims by any party that they are entitled to defense or indemnification in relation to the assertion of rights, demands or claims by claimants of Third Party Rights.\n\nExamples of such risks also include the risk of claims from consumers, other purchasers, end-users of products or other third parties that they have suffered injuries or harm from their use of the products obtained through the Sites or Services. All of the foregoing risks are referred to as \"Transaction Risks\".\n\nAlibaba.com is not liable or responsible for any damages, claims, liabilities, costs, harm, inconveniences, business disruptions or expenditures of any kind that may arise a result of or in connection with any Transaction Risks. Members acknowledge that the platform is designed for wholesale transactions between professional resellers and that any reference to end users or consumers in these Terms relates to the ultimate customers of the Members' resale operations, not to the Members themselves and Members assume all risks associated with their onward sale of products to their own customers, including but not limited any product safety and market surveillance regulations and requirements.\n\n7.4 Buyers and sellers on the Sites are solely responsible for setting out and performance of the terms and conditions of the transactions conducted on, through or as a result of use of the Sites or Services, including, without limitation, terms regarding payment, returns, warranties, shipping, insurance, fees, taxes, title, licenses, fines, permits, handling, transportation and storage, subject to any additional obligations imposed under the Transaction Services Agreement(and in particular, clause 3.2).\n\n7.5 User agrees to provide all information and materials as may be reasonably required by Alibaba.com in connection with your transactions conducted on, through or as a result of use of the Sites or Services. Alibaba.com has the right to suspend or terminate any User’s account if the User fails to provide\n\nthe required information and materials without liability for any losses or damages arising out of or in connection with such suspension or termination.\n\n7.6 In the event that any User has a dispute with any party to a transaction, such User agrees to release and indemnify Alibaba.com (and our agents, affiliates, directors, officers and employees) from all claims, demands, actions, proceedings, costs, expenses and damages (including without limitation any actual, special, incidental or consequential damages) arising out of or in connection with such dispute or the transaction.\n\n7.7 The sellers declare, and the buyers acknowledge, that all the contents the sellers provide contain commercial communications.\n\n8. Limitation of Liability\n\n8.1 TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SERVICES PROVIDED BY ALIBABA.COM ON OR THROUGH THE SITES ARE PROVIDED \"AS IS\", \"AS AVAILABLE\" AND “WITH ALL FAULTS”, AND ALIBABA.COM HEREBY EXPRESSLY DISCLAIMS ANY AND ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO, ANY WARRANTIES OF CONDITION, QUALITY, DURABILITY, PERFORMANCE, ACCURACY, RELIABILITY, MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. ALL SUCH WARRANTIES, REPRESENTATIONS, CONDITIONS, AND UNDERTAKINGS ARE HEREBY EXCLUDED.\n\n8.2 TO THE MAXIMUM EXTENT PERMITTED BY LAW, ALIBABA.COM MAKES NO REPRESENTATIONS OR WARRANTIES ABOUT THE VALIDITY, ACCURACY, CORRECTNESS, RELIABILITY, QUALITY, STABILITY, COMPLETENESS OR CURRENTNESS OF ANY INFORMATION PROVIDED ON OR THROUGH THE SITES; ALIBABA.COM DOES NOT REPRESENT OR WARRANT THAT THE MANUFACTURE, IMPORTATION, EXPORT, DISTRIBUTION, OFFER, DISPLAY, PURCHASE, SALE AND/OR USE OF PRODUCTS OR SERVICES OFFERED OR DISPLAYED ON THE SITES DOES NOT VIOLATE ANY THIRD PARTY RIGHTS; AND ALIBABA.COM MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND CONCERNING ANY PRODUCT OR SERVICE OFFERED OR DISPLAYED ON THE SITES.\n\n8.3 Any material downloaded or otherwise obtained through the Sites or Services is done at each User's sole discretion and risk and each User is solely responsible for any damage to its own or to Alibaba.com’s computer system(s) or any loss of data that may result from the download of any such material. No advice or information, whether oral or written, obtained by any User from Alibaba.com or through or from the Sites shall create any warranty not expressly stated herein.\n\n8.4 The Sites may make available to User services or products provided by independent third parties. No warranty or representation is made with regard to such services or products. In no event shall Alibaba.com or our affiliates be held liable for any such services or products.\n\n8.5 Each User hereby agrees to indemnify and hold Alibaba.com, our affiliates, directors, officers and employees harmless, from any and all losses, claims, liabilities (including legal costs on a full indemnity basis) which may arise from such User's access to or use of the Sites or Services (including but not limited to the submission, posting or display of such User's information and User Content on the Sites, Alibaba Channels or Third Party Channels under Promotion Services) or from your breach of any of the representations, warranties hereunder and the terms and conditions of the Terms. Each User hereby further agrees to indemnify and hold Alibaba.com, our affiliates, directors, officers and employees harmless, from any and all losses, damages, claims, liabilities (including legal costs on a full indemnity basis) which may arise from User's breach of any representations and warranties made by User to Alibaba.com, including but not limited to those set forth in clause 5 hereunder.\n\n8.6 Each User hereby further agrees to indemnify and save Alibaba.com, our affiliates, directors, officers and employees harmless, from any and all losses,\n\ndamages, claims, liabilities (including legal costs on a full indemnity basis) which may arise, directly or indirectly, as a result of any claims asserted by Third Party Rights claimants or other third parties relating to the User Content, information and/or products offered or displayed on the Sites. Each User hereby further agrees that Alibaba.com is not responsible and shall have no liability to you, for any material posted by others, including defamatory, offensive or illicit material and that the risk of damages from such material rests entirely with each User. Alibaba.com reserves the right, at our own expense, to assume the exclusive defense and control of any matter otherwise subject to indemnification by you, in which event you shall cooperate with Alibaba.com in asserting any available defenses.\n\n8.7 Alibaba.com shall not be liable for any special, direct, indirect, punitive, incidental or consequential damages or any damages whatsoever (including but not limited to damages for loss of profits or savings, business interruption, loss of information), whether in contract, negligence, tort, equity or otherwise or any other damages resulting from any of the following: a) the use or the inability to use the Sites or Services; b) any defect in goods, samples, data, information or services purchased or obtained from a User or any other third party through the Sites or Services; c) violation of Third Party Rights or claims or demands that User's manufacture, importation, exportation, distribution, offer, display, purchase, sale and/or use of products or services offered or displayed on the Sites or through the Services may violate or may be asserted to violate Third Party Rights; or claims by any party that they are entitled to defense or indemnification in relation to assertions of rights, demands or claims by Third Party Rights claimants; d) unauthorized access by third parties to data or private information of any User; e) statements or conduct of any User of the Sites or Services; or; f) any matters relating to the Sites or Services, however arising, including negligence.\n\n8.8 Notwithstanding any of the foregoing provisions, the aggregate liability of Alibaba.com, our employees, agents, affiliates, representatives or anyone acting on our behalf with respect to each User for all claims arising from the access to or use of the Sites or Services during any calendar year shall be limited to the greater of (a) the amount of fees the User has paid to Alibaba.com in exchange for the access to or use of the Site or Services during the calendar year and (b) the maximum amount permitted under the applicable law. The preceding sentence shall not preclude the requirement by the User to prove actual damages. All claims arising from the use of the Sites or Services must be filed within one (1) year from the date the cause of action arose or such longer period as prescribed under the applicable law governing the Terms.\n\n8.9 The limitations and exclusions of liability to you under the Terms shall apply to the maximum extent permitted by law and shall apply whether or not Alibaba.com has been advised of or should have been aware of the possibility of any such losses arising.\n\n9. Force Majeure\n\n9.1 Alibaba.com shall not be liable for or required to pay compensation of any nature whatsoever for any loss arising from the unavailability, inconvenience or failures of the services or systems due to the following reasons: (i) system shut-down for maintenance; (ii) inability to transmit data due to failures in communications terminals or telecommunications equipment; (iii) systems failure and inability to perform its functions due to force majeure events including but not limited to typhoons, earthquakes, tsunamis, floods, power failure, fires, storms, war, political unrest, labour strikes, shortage of labor or materials, riots, insurrections, civil disturbances, terrorist attack, explosions, acts of God, governmental actions, orders of domestic or foreign courts or tribunals,\n\nnon-performance of third parties; or (iv) suspension or delay of services or systems failure due to reasons beyond the reasonable control of Alibaba.com such as hacker or cyber attacks, technical adjustments or failure of the telecommunications department, website upgrades, third party problems or any suspension or disruption of transportation or business operation (including but not limited to delays or disruption of the resumption of work or operation ordered by any government agency) in the event of a national or regional spread of epidemic or pandemic.\n\n10. Intellectual Property Rights\n\n10.1 Alibaba.com is the sole owner or lawful licensee of all the rights and interests in the Sites and the Site Content. The Sites and Site Content embody trade secrets and other intellectual property rights protected under worldwide copyright and other laws. All title, ownership and intellectual property rights in the Sites and Site Content shall remain with Alibaba.com, our affiliates or licensors, as the case may be. All rights not otherwise claimed under the Terms or by Alibaba.com are hereby reserved.\n\n10.2 \"ALIBABA\", \"ALIBABA.COM\" and related icons and logos are registered trademarks or trademarks or service marks of Alibaba Group Holding Limited and“GOLD SUPPLIER”, \"TRUSTPASS\" and related icons and logos are registered trademarks or trademarks or service marks of Alibaba.com Limited and its affiliates, in various jurisdictions and are protected under applicable copyright, trademark and other proprietary rights laws. The unauthorized copying, modification, use or publication of these marks is strictly prohibited.\n\n10.3 Alibaba.com may have independent third parties involved in the provision of the Alibaba.com Sites or Services (e.g., the authentication and verification service providers). You may not use any trademark, service mark or logo of such independent third parties without prior written approval from such parties.\n\n10.4 To the largest extent permissible under applicable law, all rights, title and interest to all derivative work created by Alibaba.com and/or its affiliates using User Content pursuant to the Terms shall belong to Alibaba.com, which may be freely assignable, licensable or grantable by Alibaba.com to any third party or its affiliates.\n\n11. Notices\n\n11.1 Legal Notices\n\n11.1.1All legal notices or demands to or upon Alibaba.com shall be made in writing and sent to Alibaba.com personally, by courier or certified mail to the following entity and address: Alibaba.com Singapore E-Commerce Private Limited/Hangzhou Alibaba Advertising Co. Ltd (as the case maybe), 51 Bras Basah Road #01-21 Lazada One Singapore 189554. The notices shall be effective when they are received by Alibaba.com in the above-mentioned manner.\n\n11.1.2 All legal notices or demands to or upon a User shall be effective if either delivered personally, sent by courier, certified mail, by facsimile or email to the last-known correspondence, fax or email address provided by the User to Alibaba.com, or by posting such notice or demand on an area of the Sites that is publicly accessible without a charge. Notice to a User shall be deemed to be received by such User if and when:\n\na) Alibaba.com is able to demonstrate that communication, whether in physical or electronic form, has been sent to such User, or b) immediately upon Alibaba.com posting such notice on an area of the Sites that is publicly accessible without charge.\n\n11.1.3 You agree that all agreements, notices, demands, disclosures and other communications that Alibaba.com sends to you electronically will satisfy any legal requirement that such communication should be in writing.\n\n11.1.4 The content posted by Users on Alibaba.com is monitored through both automated systems and manual review. Illegal content will be removed from the Sites.\n\n11.1.5 We reserve the right to suspend Services to any User who violates the rules of Alibaba.com available at our “Rules Center”. The decision to suspend Services will consider several factors, including but not limited to: (i) the number of items of manifestly illegal content or the number of notifications or unfounded complaints, submitted within a specific timeframe; (ii) the relative proportion of these items or notifications in relation to the total number of items of information provided or notifications submitted within the same timeframe; (iii) the severity of the misuse, which includes the nature of the illegal content and the consequences of such misuse; and (iv) the apparent intent of the User, where sufficiently evident.\n\n11.2 Notices of illicit content of EU and EEA Users\n\n11.2.1. Notice mechanism. You may notify us specific pieces of information that you consider to be illegal content at “Report abuse” through product listing page or by contacting our customer service through “Help Center”. Your notice should include the following:\n\n(a) a sufficiently substantiated explanation of the reasons why you allege the information in question to be illegal content;\n\n(b) a clear indication of the exact electronic location of that information (such as the exact URL or URLs, and, where necessary, additional information enabling the identification of the illegal content);\n\n(c) your name and email address, except in the case of information considered to involve one of the offences referred to in Articles 3 to 7 of Directive 2011/93/EU (sexual abuse and sexual exploitation of children and child pornography);\n\n(d) a statement confirming your bona fide belief that the information and allegations contained therein are accurate and complete.\n\n11.2.2. Actions taken on notices. Where your notice contains electronic contact information, Alibaba.com will send a confirmation of receipt of the notice.\n\nAfter reviewing your notice, Alibaba.com will notify you of its decision in respect of the information to which the notice relates and provide you with information on the possibilities for redress.\n\n11.2.3. Complaint-handling system. If you have submitted a notice, you may lodge a complaint within 6 months after you have been informed of Alibaba.com’s decision following your notice. You may lodge your complaint, using the form accessible at the “Help Center”. Alibaba.com will inform you of its decision in respect of the information to which the complaint related and of the possibility of out-of-court dispute settlement or other redress mechanisms. Suspension. YOU ARE INFORMED THAT IF YOU FREQUENTLY SUBMIT NOTICES OR COMPLAINTS THAT ARE MANIFESTLY UNFOUNDED ALIBABA.COM MAY SUSPEND, AFTER ISSUING A PRIOR WARNING, THE PROCESSING OF YOUR NOTICES AND COMPLAINTS. For example, when the User has abused the “Report” button by repeatedly reporting the same content(s), submitting large numbers of reports that do not violate our policies, using multiple accounts or technical means to attempt to bypass reporting rate limits.\n\n11.2.4. Certified out-of-court dispute settlement. Where you have submitted a notice or lodged a complaint, you may select any certified out-of-court dispute settlement body in order to resolve dispute relating to Alibaba.com decisions following a notice or a complaint. In such case, you and Alibaba.com will engage, in good faith, with the selected certified out-of-court dispute settlement body with a view to resolving the dispute.\n\n11.2.5 Measures and Protections Against Misuse Alibaba.com maintains policies\n\nand procedures to prevent and respond to the misuse of its services. Misuse of our services includes, but is not limited to: (a) the repeated posting, uploading or sharing of illegal content, as defined under applicable EU or national laws; (b) the repeated submission of manifestly unfounded notices under Article 16 EU Regulation (2022/2065)(Digital Service Act, hereinafter referred to as ‘DSA’); (c) the repeated submission of manifestly unfounded complaints under Article 20 DSA; or (d) any other repeated activity that significantly disrupts or undermines the integrity, security or trust of the Platform or its users.\n\nWhere a user is found to have repeatedly misused the Platform’s services, the Platform may take proportionate and effective measures, which may include: (a) issuing a formal warning to the user, explaining the nature of the misuse and the applicable legal and policy provisions; (b) temporarily suspending the user’s ability to post, list, or otherwise make content available on Alibaba.com; (c) temporarily suspending the processing of notices or complaints submitted by that user; or (d) in serious or repeated cases, permanently terminating the user’s account or access to the Platform’s services.\n\nBefore imposing any suspension or termination, we will issue a prior warning, giving the user a reasonable opportunity to cease the misuse. The decision to suspend or terminate services will be proportionate, based on objective criteria, and applied within a reasonable timeframe following the warning.\n\nWe keep internal records of actions taken under this clause and will include aggregated information on such actions in its transparency report pursuant to Article 15 DSA.\n\nUsers who have been subject to a restriction under this clause may contest our decision through the internal complaint-handling system provided under Article 11.2.3 of this Terms of Use.\n\n12.Agreement to Arbitrate Applicable to Users Contracting with Alibaba.comSingapore E-Commerce Private Limited(“Agreement to Arbitrate”) 12.1 If you are a User contracting with Alibaba.com Singapore E-Commerce Private Limited pursuant to Clause 2.1, you and Alibaba.com agree to arbitrate any dispute, controversy, difference or claim (i) arising out of or relating to the Terms or to any Additional Agreement, including the existence, validity, interpretation, performance, breach, or termination thereof, (ii) regarding your use of the Sites or any of the Services, (iii) regarding non-contractual obligations arising out of or relating to the Terms or to any Additional Agreement, your use of the Sites or any of the Services, our actions, activities and communications with you, or arising under any applicable laws or regulations, or (iv) regarding the existence, validity, scope, or applicability of the agreement to arbitrate set out in this clause [12] of the Terms, including all questions of jurisdiction or admissibility (together, a “Dispute”). User and Alibaba.com agree that arbitration pursuant to this clause [12] of the Terms shall be the sole and exclusive remedy for any Dispute.\n\n12.2 Before referring a Dispute to arbitration, such User and Alibaba.com agree first to try and settle the Dispute through negotiation. If settlement is not reached within 30 days after service of a written notice of the Dispute in accordance with clause 11.1 of the Terms, the Dispute shall be referred to and finally resolved by arbitration. The arbitration shall be administered by the Hong Kong International Arbitration Centre (HKIAC) under the HKIAC Administered Arbitration Rules in force when the Notice of Arbitration is submitted. The arbitration proceedings shall be conducted in the English language. The seat of arbitration shall be Hong Kong.\n\n12.3 Except as may be required by law, neither a party to the arbitration nor an arbitrator may disclose the existence, content, or results of any arbitration\n\nhereunder without the prior written consent of all parties. Judgment upon the award rendered by the arbitrator(s) may be entered in any court having jurisdiction thereof. Without prejudice to the law governing the remainder of the Terms, any Additional Agreement, any statutory claim, or any other aspect of the merits of the Dispute, the law applicable to this clause [12] (Agreement to Arbitrate) of the Terms shall be Hong Kong law.\n\n12.4 ALL DISPUTES MUST BE SUBMITTED TO ARBITRATION IN AN INDIVIDUAL CAPACITY AND NOT AS A CLAIMANT OR CLASS MEMBER IN ANY PURPORTED CLASS, REPRESENTATIVE, OR COLLECTIVE ARBITRATION. USER AND ALIBABA.COM HEREBY WAIVE ALL RIGHTS TO HAVE ANY DISPUTE BE BROUGHT, HEARD, ADMINISTERED, RESOLVED OR ARBITRATED ON A CLASS, COLLECTIVE, REPRESENTATIVE OR MASS ACTION BASIS.\n\n12.5 To the fullest extent permitted by applicable law, if any portion of this Section 12 (Agreement to Arbitrate) is found to be unenforceable or unlawful for any reason: (a) the unenforceable or unlawful provision will be severed from this Agreement to Arbitrate; (b) the remainder of this Arbitration Agreement will be given full force and effect; and (c) severance of the unenforceable or unlawful provision will have no impact on the remainder of this Agreement to Arbitrate or the parties’ ability to compel arbitration of any remaining claims on an individual basis. For the avoidance of doubt, (i) no severance or reformation of the Agreement to Arbitrate may be made in any manner that permits or requires any class action, class arbitration, private attorney general action, representative proceeding, coordinated or consolidated proceeding, or mass arbitration, (ii) the parties expressly do not consent to any such proceedings; and (iii) any severance, reformation or unenforceability of the Agreement to Arbitrate shall not affect Article 12.4 and Article 13.8, and in the event of any severance, reformation or unenforceability of the Agreement to Arbitrate, Article 12.4 and Article 13.8 shall remain in and be given full effect.\n\n13. General Provisions\n\n13.1 Subject to any Additional Agreements, the Terms constitute the entire agreement between you and Alibaba.com with respect to and govern your use of the Sites and Services, superseding any prior written or oral agreements in relation to the same subject matter herein.\n\n13.2 Alibaba.com and you are independent contractors, and no agency, partnership, joint venture, employee-employer or franchiser-franchisee relationship is intended or created by the Terms.\n\n13.3 If any provision of the Terms is held to be invalid or unenforceable, such provision shall be deleted and the remaining provisions shall remain valid and be enforced.\n\n13.4 Headings are for reference purposes only and in no way define, limit, construe or describe the scope or extent of such clause.\n\n13.5 Alibaba.com’s failure to enforce any right or failure to act with respect to any breach by you under the Terms will not constitute a waiver of that right nor a waiver of Alibaba.com’s right to act with respect to subsequent or similar breaches.\n\n13.6 Alibaba.com shall have the right to assign the Terms (including all of our ) rights, titles, benefits, interests, and obligations and duties in the Terms to any person or entity (including any affiliates of Alibaba.com). You may not assign, in whole or part, the Terms to any person or entity.\n\n13.7 THIS AGREEMENT SHALL BE GOVERNED BY THE LAWS OF THE PEOPLE’S REPUBLIC OF CHINA (“PRC”) IF YOU CONTRACT WITH HANGZHOU ALIBABA ADVERTISING CO., LTD ACCORDING TO PARAGRAPH 2.1, AND THE PARTIES TO THIS AGREEMENT HEREBY SUBMIT TO THE EXCLUSIVE JURISDICTION OF THE YUHANG BASIC PEOPLE’S COURT OF HANGZHOU, PRC.\n\nIF YOUR CONTRACT IS WITH ALIBABA.COM SINGAPORE E-COMMERCE PRIVATE LIMITED, THEN\n\nTHIS AGREEMENT SHALL BE GOVERNED BY LAWS OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION (“HONG KONG”) WITHOUT REGARD TO ITS CONFLICT OF LAW PROVISIONS AND THE RESOLUTION OF ANY DISPUTE AS DEFINED IN CLAUSE 12 SHALL BE SUBJECT TO ARBITRATION IN ACCORDANCE WITH THAT CLAUSE.\n\n13.8 To the fullest extent permitted by applicable law, USER AND ALIBABA.COM agree that any dispute, as defined in clause 12, regardless of which alibaba.com entity you contract with pursuant to clause 2.1, shall be resolved on an individual basis. Neither uSER nor ALIBABA.COM shall bring or participate in any class action, class arbitration, private attorney general action, or any other representative proceeding against the other party. By entering into THE TERMS OR ANY ADDITIONAL AGREEMENT, USER AND ALIBABA.COM each waive the right to participate in a class or representative action, whether in court or IN arbitration.\n\n13.9 If you have any comments on the Services we provide to you, you may contact our customer service support line (https://service.alibaba.com/buyer?spm=a2700.8293689.0.0.643f65aasdVUJy&tracelog =footer_hp_buyer) with any such feedback or questions."
+}

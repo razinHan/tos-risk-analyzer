@@ -1,0 +1,1527 @@
+{
+ "doc_id": "aws_terms",
+ "title": "aws_terms",
+ "source": "data\\tos_samples\\aws_terms.txt",
+ "analysed_at": "2026-12-12 19:17",
+ "settings": {
+  "model": "gemini-3.8-flash",
+  "agents": 3,
+  "retrieval": "hybrid(lexical+gemini), top 10 per category",
+  "chunk_tokens": 150,
+  "overlap": 0.15,
+  "thinking": "default"
+ },
+ "grade": "D",
+ "grade_reason": "The terms are uneven, with important issues. Based on 3 high-risk areas (Arbitration, Jurisdiction, Unilateral termination) and 5 medium-risk areas (Choice of law, Contract by using, Limitation of liability, Privacy included, Unilateral change).",
+ "points": 20,
+ "category_levels": {
+  "use": "Medium",
+  "pinc": "Medium",
+  "ch": "Medium",
+  "ter": "High",
+  "ltd": "Medium",
+  "content_license": "Low",
+  "law": "Medium",
+  "j": "High",
+  "a": "High"
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "This Agreement takes effect when you click an “I Accept” button or check box presented with these terms or, if earlier, when you use any of the Services (the “Effective Date”).",
+   "start": 1248,
+   "end": 1424,
+   "page": 1,
+   "section": "See What's Changed",
+   "chunk_id": "aws_terms::c0002",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user is bound by the agreement simply by using the services.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The clause provides that the agreement takes effect if earlier 'when you use any of the Services', making use alone an acceptance of the terms.",
+   "precedents": [
+    {
+     "id": "E226",
+     "text": "When you use our Services you agree to all of these terms.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E413",
+     "text": "Those additional terms and conditions, which will be available with the relevant Services, then become part of your agreement with us if you use those Services.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "Just trying out the service binds you to these rules, even if you never clicked agree.",
+   "what_it_means": "You accept this contract the moment you click agree or as soon as you start using the service, whichever happens first.",
+   "what_you_can_do": "Read the main terms before using the service so you are not surprised by rules you never saw."
+  },
+  {
+   "id": "F2",
+   "category": "pinc",
+   "category_name": "Privacy included",
+   "quote": "We will only use your Account Information in accordance with the Privacy Notice, and you consent to such usage.",
+   "start": 3261,
+   "end": 3372,
+   "page": 2,
+   "section": "See What's Changed > 1. AWS Responsibilities",
+   "chunk_id": "aws_terms::c0006",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user consents to the privacy notice and data usage by agreeing to the terms.",
+   "risk_level": "Medium",
+   "rule_id": "pinc.medium",
+   "rule_text": "Accepting the terms also counts as accepting the privacy policy.",
+   "reason": "The clause states that the provider will use account information according to the Privacy Notice and that 'you consent to such usage', bundling privacy acceptance into the terms.",
+   "precedents": [
+    {
+     "id": "E152",
+     "text": "By using our Services, you agree that Google can use such data in accordance with our Privacy Policies.",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E170",
+     "text": "You consent to the collection, retention, use, and sharing of this information as set forth in Our Privacy Policy.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E88",
+     "text": "By using the Service, you acknowledge, accept and agree with all provisions of the Privacy Policy, including, without limitation, the use and treatment of the text, images, and other data you choose to input, upload, or store in Evernote (collectively, “Content”) and your personal information in accordance with such Privacy Policy.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "Agreeing to this contract also means automatically agreeing to how they collect and handle your personal data.",
+   "what_it_means": "The company links its privacy notice directly to these terms. By signing up, you give them permission to use your account details.",
+   "what_you_can_do": "Read their Privacy Notice separately to see how your personal info will be used."
+  },
+  {
+   "id": "F3",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We may change or discontinue any of the Services from time to time.",
+   "start": 3464,
+   "end": 3531,
+   "page": 2,
+   "section": "See What's Changed > 1. AWS Responsibilities",
+   "chunk_id": "aws_terms::c0006",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can modify the services at any time.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The provider reserves the right to 'change or discontinue any of the Services from time to time' on its own initiative.",
+   "precedents": [
+    {
+     "id": "E233",
+     "text": "We may change, suspend or discontinue any of our Services.",
+     "expert_level": "High",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E313",
+     "text": "Skype may need to change or withdraw the number allocated to you from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E316",
+     "text": "3.1 Skype may make changes to these Terms from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "A feature or tool you rely on could change or disappear without warning.",
+   "what_it_means": "The company can modify or shut down any part of its services at any time.",
+   "what_you_can_do": "Keep regular backups of your work outside this platform so you do not lose critical projects."
+  },
+  {
+   "id": "F4",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We may change or discontinue any of the Services from time to time.",
+   "start": 3464,
+   "end": 3531,
+   "page": 2,
+   "section": "See What's Changed > 1. AWS Responsibilities",
+   "chunk_id": "aws_terms::c0006",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can discontinue any of the services at any time.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The clause allows the provider to 'discontinue any of the Services from time to time', permitting termination of services at any time without requiring user fault.",
+   "precedents": [
+    {
+     "id": "E233",
+     "text": "We may change, suspend or discontinue any of our Services.",
+     "expert_level": "High",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E155",
+     "text": "Google may also stop providing Services to you or add or create new limits to our Services at any time.",
+     "expert_level": "High",
+     "company": "Google"
+    },
+    {
+     "id": "E366",
+     "text": "(b) Skype reserves the right to withdraw or change the subscriptions at any time.",
+     "expert_level": "High",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "The company can shut down the service completely at any moment, even if you did nothing wrong.",
+   "what_it_means": "They have the right to stop offering any part of the service whenever they choose.",
+   "what_you_can_do": "Have a backup plan and store your files in another place in case the service suddenly shuts down."
+  },
+  {
+   "id": "F5",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We may change, discontinue or add Service Level Agreements, provided, however, that we will provide at least 90 days’ advance notice for adverse changes to any Service Level Agreement.",
+   "start": 4224,
+   "end": 4408,
+   "page": 2,
+   "section": "See What's Changed > 1. AWS Responsibilities",
+   "chunk_id": "aws_terms::c0008",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can unilaterally change, add, or discontinue service level agreements.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "AWS reserves the right to unilaterally 'change, discontinue or add Service Level Agreements', subject to 90 days' advance notice for adverse changes.",
+   "precedents": [
+    {
+     "id": "E28",
+     "text": "We may change the fees in effect but will give you advance notice of these changes via a message to the email address associated with your account.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E473",
+     "text": "We may make changes to this Agreement and to the Service from time to time.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "The quality or uptime promises you rely on can be lowered after a three-month notice.",
+   "what_it_means": "The company can change or drop its service promises, but they must give you at least 90 days of notice for harmful changes.",
+   "what_you_can_do": "Watch for email updates about service level changes so you can switch plans if needed."
+  },
+  {
+   "id": "F6",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Except to the extent caused by our breach of this Agreement, (a) you are responsible for all activities that occur under your account, regardless of whether the activities are authorized by you or undertaken by you, your employees or a third party (including your contractors, agents or End Users), and (b) we and our affiliates are not responsible for unauthorized access to your account.",
+   "start": 4803,
+   "end": 5192,
+   "page": 2,
+   "section": "See What's Changed > 1. AWS Responsibilities",
+   "chunk_id": "aws_terms::c0009",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes liability for unauthorized access to the user's account.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause broadly disclaims responsibility by stating 'we and our affiliates are not responsible for unauthorized access to your account'.",
+   "precedents": [
+    {
+     "id": "E510",
+     "text": "AS A USER OF THIS WEBSITE, INCLUDING INSTANT BOOKING, YOU UNDERSTAND AND AGREE THAT: (1) NEITHER TRIPADVISOR NOR ITS AFFILIATES WILL HAVE ANY LIABILITY TO YOU OR OTHERS FOR ANY UNAUTHORIZED TRANSACTIONS MADE USING YOUR PASSWORD OR ACCOUNT; AND (2) THE UNAUTHORIZED USE OF YOUR PASSWORD OR ACCOUNT COULD CAUSE YOU TO INCUR LIABILITY TO BOTH TRIPADVISOR AND OTHER USERS.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "If a hacker gets into your account, you pay for their activity, not the company.",
+   "what_it_means": "You must take full blame and cover costs for anything done through your account, even if someone breaks in without your permission.",
+   "what_you_can_do": "Turn on two-factor authentication and use a strong, unique password to stop hackers."
+  },
+  {
+   "id": "F7",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We may increase or add new fees and charges for any existing Services you are using by giving you at least 30 days’ prior notice.",
+   "start": 7799,
+   "end": 7928,
+   "page": 3,
+   "section": "See What's Changed > 1. AWS Responsibilities",
+   "chunk_id": "aws_terms::c0014",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can increase or add new fees for existing services.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause permits the provider to unilaterally 'increase or add new fees and charges for any existing Services' upon 30 days' prior notice.",
+   "precedents": [
+    {
+     "id": "E173",
+     "text": "We reserve the right at any time to charge fees for access to all or portions of the Grindr Services and change any such pricing at any time provided that any changes will not affect the fees for any Premium Services that You have already paid for.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Your bill could go up or new fees could appear after a 30-day notice.",
+   "what_it_means": "The company can increase prices or add extra charges for services you already use by giving you 30 days of notice.",
+   "what_you_can_do": "Keep an eye on billing emails so you can cancel before higher prices kick in."
+  },
+  {
+   "id": "F8",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We may terminate this Agreement for any reason by providing you at least 30 days’ advance notice.",
+   "start": 11595,
+   "end": 11692,
+   "page": 4,
+   "section": "See What's Changed > 1. AWS Responsibilities",
+   "chunk_id": "aws_terms::c0021",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can terminate the agreement for any reason with 30 days' notice.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "AWS may terminate the agreement 'for any reason' upon 30 days' advance notice, allowing termination without cause.",
+   "precedents": [
+    {
+     "id": "E341",
+     "text": "(h) on thirty (30) days notice if Skype decides to cease offering the Software to users in your jurisdiction generally.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E339",
+     "text": "(f) in respect of a particular Product, on thirty (30) days notice if Skype decides to cease offering that Product;",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E478",
+     "text": "Tinder may terminate your account at any time without notice if it believes that you have violated this Agreement.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "The company can cancel your account for any reason with only 30 days of notice.",
+   "what_it_means": "They do not need an excuse to drop you. They only have to give you a 30-day warning to close your contract.",
+   "what_you_can_do": "Download copies of your data regularly so you can move quickly if they cancel your account."
+  },
+  {
+   "id": "F9",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Either party may terminate this Agreement for cause if the other party is in material breach of this Agreement and the material breach remains uncured for a period of 30 days from receipt of notice by the other party.",
+   "start": 11743,
+   "end": 11960,
+   "page": 4,
+   "section": "See What's Changed > 1. AWS Responsibilities",
+   "chunk_id": "aws_terms::c0021",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Either party can terminate the agreement if a material breach is not cured within 30 days.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "Termination requires cause ('material breach') and provides a specific cure period of '30 days from receipt of notice', but does not mention data export.",
+   "precedents": [
+    {
+     "id": "E223",
+     "text": "Grindr may only terminate Your account if You breach this Agreement or violate the law.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E31",
+     "text": "We won’t provide notice before termination where: (a) you’re in material breach of these Terms, (b) doing so would cause us legal liability or compromise our ability to provide the Services to our other users, or (c) we're prohibited from doing so by law.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E62",
+     "text": "If you attempt to circumvent, disable or tamper with these technical protection measures, the EA PC Product may not function properly and this License shall terminate for your material breach.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "If you break a major rule, you only get 30 days to fix it before your account ends.",
+   "what_it_means": "Either you or the company can end the contract if the other breaks a serious rule and fails to fix it within 30 days.",
+   "what_you_can_do": "Respond immediately to any warning emails to fix issues before the 30-day timer runs out."
+  },
+  {
+   "id": "F10",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "You consent to our use of Your Content to provide the Services to you and any End Users.",
+   "start": 14066,
+   "end": 14154,
+   "page": 5,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0025",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user grants the provider a licence to use their content to deliver the services.",
+   "risk_level": "Low",
+   "rule_id": "content_license.low",
+   "rule_text": "A licence limited to running the service.",
+   "reason": "The license to user content is strictly limited to what is needed 'to provide the Services to you and any End Users'.",
+   "precedents": [],
+   "plain_warning": "The company can access your files only to make the service work for you.",
+   "what_it_means": "You give them permission to use your content, but only as needed to run the service for you and your users.",
+   "what_you_can_do": "No action is needed, but check their privacy settings to control who sees your work."
+  },
+  {
+   "id": "F11",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "In addition, AWS will have no obligations or liability arising from your or any End User’s use of the Services after AWS has notified you to discontinue such use.",
+   "start": 17941,
+   "end": 18103,
+   "page": 6,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0034",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes liability for use of the services after notice to discontinue.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause completely excludes obligations and liability arising from continued use of the services after AWS gives notice to discontinue.",
+   "precedents": [
+    {
+     "id": "E386",
+     "text": "Subject to these Terms and to the extent permitted by law, our maximum aggregate liability to you arising out of or in connection with these Terms or your access to, use of, or inability to access or use, our Services or Platforms shall be limited to the sum of £100 (one hundred pounds sterling).",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    },
+    {
+     "id": "E157",
+     "text": "To the extent permitted by law, the total liability of Google and its suppliers and distributors for any claims under these terms, including for any implied warranties, is limited to the amount that you paid us to use the Services (or, if we choose, to supplying you with the Services again).",
+     "expert_level": "Medium",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "If they tell you to stop using a tool and you keep going, you cannot hold them responsible for any problems.",
+   "what_it_means": "Once the company warns you to discontinue using a service, they take no responsibility for anything that goes wrong if you keep using it.",
+   "what_you_can_do": "Stop using any tool immediately if you receive a formal notice from the company."
+  },
+  {
+   "id": "F12",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "The remedies provided in this Section 7.2 are the sole and exclusive remedies for any third-party claims of infringement or misappropriation of intellectual property rights by the Services or by Your Content.",
+   "start": 18104,
+   "end": 18312,
+   "page": 6,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0034",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider limits remedies for intellectual property claims to exclusive remedies.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause restricts available relief by establishing that the stated provisions are the 'sole and exclusive remedies' for third-party intellectual property claims.",
+   "precedents": [
+    {
+     "id": "E189",
+     "text": "You understand that when using the Grindr Services, You will be exposed to User Content from a variety of sources, and that Grindr is not responsible for the accuracy, usefulness, safety, or intellectual property rights of or relating to such User Content.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E393",
+     "text": "So we cannot—and do not—take responsibility for any content that others provide through the Services.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "You cannot seek extra damages outside this agreement if someone claims your content violates copyright laws.",
+   "what_it_means": "If someone accuses you of copying work or stealing ideas, the remedies listed in this section are the only ones you can use.",
+   "what_you_can_do": "Only upload content you created or have full rights to use."
+  },
+  {
+   "id": "F13",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "EXCEPT FOR PAYMENT OBLIGATIONS UNDER SECTION 7, NEITHER AWS NOR YOU, NOR ANY OF THEIR AFFILIATES OR LICENSORS, WILL HAVE LIABILITY TO THE OTHER UNDER ANY CAUSE OF ACTION OR THEORY OF LIABILITY, EVEN IF A PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LIABILITY, FOR (A) INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, (B) THE VALUE OF YOUR CONTENT, (C) LOSS OF PROFITS, REVENUES, CUSTOMERS, OPPORTUNITIES, OR GOODWILL, OR (D) UNAVAILABILITY OF THE SERVICES OR AWS CONTENT (THIS DOES NOT LIMIT ANY SERVICE CREDITS UNDER SERVICE LEVEL AGREEMENTS).",
+   "start": 20218,
+   "end": 20785,
+   "page": 7,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0038",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes liability for indirect, incidental, special, consequential, and other damages.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for broad categories of damages, including indirect, consequential, and exemplary damages, loss of profits, and service unavailability.",
+   "precedents": [
+    {
+     "id": "E404",
+     "text": "When permitted by law, Snap Group Limited, Snap Inc., and our affiliates, directors, officers, stockholders, employees, licensors, and agents, will not be liable for any indirect, incidental, special, consequential, punitive, or multiple damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from: (a) your use of the Services or inability to use the Services; (b) your access to or inability to access the Services; (c) the conduct or content of other users or third parties on or through the Services; or (d) unauthorized access, use, or alteration of your content, even if Snap Group Limited has been advised of the possibility of such damages.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E493",
+     "text": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL TINDER, ITS AFFILIATES, EMPLOYEES, LICENSORS OR SERVICE PROVIDERS BE LIABLE FOR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES, INCLUDING, WITHOUT LIMITATION, LOSS OF PROFITS, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM: (I) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE, (II) THE CONDUCT OR CONTENT OF OTHER MEMBERS OR THIRD PARTIES ON, THROUGH, OR FOLLOWING USE OF THE SERVICE; OR (III) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR CONTENT, EVEN IF TINDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E268",
+     "text": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, PINTEREST SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM (A) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE; (B) ANY CONDUCT OR CONTENT OF ANY THIRD PARTY ON THE SERVICE, INCLUDING WITHOUT LIMITATION, ANY DEFAMATORY, OFFENSIVE OR ILLEGAL CONDUCT OF OTHER USERS OR THIRD PARTIES; OR (C) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR TRANSMISSIONS OR CONTENT.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "If the service crashes or loses your work, Amazon will not pay you for your lost data, profits, or missed opportunities.",
+   "what_it_means": "Neither you nor AWS is responsible for indirect losses or lost income caused by outages. Even if you lose valuable files or business deals, AWS will not cover that cost.",
+   "what_you_can_do": "Back up all your important data in another place so you do not rely only on AWS."
+  },
+  {
+   "id": "F14",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "EXCEPT FOR PAYMENT OBLIGATIONS UNDER SECTION 7, THE AGGREGATE LIABILITY UNDER THIS AGREEMENT OF EITHER AWS OR YOU, AND ANY OF OUR RESPECTIVE AFFILIATES OR LICENSORS, WILL NOT EXCEED THE AMOUNTS PAID BY YOU TO AWS UNDER THIS AGREEMENT FOR THE SERVICES THAT GAVE RISE TO THE LIABILITY DURING THE 12 MONTHS BEFORE THE LIABILITY AROSE; EXCEPT THAT NOTHING IN THIS SECTION 9 WILL LIMIT (A) YOUR OBLIGATION TO PAY AWS FOR YOUR USE OF THE SERVICES PURSUANT TO SECTION 3, OR ANY OTHER PAYMENT OBLIGATIONS UNDER THIS AGREEMENT, OR (B) ANY PARTY'S LIABILITY TO THE EXTENT SUCH LIABILITY CANNOT BE LIMITED UNDER APPLICABLE LAW.",
+   "start": 20804,
+   "end": 21420,
+   "page": 7,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0039",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider caps its aggregate liability to the amount paid by the user in the preceding 12 months.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause caps total liability to the amount paid during the preceding 12 months, preserving liability only to the extent it cannot be limited under applicable law.",
+   "precedents": [
+    {
+     "id": "E200",
+     "text": "IN NO EVENT SHALL GRINDR’S (OR ITS AFFILIATES’, CONTRACTORS’, EMPLOYEES’, AGENTS’, SUPPLIERS’, OR THIRD-PARTY LICENSORS’ OR SUPPLIERS’) TOTAL LIABILITY TO YOU FOR ALL DAMAGES, LOSSES, AND CAUSES OF ACTION ARISING OUT OF OR RELATING TO THIS AGREEMENT OR YOUR USE OF THE GRINDR SERVICES (WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), WARRANTY, OR OTHERWISE) EXCEED THE AMOUNTS PAID BY YOU FOR ACCESSING THE GRINDR SERVICES DURING THE TWELVE (12) MONTHS IMMEDIATELY PRECEDING THE DATE OF YOUR CLAIM OR FIFTY DOLLARS, WHICHEVER IS GREATER.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E405",
+     "text": "In no event will Snap Group Limited, Snap Inc., or their affiliates’ aggregate liability for all claims relating to the Services exceed the greater of £100 GBP or the amount you paid Snap Group Limited, if any, in the last 12 months.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E218",
+     "text": "Nothing in this Agreement excludes or limits Grindr’s (or its affiliated companies’, contractors’, subcontractors’, directors’, officers’, employees’, agents’, third party suppliers’ or licensors’) liability to the extent that it cannot be excluded or limited by applicable law.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "If Amazon causes you serious financial damage, the most money you can get back is what you paid them over the last year.",
+   "what_it_means": "The total amount of money AWS might owe you for any mistakes is capped. It cannot exceed what you paid them for that specific service over the past twelve months.",
+   "what_you_can_do": "Keep track of your monthly bills and receipts so you know the maximum amount you could ever claim."
+  },
+  {
+   "id": "F15",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We may modify this Agreement (including any Policies) at any time by posting a revised version on the AWS Site or by otherwise notifying you in accordance with Section 11.10.",
+   "start": 21459,
+   "end": 21633,
+   "page": 7,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0040",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can change the terms at any time by posting a revised version.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "'We may modify this Agreement... at any time' allows the provider to unilaterally change the terms simply by posting a revised version or providing notice.",
+   "precedents": [
+    {
+     "id": "E80",
+     "text": "EA may modify this Agreement from time to time, so please review it frequently.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E303",
+     "text": "We may amend this Agreement (including any policies, such as the Privacy Policy , Acceptable Use Policy, Copyright Policy, and Trademark Policy that are incorporated into this Agreement) at any time, in our sole discretion.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    },
+    {
+     "id": "E133",
+     "text": "Garmin may modify these Terms of Use at any time by updating this posting.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "Amazon can change these terms at any time just by posting an update online or emailing you.",
+   "what_it_means": "The company does not need your permission to update the rules. They can make changes whenever they want by publishing new terms on their website or sending you a notice.",
+   "what_you_can_do": "Check the AWS website regularly and read any policy update emails they send you."
+  },
+  {
+   "id": "F16",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By continuing to use the Services or AWS Content after the effective date of any modifications to this\n\nAgreement, you agree to be bound by the modified terms.",
+   "start": 21751,
+   "end": 21910,
+   "page": 7,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0040",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Continued use of the service constitutes agreement to modified terms.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "'By continuing to use the Services... you agree to be bound by the modified terms' makes continued use of the service count as acceptance of changed terms.",
+   "precedents": [
+    {
+     "id": "E50",
+     "text": "By continuing to use or access the Services after the updates come into effect, you agree to be bound by the revised Terms.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E283",
+     "text": "By continuing to access or use Pinterest after revisions become effective, you agree to be bound by the new Terms.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "If you keep using the service after the rules change, you automatically accept the new rules.",
+   "what_it_means": "You do not have to click agree for new terms to take effect. Simply logging in or keeping your servers running counts as agreeing to whatever new rules Amazon posted.",
+   "what_you_can_do": "If you do not like a new rule, close your account and stop using the service immediately."
+  },
+  {
+   "id": "F17",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Except for payment obligations, neither party nor any of their affiliates will be liable for any delay or failure to perform any obligation under this Agreement where the delay or failure results from any cause beyond its reasonable control, including acts of God, labor disputes or other industrial disturbances, electrical or power outages, utilities or other telecommunications failures, earthquake, storms or other elements of nature, blockages, embargoes, riots, acts or orders of government, acts of terrorism, or war.",
+   "start": 24245,
+   "end": 24769,
+   "page": 8,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0045",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes liability for failure or delay to perform due to causes beyond reasonable control.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for failures or delays arising from broad causes beyond reasonable control, including power outages and telecommunications failures.",
+   "precedents": [
+    {
+     "id": "E447",
+     "text": "Terravision is not liable for circumstances beyond their reasonable control.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E69",
+     "text": "IF YOU LIVE IN THE EEA OR SWITZERLAND, EA AND ITS EMPLOYEES, LICENSORS AND BUSINESS PARTNERS WILL NOT BE LIABLE TO YOU FOR ANY LOSSES OR DAMAGES ARISING FROM YOUR ACTIONS OR BREACH OF THIS AGREEMENT, OR WHICH ARISE AS A RESULT OF A THIRD PARTY'S (OR ANY OTHER) ACTS OR OMISSIONS BEYOND OUR CONTROL.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E440",
+     "text": "Terravision is not liable for circumstances beyond its reasonable control such as heavy traffic or traffic accidents.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    }
+   ],
+   "plain_warning": "Amazon will not compensate you if their servers go down due to power cuts, weather events, or internet outages.",
+   "what_it_means": "If AWS stops working because of events outside their direct control, such as major storms, blackouts, or telecom failures, they are not legally responsible for the disruption.",
+   "what_you_can_do": "Set up duplicate systems across different regions or providers so unexpected blackouts do not shut down your projects."
+  },
+  {
+   "id": "F18",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "The Governing Laws, without reference to conflict of law rules, govern this Agreement and any dispute of any sort that might arise between you and us.",
+   "start": 24791,
+   "end": 24941,
+   "page": 8,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0046",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disputes are governed by the law specified by the provider without regard to conflict of law principles.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The clause designates specified Governing Laws to govern the agreement and any disputes, applying a law other than the law of the user's home country.",
+   "precedents": [
+    {
+     "id": "E498",
+     "text": "For members residing in the EU or European Economic Area or elsewhere where our arbitration agreement is prohibited by law, the laws of Texas, U.S.A., excluding Texas’s conflict of laws rules, will apply to any disputes arising out of or relating to this Agreement or the Service.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E259",
+     "text": "The Communications and these Terms are governed by the laws of the state of California, U.S.A., excluding its conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E247",
+     "text": "If you live in the Designated Countries: You and LinkedIn Ireland agree that the laws of Ireland, excluding conflict of laws rules, shall exclusively govern any dispute relating to this Contract and/or the Services.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "If you have a dispute with Amazon, the legal rules of their chosen region apply instead of your local laws.",
+   "what_it_means": "Any disagreement will be judged according to the specific laws Amazon picked in the contract, even if your local consumer protection laws would normally protect you differently.",
+   "what_you_can_do": "Review the specific regional terms linked to your account to see which government's laws govern your agreement."
+  },
+  {
+   "id": "F19",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "Any dispute or claim relating in any way to your use of the Services, or to any products or services sold or distributed by AWS will be adjudicated in the Governing Courts, and you consent to exclusive jurisdiction and venue in the Governing Courts, subject to the additional provisions below.",
+   "start": 25058,
+   "end": 25351,
+   "page": 8,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0046",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disputes must be litigated exclusively in the courts designated by the provider.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "By providing that disputes will be adjudicated in the Governing Courts and requiring consent to exclusive jurisdiction and venue, the clause compels users to litigate away from home.",
+   "precedents": [
+    {
+     "id": "E525",
+     "text": "You hereby consent to the exclusive jurisdiction and venue of courts in Massachusetts, USA and stipulate to the fairness and convenience of proceedings in such courts for all disputes arising out of or relating to the use of this Website.",
+     "expert_level": "High",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E410",
+     "text": "You and Snap Group Limited consent to the exclusive jurisdiction of those courts.",
+     "expert_level": "High",
+     "company": "Snap"
+    },
+    {
+     "id": "E43",
+     "text": "Both you and Dropbox consent to venue and personal jurisdiction in such courts.",
+     "expert_level": "High",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "You must travel to Amazon's designated court location, potentially far away, if you want to take legal action against them.",
+   "what_it_means": "You give up your right to sue AWS in your local hometown court. Instead, you agree that only specific courts chosen by AWS have the power to hear your case.",
+   "what_you_can_do": "Check the location of the governing court before signing up, and consider whether traveling there for a dispute is realistic."
+  },
+  {
+   "id": "F20",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Disputes will be resolved by binding arbitration, rather than in court, except that either party may elect to proceed in small claims court if your claims qualify.",
+   "start": 25649,
+   "end": 25812,
+   "page": 9,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0047",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires disputes to be resolved through binding arbitration rather than in court.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "'Disputes will be resolved by binding arbitration, rather than in court' requires disputes to go to binding arbitration, eliminating standard access to court.",
+   "precedents": [
+    {
+     "id": "E117",
+     "text": "If you reside in the United States or are otherwise subject to the US Federal Arbitration Act, you and Evernote agree that any and all disputes or claims that have arisen or may arise between us - except any dispute relating to the enforcement or validity of your, our or either of our licensors’ intellectual property rights - shall be resolved exclusively through final and binding arbitration, rather than in court, except that you may assert claims in small claims court, if your claims qualify.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E373",
+     "text": "If you and a Disputed Party do not resolve any dispute by informal negotiation or in small claims court, any other effort to resolve the dispute will be conducted exclusively by binding arbitration governed by the United States Federal Arbitration Act (“FAA”).",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E275",
+     "text": "If Pinterest hasn’t been able to resolve the dispute with you informally, we each agree to resolve any claim, dispute, or controversy (excluding claims for injunctive or other equitable relief) arising out of or in connection with or relating to these Terms through binding arbitration or (for qualifying claims) in small claims court.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "You give up the right to take most claims to an ordinary court and judge, using private arbitration instead.",
+   "what_it_means": "Unless your issue qualifies for small claims court, any legal fight will be decided by a private arbitrator rather than a public judge in a standard courtroom.",
+   "what_you_can_do": "For smaller monetary losses, check if your local small claims court is an option before filing for arbitration."
+  },
+  {
+   "id": "F21",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "We and you agree that any dispute resolution proceedings will be conducted only on an individual basis and not in a class, consolidated or representative action.",
+   "start": 26870,
+   "end": 27031,
+   "page": 9,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0049",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Waives the right to participate in class, consolidated, or representative actions.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause waives the right to participate in class, consolidated, or representative actions, requiring dispute resolution solely on an individual basis.",
+   "precedents": [
+    {
+     "id": "E52",
+     "text": "FOR RESIDENTS OF CERTAIN COUNTRIES, YOU AGREE TO THE ARBITRATION AGREEMENT AND CLASS ACTION WAIVER DESCRIBED IN SECTION 15 TO RESOLVE ANY DISPUTES WITH EA.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E437",
+     "text": "You and Spotify agree that any dispute, claim, or controversy between you and Spotify arising in connection with or relating in any way to these Agreements or to your relationship with Spotify as a user of the Service (whether based in contract, tort, statute, fraud, misrepresentation, or any other legal theory, and whether the claims arise during or after the termination of the Agreements) will be determined by mandatory binding individual arbitration.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "You cannot join together with other affected users in a group lawsuit if Amazon harms many people at once.",
+   "what_it_means": "You can only bring a dispute on your own. You cannot join a class action lawsuit or share legal costs with other customers who suffered the same problem.",
+   "what_you_can_do": "Keep detailed personal records and logs of your service problems so you can represent yourself if an issue arises."
+  },
+  {
+   "id": "F22",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "If for any reason a claim proceeds in court rather than in arbitration we and you waive any right to a jury trial.",
+   "start": 27174,
+   "end": 27288,
+   "page": 9,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0049",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Waives the right to a jury trial if disputes proceed in court.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause explicitly states that parties 'waive any right to a jury trial' if a dispute proceeds in court.",
+   "precedents": [
+    {
+     "id": "E276",
+     "text": "You agree that, by agreeing to these Terms of Service, the U.S. Federal Arbitration Act governs the interpretation and enforcement of this provision, and that you and Pinterest are each waiving the right to a trial by jury or to participate in a class action.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E205",
+     "text": "You and We agree that the arbitrator, and not any federal, international, state, or local court or agency, shall have exclusive authority to resolve any dispute relating to the interpretation, applicability, enforceability or formation of this Agreement, including any claim that all or any part of this Agreement is void or voidable or a particular claim is subject to arbitration.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "If your case ever goes to court, you give up the right to have a jury of ordinary people decide it.",
+   "what_it_means": "Even if a lawsuit ends up in an ordinary courtroom, a judge will make the final decision all by themselves, without any input from a public jury.",
+   "what_you_can_do": "Keep this in mind when considering legal steps, and seek student legal advice on campus if a serious dispute happens."
+  },
+  {
+   "id": "F23",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Disputes will be resolved by arbitration in accordance with the then-applicable rules of the Arbitration Foundation of Southern Africa, and judgment on the arbitral award must be entered in the Governing Court.",
+   "start": 27629,
+   "end": 27839,
+   "page": 9,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0050",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Mandates arbitration under the rules of the Arbitration Foundation of Southern Africa.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause mandates that disputes be resolved by arbitration under the rules of the Arbitration Foundation of Southern Africa.",
+   "precedents": [
+    {
+     "id": "E302",
+     "text": "The ADR provider and the parties must comply with the following rules: a) the arbitration shall be conducted by telephone, online and/or be solely based on written submissions, as selected by the party initiating the arbitration; b) the arbitration will not involve any personal appearance by the parties or witnesses unless otherwise mutually agreed by the parties; and c) any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    },
+    {
+     "id": "E209",
+     "text": "YOU MAY OPT-OUT OF ARBITRATION.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Any formal legal dispute must follow the private rules of an arbitration organization based in Southern Africa.",
+   "what_it_means": "Instead of going to standard court, you must follow the arbitration rules set by the Arbitration Foundation of Southern Africa, and their decision is final.",
+   "what_you_can_do": "Look up the basic rules of this arbitration group online so you understand their procedures and costs in advance."
+  },
+  {
+   "id": "F24",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Disputes will be resolved by binding arbitration, rather than in court, in accordance with the then-applicable Rules of Arbitration of the International Chamber of Commerce, and judgment on the arbitral award may be entered in any court having jurisdiction.",
+   "start": 28273,
+   "end": 28530,
+   "page": 9,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0051",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires disputes to be resolved by binding arbitration under ICC rules.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause mandates binding arbitration under the International Chamber of Commerce rules rather than court proceedings.",
+   "precedents": [
+    {
+     "id": "E206",
+     "text": "You and We agree that the arbitrator’s award shall be final and binding, and judgment on the award rendered by the arbitrator may be entered in any court having jurisdiction thereof.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E302",
+     "text": "The ADR provider and the parties must comply with the following rules: a) the arbitration shall be conducted by telephone, online and/or be solely based on written submissions, as selected by the party initiating the arbitration; b) the arbitration will not involve any personal appearance by the parties or witnesses unless otherwise mutually agreed by the parties; and c) any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "You must resolve disputes through international private arbitration rather than a regular court in your home country.",
+   "what_it_means": "Disagreements are decided by a private panel under the rules of the International Chamber of Commerce. You cannot bring a standard lawsuit in your local public court.",
+   "what_you_can_do": "Check the International Chamber of Commerce dispute fees online to see if pursuing a claim would be worth the cost."
+  },
+  {
+   "id": "F25",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "The Governing Courts will have exclusive jurisdiction for the sole purposes of (i) ensuring the commencement of the arbitral proceedings; and (ii) granting conservatory and interim measures prior to the constitution of the arbitral\n\ntribunal.",
+   "start": 28966,
+   "end": 29208,
+   "page": 9,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0052",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants exclusive jurisdiction to specific courts for certain interim and arbitral measures.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "By giving the specified 'Governing Courts' exclusive jurisdiction for arbitral commencement and interim measures, the clause forces users to litigate in a specific court away from where they live.",
+   "precedents": [
+    {
+     "id": "E410",
+     "text": "You and Snap Group Limited consent to the exclusive jurisdiction of those courts.",
+     "expert_level": "High",
+     "company": "Snap"
+    },
+    {
+     "id": "E525",
+     "text": "You hereby consent to the exclusive jurisdiction and venue of courts in Massachusetts, USA and stipulate to the fairness and convenience of proceedings in such courts for all disputes arising out of or relating to the use of this Website.",
+     "expert_level": "High",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E46",
+     "text": "If the agreement to arbitrate is found not to apply to you or your claim, you agree to the exclusive jurisdiction of the state and federal courts in San Francisco County, California to resolve your claim.",
+     "expert_level": "High",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "You may have to travel far away and pay high costs to take early legal action in a specific court chosen by the company.",
+   "what_it_means": "If you need emergency court orders or help starting arbitration, you can only go to a specific court picked by AWS. You cannot use your local hometown court.",
+   "what_you_can_do": "Check which court is named in your agreement, and talk to an advisor if you expect you might ever need urgent legal orders."
+  },
+  {
+   "id": "F26",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Disputes will be resolved by arbitration administered by the New Zealand Dispute Resolution Centre (“NZDRC”) in accordance with the then-applicable Arbitration Rules of NZDRC, and judgment on the arbitral award may be entered in any court having jurisdiction.",
+   "start": 30215,
+   "end": 30474,
+   "page": 10,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0054",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Mandates dispute resolution by arbitration administered by NZDRC.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause requires disputes with AWS New Zealand to be resolved through binding arbitration administered by NZDRC in New Zealand in accordance with established procedural rules.",
+   "precedents": [
+    {
+     "id": "E206",
+     "text": "You and We agree that the arbitrator’s award shall be final and binding, and judgment on the award rendered by the arbitrator may be entered in any court having jurisdiction thereof.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E204",
+     "text": "Any Covered Dispute Matter must be asserted individually in binding arbitration administered by the American Arbitration Association (“AAA”) in accordance with its Consumer Arbitration Rules (including utilizing desk, phone or video conference proceedings where appropriate and permitted to mitigate costs of travel).",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You give up your right to sue in court and must use an official New Zealand arbitration group instead.",
+   "what_it_means": "Any disagreement with AWS New Zealand must go through a private decision maker at the New Zealand Dispute Resolution Centre, following their set rules, instead of a judge in court.",
+   "what_you_can_do": "Keep copies of all your account records and communications so you have evidence ready if a disagreement ever happens."
+  },
+  {
+   "id": "F27",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Disputes will be resolved by arbitration administered by the Singapore International Arbitration Centre (“SIAC”) in accordance with the then-applicable Arbitration Rules of SIAC, and judgment on the arbitral award may be entered in any court having jurisdiction.",
+   "start": 31089,
+   "end": 31351,
+   "page": 10,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0056",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires disputes to be resolved by arbitration administered by SIAC.",
+   "risk_level": "High",
+   "rule_id": "a.high",
+   "rule_text": "Arbitration takes place away from the user's home country or state, or the arbitrator decides by discretion rather than by law.",
+   "reason": "For customers contracting with AWS Malaysia, the clause mandates arbitration administered by SIAC in Singapore, which is outside the user's home country.",
+   "precedents": [
+    {
+     "id": "E206",
+     "text": "You and We agree that the arbitrator’s award shall be final and binding, and judgment on the award rendered by the arbitrator may be entered in any court having jurisdiction thereof.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E302",
+     "text": "The ADR provider and the parties must comply with the following rules: a) the arbitration shall be conducted by telephone, online and/or be solely based on written submissions, as selected by the party initiating the arbitration; b) the arbitration will not involve any personal appearance by the parties or witnesses unless otherwise mutually agreed by the parties; and c) any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    },
+    {
+     "id": "E204",
+     "text": "Any Covered Dispute Matter must be asserted individually in binding arbitration administered by the American Arbitration Association (“AAA”) in accordance with its Consumer Arbitration Rules (including utilizing desk, phone or video conference proceedings where appropriate and permitted to mitigate costs of travel).",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You must travel to Singapore or hire help there to handle legal disagreements, which can be very expensive.",
+   "what_it_means": "If you contract with AWS Malaysia, you cannot use your local courts or local arbitration. All fights must be handled through an arbitration centre located in Singapore.",
+   "what_you_can_do": "Check whether your business or project can afford handling a serious dispute abroad before you sign up."
+  },
+  {
+   "id": "F28",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Disputes will be resolved by binding arbitration, rather than in court.",
+   "start": 31882,
+   "end": 31953,
+   "page": 10,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0057",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Mandates binding arbitration instead of court proceedings.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause provides that disputes will be resolved by binding arbitration rather than in court, conducted by a panel of three arbitrators.",
+   "precedents": [
+    {
+     "id": "E83",
+     "text": "If you and EA cannot resolve a Dispute informally, you or EA may elect to have the Dispute finally and exclusively resolved by binding arbitration.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E117",
+     "text": "If you reside in the United States or are otherwise subject to the US Federal Arbitration Act, you and Evernote agree that any and all disputes or claims that have arisen or may arise between us - except any dispute relating to the enforcement or validity of your, our or either of our licensors’ intellectual property rights - shall be resolved exclusively through final and binding arbitration, rather than in court, except that you may assert claims in small claims court, if your claims qualify.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E82",
+     "text": "All disputes, claims or controversies arising out of or relating to this Agreement, any EA Service and its marketing, or the relationship between you and EA (\"Disputes\") shall be determined exclusively by binding arbitration.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "You cannot take the company to a regular court or have a jury hear your case.",
+   "what_it_means": "You must solve any fight with AWS through private arbitration with an independent panel. Their decision is final and binding, and you cannot have a regular trial.",
+   "what_you_can_do": "Save your contracts, billing invoices, and support chats in a safe folder in case you ever need to present your case."
+  },
+  {
+   "id": "F29",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "The courts at New Delhi shall have the exclusive jurisdiction for all arbitral applications.",
+   "start": 32676,
+   "end": 32768,
+   "page": 10,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0058",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Grants exclusive jurisdiction over arbitral applications to courts in New Delhi.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "The clause grants 'exclusive jurisdiction' to courts in New Delhi for all arbitral applications, requiring users outside New Delhi to travel to another city.",
+   "precedents": [
+    {
+     "id": "E410",
+     "text": "You and Snap Group Limited consent to the exclusive jurisdiction of those courts.",
+     "expert_level": "High",
+     "company": "Snap"
+    },
+    {
+     "id": "E525",
+     "text": "You hereby consent to the exclusive jurisdiction and venue of courts in Massachusetts, USA and stipulate to the fairness and convenience of proceedings in such courts for all disputes arising out of or relating to the use of this Website.",
+     "expert_level": "High",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E435",
+     "text": "In some cases, that jurisdiction will be “exclusive”, meaning that no other countries’ courts can preside over the matter; have jurisdiction; in other cases, the jurisdiction is “non-exclusive”, meaning that other countries’ courts may have jurisdiction as well.",
+     "expert_level": "High",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "You will have to travel to New Delhi to file certain court papers, even if you live far away.",
+   "what_it_means": "If you need court help related to your arbitration, you are only allowed to go to courts located in New Delhi. You cannot use your local court.",
+   "what_you_can_do": "Keep in mind that taking legal steps will require working with courts in New Delhi, and factor that travel or legal cost into your plans."
+  },
+  {
+   "id": "F30",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Disputes will be resolved by arbitration administered by the International Chamber of Commerce International Court of Arbitration (the “ICC Court”) in accordance with the then-applicable arbitration rules (the “ICC Rules”).The arbitration proceedings will be conducted in English, and the seat of arbitration will be Zurich.",
+   "start": 33357,
+   "end": 33681,
+   "page": 11,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0059",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires disputes to be resolved by arbitration administered by the ICC Court.",
+   "risk_level": "High",
+   "rule_id": "a.high",
+   "rule_text": "Arbitration takes place away from the user's home country or state, or the arbitrator decides by discretion rather than by law.",
+   "reason": "For contracts with AWS Turkey, disputes are sent to arbitration seated in Zurich, Switzerland, compelling Turkish users to arbitrate outside their home country.",
+   "precedents": [
+    {
+     "id": "E408",
+     "text": "There will be one arbitrator (to be appointed by the LCIA), the arbitration will take place in London, and the arbitration will be conducted in English.",
+     "expert_level": "High",
+     "company": "Snap"
+    },
+    {
+     "id": "E203",
+     "text": "You and We agree that this Agreement and each of its parts evidence a transaction involving interstate commerce, and the Federal Arbitration Act applies in all cases and governs the interpretation and enforcement of the arbitration rules and arbitration proceedings.",
+     "expert_level": "High",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You cannot resolve disputes in Turkey and must pay to handle them in Switzerland in English.",
+   "what_it_means": "If you use AWS Turkey, all disputes must go to arbitration in Zurich, Switzerland. The proceedings will be run by an international group entirely in English.",
+   "what_you_can_do": "Make sure you have resources or support in place to handle international proceedings before signing this agreement."
+  },
+  {
+   "id": "F31",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Disputes will be resolved by arbitration administered by the Chinese Arbitration Association, Taipei (“CAA”) in accordance with the then-applicable Arbitration Rules of CAA, and judgment on the arbitral award may be entered in any court having jurisdiction.",
+   "start": 34453,
+   "end": 34710,
+   "page": 11,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0061",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Mandates dispute resolution by arbitration administered by the CAA.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "For contracts with AWS Taiwan, disputes must be resolved through binding arbitration administered by the CAA in Taiwan under applicable arbitration rules.",
+   "precedents": [
+    {
+     "id": "E206",
+     "text": "You and We agree that the arbitrator’s award shall be final and binding, and judgment on the award rendered by the arbitrator may be entered in any court having jurisdiction thereof.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E204",
+     "text": "Any Covered Dispute Matter must be asserted individually in binding arbitration administered by the American Arbitration Association (“AAA”) in accordance with its Consumer Arbitration Rules (including utilizing desk, phone or video conference proceedings where appropriate and permitted to mitigate costs of travel).",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You cannot go to a normal court and must solve any dispute through an arbitration group in Taiwan.",
+   "what_it_means": "For AWS Taiwan accounts, all disagreements must be settled through private arbitration run by the Chinese Arbitration Association, Taipei, rather than in a regular courtroom.",
+   "what_you_can_do": "Review the group's basic process online and save all your receipts and account notices."
+  },
+  {
+   "id": "F32",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Disputes will be resolved by binding arbitration, rather than in court, in accordance with the then-applicable Rules of Arbitration of the International Chamber of Commerce, and judgment on the arbitral award may be entered in any court having jurisdiction.",
+   "start": 35339,
+   "end": 35596,
+   "page": 11,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0062",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires disputes to be resolved by binding arbitration under ICC rules.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "For contracts with AWS Mexico, disputes must be resolved through binding arbitration rather than in court in accordance with ICC arbitration rules in Mexico City.",
+   "precedents": [
+    {
+     "id": "E206",
+     "text": "You and We agree that the arbitrator’s award shall be final and binding, and judgment on the award rendered by the arbitrator may be entered in any court having jurisdiction thereof.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E302",
+     "text": "The ADR provider and the parties must comply with the following rules: a) the arbitration shall be conducted by telephone, online and/or be solely based on written submissions, as selected by the party initiating the arbitration; b) the arbitration will not involve any personal appearance by the parties or witnesses unless otherwise mutually agreed by the parties; and c) any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "You give up the right to a public trial and must use private arbitration rules instead.",
+   "what_it_means": "If you contract with AWS Mexico, you cannot sue in regular court. You must resolve arguments through private arbitration following rules set by the International Chamber of Commerce.",
+   "what_you_can_do": "Keep clean records of your service usage and payments in case you ever need to file a formal claim."
+  },
+  {
+   "id": "F33",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "The Governing Courts will have exclusive jurisdiction for the sole purposes of (i) ensuring the commencement of the arbitral proceedings; and (ii) granting conservatory and interim measures prior to the constitution of the arbitral tribunal.",
+   "start": 36002,
+   "end": 36243,
+   "page": 11,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0063",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Designates exclusive jurisdiction to governing courts for specified arbitral measures.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "The clause gives exclusive jurisdiction to designated Governing Courts for arbitral commencement and interim relief, requiring court proceedings away from the user's home jurisdiction.",
+   "precedents": [
+    {
+     "id": "E410",
+     "text": "You and Snap Group Limited consent to the exclusive jurisdiction of those courts.",
+     "expert_level": "High",
+     "company": "Snap"
+    },
+    {
+     "id": "E525",
+     "text": "You hereby consent to the exclusive jurisdiction and venue of courts in Massachusetts, USA and stipulate to the fairness and convenience of proceedings in such courts for all disputes arising out of or relating to the use of this Website.",
+     "expert_level": "High",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E46",
+     "text": "If the agreement to arbitrate is found not to apply to you or your claim, you agree to the exclusive jurisdiction of the state and federal courts in San Francisco County, California to resolve your claim.",
+     "expert_level": "High",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "You are forced to go to an out-of-town court if you need immediate emergency legal orders.",
+   "what_it_means": "If you need emergency court protections or help starting arbitration, only specific courts chosen by AWS can hear your case, not your local community court.",
+   "what_you_can_do": "Locate which court applies to your region under the contract terms and keep this information saved."
+  },
+  {
+   "id": "F34",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "a. Section 7.1 will not apply to the extent the applicable Losses or damages are caused by AWS’s gross negligence or criminal misconduct.",
+   "start": 43198,
+   "end": 43335,
+   "page": 14,
+   "section": "(a) Generally. Upon the Termination Date:",
+   "chunk_id": "aws_terms::c0075",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Modifies the limitation and indemnity terms regarding gross negligence or criminal misconduct.",
+   "risk_level": "Low",
+   "rule_id": "ltd.low",
+   "rule_text": "The clause explicitly keeps the liabilities the law does not allow to be excluded.",
+   "reason": "The clause explicitly preserves liability by stating that indemnification limits will not apply where losses are caused by AWS's gross negligence or criminal misconduct.",
+   "precedents": [
+    {
+     "id": "E267",
+     "text": "If you're a consumer in the EEA, we don’t exclude or limit any liability for gross negligence, intent, or death or personal injury caused by our negligence or willful misconduct.",
+     "expert_level": "Low",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E432",
+     "text": "Nothing in the Agreements removes or limits Spotify’s liability for fraud, fraudulent misrepresentation, death or personal injury caused by its negligence, and, if required by applicable law, gross negligence.",
+     "expert_level": "Low",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "You can still hold the company responsible if they commit serious crimes or extreme negligence.",
+   "what_it_means": "This clause is in your favor. It ensures that AWS cannot hide behind liability limits if they cause harm through extreme carelessness or criminal acts.",
+   "what_you_can_do": "You do not need to change anything; just keep records of any major service issues or losses."
+  },
+  {
+   "id": "F35",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "EXCEPT FOR PAYMENT OBLIGATIONS UNDER SECTION 7, NEITHER AWS NOR YOU, NOR ANY OF THEIR AFFILIATES OR LICENSORS, WILL HAVE LIABILITY TO THE OTHER UNDER ANY CAUSE OF ACTION OR THEORY OF LIABILITY, EVEN IF A PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LIABILITY, FOR (A) INDIRECT,\n\nINCIDENTAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, (B) THE VALUE OF YOUR CONTENT,\n\n(C) LOSS OF PROFITS, REVENUES, CUSTOMERS, OPPORTUNITIES, OR GOODWILL, OR (D) UNAVAILABILITY OF THE SERVICES OR AWS CONTENT (THIS DOES NOT LIMIT ANY SERVICE CREDITS UNDER SERVICE LEVEL AGREEMENTS).”",
+   "start": 45824,
+   "end": 46385,
+   "page": 14,
+   "section": "Section 9.1 (Liability Disclaimers) is deleted and replaced with the following:",
+   "chunk_id": "aws_terms::c0080",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disclaims liability for indirect, consequential, and lost profit damages as well as service unavailability.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for broad categories of damages, including indirect, consequential, and exemplary damages, loss of profits, value of content, and service unavailability.",
+   "precedents": [
+    {
+     "id": "E493",
+     "text": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL TINDER, ITS AFFILIATES, EMPLOYEES, LICENSORS OR SERVICE PROVIDERS BE LIABLE FOR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES, INCLUDING, WITHOUT LIMITATION, LOSS OF PROFITS, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM: (I) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE, (II) THE CONDUCT OR CONTENT OF OTHER MEMBERS OR THIRD PARTIES ON, THROUGH, OR FOLLOWING USE OF THE SERVICE; OR (III) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR CONTENT, EVEN IF TINDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E404",
+     "text": "When permitted by law, Snap Group Limited, Snap Inc., and our affiliates, directors, officers, stockholders, employees, licensors, and agents, will not be liable for any indirect, incidental, special, consequential, punitive, or multiple damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from: (a) your use of the Services or inability to use the Services; (b) your access to or inability to access the Services; (c) the conduct or content of other users or third parties on or through the Services; or (d) unauthorized access, use, or alteration of your content, even if Snap Group Limited has been advised of the possibility of such damages.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E104",
+     "text": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT EVERNOTE, ITS SUBSIDIARIES, AFFILIATES, SERVICE PROVIDERS, AND LICENSORS, AND OUR AND THEIR RESPECTIVE OFFICERS, EMPLOYEES, AGENTS AND SUCCESSORS SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, COVER OR OTHER INTANGIBLE LOSSES (EVEN IF EVERNOTE HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES) RESULTING FROM: (i) THE USE OR THE INABILITY TO USE THE SERVICE OR TO USE PROMOTIONAL CODES OR EVERNOTE POINTS; (ii) THE COST OF PROCUREMENT OF SUBSTITUTE SERVICES RESULTING FROM ANY DATA, INFORMATION OR SERVICE PURCHASED OR OBTAINED OR MESSAGES RECEIVED OR TRANSACTIONS ENTERED INTO THROUGH OR FROM THE SERVICE; (iii) UNAUTHORIZED ACCESS TO OR THE LOSS, CORRUPTION OR ALTERATION OF YOUR TRANSMISSIONS, CONTENT OR DATA; (iv) STATEMENTS OR CONDUCT OF ANY THIRD PARTY ON OR USING THE SERVICE, OR PROVIDING ANY SERVICES RELATED TO THE OPERATION OF THE SERVICE; (v) EVERNOTE’S ACTIONS OR OMISSIONS IN RELIANCE UPON YOUR BASIC SUBSCRIBER INFORMATION AND ANY CHANGES THERETO OR NOTICES RECEIVED THEREFROM; (vi) YOUR FAILURE TO PROTECT THE CONFIDENTIALITY OF ANY PASSWORDS OR ACCESS RIGHTS TO YOUR ACCOUNT; (vii) THE ACTS OR OMISSIONS OF ANY THIRD PARTY USING OR INTEGRATING WITH THE SERVICE; (viii) ANY ADVERTISING CONTENT OR YOUR PURCHASE OR USE OF ANY ADVERTISED OR OTHER THIRD-PARTY PRODUCT OR SERVICE; (ix) THE TERMINATION OF YOUR ACCOUNT IN ACCORDANCE WITH THE TERMS OF THESE TERMS OF SERVICE; OR (x) ANY OTHER MATTER RELATING TO THE SERVICE.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "The company will not pay you for lost profits, lost data, or business downtime if things break.",
+   "what_it_means": "If AWS crashes or loses your files, they will not pay for the value of your content, lost sales, or extra harm to your business. They only cover standard service credits.",
+   "what_you_can_do": "Always make your own independent backups of all important files and data on another service or drive."
+  }
+ ],
+ "stats": {
+  "words": 10180,
+  "pages": 23,
+  "chunks": 112,
+  "passages_scanned": 66,
+  "coverage": 0.575,
+  "read_spans": [
+   [
+    897,
+    1524
+   ],
+   [
+    1525,
+    1776
+   ],
+   [
+    1803,
+    3093
+   ],
+   [
+    3094,
+    3713
+   ],
+   [
+    3714,
+    5837
+   ],
+   [
+    7612,
+    8064
+   ],
+   [
+    9808,
+    10939
+   ],
+   [
+    10941,
+    11594
+   ],
+   [
+    11595,
+    12223
+   ],
+   [
+    12225,
+    12708
+   ],
+   [
+    13346,
+    15875
+   ],
+   [
+    16086,
+    16696
+   ],
+   [
+    17941,
+    18393
+   ],
+   [
+    19300,
+    20110
+   ],
+   [
+    20111,
+    23421
+   ],
+   [
+    24023,
+    24769
+   ],
+   [
+    24771,
+    25351
+   ],
+   [
+    25353,
+    26039
+   ],
+   [
+    26040,
+    26589
+   ],
+   [
+    26590,
+    27288
+   ],
+   [
+    27290,
+    28530
+   ],
+   [
+    28531,
+    29208
+   ],
+   [
+    29867,
+    31563
+   ],
+   [
+    31564,
+    32251
+   ],
+   [
+    32252,
+    32908
+   ],
+   [
+    32909,
+    33681
+   ],
+   [
+    33682,
+    34294
+   ],
+   [
+    34296,
+    36267
+   ],
+   [
+    37591,
+    37935
+   ],
+   [
+    38643,
+    39349
+   ],
+   [
+    41872,
+    42539
+   ],
+   [
+    43198,
+    43697
+   ],
+   [
+    45796,
+    46385
+   ],
+   [
+    50638,
+    51937
+   ],
+   [
+    51938,
+    52421
+   ],
+   [
+    57415,
+    57730
+   ],
+   [
+    57859,
+    58635
+   ],
+   [
+    58694,
+    59478
+   ],
+   [
+    59480,
+    60232
+   ],
+   [
+    60234,
+    61491
+   ],
+   [
+    62129,
+    62561
+   ],
+   [
+    63452,
+    63557
+   ]
+  ],
+  "scanner_raw": 35,
+  "verified_exact": 35,
+  "verified_fuzzy": 0,
+  "rejected_quotes": 0,
+  "merged_duplicates": 0,
+  "rejected_examples": [],
+  "not_assessed": 0,
+  "llm_calls": 0,
+  "llm_cached": 8,
+  "seconds": 1.7
+ },
+ "notice": "This report is generated by AI to help you read the terms. It is not legal advice and may miss or misjudge clauses. Every quote is checked against the document; read the original before deciding.",
+ "document_text": "AWS Customer Agreement\n\n**For additional information related to each AWS Contracting Party, see the AWS Contracting Party FAQs.\n\n*Please note that as of August 1, 2025, customers located in Indonesia contract with our Indonesia based AWS Contracting Party, as provided in Section 12. See the AWS Indonesia FAQs for more information.\n\n*Please note that as of January 1, 2026, customers located in Taiwan who have provided a Unified Business Number (UBN) and are using the invoicing payment method for their accounts contract with our Taiwan based AWS Contracting Party, as provided in Section 12. See the AWS Taiwan FAQs for more information.\n\n*Please note that as of June 1, 2026, all customers located in Mexico contract with our Mexico based AWS Contracting Party, as provided in Section 12. See the AWS Mexico SoR FAQs for more information.\n\nLast Updated: October 29, 2026\n\nSee What's Changed\n\nThis AWS Customer Agreement (this “Agreement”) contains the terms and conditions that govern your access to and use of the Services (as defined below) and is an agreement between the applicable AWS Contracting Party specified in Section 12 below (also referred to as “AWS,” “we,” “us,” or “our”) and you or the entity you represent (“you” or “your”). This Agreement takes effect when you click an “I Accept” button or check box presented with these terms or, if earlier, when you use any of the Services (the “Effective Date”). You represent to us that you are lawfully able to enter into contracts (e.g., you are not a minor). If you are entering into this Agreement for an entity, such as the company you work for, you represent to us that you have legal authority to bind that entity.\n\nPlease see Section 12 for definitions of certain capitalized terms used in this Agreement.\n\n1. AWS Responsibilities\n\n1.1 General. You may access and use the Services in accordance with this Agreement. Service Level Agreements and Service Terms apply to certain Services.\n\n1.2 Third-Party Content. Third-Party Content may be used by you at your election. Third-Party Content is governed by this Agreement and, if applicable, separate terms and conditions accompanying such Third-Party Content, which terms and conditions may include separate fees and charges.\n\n1.3 AWS Security. Without limiting Section 8 or your obligations under Section 2.2, we will implement reasonable and appropriate measures designed to help you secure Your Content against accidental or unlawful loss, access or disclosure.\n\n1.4 Data Privacy. You may specify the AWS regions in which Your Content will be stored. You consent to the storage of Your Content in, and transfer of Your Content into, the AWS regions you select. We will not access or use Your Content except as necessary to maintain or provide the Services, or as necessary to comply with the law or a binding order of a governmental body. We will not (a) disclose Your Content to any government or third party or (b) move Your Content from the AWS regions selected by you; except in each case as necessary to comply with the law or a binding order of a governmental body. Unless it would violate the law or a binding order of a governmental body, we will give you notice of\n\nany legal requirement or order referred to in this Section 1.4. We will only use your Account Information in accordance with the Privacy Notice, and you consent to such usage. The Privacy Notice does not apply to Your Content.\n\n1.5 Notice of Changes to the Services. We may change or discontinue any of the Services from time to time. We will provide you at least 12 months’ prior notice before discontinuing a material functionality of a Service that we make generally available to customers and that you are using. AWS will not be obligated to provide such notice under this Section 1.5 if the discontinuation is necessary to (a) address an emergency, or risk of harm to the Services or AWS, (b) respond to claims, litigation, or loss of license rights related to third party intellectual property rights, or (c) comply with law, but should any of the preceding occur AWS will provide you with as much prior notice as is reasonably practicable under the circumstances.\n\n1.6 Notice of Changes to the Service Level Agreements. We may change, discontinue or add Service Level Agreements, provided, however, that we will provide at least 90 days’ advance notice for adverse changes to any Service Level Agreement.\n\n2. Your Responsibilities.\n\n2.1 Your Accounts. You will comply with the terms of this Agreement and all laws, rules and regulations applicable to your use of the Services. To access the Services, you must have an AWS account associated with a valid email address and a valid form of payment. Unless explicitly permitted by the Service Terms, you will only create one account per email address. Except to the extent caused by our breach of this Agreement, (a) you are responsible for all activities that occur under your account, regardless of whether the activities are authorized by you or undertaken by you, your employees or a third party (including your contractors, agents or End Users), and (b) we and our affiliates are not responsible for unauthorized access to your account.\n\n2.2 Your Content. You are responsible for Your Content. You will ensure that Your Content and your and End Users’ use of Your Content or the Services will not violate any of the Policies or any applicable law.\n\n2.3 Your Security and Backup. You are responsible for properly configuring and using the Services and otherwise taking appropriate action to secure, protect and backup your accounts and Your Content in a manner that will provide appropriate security and protection, which might include use of encryption to protect Your Content from unauthorized access and routinely archiving Your Content.\n\n2.4 Log-In Credentials and Account Keys. AWS log-in credentials and private keys generated by the Services are for your internal use only and you will not sell, transfer or sublicense them to any other entity or person, except that you may disclose your private key to your agents and subcontractors performing work on your behalf.\n\n2.5 End Users. You will be deemed to have taken any action that you permit, assist or facilitate any person or entity to take related to this Agreement, Your Content or use of the Services. You are responsible for End Users’ use of Your Content and the Services, and for their compliance with your obligations under this Agreement. If you become aware of any violation of your obligations\n\nunder this Agreement caused by an End User, you will immediately suspend access to Your Content and the Services by such End User. We do not provide any support or services to End Users unless we have a separate agreement with you or an End User obligating us to provide such support or services.\n\n3. Fees and Payment.\n\n3.1 Service Fees. We calculate and bill fees and charges monthly. You will pay us the applicable fees and charges for use of the Services as described on the AWS Site using one of the payment methods we support. You must pay all invoices by the due date set forth on the invoice and you authorize us to charge your default payment method for the invoiced amount. If there is a problem charging your default payment method, we may charge any other valid payment method associated with your account. We may bill you more frequently for fees accrued if we reasonably suspect that your account is fraudulent or at risk of non-payment. All amounts payable by you under this Agreement will be paid to us without setoff or counterclaim, and without any deduction or withholding. Fees and charges for any new Service or new feature of a Service will be effective when we post updated fees and charges on the AWS Site, unless we expressly state otherwise in a notice. We may increase or add new fees and charges for any existing Services you are using by giving you at least 30 days’ prior notice. We may elect to charge you interest at the rate of 1.5% per month (or the highest rate permitted by law, if less) on all late payments. If we suspend your account under Section 4.1 or terminate your use of the Services pursuant to Section 5.2(b)(ii), we may elect not to bill you for fees and charges after suspension unless your account is reinstated.\n\n3.2 Taxes. Each party will be responsible, as required under applicable law, for identifying and paying all taxes and other governmental fees and charges (and any penalties, interest, and other additions thereto) that are imposed on that party upon or with respect to the transactions and payments under this Agreement. All fees payable by you are exclusive of Indirect Taxes, except where applicable law requires otherwise. We may charge and you will pay applicable Indirect Taxes that we are legally obligated or authorized to collect from you.\n\nYou will provide such information to us as reasonably required to determine whether we are obligated to collect Indirect Taxes from you. We will not collect, and you will not pay, any Indirect Tax for which you furnish us a properly completed exemption certificate or a direct payment permit certificate for which we can claim an available exemption from such Indirect Tax. All payments made by you to us under this Agreement will be made free and clear of any deduction or withholding, as required by law. If any such deduction or withholding (including cross-border withholding taxes) is required on any payment, you will pay such additional amounts as are necessary so that the net amount received by us is equal to the amount then due and payable under this Agreement. We will provide you with such tax forms as are reasonably requested in order to reduce or eliminate the amount of any withholding or deduction for taxes in respect of payments made under this Agreement.\n\n4. Temporary Suspension.\n\n4.1 Generally. We may suspend your or any End User’s right to access or use any portion or all of the Services immediately upon notice to you if we reasonably determine:\n\n(a) your or an End User’s use of the Services (i) poses a security risk to the Services or any third party, (ii) could adversely impact our systems, the\n\nServices or the systems or Content of any other AWS customer, (iii) could subject us, our affiliates, or any third party to liability, or (iv) could be fraudulent;\n\n(b) you are, or any End User is, in material breach of this Agreement;\n\n(c) you are in breach of your payment obligations under Section 3; or\n\n(d) you have ceased to operate in the ordinary course, made an assignment for the benefit of creditors or similar disposition of your assets, or become the subject of any bankruptcy, reorganization, liquidation, dissolution or similar proceeding.\n\n4.2 Effect of Suspension. If we suspend your right to access or use any portion or all of the Services:\n\n(a) you will be responsible for all fees and charges you incur during the period of suspension that we bill to you; and\n\n(b) you will not be entitled to any service credits under the Service Level Agreements for any period of suspension.\n\n5. Term; Termination.\n\n5.1 Term. The term of this Agreement will commence on the Effective Date and will remain in effect until terminated under this Section 5. Any notice of termination of this Agreement by either party to the other must include a Termination Date that complies with the notice periods in Section 5.2.\n\n5.2 Termination.\n\n(a) Termination for Convenience. You may terminate this Agreement for any reason by providing us notice and closing your account for all Services for which we provide an account closing mechanism. We may terminate this Agreement for any reason by providing you at least 30 days’ advance notice.\n\n(b) Termination for Cause.\n\n(i) By Either Party. Either party may terminate this Agreement for cause if the other party is in material breach of this Agreement and the material breach remains uncured for a period of 30 days from receipt of notice by the other party. No later than the Termination Date, you will close your account.\n\n(ii) By Us. We may also terminate this Agreement immediately upon notice to you:\n\n(A) for cause if we have the right to suspend under Section 4 and the issue giving us the right to suspend either:\n\na. is not capable of being remedied; or\n\nb. has not been remedied within 30 days of us suspending your service under Section 4.1;\n\n(B) if our relationship with a third-party partner who provides software or other technology we use to provide the Services expires, terminates or requires\n\nus to change the way we provide the software or other technology as part of the Services; or\n\n(C) in order to comply with the law or requests of governmental entities.\n\n5.3 Effect of Termination.\n\n(a) Generally. Upon the Termination Date:\n\n(i) except as provided in Sections 5.3(a)(iv) and 5.3(b), all your rights under this Agreement immediately terminate;\n\n(ii) you remain responsible for all fees and charges you have incurred through the Termination Date and are responsible for any fees and charges you incur during the post-termination period described in Section 5.3(b) that we bill to you;\n\n(iii) you will immediately return or, if instructed by us, destroy all AWS Content in your possession; and\n\n(iv) Sections 2.1, 3, 5.3, 6 (except Section 6.3), 7, 8, 9, 11 and 12 will continue to apply in accordance with their terms.\n\n(b) Post-Termination. Unless we terminate your use of the Services pursuant to Section 5.2(b), during the 30 days following the Termination Date:\n\n(i) we will not take action to remove from the AWS systems any of Your Content as a result of the termination; and\n\n(ii) we will allow you to retrieve Your Content from the Services only if you have paid all amounts due under this Agreement.\n\nFor any use of the Services after the Termination Date, the terms of this Agreement will apply and you will pay the applicable fees at the rates under Section 3.\n\n6. Proprietary Rights.\n\n6.1 Your Content. Except as provided in this Section 6, we obtain no rights under this Agreement from you (or your licensors) to Your Content. You consent to our use of Your Content to provide the Services to you and any End Users.\n\n6.2 Adequate Rights. You represent and warrant to us that: (a) you or your licensors own all right, title, and interest in and to Your Content and Suggestions; (b) you have all rights in Your Content and Suggestions necessary to grant the rights contemplated by this Agreement; and (c) none of Your Content or End Users’ use of Your Content or the Services will violate the Acceptable Use Policy.\n\n6.3 Intellectual Property License. The Intellectual Property License applies to your use of AWS Content and the Services.\n\n6.4 Restrictions. Neither you nor any End User will use the AWS Content or Services in any manner or for any purpose other than as expressly permitted by this Agreement. Neither you nor any End User will, or will attempt to (a)\n\nreverse engineer, disassemble, or decompile the Services or AWS Content or apply any other process or procedure to derive the source code of any software included in the Services or AWS Content (except to the extent applicable law doesn’t allow this restriction), (b) access or use the Services or AWS Content in a way intended to avoid incurring fees or exceeding usage limits or quotas, or (c) resell the Services or AWS Content. The AWS Trademark Guidelines apply to your use of the AWS Marks. You will not misrepresent or embellish the relationship between us and you (including by expressing or implying that we support, sponsor, endorse, or contribute to you or your business endeavors). You will not imply any relationship or affiliation between us and you except as expressly permitted by this Agreement.\n\n6.5 Suggestions. If you provide any Suggestions to us or our affiliates, we and our affiliates will be entitled to use the Suggestions without restriction. You hereby irrevocably assign to us all right, title, and interest in and to the Suggestions and agree to provide us any assistance we require to document, perfect, and maintain our rights in the Suggestions.\n\n7. Indemnification.\n\n7.1 General. To the extent permitted by applicable law, you will defend, indemnify, and hold harmless us, our affiliates and licensors, and each of their respective employees, officers, directors, and representatives from and against any Losses arising out of or relating to any third-party claim concerning: (a) your or any End Users’ use of the Services (including any activities under your AWS account and use by your employees and personnel); (b) breach of this Agreement or violation of applicable law by you, End Users or Your Content; or\n\n(c) a dispute between you and any End User. You will reimburse us for reasonable attorneys’ fees, as well as our employees’ and contractors’ time and materials spent responding to any third party subpoena or other compulsory legal order or process associated with third party claims described in (a) through (c) above at our then-current hourly rates.\n\n7.2 Intellectual Property.\n\n(a) Subject to the limitations in this Section 7, AWS will defend you and your employees, officers, and directors against any third-party claim alleging that the Services infringe or misappropriate that third party’s intellectual property rights, and will pay the amount of any adverse final judgment or settlement.\n\n(b) Subject to the limitations in this Section 7, you will defend AWS, its affiliates, and their respective employees, officers, and directors against any third-party claim alleging that any of Your Content infringes or misappropriates that third party’s intellectual property rights, and will pay the amount of any adverse final judgment or settlement.\n\n(c) Neither party will have obligations or liability under this Section 7.2 arising from infringement by combinations of the Services or Your Content, as applicable, with any other product, service, software, data, content or method.\n\nIn addition, AWS will have no obligations or liability arising from your or any End User’s use of the Services after AWS has notified you to discontinue such use. The remedies provided in this Section 7.2 are the sole and exclusive remedies for any third-party claims of infringement or misappropriation of intellectual property rights by the Services or by Your Content.\n\n(d) For any claim covered by Section 7.2(a), AWS will, at its election, either:\n\n(i) procure the rights to use that portion of the Services alleged to be infringing; (ii) replace the alleged infringing portion of the Services with a non-infringing alternative; (iii) modify the alleged infringing portion of the Services to make it non-infringing; or (iv) terminate the allegedly infringing portion of the Services or this Agreement.\n\n7.3 Process. The obligations under this Section 7 will apply only if the party seeking defense or indemnity: (a) gives the other party prompt written notice of the claim; (b) permits the other party to control the defense and settlement of the claim; and (c) reasonably cooperates with the other party (at the other party’s expense) in the defense and settlement of the claim. In no event will a party agree to any settlement of any claim that involves any commitment, other than the payment of money, without the written consent of the other party.\n\n8. Disclaimers.\n\nTHE SERVICES AND AWS CONTENT ARE PROVIDED “AS IS.” EXCEPT TO THE EXTENT PROHIBITED BY LAW, OR TO THE EXTENT ANY STATUTORY RIGHTS APPLY THAT CANNOT BE EXCLUDED, LIMITED OR WAIVED, WE AND OUR AFFILIATES AND LICENSORS (A) MAKE NO REPRESENTATIONS OR WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY OR OTHERWISE REGARDING THE SERVICES OR AWS CONTENT OR THE THIRD-PARTY CONTENT, AND (B) DISCLAIM ALL WARRANTIES, INCLUDING ANY IMPLIED OR EXPRESS WARRANTIES (I) OF MERCHANTABILITY, SATISFACTORY QUALITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR QUIET ENJOYMENT, (II) ARISING OUT OF ANY COURSE OF DEALING OR USAGE OF TRADE, (III) THAT THE SERVICES OR AWS CONTENT OR THIRD-PARTY CONTENT WILL BE UNINTERRUPTED, ERROR FREE OR FREE OF HARMFUL COMPONENTS, AND (IV) THAT ANY CONTENT WILL BE SECURE OR NOT OTHERWISE LOST OR ALTERED.\n\n9. Limitations of Liability.\n\n9.1 Liability Disclaimers. EXCEPT FOR PAYMENT OBLIGATIONS UNDER SECTION 7, NEITHER AWS NOR YOU, NOR ANY OF THEIR AFFILIATES OR LICENSORS, WILL HAVE LIABILITY TO THE OTHER UNDER ANY CAUSE OF ACTION OR THEORY OF LIABILITY, EVEN IF A PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LIABILITY, FOR (A) INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, (B) THE VALUE OF YOUR CONTENT, (C) LOSS OF PROFITS, REVENUES, CUSTOMERS, OPPORTUNITIES, OR GOODWILL, OR (D) UNAVAILABILITY OF THE SERVICES OR AWS CONTENT (THIS DOES NOT LIMIT ANY SERVICE CREDITS UNDER SERVICE LEVEL AGREEMENTS).\n\n9.2 Damages Cap. EXCEPT FOR PAYMENT OBLIGATIONS UNDER SECTION 7, THE AGGREGATE LIABILITY UNDER THIS AGREEMENT OF EITHER AWS OR YOU, AND ANY OF OUR RESPECTIVE AFFILIATES OR LICENSORS, WILL NOT EXCEED THE AMOUNTS PAID BY YOU TO AWS UNDER THIS AGREEMENT FOR THE SERVICES THAT GAVE RISE TO THE LIABILITY DURING THE 12 MONTHS BEFORE THE LIABILITY AROSE; EXCEPT THAT NOTHING IN THIS SECTION 9 WILL LIMIT (A) YOUR OBLIGATION TO PAY AWS FOR YOUR USE OF THE SERVICES PURSUANT TO SECTION 3, OR ANY OTHER PAYMENT OBLIGATIONS UNDER THIS AGREEMENT, OR (B) ANY PARTY'S LIABILITY TO THE EXTENT SUCH LIABILITY CANNOT BE LIMITED UNDER APPLICABLE LAW.\n\n10. Modifications to the Agreement.\n\nWe may modify this Agreement (including any Policies) at any time by posting a revised version on the AWS Site or by otherwise notifying you in accordance with Section 11.10. The modified terms will become effective upon posting or, if we notify you by email, as stated in the email message. By continuing to use the Services or AWS Content after the effective date of any modifications to this\n\nAgreement, you agree to be bound by the modified terms. It is your responsibility to check the AWS Site regularly for modifications to this Agreement. We last modified this Agreement on the date listed at the beginning of this Agreement.\n\n11. Miscellaneous.\n\n11.1 Assignment. You will not assign or otherwise transfer this Agreement or any of your rights and obligations under this Agreement, without our prior written consent. Any assignment or transfer in violation of this Section 11.1 will be void. We may assign this Agreement without your consent (a) in connection with a merger, acquisition or sale of all or substantially all of our assets, or (b) to any affiliate or as part of a corporate reorganization; and effective upon such assignment, the assignee is deemed substituted for AWS as a party to this Agreement and AWS is fully released from all of its obligations and duties to perform under this Agreement. Subject to the foregoing, this Agreement will be binding upon, and inure to the benefit of the parties and their respective permitted successors and assigns.\n\n11.2 Entire Agreement. This Agreement incorporates the Policies by reference and is the entire agreement between you and us regarding the subject matter of this Agreement. This Agreement supersedes all prior or contemporaneous representations, understandings, agreements, or communications between you and us, whether written or verbal, regarding the subject matter of this Agreement (but does not supersede prior commitments to purchase Services such as Amazon EC2 Reserved Instances). None of the parties will be bound by any term, condition or other provision that is different from or in addition to the provisions of this Agreement (whether or not it would materially alter this Agreement) including for example, any term, condition or other provision (a) submitted by you in any order, receipt, acceptance, confirmation, correspondence or other document, (b) related to any online registration, response to any Request for Bid, Request for Proposal, Request for Information, or other questionnaire, or (c) related to any invoicing process that you submit or require us to complete. If the terms of this document are inconsistent with the terms contained in any Policy, the terms contained in this document will control, except that the Service Terms will control over this document.\n\n11.3 Force Majeure. Except for payment obligations, neither party nor any of their affiliates will be liable for any delay or failure to perform any obligation under this Agreement where the delay or failure results from any cause beyond its reasonable control, including acts of God, labor disputes or other industrial disturbances, electrical or power outages, utilities or other telecommunications failures, earthquake, storms or other elements of nature, blockages, embargoes, riots, acts or orders of government, acts of terrorism, or war.\n\n11.4 Governing Law. The Governing Laws, without reference to conflict of law rules, govern this Agreement and any dispute of any sort that might arise between you and us. The United Nations Convention for the International Sale of Goods does not apply to this Agreement.\n\n11.5 Disputes. Any dispute or claim relating in any way to your use of the Services, or to any products or services sold or distributed by AWS will be adjudicated in the Governing Courts, and you consent to exclusive jurisdiction and venue in the Governing Courts, subject to the additional provisions below.\n\n(a) If the applicable AWS Contracting Party is Amazon Web Services, Inc., Amazon Web Services Canada, Inc., Amazon Web Services Korea LLC, Amazon Web Services Singapore Private Limited or PT Amazon Web Services Indonesia, the parties agree that the provisions of this Section 11.5(a) will apply. Disputes will be resolved by binding arbitration, rather than in court, except that either party may elect to proceed in small claims court if your claims qualify. The Federal Arbitration Act and federal arbitration law apply to this Agreement, except that if Amazon Web Services Canada, Inc. is the applicable AWS Contracting Party the Ontario Arbitration Act will apply to this Agreement. There is no judge or jury in arbitration, and court review of an arbitration award is limited. However, an arbitrator can award the same damages and relief as a court (including injunctive and declaratory relief or statutory damages), and must follow the terms of this Agreement as a court would. Before you may begin an arbitration proceeding, you must send a letter notifying us of your intent to pursue arbitration and describing your claim to our registered agent Corporation Service Company, 300 Deschutes Way SW, Suite 304, Tumwater, WA 98501. The arbitration will be conducted by the American Arbitration Association (AAA) under its commercial rules, which are available at www.adr.org or by calling 1-800-778-7879. Payment of filing, administration and arbitrator fees will be governed by the AAA commercial fee schedule. We and you agree that any dispute resolution proceedings will be conducted only on an individual basis and not in a class, consolidated or representative action. We and you further agree that the underlying award in arbitration may be appealed pursuant to the AAA’s Optional Appellate Arbitration Rules. If for any reason a claim proceeds in court rather than in arbitration we and you waive any right to a jury trial.\n\nNotwithstanding the foregoing we and you both agree that you or we may bring suit in court to enjoin infringement or other misuse of intellectual property rights.\n\n(b) If the applicable AWS Contracting Party is Amazon Web Services South Africa Proprietary Limited, the parties agree that the provisions of this Section 11.5(b) will apply. Disputes will be resolved by arbitration in accordance with the then-applicable rules of the Arbitration Foundation of Southern Africa, and judgment on the arbitral award must be entered in the Governing Court. The Arbitration Act, No. 42 of 1965 applies to this Agreement. The arbitration will take place in Johannesburg. There will be three arbitrators. The fees and expenses of the arbitrators and the administering authority, if any, will be paid in equal proportion by the parties.\n\n(c) If the applicable AWS Contracting Party is Amazon AWS Serviços Brasil Ltda., the parties agree that the provisions of this Section 11.5(c) will apply.\n\nDisputes will be resolved by binding arbitration, rather than in court, in accordance with the then-applicable Rules of Arbitration of the International Chamber of Commerce, and judgment on the arbitral award may be entered in any court having jurisdiction. The arbitration will take place in the City of São Paulo, State of São Paulo, Brazil. There will be three arbitrators. The fees and expenses of the arbitrators and the administering authority, if any, will be paid in equal proportion by the parties. The parties agree that the existence of and information relating to any such arbitration proceedings will not be disclosed by either party and will constitute confidential information. The Governing Courts will have exclusive jurisdiction for the sole purposes of (i) ensuring the commencement of the arbitral proceedings; and (ii) granting conservatory and interim measures prior to the constitution of the arbitral\n\ntribunal.\n\n(d) If the applicable AWS Contracting Party is Amazon Web Services Australia Pty Ltd, the parties agree that the provisions of this Section 11.5(d) will apply.\n\nDisputes will be resolved by arbitration administered by the Australian Center for International Commercial Arbitration (“ACICA”) in accordance with the then-applicable ACICA Arbitration Rules, and judgment on the arbitral award may be entered in any court having jurisdiction. The arbitration will take place in Sydney, Australia. There will be three arbitrators. The fees and expenses of the arbitrators and the administering authority, if any, will be paid in equal proportion by the parties. The parties agree that the existence of and information relating to any such arbitration proceedings will not be disclosed by either party and will constitute confidential information.\n\n(e) If the applicable AWS Contracting Party is Amazon Web Services New Zealand Limited, the parties agree that the provisions of this Section 11.5(e) will apply. Disputes will be resolved by arbitration administered by the New Zealand Dispute Resolution Centre (“NZDRC”) in accordance with the then-applicable Arbitration Rules of NZDRC, and judgment on the arbitral award may be entered in any court having jurisdiction. The arbitration will take place in Auckland, New Zealand. There will be three arbitrators. The fees and expenses of the arbitrators and the administering authority, if any, will be paid in equal proportion by the parties. The parties agree that the existence of and information relating to any such arbitration proceedings will not be disclosed by either party and will constitute confidential information.\n\n(f) If the applicable AWS Contracting Party is Amazon Web Services Malaysia Sdn.\n\nBhd. (Registration No. 201501028710 (1154031-W)), the parties agree that the provisions of this Section 11.5(f) will apply. Disputes will be resolved by arbitration administered by the Singapore International Arbitration Centre (“SIAC”) in accordance with the then-applicable Arbitration Rules of SIAC, and judgment on the arbitral award may be entered in any court having jurisdiction.\n\nThe arbitration will take place in Singapore. There will be three arbitrators.\n\nThe fees and expenses of the arbitrators and the administering authority, if any, will be paid in equal proportion by the parties. The parties agree that the existence of and information relating to any such arbitration proceedings will not be disclosed by either party and will constitute confidential information.\n\n(g) If the applicable AWS Contracting Party is AWS India, the parties agree that the provisions of this Section 11.5(g) will apply. Disputes will be resolved by binding arbitration, rather than in court. Arbitration will be conducted by a panel consisting of three (3) arbitrators, with one (1) nominated by each party and the third chosen by the two (2) arbitrators so nominated. The decision and award will be determined by the majority of the panels and shall be final and binding upon the parties. The arbitration will be conducted in accordance with the provisions of the Arbitration and Conciliation Act, 1996 of India, as may be in force from time to time. The arbitration proceedings will be conducted in English, and the seat of the arbitration will be New Delhi. The cost of the arbitration, including fees and expenses of the arbitrator, shall be shared equally by the parties, unless the award otherwise provides. The courts at New Delhi shall have the exclusive jurisdiction for all arbitral applications. The Parties agree that the existence of and information relating to any such arbitration proceedings will not be disclosed by either party. Notwithstanding the foregoing, any party may seek injunctive relief in any court of competent\n\njurisdiction for any actual or alleged infringement of such party’s, its affiliates’ or any third party’s intellectual property or other proprietary rights.\n\n(h) If the applicable AWS Contracting Party is AWS Turkey Pazarlama Teknoloji ve Danışmanlık Hizmetleri Limited Şirketi, the parties agree that the provisions of this Section 11.5(h) will apply. Disputes will be resolved by arbitration administered by the International Chamber of Commerce International Court of Arbitration (the “ICC Court”) in accordance with the then-applicable arbitration rules (the “ICC Rules”).The arbitration proceedings will be conducted in English, and the seat of arbitration will be Zurich. There will be three arbitrators. Each party will appoint one arbitrator in accordance with the ICC Rules. Within 30 days of the appointment of the co-arbitrators, the two appointed arbitrators will appoint the third arbitrator as the president of the arbitral tribunal. If the twoappointed arbitrators fail to appoint a third arbitrator as the president within such 30 day period, then the ICC Court will appoint the president. The parties agree that the existence of and information relating to any such arbitration proceedings will not be disclosed by either party and will constitute confidential information.\n\n(i) If the applicable AWS Contracting Party is Amazon Web Services Taiwan Limited, the parties agree that the provisions of this Section 11.5(i) will apply. Disputes will be resolved by arbitration administered by the Chinese Arbitration Association, Taipei (“CAA”) in accordance with the then-applicable Arbitration Rules of CAA, and judgment on the arbitral award may be entered in any court having jurisdiction. The arbitration will take place in Taipei, Taiwan. There will be three arbitrators. The fees and expenses of the arbitrators and the administering authority, if any, will be paid in equal proportion by the parties. The arbitration proceedings will be conducted in English. The parties agree that the existence of and information relating to any such arbitration proceedings will not be disclosed by either party and will constitute confidential information.\n\n(j) If the applicable AWS Contracting Party is Amazon Web Services Mexico, S. de R.L. de C.V., the parties agree that the provisions of this Section 11.5(j) will apply. Disputes will be resolved by binding arbitration, rather than in court, in accordance with the then-applicable Rules of Arbitration of the International Chamber of Commerce, and judgment on the arbitral award may be entered in any court having jurisdiction. The arbitration will take place in Mexico City, Mexico. There will be three arbitrators. The fees and expenses of the arbitrators and the administering authority, if any, will be paid in equal proportion by the parties. The parties agree that the existence of and information relating to any such arbitration proceedings will not be disclosed by either party and will constitute confidential information. The Governing Courts will have exclusive jurisdiction for the sole purposes of (i) ensuring the commencement of the arbitral proceedings; and (ii) granting conservatory and interim measures prior to the constitution of the arbitral tribunal.\n\n11.6 Trade Compliance. In connection with this Agreement, each party will comply with all applicable import, re-import, sanctions, anti-boycott, export, and re-export control laws and regulations, including all such laws and regulations that apply to a U.S. company, such as the Export Administration Regulations, the International Traffic in Arms Regulations, and economic sanctions programs implemented by the Office of Foreign Assets Control. For clarity, you are solely\n\nresponsible for compliance related to the manner in which you choose to use the Services or AWS Content, including your transfer and processing of Your Content, the provision of Your Content to End Users, and the AWS region in which any of the foregoing occur. You represent and warrant that you and your financial institutions, or any party that owns or controls you or your financial institutions, are not subject to sanctions or otherwise designated on any list of prohibited or restricted parties, including but not limited to the lists maintained by the United Nations Security Council, the U.S. Government (e.g., the Specially Designated Nationals List and Foreign Sanctions Evaders List of the U.S. Department of Treasury, and the Entity List of the U.S. Department of Commerce), the European Union or its Member States, or other applicable government authority.\n\n11.7 Independent Contractors; Non-Exclusive Rights. We and you are independent contractors, and this Agreement will not be construed to create a partnership, joint venture, agency, or employment relationship. Neither party, nor any of their respective affiliates, is an agent of the other for any purpose or has the authority to bind the other. Both parties reserve the right (a) to develop or have developed for it products, services, concepts, systems, or techniques that are similar to or compete with the products, services, concepts, systems, or techniques developed or contemplated by the other party, and (b) to assist third party developers or systems integrators who may offer products or services which compete with the other party’s products or services.\n\n11.8 Language. All communications and notices made or given pursuant to this Agreement must be in the English language. If we provide a translation of the English language version of this Agreement, the English language version of the Agreement will control if there is any conflict.\n\n11.9 Confidentiality and Publicity. You may use AWS Confidential Information only in connection with your use of the Services or AWS Content as permitted under this Agreement. You will not disclose AWS Confidential Information during the Term or at any time during the 5-year period following the end of the Term.\n\nYou will take all reasonable measures to avoid disclosure, dissemination or unauthorized use of AWS Confidential Information, including, at a minimum, those measures you take to protect your own confidential information of a similar nature. You will not issue any press release or make any other public communication with respect to this Agreement or your use of the Services or AWS Content.\n\n11.10 Notice.\n\n(a) To You. We may provide any notice to you under this Agreement by:\n\n(i) posting a notice on the AWS Site; or\n\n(ii) sending a message to the email address then associated with your account.\n\nNotices we provide by posting on the AWS Site will be effective upon posting and notices we provide by email will be effective when we send the email. It is your responsibility to keep your email address current. You will be deemed to have received any email sent to the email address then associated with your account when we send the email, whether or not you actually receive the email.\n\n(b) To Us. To give us notice under this Agreement, you must contact AWS by facsimile transmission or personal delivery, overnight courier or registered or certified mail to the facsimile number or mailing address, as applicable, listed for the applicable AWS Contracting Party in Section 12 below. We may update the facsimile number or address for notices to us by posting a notice on the AWS Site. Notices provided by personal delivery will be effective immediately.\n\nNotices provided by facsimile transmission or overnight courier will be effective one business day after they are sent. Notices provided registered or certified mail will be effective three business days after they are sent.\n\n11.11 No Third-Party Beneficiaries. Except as set forth in Section 7, this Agreement does not create any third-party beneficiary rights in any individual or entity that is not a party to this Agreement.\n\n11.12 U.S. Government Rights. The Services and AWS Content are provided to the U.S. Government as “commercial services,” “commercial computer software,” “commercial computer software documentation,” and “technical data” with the same rights and restrictions generally applicable to the Services and AWS Content. If you are using the Services and AWS Content on behalf of the U.S. Government and these terms fail to meet the U.S. Government’s needs or are inconsistent in any respect with federal law, you will immediately discontinue your use of the Services and AWS Content. The terms “commercial service” “commercial computer software,” “commercial computer software documentation,” and “technical data” are defined in the Federal Acquisition Regulation and the Defense Federal Acquisition Regulation Supplement.\n\n11.13 No Waivers. The failure by us to enforce any provision of this Agreement will not constitute a present or future waiver of such provision nor limit our right to enforce such provision at a later time. All waivers by us must be in writing to be effective.\n\n11.14 Severability. If any portion of this Agreement is held to be invalid or unenforceable, the remaining portions of this Agreement will remain in full force and effect. Any invalid or unenforceable portions will be interpreted to effect and intent of the original portion. If such construction is not possible, the invalid or unenforceable portion will be severed from this Agreement but the rest of the Agreement will remain in full force and effect.\n\n11.15 Account Country Specific Terms. You agree to the following modifications to the Agreement that apply to your AWS Contracting Party as described below:\n\n(a) If the applicable AWS Contracting Party is Amazon Web Services Australia Pty Ltd, the parties agree as follows:\n\n(i) If the Services are subject to any statutory guarantees under the Australian Competition and Consumer Act 2010, then to the extent that any part of this Agreement is unenforceable under such Act, you agree that a fair and reasonable remedy to you will be limited to, at our election, either: (i) supplying the Services again; or (ii) paying for the cost of having the Services supplied again.\n\n(ii) If this Agreement is a “consumer contract” or “small business contract” as defined in the Australian Competition and Consumer Act 2010:\n\na. Section 7.1 will not apply to the extent the applicable Losses or damages are caused by AWS’s gross negligence or criminal misconduct. For these purposes, “gross negligence” means an act or omission by an employee who has authority to bind AWS that is negligent and a wilful and significant disregard of an obvious and material risk.\n\nb. If we are required to give prior notice under Section 1.5 or Section 3, we will give you this notice by email or a reasonably substitutable alternative means. If we modify this Agreement under Section 10 in a way that is materially adverse to you (as reasonably determined by AWS), we will give you at least 30 days’ prior notice of the modification by email or a reasonably substitutable alternative means.\n\n(b) If the applicable AWS Contracting Party is Amazon Web Services Japan G.K., the parties agree as follows:\n\n(i) The following sentence is added at the end of Section 6.5 (Suggestions):\n\n“The foregoing assignment includes the assignment of the rights provided under Article 27 (Rights of Translation, Adaptation, etc.) and Article 28 (Right of the Original Author in the Exploitation of a Derivative Work) of the Copyright Act of Japan, and you agree not to exercise your moral rights against us, our affiliates or persons who use the Suggestions through the consent of us or our affiliates.”\n\n(ii) The following sentences are added at the end of Section 9 (Limitation of Liability):\n\n“THE DISCLAIMER OR THE DAMAGES CAP IN THIS SECTION MAY NOT BE APPLIED TO DAMAGES CAUSED BY EITHER PARTY’S GROSS NEGLIGENCE OR WILLFUL MISCONDUCT IF SUCH DISCLAIMER OR THE DAMAGES CAP ARE DEEMED AGAINST PUBLIC POLICY UNDER ARTICLE 90 OF THE CIVIL CODE. IN THAT EVENT, THE SCOPE OF THE DISCLAIMER SHALL BE NARROWLY CONSTRUED IN SUCH MANNER AND THE DAMAGES CAP MAY BE INCREASED BY SUCH MINIMUM AMOUNT SO THAT THE DISCLAIMER OR THE DAMAGES CAP HEREUNDER WOULD NOT BE DEEMED AGAINST PUBLIC POLICY UNDER ARTICLE 90 OF THE CIVIL CODE.”\n\n(c) If the applicable AWS Contracting Party is AWS Turkey Pazarlama Teknoloji ve Danışmanlık Hizmetleri Limited Şirketi, the parties agree as follows:\n\n(i) The following sentence is added at the end of Section 3.2 (Taxes):\n\n“If we are required to pay any stamp tax in relation to this Agreement or any other document related to this Agreement, we may charge you and you will pay us 50% of the amounts of any stamp tax paid by us.”\n\n(d) If the applicable AWS Contracting Party is Amazon Web Services Malaysia Sdn.\n\nBhd., the parties agree as follows:\n\nSection 9.1 (Liability Disclaimers) is deleted and replaced with the following:\n\n“9.1 Liability Disclaimers. EXCEPT FOR PAYMENT OBLIGATIONS UNDER SECTION 7, NEITHER AWS NOR YOU, NOR ANY OF THEIR AFFILIATES OR LICENSORS, WILL HAVE LIABILITY TO THE OTHER UNDER ANY CAUSE OF ACTION OR THEORY OF LIABILITY, EVEN IF A PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LIABILITY, FOR (A) INDIRECT,\n\nINCIDENTAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, (B) THE VALUE OF YOUR CONTENT,\n\n(C) LOSS OF PROFITS, REVENUES, CUSTOMERS, OPPORTUNITIES, OR GOODWILL, OR (D) UNAVAILABILITY OF THE SERVICES OR AWS CONTENT (THIS DOES NOT LIMIT ANY SERVICE CREDITS UNDER SERVICE LEVEL AGREEMENTS).”\n\n(e) If the applicable AWS Contracting Party is Amazon Web Services EMEA SARL, and your Account Country is located within the European Union, the parties agree as follows:\n\nSection 7.1 (Indemnification; General) will not apply to the extent the applicable Losses or damages are caused by AWS’s gross negligence or willful misconduct. In addition, none of the disclaimers or damage caps set forth in Section 9 (Limitations of Liability) will exclude or limit either party’s liability for such party’s gross negligence or willful misconduct.\n\n(f) If the applicable AWS Contracting Party is Amazon Web Services India Private Limited (\"AWS India\") (formerly known as Amazon Internet Services Private Limited), the parties agree as follows:\n\nSection 3.2 (Taxes) is deleted and replaced with the following:\n\n“3.2 Taxes. You acknowledge that AWS India may display the applicable fees and charges for the Services on the Site in USD (or such other currency as AWS India may deem fit). However, AWS India will invoice you in INR calculated and converted in accordance with the conversion rate determined by us on the date of invoice (\"INR Equivalent Fees\"). You will only be liable to pay the INR Equivalent Fees indicated in each invoice.\n\nWe will invoice you from our registered office at the address of your establishment (as registered with the tax authorities, if applicable) receiving the Services in accordance with the applicable indirect tax laws.\n\nAll fees and charges payable under this Agreement will be exclusive of applicable national, state or local indirect taxes (\"Taxes\") that AWS India is legally obligated to charge under applicable law. For the purpose of this clause, local indirect taxes include Goods and Services Tax (“GST”), which includes the Central Goods and Services Tax (\"CGST\"), the State Goods and Services Tax (\"SGST\"), the Union Territory Goods and Services Tax (\"UGST\"), the Integrated Goods and Services Tax (\"IGST\") as may be applicable. The Taxes charged by AWS India will be stated in the invoice pursuant to applicable laws.\n\nAWS India may charge and you will pay any applicable Taxes, which are stated separately on the invoice. As per the statutory requirement under GST, you will provide all necessary information such as the correct GST registered address, legal name and GSTIN (\"GST Information\") in order for AWS India to issue correct GST invoices as per the applicable legal requirements. If you are a GST-registered entity in India, you must notify AWS India by contacting AWS Customer Support before rejecting an incorrect invoice or credit note on the Invoice Management System (IMS). You agree you will not reject any invoice or credit note that is correct. AWS India will determine the place of supply for the Services based on the GST Information provided by you and accordingly, charge GST (CGST and SGST/UTGST or IGST) on its invoice. Any withholding taxes that may be applicable to the fees and charges payable to us are for our account. You will pay the fees and charges in our invoice in full (gross) without applying any withholding taxes. If you separately deposit applicable\n\nwithholding taxes on such fees and charges to the applicable government treasury and issue us a withholding tax certificate evidencing such deposit, following receipt of the withholding tax certificate in original form, we will reimburse to you an amount equal to the taxes that are evidenced as deposited.”\n\n12. Definitions.\n\n“Acceptable Use Policy” means the policy located at https://aws.amazon.com/aup (and any successor or related locations designated by us), as may be updated by us from time to time.\n\n“Account Country” is the country/territory associated with your account. If you have provided a valid tax registration number for your account, then your Account Country is the country/territory associated with your tax registration.\n\nIf you have not provided a valid tax registration, then your Account Country is the country/territory where your billing address is located, except if you have a credit card associated with your AWS account that is issued in a different country/territory and your contact address is also in that country/territory, then your Account Country is that different country/territory. If you have not provided a valid tax registration number, billing address, or payment method, then your Account Country is the country/territory where your contact address is located.\n\n“Account Information” means information about you that you provide to us in connection with the creation or administration of your AWS account. For example, Account Information includes names, usernames, phone numbers, email addresses and billing information associated with your AWS account.\n\n“API” means an application program interface.\n\n“AWS Confidential Information” means all nonpublic information disclosed by us, our affiliates, business partners, or our or their respective employees, contractors or agents that is designated as confidential or that, given the nature of the information or circumstances surrounding its disclosure, reasonably should be understood to be confidential. AWS Confidential Information includes: (a) nonpublic information relating to our or our affiliates or business partners’ technology, customers, business plans, promotional and marketing activities, finances and other business affairs; (b) third-party information that we are obligated to keep confidential; and (c) the nature, content and existence of any discussions or negotiations between you and us or our affiliates. AWS Confidential Information does not include any information that: (i) is or becomes publicly available without breach of this Agreement;\n\n(ii) can be shown by documentation to have been known to you at the time of your receipt from us; (iii) is received from a third party who did not acquire or disclose the same by a wrongful or tortious act; or (iv) can be shown by documentation to have been independently developed by you without reference to the AWS Confidential Information.\n\n“AWS Content” means APIs, WSDLs, sample code, software libraries, command line tools, proofs of concept, templates, advice, information, programs (including credit programs) and any other Content made available by us and our affiliates related to use of the Services or on the AWS Site and other related technology (including any of the foregoing that are provided by our personnel). AWS Content does not include the Services or Third-Party Content.\n\n\"AWS Contracting Party\" means the party identified in the table below, based on your Account Country. If you change your Account Country to one that is identified with a different AWS Contracting Party, you agree that the AWS Contracting Party identified with your new Account Country is your AWS Contracting Party, without any further action required by either party. If you have not provided AWS with location information to determine your Account Country, your AWS Contracting Party is Amazon Web Services, Inc.\n\nAWS Contracting Party\n\nAccount Country\n\nAWS Contracting Party\n\nFacsimile\n\nMailing Address\n\nAustralia\n\nAmazon Web Services Australia Pty Ltd (ABN: 63 605 345 891) N/A Level 37, 2-26 Park Street, Sydney, NSW, 2000, Australia Brazil* Amazon AWS Serviços Brasil Ltda.\n\nN/A\n\nA. Presidente Juscelino Kubitschek, 2.041, Torre E - 18th and 19th Floors, Vila Nova Conceicao, São Paulo, Brasil Canada Amazon Web Services Canada, Inc.\n\nN/A\n\n120 Bremner Blvd, 26th Floor, Toronto, Ontario, M5J 0A8, Canada India Amazon Web Services India Private Limited (formerly known as Amazon Internet Services Private Limited), having its registered office at Unit Nos. 1401 to 1421 International Trade Tower, Nehru Place, New Delhi 110019, India 011-47985609 Unit Nos. 1401 to 1421 International Trade Tower, Nehru Place, Delhi 110019, India.\n\nIndonesia\n\nPT Amazon Web Services Indonesia\n\nN/A\n\n16th Floor, Sinar Mas Land Plaza, Jl. Jend. Sudirman Kav. 21, RT 12/RW 01, Karet, Setiabudi, Jakarta Selatan, Jakarta 12920, Indonesia Japan Amazon Web Services Japan G.K.\n\nN/A\n\n1-3-1 Azabudai, Minato-ku, Tokyo, 106-0041, Japan\n\nMalaysia\n\nAmazon Web Services Malaysia Sdn. Bhd. (Registration No. 201501028710 (1154031-W)) N/A\n\nLevel 26 & Level 35, The Gardens North Tower, Lingkaran Syed Putra, Mid Valley City, Kuala Lumpur, 59200, Malaysia Mexico Amazon Web Services Mexico, S. de R.L. de C.V.\n\nN/A\n\nBlvrd Manuel Avila Camacho 261, Polanco, Miguel Hidalgo, 11510 Mexico City, Mexico New Zealand Amazon Web Services New Zealand Limited N/A Level 5, 18 Viaduct Harbour Ave, Auckland, 1010, New Zealand Singapore Amazon Web Services Singapore Private Limited N/A Level 2, East Tower, 2 Central Boulevard, IOI Central Boulevard Towers, Singapore 018916 South Africa Amazon Web Services South Africa Proprietary Limited 206-266-7010 29 Gogosoa Street, Observatory, Cape Town, South Africa, 7925 South Korea Amazon Web Services Korea LLC N/A L12, East tower, 231, Teheran-ro, Gangnam-gu, Seoul, 06142, Republic of Korea Taiwan (only for accounts with a Unified Business Number (UBN) and using the invoicing payment method) Amazon Web Services Taiwan Limited N/A 18F, No. 32, 36, Songren Road, Xinyi District, Taipei, Taiwan Türkiye AWS Turkey Pazarlama Teknoloji ve Danışmanlık Hizmetleri Limited Şirketi N/A Esentepe Mahallesi Bahar Sk. Özdilek/River Plaza/Wyndham Grand Hotel Apt. No:\n\n13/52 Şişli, Istanbul, 34394, Türkiye\n\nAny country within Europe, the Middle East, or Africa (excluding South Africa) (\"EMEA\")** Amazon Web Services EMEA SARL 352 2789 0057 38 Avenue John F. Kennedy, L-1855, Luxembourg Any country/territory that is not listed in this table above.\n\nAmazon Web Services, Inc.\n\n206-266-7010\n\n410 Terry Avenue North,\n\nSeattle, WA 98109-5210\n\nU.S.A.\n\n*Brazil is your Account Country only if you have provided a valid Brazilian Tax Registration Number (CPF/CNPJ number) for your account. If your billing address is located in Brazil but you have not provided a valid Brazilian Tax Registration Number (CPF/CNPJ number), then Amazon Web Services, Inc. is the AWS Contracting Party for your account.\n\n**See https://aws.amazon.com/legal/aws-emea-countries for a full list of EMEA countries.\n\n“AWS Marks” means any trademarks, service marks, service or trade names, logos, and other designations of AWS and its affiliates that we may make available to you in connection with this Agreement.\n\n“AWS Site” means http://aws.amazon.com (and any successor or related locations designated by us), as may be updated by us from time to time.\n\n“AWS Trademark Guidelines” means the guidelines and trademark license located at http://aws.amazon.com/trademark-guidelines/ (and any successor or related locations designated by us), as may be updated by us from time to time.\n\n“Content” means software (including machine images), data, text, audio, video, or images.\n\n“End User” means any individual or entity that directly or indirectly through another user (a) accesses or uses Your Content, or (b) otherwise accesses or uses the Services under your account. The term “End User” does not include individuals or entities when they are accessing or using the Services or any Content under their own AWS account, rather than under your account.\n\n\"Governing Laws\" and “Governing Courts” mean, for each AWS Contracting Party, the laws and courts set forth in the following table:\n\nGoverning Laws and Governing Courts\n\nAWS Contracting Party\n\nGoverning Laws\n\nGoverning Courts\n\nAmazon AWS Serviços Brasil Ltda\n\nThe laws of Brazil\n\nThe courts of the City of São Paulo, State of São Paulo\n\nAmazon Web Services Australia Pty Ltd (ABN: 63 605 345 891) The laws of New South Wales The courts of New South Wales Amazon Web Services Canada, Inc The laws of the Province of Ontario, Canada and federal laws of Canada applicable therein The provincial or federal courts located in Toronto, Ontario, Canada Amazon Web Services EMEA SARL The laws of the Grand Duchy of Luxembourg\n\nThe courts in the district of Luxembourg City Amazon Web Services, Inc.\n\nThe laws of the State of Washington\n\nThe state or Federal courts in King County, Washington Amazon Web Services India Private Limited (AWS India) The laws of India The courts in New Delhi, India Amazon Web Services Japan G.K.\n\nThe laws of Japan\n\nThe Tokyo District Court\n\nAmazon Web Services Korea LLC\n\nThe laws of the State of Washington\n\nThe state or Federal courts in King County, Washington Amazon Web Services Malaysia Sdn. Bhd. (Registration No. 201501028710 (1154031-W)) The laws of Malaysia The courts of Malaysia Amazon Web Services Mexico, S. de R.L. de C.V.\n\nThe laws of Mexico\n\nThe federal courts located in Mexico City, Mexico Amazon Web Services New Zealand Limited The laws of New Zealand The courts of New Zealand Amazon Web Services Singapore Private Limited The laws of the State of Washington The state or Federal courts in King County, Washington Amazon Web Services South Africa Proprietary Limited The laws of the Republic of South Africa The South Gauteng High Court, Johannesburg Amazon Web Services Taiwan Limited The laws of Taiwan Taipei District Court, Taiwan\n\nAWS Turkey Pazarlama Teknoloji ve Danışmanlık Hizmetleri Limited Şirketi The laws of the Grand Duchy of Luxembourg The courts in the district of Luxembourg City PT Amazon Web Services Indonesia The laws of the State of Washington The state or Federal courts in King County, Washington “Indirect Taxes” means applicable taxes and duties, including, without limitation, VAT, service tax, GST, excise taxes, sales and transactions taxes, and gross receipts tax.\n\n“Intellectual Property License” means the separate license terms that apply to your access to and use of AWS Content and Services located at https://aws.amazon.com/legal/aws-ip-license-terms (and any successor or related locations designated by us), as may be updated by us from time to time.\n\n“Losses” means any claims, damages, losses, liabilities, costs, and expenses (including reasonable attorneys’ fees).\n\n“Policies” means the Acceptable Use Policy, Privacy Notice, the Site Terms, the Service Terms, and the AWS Trademark Guidelines.\n\n“Privacy Notice” means the privacy notice located at http://aws.amazon.com/privacy (and any successor or related locations designated by us), as may be updated by us from time to time.\n\n“Service” means each of the services made available by us or our affiliates, including those web services described in the Service Terms. Services do not include Third-Party Content.\n\n“Service Level Agreement” means all service level agreements that we offer with respect to the Services and post on the AWS Site, as they may be updated by us from time to time. The service level agreements we offer with respect to the Services are located at https://aws.amazon.com/legal/service-level-agreements/ (and any successor or related locations designated by us), as may be updated by us from time to time.\n\n“Service Terms” means the rights and restrictions for particular Services located at http://aws.amazon.com/serviceterms (and any successor or related locations designated by us), as may be updated by us from time to time.\n\n“Site Terms” means the terms of use of the AWS Site located at http://aws.amazon.com/terms/ (and any successor or related locations designated by us), as may be updated by us from time to time.\n\n“Suggestions” means all suggested improvements to the Services or AWS Content that you provide to us.\n\n“Term” means the term of this Agreement described in Section 5.1.\n\n\"Termination Date” means the effective date of termination provided in a notice\n\nfrom one party to the other in accordance with Section 5.\n\n“Third-Party Content” means Content made available to you by any third party on the AWS Site or in conjunction with the Services.\n\n“Your Content” means Content that you or any End User transfers to us for processing, storage or hosting by the Services in connection with your AWS account and any computational results that you or any End User derive from the foregoing through their use of the Services. For example, Your Content includes Content that you or any End User stores in Amazon Simple Storage Service. Your Content does not include Account Information.\n\nPrior Version\n\nCreate an AWS account\n\nLearn\n\nWhat Is AWS?\n\nWhat Is Cloud Computing?\n\nWhat Is Agentic AI?\n\nCloud Computing Concepts Hub\n\nAWS Cloud Security\n\nWhat's New\n\nBlogs\n\nPress Releases\n\nCareers\n\nResources\n\nGetting Started\n\nTraining\n\nAWS Trust Center\n\nAWS Solutions Library\n\nArchitecture Center\n\nProduct and Technical FAQs\n\nAnalyst Reports\n\nAWS Partners\n\nDevelopers\n\nBuilder Center\n\nSDKs & Tools\n\n.NET on AWS\n\nPython on AWS\n\nJava on AWS\n\nPHP on AWS\n\nJavaScript on AWS\n\nHelp\n\nContact Us\n\nFile a Support Ticket\n\nAWS re:Post\n\nKnowledge Center\n\nAWS Support Overview\n\nAWS Accessibility\n\nLegal\n\nEvent Code of Conduct\n\nEvent Terms & Conditions\n\nAmazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability or other legally protected status.\n\nVeterans, military spouses, and people with disabilities are encouraged to apply.\n\nPrivacy\n\nSite terms\n\nCookie Preferences\n\n© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved."
+}

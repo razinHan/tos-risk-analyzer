@@ -1,0 +1,1696 @@
+{
+ "doc_id": "disneyplus_terms",
+ "title": "disneyplus_terms",
+ "source": "data\\tos_samples\\disneyplus_terms.txt",
+ "analysed_at": "2026-12-12 19:18",
+ "settings": {
+  "model": "gemini-3.8-flash",
+  "agents": 3,
+  "retrieval": "hybrid(lexical+gemini), top 10 per category",
+  "chunk_tokens": 150,
+  "overlap": 0.15,
+  "thinking": "default"
+ },
+ "grade": "E",
+ "grade_reason": "The terms raise very serious concerns. Based on 6 high-risk areas (Arbitration, Broad licence to your content, Content removal, Jurisdiction, Limitation of liability, Unilateral termination) and 4 medium-risk areas (Choice of law, Contract by using, Privacy included, Unilateral change).",
+ "points": 26,
+ "category_levels": {
+  "ch": "Medium",
+  "ter": "High",
+  "cr": "High",
+  "ltd": "High",
+  "pinc": "Medium",
+  "a": "High",
+  "j": "High",
+  "law": "Medium",
+  "use": "Medium",
+  "content_license": "High"
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We reserve the right to change our prices.",
+   "start": 6580,
+   "end": 6622,
+   "page": 3,
+   "section": "UPDATED: September 3, 2026 > 2. SUBSCRIPTION TERMS",
+   "chunk_id": "disneyplus_terms::c0010",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to unilaterally modify subscription pricing.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause reserves the provider's right to change prices unilaterally, which modifies the terms of the service.",
+   "precedents": [
+    {
+     "id": "E444",
+     "text": "The company reserves the right to change them, informing users of the reasons for change as well as any alternative schedules.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E397",
+     "text": "We reserve the right to set storage limits for Memories, and we may change these limits from time to time in our sole discretion.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "Disney+ can raise the price of your subscription at any time.",
+   "what_it_means": "Disney+ can change how much you pay whenever they decide. They can increase the cost of your plan while you are a member.",
+   "what_you_can_do": "Keep an eye on your bank statements and billing emails, and cancel your subscription if the new price is too high."
+  },
+  {
+   "id": "F2",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "If we determine, in our sole discretion, that you have violated this Agreement, we may limit, suspend or terminate your access to the Disney+ Service and/or take any other action permitted by this Agreement.",
+   "start": 13667,
+   "end": 13874,
+   "page": 5,
+   "section": "UPDATED: September 3, 2026 > 2. SUBSCRIPTION TERMS",
+   "chunk_id": "disneyplus_terms::c0023",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to terminate or suspend access at its discretion.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause specifies a breach of contract ('violated this Agreement') as the ground for suspension or termination, rather than allowing termination for any or no reason.",
+   "precedents": [
+    {
+     "id": "E478",
+     "text": "Tinder may terminate your account at any time without notice if it believes that you have violated this Agreement.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E188",
+     "text": "If you have paid for a Premium Service, Grindr will give you at least 30 days’ notice of termination of Your access to the Grindr Services or any User Account unless Your profile content or Your conduct within the Grindr Services violates Our Terms of Service or You have otherwise breached this Agreement, in which case Grindr may suspend or terminate Your access to the Grindr Services or any User Account immediately.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Disney+ can block or close your account if they believe you broke their rules.",
+   "what_it_means": "If the company decides on its own that you violated their terms, they can freeze or cancel your account and stop you from watching.",
+   "what_you_can_do": "Review the main user rules to make sure you do not share your login details or misuse the service."
+  },
+  {
+   "id": "F3",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "e. Availability of Disney+ Content We reserve the right to add, remove, modify, organize or edit Disney+ Content on the Disney+ Service in our sole discretion, and we are under no obligation to disclose to you the reasons for doing so.",
+   "start": 21769,
+   "end": 22004,
+   "page": 7,
+   "section": "UPDATED: September 3, 2026 > 4. TERMS OF USE",
+   "chunk_id": "disneyplus_terms::c0037",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to remove or modify content at its sole discretion without explanation.",
+   "risk_level": "High",
+   "rule_id": "cr.high",
+   "rule_text": "Content can be removed at the provider's full discretion, or at any time for any or no reason, or without notice or a chance to retrieve it.",
+   "reason": "The provider reserves the right to add, remove, modify, or edit content in its 'sole discretion' and with 'no obligation to disclose... the reasons for doing so.'",
+   "precedents": [
+    {
+     "id": "E262",
+     "text": "We reserve the right to remove or modify User Content, or change the way it’s used in Pinterest, for any reason.",
+     "expert_level": "High",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E504",
+     "text": "TripAdvisor nevertheless reserves the right for any reason in its sole discretion to remove without notice any User Messages and/or Site Content.",
+     "expert_level": "High",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "Disney+ can remove or edit your favorite movies and shows at any time without telling you why.",
+   "what_it_means": "Disney+ controls its library completely. They can take down titles, change episodes, or delete content whenever they want without explaining the decision to you.",
+   "what_you_can_do": "Do not rely on titles staying forever. If you want permanent access to a specific movie, buy a physical or digital copy elsewhere."
+  },
+  {
+   "id": "F4",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We will do our best to notify you of any such changes, usage rules and restrictions, but you acknowledge that we may do so in our sole discretion at any time without notice.",
+   "start": 23552,
+   "end": 23725,
+   "page": 7,
+   "section": "UPDATED: September 3, 2026 > 4. TERMS OF USE",
+   "chunk_id": "disneyplus_terms::c0040",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the provider to remove features, functionality, and supported platforms at any time without notice.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause allows the provider to unilaterally alter features, functionality, and restrictions in its 'sole discretion at any time without notice.'",
+   "precedents": [
+    {
+     "id": "E177",
+     "text": "Any promotional program may be terminated or modified by Grindr at any time in Our sole discretion.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E417",
+     "text": "Occasionally we may, in our discretion, make changes to the Agreements.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "The platform can change rules, features, or limits on your account at any time without warning you first.",
+   "what_it_means": "Disney+ will try to let you know about updates, but they reserve the right to alter features or usage rules suddenly without sending any notice.",
+   "what_you_can_do": "Check the app settings and help center occasionally to stay informed about any new feature limits or rule updates."
+  },
+  {
+   "id": "F5",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "g. Disney+ Suspension and Termination You agree that we will not be liable to you or any third party for any modification, restriction, suspension or termination of the Disney+ Service, your Service Level or Disney+ Content.",
+   "start": 23727,
+   "end": 23951,
+   "page": 8,
+   "section": "UPDATED: September 3, 2026 > 4. TERMS OF USE",
+   "chunk_id": "disneyplus_terms::c0040",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disclaims liability for modifying, restricting, suspending, or terminating the service or content.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause disclaims liability to the user or third parties for broad causes, specifically any 'modification, restriction, suspension or termination' of the service or content.",
+   "precedents": [
+    {
+     "id": "E98",
+     "text": "You agree that we shall not be liable to you or to any third party for any modification, suspension or discontinuance of any part of the Service.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E185",
+     "text": "You agree that any termination of Your access to the Grindr Services or any User Account You may have or portion thereof may be effected without prior notice (except as provided in Section 11.4 below), and You agree that Grindr will not be liable to You or any third party for any such termination and refunds will only be given where expressly provided in this Agreement (including Section 11.5 below).",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You cannot get money or compensation back if Disney+ pauses, changes, or shuts down the service or content.",
+   "what_it_means": "You agree that Disney+ does not owe you any money if they change features, remove content, or shut down your account or the service.",
+   "what_you_can_do": "If the service stops meeting your needs after a change, cancel your subscription so you are not charged again."
+  },
+  {
+   "id": "F6",
+   "category": "pinc",
+   "category_name": "Privacy included",
+   "quote": "a. For more information about our collection, use and sharing of your information, please refer to our Privacy Policy and Supplemental Privacy Policy for Malaysia, which are available at www.disneyplus.com/legal/privacy-policy and https://privacy.thewaltdisneycompany.com/ms/dasar-privasi-kami/dasar-privasi-tam bahan-untuk-malaysia/ respectively, and are incorporated herein by this reference.",
+   "start": 26130,
+   "end": 26524,
+   "page": 8,
+   "section": "UPDATED: September 3, 2026 > 5. USE AND SHARING OF CERTAIN INFORMATION",
+   "chunk_id": "disneyplus_terms::c0046",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Incorporates the privacy policies directly into the terms.",
+   "risk_level": "Medium",
+   "rule_id": "pinc.medium",
+   "rule_text": "Accepting the terms also counts as accepting the privacy policy.",
+   "reason": "The clause provides that the Privacy Policy is 'incorporated herein by this reference,' meaning acceptance of the agreement constitutes acceptance of the privacy policy.",
+   "precedents": [
+    {
+     "id": "E61",
+     "text": "Your use of EA Services is subject to EA's Privacy and Cookie Policy at privacy.ea.com, which is incorporated by reference into this Agreement.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "By agreeing to these terms, you automatically agree to how Disney+ collects and shares your personal data.",
+   "what_it_means": "The company's privacy rules are bundled directly into this agreement. Agreeing to use Disney+ means you also accept their data collection practices.",
+   "what_you_can_do": "Read the Disney+ Privacy Policy and check your account privacy settings to limit data sharing where possible."
+  },
+  {
+   "id": "F7",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "a. You agree that Disney+ may, in its sole discretion and without notice or liability to you, restrict, suspend or terminate your access to some or all of the Disney+ Services and to any Disney+ Content if Disney+ believes that you are using or have used the Disney+ Services in violation of the Disney+ Customer Agreement or applicable laws or regulations or in any manner other than for its intended purpose and in accordance with all other applicable guidelines and requirements.",
+   "start": 26864,
+   "end": 27346,
+   "page": 8,
+   "section": "UPDATED: September 3, 2026 > 6. SUSPENSION AND TERMINATION",
+   "chunk_id": "disneyplus_terms::c0047",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for suspending or terminating the user's access.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for restricting, suspending, or terminating user access, limiting liability for service interruptions.",
+   "precedents": [
+    {
+     "id": "E522",
+     "text": "TripAdvisor may also impose limits on certain features and services or restrict your access to all or parts of the Website or any other TripAdvisor web site without notice or liability for technical or security reasons, to prevent against unauthorised access, loss of, or destruction of data or where we consider in our sole discretion that you are in breach of any provision of these Terms and Conditions or of any law or regulation and where it decides to discontinue providing a service.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "You cannot hold Disney+ responsible if they cut off your access because they think you broke a rule.",
+   "what_it_means": "If Disney+ suspends or shuts down your account for breaking the rules, you agree that you cannot demand compensation or hold them legally responsible.",
+   "what_you_can_do": "Follow the community guidelines and reach out to customer support if your account is suspended by mistake."
+  },
+  {
+   "id": "F8",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "a. You agree that Disney+ may, in its sole discretion and without notice or liability to you, restrict, suspend or terminate your access to some or all of the Disney+ Services and to any Disney+ Content if Disney+ believes that you are using or have used the Disney+ Services in violation of the Disney+ Customer Agreement or applicable laws or regulations or in any manner other than for its intended purpose and in accordance with all other applicable guidelines and requirements.",
+   "start": 26864,
+   "end": 27346,
+   "page": 8,
+   "section": "UPDATED: September 3, 2026 > 6. SUSPENSION AND TERMINATION",
+   "chunk_id": "disneyplus_terms::c0047",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Permits the provider to terminate or suspend access to services and content at its discretion.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The clause provides that Disney may terminate or suspend access in its sole discretion 'without notice', which permits ending service without prior notification.",
+   "precedents": [
+    {
+     "id": "E183",
+     "text": "Grindr may suspend or terminate any User Account You have with the Grindr Services or Your access to or use of the Grindr Services or any portion thereof, if Grindr believes that Your profile content or Your conduct within the Grindr Services violates Our Terms of Service or you have otherwise breached this Agreement, or for any other reason, in its sole discretion, subject to Sections 11.4 and 11.5 below.",
+     "expert_level": "High",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Disney+ can cut off your account immediately without any warning if they suspect you broke their rules.",
+   "what_it_means": "The company does not have to warn you or give you a chance to explain. If they believe you violated the terms, your access stops instantly.",
+   "what_you_can_do": "Use your account according to the rules and contact customer support immediately if you lose access without explanation."
+  },
+  {
+   "id": "F9",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "b. To the extent permitted by law, you agree that we will not be liable to you or any third party for any restriction, suspension or termination of your Disney+ subscription or your access to your Disney+ account or Disney+ Content.",
+   "start": 28185,
+   "end": 28417,
+   "page": 9,
+   "section": "UPDATED: September 3, 2026 > 6. SUSPENSION AND TERMINATION",
+   "chunk_id": "disneyplus_terms::c0049",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disclaims liability for restricting, suspending, or terminating accounts or access to content.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for restriction, suspension, or termination of the subscription or content 'to the extent permitted by law.'",
+   "precedents": [
+    {
+     "id": "E296",
+     "text": "YOU AGREE THAT TO THE MAXIMUM EXTENT PERMITTED BY LAW, QUORA ENTITIES WILL NOT BE LIABLE TO YOU UNDER ANY THEORY OF LIABILITY.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    },
+    {
+     "id": "E98",
+     "text": "You agree that we shall not be liable to you or to any third party for any modification, suspension or discontinuance of any part of the Service.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E135",
+     "text": "IF ANY OF THE ABOVE PROVISIONS ARE VOID UNDER APPLICABLE LAW, GARMIN'S LIABILITY SHALL BE LIMITED TO THE FULL EXTENT PERMITTED BY LAW.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "You cannot ask Disney+ for money or damages if they restrict, pause, or cancel your account.",
+   "what_it_means": "As far as the law allows, Disney+ will not pay you or anyone else for any losses if your subscription or access is stopped.",
+   "what_you_can_do": "Keep records of your payment receipts and cancel your plan if you are unhappy with service interruptions."
+  },
+  {
+   "id": "F10",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "j. To the extent not prohibited by applicable law, in no event will the Disney+ Parties be liable for any personal injury, or any indirect, special, incidental or consequential damages of any kind, including lost profits and property damage, even if we have been advised of the possibility of such damages, arising out of the use of, or inability to use, Disney+ Content or the Disney+ Services, regardless of the cause.",
+   "start": 36594,
+   "end": 37014,
+   "page": 11,
+   "section": "UPDATED: September 3, 2026 > 7. ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0063",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for personal injury, lost profits, property damage, and consequential damages.",
+   "risk_level": "High",
+   "rule_id": "ltd.high",
+   "rule_text": "Liability is excluded or limited even for physical injury, intentional damage or gross negligence.",
+   "reason": "The clause explicitly excludes liability for 'any personal injury,' limiting liability for physical injury to the extent not prohibited by law.",
+   "precedents": [
+    {
+     "id": "E254",
+     "text": "EXCEPT AS REQUIRED BY LAW, MOZILLA AND THE INDEMNIFIED PARTIES WILL NOT BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES ARISING OUT OF OR IN ANY WAY RELATING TO THESE TERMS OR THE USE OF OR INABILITY TO USE THE COMMUNICATIONS, INCLUDING WITHOUT LIMITATION DIRECT AND INDIRECT DAMAGES FOR LOSS OF GOODWILL, WORK STOPPAGE, LOST PROFITS, LOSS OF DATA, AND COMPUTER FAILURE OR MALFUNCTION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES AND REGARDLESS OF THE THEORY (CONTRACT, TORT, OR OTHERWISE) UPON WHICH SUCH CLAIM IS BASED.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E345",
+     "text": "(a) any indirect, special, incidental or consequential damages; or",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E142",
+     "text": "IN NO EVENT WILL GARMIN OR ANY THIRD PARTIES MENTIONED AT THE GARMIN SITES BE LIABLE FOR ANY DAMAGES WHATSOEVER (INCLUDING, BUT NOT LIMITED TO, INCIDENTAL, EXEMPLARY, AND CONSEQUENTIAL DAMAGES, LOST PROFITS, OR DAMAGES RESULTING FROM LOST DATA OR BUSINESS INTERRUPTION) RESULTING FROM THE USE OR INABILITY TO USE THE GARMIN SITES AND THE CONTENT, WHETHER BASED ON WARRANTY, CONTRACT, TORT, OR ANY OTHER LEGAL THEORY, AND WHETHER OR NOT GARMIN IS ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "Disney+ claims they are not responsible if you get hurt or suffer financial losses from using their service.",
+   "what_it_means": "Unless the law forbids it, Disney+ will not pay you for any physical injuries, broken property, or lost money caused by using their service.",
+   "what_you_can_do": "Be aware that the company denies responsibility for physical harm, and seek advice from a student legal clinic if harmed."
+  },
+  {
+   "id": "F11",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We will also not be liable for any delay or failure in performance resulting from causes beyond our reasonable control.",
+   "start": 37015,
+   "end": 37134,
+   "page": 11,
+   "section": "UPDATED: September 3, 2026 > 7. ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0063",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Excludes liability for delays or performance failures caused by events outside reasonable control.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for failures or delays resulting from causes beyond reasonable control.",
+   "precedents": [
+    {
+     "id": "E447",
+     "text": "Terravision is not liable for circumstances beyond their reasonable control.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E440",
+     "text": "Terravision is not liable for circumstances beyond its reasonable control such as heavy traffic or traffic accidents.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E453",
+     "text": "In the event of any failure by the Company to fulfil its obligations due to a circumstance beyond its reasonable control, the passenger shall be entitled to a refund of their ticket price but the Company shall have no additional liability beyond this.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    }
+   ],
+   "plain_warning": "Disney+ is not responsible if outages or delays happen due to events outside their control.",
+   "what_it_means": "If natural disasters, major internet blackouts, or other unpredictable events stop the service from working, Disney+ does not have to pay for the downtime.",
+   "what_you_can_do": "Check the Disney+ help page or status accounts during outages to see if the issue is already known."
+  },
+  {
+   "id": "F12",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "In no event will our total liability to you for all damages, losses and causes of action exceed the subscription fees you paid.",
+   "start": 37135,
+   "end": 37262,
+   "page": 11,
+   "section": "UPDATED: September 3, 2026 > 7. ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0063",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Caps total monetary liability to the subscription fees paid by the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause caps total liability for all damages, losses, and causes of action to the subscription fees paid by the user.",
+   "precedents": [
+    {
+     "id": "E200",
+     "text": "IN NO EVENT SHALL GRINDR’S (OR ITS AFFILIATES’, CONTRACTORS’, EMPLOYEES’, AGENTS’, SUPPLIERS’, OR THIRD-PARTY LICENSORS’ OR SUPPLIERS’) TOTAL LIABILITY TO YOU FOR ALL DAMAGES, LOSSES, AND CAUSES OF ACTION ARISING OUT OF OR RELATING TO THIS AGREEMENT OR YOUR USE OF THE GRINDR SERVICES (WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), WARRANTY, OR OTHERWISE) EXCEED THE AMOUNTS PAID BY YOU FOR ACCESSING THE GRINDR SERVICES DURING THE TWELVE (12) MONTHS IMMEDIATELY PRECEDING THE DATE OF YOUR CLAIM OR FIFTY DOLLARS, WHICHEVER IS GREATER.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E298",
+     "text": "WITHOUT LIMITING THE FOREGOING, QUORA’S MAXIMUM AGGREGATE LIABILITY TO YOU FOR LOSSES OR DAMAGES THAT YOU SUFFER IN CONNECTION WITH THE QUORA PLATFORM OR THIS AGREEMENT IS LIMITED TO THE AMOUNT PAID TO QUORA IN CONNECTION WITH THE QUORA PLATFORM IN THE TWELVE (12) MONTHS PRIOR TO THE ACTION GIVING RISE TO LIABILITY.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    },
+    {
+     "id": "E356",
+     "text": "12.6 Subject to paragraphs 12.3 - 12.5 above, Skype’s total liability to you under or in connection with these Terms (whether in contract, tort (including negligence) or any other theory of liability)) SHALL NOT EXCEED IN AGGREGATE THE AMOUNT PAID BY YOU FOR THE PRODUCTS IN THE 12 MONTH PERIOD IMMEDIATELY PRIOR TO THE DATE OF THE EVENT GIVING RISE TO THE RELEVANT CLAIM, SUBJECT TO A MAXIMUM OF FIVE THOUSAND EUROS IN ALL CASES.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "If Disney+ causes you damage or loss, the most money you can ever get back is what you paid them.",
+   "what_it_means": "Disney+ puts a strict cap on payouts. Even if they make a serious error that harms you, they will only pay back your subscription fees.",
+   "what_you_can_do": "Save your billing statements so you have proof of the exact amount you paid if you ever need a refund."
+  },
+  {
+   "id": "F13",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "The limitations of liability in this section apply under any legal theory (tort, contract, breach of warranty, strict liability or otherwise) even if the Disney+ Parties have been advised of the possibility of such damages.",
+   "start": 37263,
+   "end": 37486,
+   "page": 11,
+   "section": "UPDATED: September 3, 2026 > 7. ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0064",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Applies liability limitations across all legal causes of action and theories.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause applies broad limitations of liability across any legal theory even if warned of the possibility of damages.",
+   "precedents": [
+    {
+     "id": "E241",
+     "text": "The limitations of liability in this Section 4 are part of the basis of the bargain between you and LinkedIn and shall apply to all claims of liability (e.g., warranty, tort, negligence, contract and law) even if LinkedIn or its affiliates has been told of the possibility of any such damage, and even if these remedies fail their essential purpose.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E38",
+     "text": "THESE EXCLUSIONS OR LIMITATIONS WILL APPLY REGARDLESS OF WHETHER OR NOT DROPBOX OR ANY OF ITS AFFILIATES HAS BEEN WARNED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "Disney+ protects itself from paying you damages under any type of legal claim, even if they knew about the problem.",
+   "what_it_means": "The company limits what it owes you under every kind of legal argument. Even if they knew their actions could cause harm, their protections still stand.",
+   "what_you_can_do": "Save copies of all communications and terms in case you need to dispute an unfair charge or severe service problem."
+  },
+  {
+   "id": "F14",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "If the dispute is not resolved through the customer support process within sixty (60) days from the date the dispute is referred to customer support, then either you or Disney may submit the dispute to the Singapore International Arbitration Centre (\"SIAC\") for final resolution by arbitration held in Singapore in the English language in accordance with the SIAC arbitration rules in effect on the date of the arbitration, which rules are deemed to be incorporated by reference in this Section.",
+   "start": 37628,
+   "end": 38123,
+   "page": 11,
+   "section": "UPDATED: September 3, 2026 > 7. ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0065",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Submits unresolved disputes to binding arbitration under SIAC rules in Singapore.",
+   "risk_level": "High",
+   "rule_id": "a.high",
+   "rule_text": "Arbitration takes place away from the user's home country or state, or the arbitrator decides by discretion rather than by law.",
+   "reason": "The clause mandates that disputes be submitted to the Singapore International Arbitration Centre for arbitration held in Singapore, requiring proceedings to take place away from the home country of international users.",
+   "precedents": [
+    {
+     "id": "E83",
+     "text": "If you and EA cannot resolve a Dispute informally, you or EA may elect to have the Dispute finally and exclusively resolved by binding arbitration.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E204",
+     "text": "Any Covered Dispute Matter must be asserted individually in binding arbitration administered by the American Arbitration Association (“AAA”) in accordance with its Consumer Arbitration Rules (including utilizing desk, phone or video conference proceedings where appropriate and permitted to mitigate costs of travel).",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E496",
+     "text": "The exclusive means of resolving any dispute or claim arising out of or relating to this Agreement (including any alleged breach thereof) or the Service shall be BINDING ARBITRATION administered by JAMS under the JAMS Streamlined Arbitration Rules & Procedures, except as modified by our Arbitration Procedures.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "If you have a serious dispute with Disney, you must handle it through private arbitration in Singapore instead of your local court.",
+   "what_it_means": "If customer service cannot fix your problem within 60 days, any formal dispute must go to private arbitration in Singapore under Singapore rules. This takes away your right to go to a local court near where you live.",
+   "what_you_can_do": "Keep written records of all your chats and emails with customer support in case you need to resolve an issue early."
+  },
+  {
+   "id": "F15",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "You waive any defense of inconvenient venue or inconvenient forum with respect to any action brought in Singapore.",
+   "start": 38451,
+   "end": 38565,
+   "page": 12,
+   "section": "UPDATED: September 3, 2026 > 7. ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0066",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Waives any right to object to venue or forum for legal actions in Singapore.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "By stating that users 'waive any defense of inconvenient venue or inconvenient forum with respect to any action brought in Singapore', the clause forces court litigation to take place in Singapore away from where foreign users reside.",
+   "precedents": [
+    {
+     "id": "E300",
+     "text": "Unless submitted to arbitration as set forth in the following paragraph, all claims, legal proceedings or litigation arising in connection with your use of the Quora Platform will be brought solely in Santa Clara County, California, and you consent to the jurisdiction of and venue in such courts and waive any objection as to inconvenient forum.",
+     "expert_level": "High",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "You give up the right to argue that a court case in Singapore is too far away or unfair for you.",
+   "what_it_means": "If Disney takes legal action against you in Singapore, you cannot argue that the location is inconvenient or too far from home. You agree to let Singapore courts handle the matter.",
+   "what_you_can_do": "Make sure you understand that signing up binds you to legal processes located in Singapore, even if you live far away."
+  },
+  {
+   "id": "F16",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "l. Choice of Law. This Agreement shall be governed by and construed in accordance with the laws of Singapore, without giving effect to any principles of conflicts of law.",
+   "start": 38567,
+   "end": 38737,
+   "page": 12,
+   "section": "UPDATED: September 3, 2026 > 7. ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0066",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Specifies that the agreement is governed exclusively by Singapore law.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The agreement specifies that it is 'governed by and construed in accordance with the laws of Singapore', applying foreign law to users residing outside Singapore.",
+   "precedents": [
+    {
+     "id": "E21",
+     "text": "These terms and conditions and the provision of our services shall be governed by and construed in accordance with Dutch law.",
+     "expert_level": "Medium",
+     "company": "Booking"
+    },
+    {
+     "id": "E47",
+     "text": "These Terms will be governed by California law except for its conflicts of laws principles.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E278",
+     "text": "These Terms shall be governed by the laws of the State of California, without respect to its conflict of laws principles.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "The rules governing your account follow Singapore law rather than the laws of your home country.",
+   "what_it_means": "This agreement is interpreted using the laws of Singapore. If there is a disagreement about the contract, Singapore law applies even if you live elsewhere.",
+   "what_you_can_do": "Save a copy of the terms and know that local consumer protections might not apply under this contract."
+  },
+  {
+   "id": "F17",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "You agree to the Disney+ Subscriber Agreement, including any agreements or policies incorporated herein by reference, by clicking “Agree & Continue” or other industry standard mechanism during the Disney+ registration process and ratify your agreement when you use any aspect of the Disney+ Service.",
+   "start": 41760,
+   "end": 42059,
+   "page": 13,
+   "section": "UPDATED: September 3, 2026 > 7. ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0071",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Binds the user to the agreement through use of the service.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The clause states that users 'ratify your agreement when you use any aspect of the Disney+ Service', making usage of the service equivalent to accepting the agreement.",
+   "precedents": [
+    {
+     "id": "E89",
+     "text": "In exchange for being enabled to use the Service, you agree to abide by these Terms.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E472",
+     "text": "By creating a Tinder account, whether through a mobile device, mobile application or computer (collectively, the “Service”) you agree to be bound by (i) these Terms of Use, (ii) our Privacy Policy, Cookie Policy, Arbitration Procedures (if applicable to you) and Safety Tips, each of which is incorporated by reference into this Agreement, and (iii) any terms disclosed and agreed to by you if you purchase additional features, products or services we offer on the Service (collectively, this \"Agreement\").",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E475",
+     "text": "If you continue to use the Service after the changes become effective, then you agree to the revised Agreement.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Just by using the service, you automatically agree to follow all of Disney's rules and policies.",
+   "what_it_means": "You accept this agreement either when you click 'Agree & Continue' or simply by using any part of Disney+. Every time you use the app, you reaffirm that you agree to all their terms.",
+   "what_you_can_do": "Read the main terms before using the app, and cancel your account if you do not agree with them."
+  },
+  {
+   "id": "F18",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We may amend any term of this Agreement or any term that relates to your Disney+ Service subscription unilaterally and without further consideration to you.",
+   "start": 42136,
+   "end": 42292,
+   "page": 13,
+   "section": "UPDATED: September 3, 2026 > 7. ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0072",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Allows the company to unilaterally change the terms of the agreement.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The provider states that it may amend any term of the agreement or subscription 'unilaterally and without further consideration to you', allowing unilateral modification of terms.",
+   "precedents": [
+    {
+     "id": "E332",
+     "text": "Skype reserves the right to remove or amend the available payment methods at its sole discretion.",
+     "expert_level": "High",
+     "company": "Skype"
+    },
+    {
+     "id": "E366",
+     "text": "(b) Skype reserves the right to withdraw or change the subscriptions at any time.",
+     "expert_level": "High",
+     "company": "Skype"
+    },
+    {
+     "id": "E473",
+     "text": "We may make changes to this Agreement and to the Service from time to time.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Disney can change the terms of your contract at any time on its own.",
+   "what_it_means": "Disney has the right to update or change any rule in your subscriber agreement whenever it wants, without needing to offer you anything extra.",
+   "what_you_can_do": "Check the terms page periodically and watch for emails about updates to see if new rules affect you."
+  },
+  {
+   "id": "F19",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We reserve the right to change our pricing.",
+   "start": 47635,
+   "end": 47678,
+   "page": 14,
+   "section": "SUBSCRIPTION TERMS",
+   "chunk_id": "disneyplus_terms::c0080",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider reserves the right to unilaterally alter subscription prices.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause explicitly states 'We reserve the right to change our pricing', permitting the provider to unilaterally alter service prices.",
+   "precedents": [
+    {
+     "id": "E173",
+     "text": "We reserve the right at any time to charge fees for access to all or portions of the Grindr Services and change any such pricing at any time provided that any changes will not affect the fees for any Premium Services that You have already paid for.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E444",
+     "text": "The company reserves the right to change them, informing users of the reasons for change as well as any alternative schedules.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    }
+   ],
+   "plain_warning": "Disney can raise the price of your subscription at its own choice.",
+   "what_it_means": "Disney reserves the right to increase subscription fees. You may have to pay more in the future to keep watching.",
+   "what_you_can_do": "Check your monthly bank statements and subscription emails so you can cancel before a price hike takes effect."
+  },
+  {
+   "id": "F20",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "If we determine, in our sole discretion, that you have violated this Agreement, we may limit, suspend or terminate your access to the Disney+ Service and/or take any other steps as permitted by this Agreement.",
+   "start": 54668,
+   "end": 54877,
+   "page": 16,
+   "section": "SUBSCRIPTION TERMS",
+   "chunk_id": "disneyplus_terms::c0092",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can suspend or terminate user access at its sole discretion for agreement violations.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The contract specifies a particular reason for suspension or termination ('violated this Agreement'), determined in the provider's 'sole discretion'.",
+   "precedents": [
+    {
+     "id": "E188",
+     "text": "If you have paid for a Premium Service, Grindr will give you at least 30 days’ notice of termination of Your access to the Grindr Services or any User Account unless Your profile content or Your conduct within the Grindr Services violates Our Terms of Service or You have otherwise breached this Agreement, in which case Grindr may suspend or terminate Your access to the Grindr Services or any User Account immediately.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E478",
+     "text": "Tinder may terminate your account at any time without notice if it believes that you have violated this Agreement.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Disney can ban or shut down your account if it believes you broke any rules.",
+   "what_it_means": "If Disney decides on its own that you violated this agreement, it can limit, pause, or permanently delete your account without asking you first.",
+   "what_you_can_do": "Avoid sharing accounts improperly and follow Disney's rules to keep your subscription in good standing."
+  },
+  {
+   "id": "F21",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "The number of temporary downloads available for Compatible Devices and the length of time that certain temporary downloads remain available to you for offline viewing, may be subject to limitations by Service Tier, and such limitations may change from time to time at our discretion.",
+   "start": 62323,
+   "end": 62606,
+   "page": 19,
+   "section": "USAGE TERMS",
+   "chunk_id": "disneyplus_terms::c0105",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can change download limitations and offline viewing times at its discretion.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause provides that limitations on temporary downloads 'may change from time to time at our discretion', granting the provider unilateral authority to alter service features.",
+   "precedents": [
+    {
+     "id": "E313",
+     "text": "Skype may need to change or withdraw the number allocated to you from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E377",
+     "text": "We may amend these Terms at any time at our discretion.",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    },
+    {
+     "id": "E473",
+     "text": "We may make changes to this Agreement and to the Service from time to time.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Disney can change how many shows you can download and how long you can keep them offline.",
+   "what_it_means": "Disney can alter download limits whenever it chooses. The number of titles you can save offline and the time they remain available can change without your input.",
+   "what_you_can_do": "Watch downloaded shows promptly rather than saving them long-term, and check your app settings for current download limits."
+  },
+  {
+   "id": "F22",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We reserve the right to add, remove, modify, curate, or edit the Disney+ Content on the Disney+ Service at our discretion, and we are not obliged to disclose our reason to you for doing so.",
+   "start": 62794,
+   "end": 62983,
+   "page": 19,
+   "section": "USAGE TERMS",
+   "chunk_id": "disneyplus_terms::c0105",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can unilaterally modify, add, or remove content on the service without giving reasons.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The provider reserves the right to 'add, remove, modify, curate, or edit the Disney+ Content... at our discretion' without obligation to disclose reasons, allowing unilateral changes to the service.",
+   "precedents": [
+    {
+     "id": "E171",
+     "text": "We reserve the right, at Our discretion, to modify, add, or discontinue the Grindr Services or any portion thereof, at any time, for any reason, and without liability to You except as provided in this Section 6.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E225",
+     "text": "We reserve the right to modify, at Our sole discretion, any of the provisions contemplated in this Agreement at any time and for any reason whatsoever, regardless of Your previous approval.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E262",
+     "text": "We reserve the right to remove or modify User Content, or change the way it’s used in Pinterest, for any reason.",
+     "expert_level": "High",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "Disney can remove or edit movies and shows at any time without telling you why.",
+   "what_it_means": "Disney can add, take away, or alter content on the platform whenever it wants. It does not have to give you any explanation when movies or shows disappear.",
+   "what_you_can_do": "Do not count on specific movies or shows staying on the platform forever; watch your favorite titles early."
+  },
+  {
+   "id": "F23",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Disney+ will take reasonable efforts to provide you with as much prior notice as possible; however, Disney+ shall have no liability to you in such events.",
+   "start": 64298,
+   "end": 64452,
+   "page": 19,
+   "section": "USAGE TERMS",
+   "chunk_id": "disneyplus_terms::c0108",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes liability for service or content unavailability.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The provision states that 'Disney+ shall have no liability to you in such events', excluding liability for service interruptions such as maintenance, outages, and force majeure events.",
+   "precedents": [
+    {
+     "id": "E179",
+     "text": "Grindr shall have no liability to You or any third party in the event that Grindr exercises any such rights.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E454",
+     "text": "Provided that the Company does so within a reasonable time, it shall have no other liability as a result of any delay in performing its obligations.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E488",
+     "text": "Tinder shall have no liability to you or any third party in the event that Tinder exercises any such rights.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Disney will not compensate you if the service stops working or goes offline.",
+   "what_it_means": "Disney will try to warn you ahead of time about interruptions, but it is not responsible or legally liable if the service goes down due to outages or maintenance.",
+   "what_you_can_do": "Contact customer support if outages last a long time to ask whether you qualify for a courtesy credit."
+  },
+  {
+   "id": "F24",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We will do our best to let you know of any of these changes, usage rules and restrictions, but you acknowledge that we may do so in our sole discretion at any time without notice.",
+   "start": 64592,
+   "end": 64771,
+   "page": 19,
+   "section": "USAGE TERMS",
+   "chunk_id": "disneyplus_terms::c0108",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider may modify service features, devices, or platforms at its sole discretion without notice.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause allows the provider to change features, usage rules, and restrictions 'in our sole discretion at any time without notice', reserving the right to make unilateral changes.",
+   "precedents": [
+    {
+     "id": "E177",
+     "text": "Any promotional program may be terminated or modified by Grindr at any time in Our sole discretion.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E397",
+     "text": "We reserve the right to set storage limits for Memories, and we may change these limits from time to time in our sole discretion.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E417",
+     "text": "Occasionally we may, in our discretion, make changes to the Agreements.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "Disney can change its features and rules at any time without giving you any advance notice.",
+   "what_it_means": "Although Disney aims to tell you about changes, it legally reserves the right to change service features, usage limits, and rules instantly without letting you know first.",
+   "what_you_can_do": "Check the app settings and Disney's help center from time to time to notice new restrictions or feature removals."
+  },
+  {
+   "id": "F25",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You agree that we will not be liable to you or any third party for any modification, restriction, suspension or discontinuance of the Disney+ Service, your Service Tier or Disney+ Content.",
+   "start": 64819,
+   "end": 65007,
+   "page": 19,
+   "section": "USAGE TERMS",
+   "chunk_id": "disneyplus_terms::c0109",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes liability for modifying, suspending, or discontinuing the service or content.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The user agrees that the provider 'will not be liable to you or any third party for any modification, restriction, suspension or discontinuance' of the service, tier, or content, excluding liability for broad service alterations.",
+   "precedents": [
+    {
+     "id": "E98",
+     "text": "You agree that we shall not be liable to you or to any third party for any modification, suspension or discontinuance of any part of the Service.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "You cannot hold Disney responsible if it changes, pauses, or cancels parts of the service.",
+   "what_it_means": "Disney is not legally liable to you if it changes your subscription plan, removes content, or shuts down parts of the service entirely.",
+   "what_you_can_do": "If Disney removes features or content you paid for, you can cancel your subscription and look for other services."
+  },
+  {
+   "id": "F26",
+   "category": "pinc",
+   "category_name": "Privacy included",
+   "quote": "For more information about our collection, use and sharing of your information please refer to our Privacy Policy and Supplemental Privacy Policy for Malaysia, which can be found at www.disneyplus.com/legal/privacy-policy and https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/supplementalprivacy-policy-for-malaysia/ respectively, are incorporated herein by this reference.",
+   "start": 67203,
+   "end": 67593,
+   "page": 20,
+   "section": "USE AND SHARING OF CERTAIN INFORMATION",
+   "chunk_id": "disneyplus_terms::c0114",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider incorporates the privacy policy into the terms of the agreement.",
+   "risk_level": "Medium",
+   "rule_id": "pinc.medium",
+   "rule_text": "Accepting the terms also counts as accepting the privacy policy.",
+   "reason": "The clause provides that the Privacy Policy and Supplemental Privacy Policy 'are incorporated herein by this reference', meaning that agreeing to the terms automatically incorporates acceptance of the privacy policies.",
+   "precedents": [
+    {
+     "id": "E61",
+     "text": "Your use of EA Services is subject to EA's Privacy and Cookie Policy at privacy.ea.com, which is incorporated by reference into this Agreement.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E170",
+     "text": "You consent to the collection, retention, use, and sharing of this information as set forth in Our Privacy Policy.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E286",
+     "text": "When you use the Quora platform, you also agree to our Terms of Service, acknowledge our Privacy Policy, and agree to follow our Acceptable Use Policy, Copyright Policy, and Trademark Policy.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "Accepting this contract also means you automatically agree to Disney's data privacy policies.",
+   "what_it_means": "Disney includes its separate privacy policies into this agreement. By accepting these terms, you also agree to how Disney collects, uses, and shares your personal information.",
+   "what_you_can_do": "Read Disney's privacy policy online to understand how your data is tracked and adjust your account privacy settings."
+  },
+  {
+   "id": "F27",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You agree that Disney+ may, in its sole discretion and without notice or liability to you, restrict, suspend or terminate your access to part or all of the Disney+ Service and to any Disney+ Content if Disney+ believes you are using or have used the Disney+ Service in violation of the Disney+ Subscriber Agreement or applicable law or regulations or in any manner other than for their intended purpose and in accordance with all other guidelines and requirements applicable thereto.",
+   "start": 67943,
+   "end": 68426,
+   "page": 20,
+   "section": "SUSPENSION AND TERMINATION",
+   "chunk_id": "disneyplus_terms::c0115",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider disclaims any liability for restricting, suspending, or terminating user access.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Disney+ excludes liability to the user for restricting, suspending, or terminating service access, which broadly limits liability for service interruptions.",
+   "precedents": [
+    {
+     "id": "E430",
+     "text": "If you or Spotify terminate the Agreements, or if Spotify suspends your access to the Spotify Service, you agree that Spotify shall have no liability or responsibility to you and Spotify will not refund any amounts that you have already paid, to the fullest extent permitted under applicable law.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E522",
+     "text": "TripAdvisor may also impose limits on certain features and services or restrict your access to all or parts of the Website or any other TripAdvisor web site without notice or liability for technical or security reasons, to prevent against unauthorised access, loss of, or destruction of data or where we consider in our sole discretion that you are in breach of any provision of these Terms and Conditions or of any law or regulation and where it decides to discontinue providing a service.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "Disney+ can cut off your service without paying you back or facing any legal trouble.",
+   "what_it_means": "If Disney+ thinks you broke the rules or used the app incorrectly, they can freeze or cancel your account immediately. They state they do not owe you any money or explanations for stopping your access.",
+   "what_you_can_do": "Review the usage guidelines and keep your account details secure to avoid accidental rule breaking."
+  },
+  {
+   "id": "F28",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "You agree that Disney+ may, in its sole discretion and without notice or liability to you, restrict, suspend or terminate your access to part or all of the Disney+ Service and to any Disney+ Content if Disney+ believes you are using or have used the Disney+ Service in violation of the Disney+ Subscriber Agreement or applicable law or regulations or in any manner other than for their intended purpose and in accordance with all other guidelines and requirements applicable thereto.",
+   "start": 67943,
+   "end": 68426,
+   "page": 20,
+   "section": "SUSPENSION AND TERMINATION",
+   "chunk_id": "disneyplus_terms::c0115",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider may terminate or suspend access to the service at its sole discretion and without notice.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The clause states Disney+ may suspend or terminate access 'in its sole discretion and without notice' if it believes the agreement has been violated.",
+   "precedents": [
+    {
+     "id": "E183",
+     "text": "Grindr may suspend or terminate any User Account You have with the Grindr Services or Your access to or use of the Grindr Services or any portion thereof, if Grindr believes that Your profile content or Your conduct within the Grindr Services violates Our Terms of Service or you have otherwise breached this Agreement, or for any other reason, in its sole discretion, subject to Sections 11.4 and 11.5 below.",
+     "expert_level": "High",
+     "company": "Grindr"
+    },
+    {
+     "id": "E522",
+     "text": "TripAdvisor may also impose limits on certain features and services or restrict your access to all or parts of the Website or any other TripAdvisor web site without notice or liability for technical or security reasons, to prevent against unauthorised access, loss of, or destruction of data or where we consider in our sole discretion that you are in breach of any provision of these Terms and Conditions or of any law or regulation and where it decides to discontinue providing a service.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "Disney+ can cancel your account at any time without warning if they suspect you broke a rule.",
+   "what_it_means": "Disney+ can decide all on their own to stop your service immediately. They do not have to warn you first or prove you did anything wrong before shutting down your access to shows and movies.",
+   "what_you_can_do": "Make sure everyone sharing your household account follows the rules so your access is not cut off suddenly."
+  },
+  {
+   "id": "F29",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "We also reserve the right, after notice to you, to terminate any Disney+ account that remains inactive for one year (failure to log in to your Disney+ account will constitute inactivity for the purposes of this Agreement).",
+   "start": 69048,
+   "end": 69270,
+   "page": 20,
+   "section": "SUSPENSION AND TERMINATION",
+   "chunk_id": "disneyplus_terms::c0117",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can unilaterally terminate an account for inactivity.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause specifies a concrete reason for termination (inactivity for one year) and explicitly requires 'notice to you' before closing the account.",
+   "precedents": [
+    {
+     "id": "E342",
+     "text": "We reserve the right to cancel User Accounts that have been inactive for more than one (1) year.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E8",
+     "text": "Without notice to you, Booking.com also reserves the right to “unregister\" or otherwise disable an account that is inactive.",
+     "expert_level": "Medium",
+     "company": "Booking"
+    }
+   ],
+   "plain_warning": "If you do not log in for an entire year, Disney+ can delete your account after warning you.",
+   "what_it_means": "Disney+ has the right to close any account that sits unused for twelve months. However, they promise to notify you before they officially shut it down.",
+   "what_you_can_do": "Log into your Disney+ account at least once every few months to keep it active."
+  },
+  {
+   "id": "F30",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "To the fullest extent permitted by law, you agree that we will not be liable to you or to any third party for any such restriction, suspension or\n\ntermination of your Disney+ subscription or your access to your Disney+ account or Disney+ Content.",
+   "start": 69276,
+   "end": 69522,
+   "page": 20,
+   "section": "SUSPENSION AND TERMINATION",
+   "chunk_id": "disneyplus_terms::c0117",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes liability for restricting, suspending, or terminating user accounts or content access.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Liability for suspension, restriction, or termination of subscriptions or content access is excluded 'to the fullest extent permitted by law.'",
+   "precedents": [
+    {
+     "id": "E98",
+     "text": "You agree that we shall not be liable to you or to any third party for any modification, suspension or discontinuance of any part of the Service.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E135",
+     "text": "IF ANY OF THE ABOVE PROVISIONS ARE VOID UNDER APPLICABLE LAW, GARMIN'S LIABILITY SHALL BE LIMITED TO THE FULL EXTENT PERMITTED BY LAW.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E296",
+     "text": "YOU AGREE THAT TO THE MAXIMUM EXTENT PERMITTED BY LAW, QUORA ENTITIES WILL NOT BE LIABLE TO YOU UNDER ANY THEORY OF LIABILITY.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "You cannot sue or demand money from Disney+ if they block or cancel your account.",
+   "what_it_means": "As far as the law allows, Disney+ will not pay you any damages or refunds if they suspend your account, cancel your subscription, or stop you from watching their content.",
+   "what_you_can_do": "Contact customer support directly to resolve account problems before considering further action."
+  },
+  {
+   "id": "F31",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "Disney+ does not claim ownership over any ideas, suggestions or other materials submitted; however, as to such materials, you grant us a non-exclusive, sublicensable, irrevocable and royalty-free worldwide licence under all copyrights, trademarks, patents, trade secrets, privacy and publicity rights and other intellectual property rights, to use, reproduce, transmit, display, create derivative works, or otherwise exploit them for any purpose without limit as to time, manner and frequency of use, without further notice to you, with or without attribution, and without the requirement of permission from or payment to you or any other person or entity.",
+   "start": 75405,
+   "end": 76061,
+   "page": 22,
+   "section": "ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0127",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user grants the provider an irrevocable, worldwide, royalty-free licence to use and exploit submitted materials for any purpose.",
+   "risk_level": "High",
+   "rule_id": "content_license.high",
+   "rule_text": "Users grant a perpetual, irrevocable or sublicensable licence that survives deletion, or lets their content be used in ads without pay.",
+   "reason": "Users grant an 'irrevocable', 'worldwide licence' to exploit submitted materials for any purpose 'without limit as to time' and without compensation.",
+   "precedents": [],
+   "plain_warning": "Disney can use your ideas and suggestions forever without paying you, crediting you, or asking permission.",
+   "what_it_means": "If you send Disney+ any ideas or feedback, they get complete permission to turn them into products, shows, or marketing. They never have to pay you, give you credit, or let you take the idea back.",
+   "what_you_can_do": "Do not send Disney+ any creative ideas, pitches, or scripts you wish to own or sell."
+  },
+  {
+   "id": "F32",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "To the extent not prohibited by applicable law, in no event shall the Disney+ Parties be liable for any personal injury, or any indirect, special, incidental or consequential damages of any kind, including lost profits and property damage, even if we were advised of the possibility of such damages, that result from the use of, or inability to use the Disney+ Content or the Disney+ Service, however caused.",
+   "start": 77714,
+   "end": 78122,
+   "page": 23,
+   "section": "ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0131",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes liability for personal injury, lost profits, and consequential damages.",
+   "risk_level": "High",
+   "rule_id": "ltd.high",
+   "rule_text": "Liability is excluded or limited even for physical injury, intentional damage or gross negligence.",
+   "reason": "The clause explicitly excludes liability for 'personal injury' as well as property damage and indirect losses resulting from using the service.",
+   "precedents": [
+    {
+     "id": "E345",
+     "text": "(a) any indirect, special, incidental or consequential damages; or",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E254",
+     "text": "EXCEPT AS REQUIRED BY LAW, MOZILLA AND THE INDEMNIFIED PARTIES WILL NOT BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES ARISING OUT OF OR IN ANY WAY RELATING TO THESE TERMS OR THE USE OF OR INABILITY TO USE THE COMMUNICATIONS, INCLUDING WITHOUT LIMITATION DIRECT AND INDIRECT DAMAGES FOR LOSS OF GOODWILL, WORK STOPPAGE, LOST PROFITS, LOSS OF DATA, AND COMPUTER FAILURE OR MALFUNCTION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES AND REGARDLESS OF THE THEORY (CONTRACT, TORT, OR OTHERWISE) UPON WHICH SUCH CLAIM IS BASED.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E493",
+     "text": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL TINDER, ITS AFFILIATES, EMPLOYEES, LICENSORS OR SERVICE PROVIDERS BE LIABLE FOR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES, INCLUDING, WITHOUT LIMITATION, LOSS OF PROFITS, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM: (I) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE, (II) THE CONDUCT OR CONTENT OF OTHER MEMBERS OR THIRD PARTIES ON, THROUGH, OR FOLLOWING USE OF THE SERVICE; OR (III) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR CONTENT, EVEN IF TINDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "You cannot hold Disney+ responsible if you get hurt or lose property while using the service.",
+   "what_it_means": "Disney+ says they will not pay for any injuries, broken property, or lost money caused by using or failing to use their service, even if they knew something could go wrong.",
+   "what_you_can_do": "Report any technical faults or safety problems directly to Disney+ customer service right away."
+  },
+  {
+   "id": "F33",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Nor shall we be held liable for delay or failure in performance resulting from causes beyond our reasonable control.",
+   "start": 78123,
+   "end": 78239,
+   "page": 23,
+   "section": "ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0131",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider disclaims liability for delays or performance failures caused by events beyond its control.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Disney+ excludes liability for performance failures or delays resulting from causes beyond its reasonable control.",
+   "precedents": [
+    {
+     "id": "E440",
+     "text": "Terravision is not liable for circumstances beyond its reasonable control such as heavy traffic or traffic accidents.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E447",
+     "text": "Terravision is not liable for circumstances beyond their reasonable control.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E453",
+     "text": "In the event of any failure by the Company to fulfil its obligations due to a circumstance beyond its reasonable control, the passenger shall be entitled to a refund of their ticket price but the Company shall have no additional liability beyond this.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    }
+   ],
+   "plain_warning": "Disney+ is not responsible if outages happen because of events they cannot control.",
+   "what_it_means": "If the service crashes or delays happen due to unexpected outside events like severe weather or power cuts, Disney+ will not take the blame or owe you compensation.",
+   "what_you_can_do": "Check independent service-tracker websites during major outages to see if the problem is widespread."
+  },
+  {
+   "id": "F34",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "In no event shall our total liability to you for all damages, losses and causes of action exceed the subscription fee paid by you.",
+   "start": 78240,
+   "end": 78370,
+   "page": 23,
+   "section": "ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0131",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider caps its total liability to the amount paid by the user for subscription fees.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause caps total aggregate liability under all causes of action to the subscription fee paid by the user.",
+   "precedents": [
+    {
+     "id": "E200",
+     "text": "IN NO EVENT SHALL GRINDR’S (OR ITS AFFILIATES’, CONTRACTORS’, EMPLOYEES’, AGENTS’, SUPPLIERS’, OR THIRD-PARTY LICENSORS’ OR SUPPLIERS’) TOTAL LIABILITY TO YOU FOR ALL DAMAGES, LOSSES, AND CAUSES OF ACTION ARISING OUT OF OR RELATING TO THIS AGREEMENT OR YOUR USE OF THE GRINDR SERVICES (WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), WARRANTY, OR OTHERWISE) EXCEED THE AMOUNTS PAID BY YOU FOR ACCESSING THE GRINDR SERVICES DURING THE TWELVE (12) MONTHS IMMEDIATELY PRECEDING THE DATE OF YOUR CLAIM OR FIFTY DOLLARS, WHICHEVER IS GREATER.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E269",
+     "text": "IN NO EVENT SHALL PINTEREST'S AGGREGATE LIABILITY FOR ALL CLAIMS RELATING TO THE SERVICE EXCEED ONE HUNDRED U.S. DOLLARS (U.S. $100.00).",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E298",
+     "text": "WITHOUT LIMITING THE FOREGOING, QUORA’S MAXIMUM AGGREGATE LIABILITY TO YOU FOR LOSSES OR DAMAGES THAT YOU SUFFER IN CONNECTION WITH THE QUORA PLATFORM OR THIS AGREEMENT IS LIMITED TO THE AMOUNT PAID TO QUORA IN CONNECTION WITH THE QUORA PLATFORM IN THE TWELVE (12) MONTHS PRIOR TO THE ACTION GIVING RISE TO LIABILITY.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "The most money Disney+ will ever pay you for any problem is what you paid for your subscription.",
+   "what_it_means": "If Disney+ causes you harm, loss, or stress, they cap their payout. No matter how bad the problem is, they will only pay you up to the amount of your subscription fee.",
+   "what_you_can_do": "Keep copies of your payment receipts and bank statements to prove how much you paid."
+  },
+  {
+   "id": "F35",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "The liability limitations in this section apply under any legal theory (tort, contract, breach of warranty, strict liability or otherwise) even if the Disney+ Parties have been advised of the possibility of such damages.",
+   "start": 78371,
+   "end": 78591,
+   "page": 23,
+   "section": "ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0132",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider specifies that liability limitations apply under any legal theory.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The provision extends limitations of liability broadly across all causes of action and legal theories, including tort, contract, and strict liability.",
+   "precedents": [
+    {
+     "id": "E142",
+     "text": "IN NO EVENT WILL GARMIN OR ANY THIRD PARTIES MENTIONED AT THE GARMIN SITES BE LIABLE FOR ANY DAMAGES WHATSOEVER (INCLUDING, BUT NOT LIMITED TO, INCIDENTAL, EXEMPLARY, AND CONSEQUENTIAL DAMAGES, LOST PROFITS, OR DAMAGES RESULTING FROM LOST DATA OR BUSINESS INTERRUPTION) RESULTING FROM THE USE OR INABILITY TO USE THE GARMIN SITES AND THE CONTENT, WHETHER BASED ON WARRANTY, CONTRACT, TORT, OR ANY OTHER LEGAL THEORY, AND WHETHER OR NOT GARMIN IS ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E241",
+     "text": "The limitations of liability in this Section 4 are part of the basis of the bargain between you and LinkedIn and shall apply to all claims of liability (e.g., warranty, tort, negligence, contract and law) even if LinkedIn or its affiliates has been told of the possibility of any such damage, and even if these remedies fail their essential purpose.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "Disney's limits on payouts apply to almost every type of legal claim you could bring.",
+   "what_it_means": "No matter what legal argument you use against Disney+, their limits on paying you money still apply. Even if they knew about the danger beforehand, they will not pay extra.",
+   "what_you_can_do": "Read the limits on liability so you know what the company agrees to cover."
+  },
+  {
+   "id": "F36",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "If the dispute is not resolved by following the customer support process within sixty\n\n(60) days from raising the dispute to the customer support then either you or Disney may submit the dispute to the Singapore International Arbitration Centre (\"SIAC\") for final resolution by arbitration seated in Singapore in the English language in accordance with the arbitration rules of the SIAC in effect as of the date of arbitration, which rules are deemed to be incorporated by reference in this Section.",
+   "start": 78744,
+   "end": 79243,
+   "page": 23,
+   "section": "ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0133",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disputes not resolved informally must be settled through binding arbitration with the SIAC.",
+   "risk_level": "High",
+   "rule_id": "a.high",
+   "rule_text": "Arbitration takes place away from the user's home country or state, or the arbitrator decides by discretion rather than by law.",
+   "reason": "Arbitration is submitted to the Singapore International Arbitration Centre (SIAC) seated in Singapore, requiring proceedings away from the consumer's home country.",
+   "precedents": [
+    {
+     "id": "E204",
+     "text": "Any Covered Dispute Matter must be asserted individually in binding arbitration administered by the American Arbitration Association (“AAA”) in accordance with its Consumer Arbitration Rules (including utilizing desk, phone or video conference proceedings where appropriate and permitted to mitigate costs of travel).",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E496",
+     "text": "The exclusive means of resolving any dispute or claim arising out of or relating to this Agreement (including any alleged breach thereof) or the Service shall be BINDING ARBITRATION administered by JAMS under the JAMS Streamlined Arbitration Rules & Procedures, except as modified by our Arbitration Procedures.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E83",
+     "text": "If you and EA cannot resolve a Dispute informally, you or EA may elect to have the Dispute finally and exclusively resolved by binding arbitration.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "You must travel to Singapore or hire help there to solve big disputes with Disney+.",
+   "what_it_means": "If customer service cannot fix your problem within sixty days, you cannot use your local courts. Instead, you must resolve the disagreement through a private legal process based in Singapore using their rules.",
+   "what_you_can_do": "Save all messages and emails with customer support in case you must show what went wrong."
+  },
+  {
+   "id": "F37",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "The arbitral award shall be final and binding on Disney and you.",
+   "start": 79513,
+   "end": 79577,
+   "page": 23,
+   "section": "ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0134",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Arbitration rulings are designated as final and legally binding.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause specifies that the arbitration award will be final and binding on both parties.",
+   "precedents": [
+    {
+     "id": "E45",
+     "text": "You and Dropbox agree to resolve any claims relating to these Terms or the Services through final and binding arbitration by a single arbitrator, except as set forth under Exceptions to Agreement to Arbitrate below.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E84",
+     "text": "Any election to arbitrate by one party shall be final and binding on the other.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E206",
+     "text": "You and We agree that the arbitrator’s award shall be final and binding, and judgment on the award rendered by the arbitrator may be entered in any court having jurisdiction thereof.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "The decision made in the private dispute process is final and cannot be appealed.",
+   "what_it_means": "Once the independent arbitrator makes a ruling on your dispute with Disney+, both sides must accept it. You cannot ask a regular court to review or overturn the final decision.",
+   "what_you_can_do": "Gather and organize all your evidence carefully before entering any dispute resolution process."
+  },
+  {
+   "id": "F38",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "You waive any defence of improper venue or inconvenient forum as to any action brought within Singapore.",
+   "start": 79578,
+   "end": 79682,
+   "page": 23,
+   "section": "ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0134",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user waives objections to the convenience or propriety of venue in Singapore.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "By waiving any defense of improper venue or inconvenient forum for actions in Singapore, foreign users are compelled to litigate abroad.",
+   "precedents": [
+    {
+     "id": "E300",
+     "text": "Unless submitted to arbitration as set forth in the following paragraph, all claims, legal proceedings or litigation arising in connection with your use of the Quora Platform will be brought solely in Santa Clara County, California, and you consent to the jurisdiction of and venue in such courts and waive any objection as to inconvenient forum.",
+     "expert_level": "High",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "You give up the right to argue that a Singapore court is too far away or unfair.",
+   "what_it_means": "You agree that Singapore is an acceptable place for legal proceedings. You cannot complain to the judge that traveling to Singapore is too expensive, inconvenient, or far from your home country.",
+   "what_you_can_do": "Keep this rule in mind before spending money on international claims against Disney+."
+  },
+  {
+   "id": "F39",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "This Agreement is governed by and construed in accordance with the laws of Singapore, without giving effect to any conflict of law principles.",
+   "start": 79703,
+   "end": 79845,
+   "page": 23,
+   "section": "ADDITIONAL PROVISIONS",
+   "chunk_id": "disneyplus_terms::c0134",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The contract is governed by the laws of Singapore.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The agreement selects the governing laws of Singapore, which is a foreign jurisdiction for consumers residing elsewhere.",
+   "precedents": [
+    {
+     "id": "E21",
+     "text": "These terms and conditions and the provision of our services shall be governed by and construed in accordance with Dutch law.",
+     "expert_level": "Medium",
+     "company": "Booking"
+    },
+    {
+     "id": "E47",
+     "text": "These Terms will be governed by California law except for its conflicts of laws principles.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E259",
+     "text": "The Communications and these Terms are governed by the laws of the state of California, U.S.A., excluding its conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    }
+   ],
+   "plain_warning": "Any legal dispute will follow the laws of Singapore, not your home country.",
+   "what_it_means": "This agreement is interpreted entirely under Singapore's legal system. The rules and consumer protections of your own country may not apply if a dispute arises with Disney+.",
+   "what_you_can_do": "Check local consumer protection agencies to understand what basic consumer rights apply in your country."
+  }
+ ],
+ "stats": {
+  "words": 12822,
+  "pages": 25,
+  "chunks": 139,
+  "passages_scanned": 71,
+  "coverage": 0.507,
+  "read_spans": [
+   [
+    1253,
+    1722
+   ],
+   [
+    2429,
+    3162
+   ],
+   [
+    3697,
+    4387
+   ],
+   [
+    6144,
+    6917
+   ],
+   [
+    13667,
+    13994
+   ],
+   [
+    14044,
+    14793
+   ],
+   [
+    14794,
+    16216
+   ],
+   [
+    16218,
+    16986
+   ],
+   [
+    17932,
+    18698
+   ],
+   [
+    21717,
+    22384
+   ],
+   [
+    23424,
+    23951
+   ],
+   [
+    25023,
+    25196
+   ],
+   [
+    26130,
+    26831
+   ],
+   [
+    26864,
+    27490
+   ],
+   [
+    28185,
+    28819
+   ],
+   [
+    28821,
+    29247
+   ],
+   [
+    31827,
+    32473
+   ],
+   [
+    32474,
+    33097
+   ],
+   [
+    33753,
+    34271
+   ],
+   [
+    34272,
+    34938
+   ],
+   [
+    35579,
+    36262
+   ],
+   [
+    36594,
+    37262
+   ],
+   [
+    37263,
+    37627
+   ],
+   [
+    37628,
+    39401
+   ],
+   [
+    39402,
+    40675
+   ],
+   [
+    41394,
+    42746
+   ],
+   [
+    43463,
+    44189
+   ],
+   [
+    44729,
+    46128
+   ],
+   [
+    47192,
+    48278
+   ],
+   [
+    48931,
+    49491
+   ],
+   [
+    50923,
+    51552
+   ],
+   [
+    54668,
+    55001
+   ],
+   [
+    55679,
+    58219
+   ],
+   [
+    59320,
+    59905
+   ],
+   [
+    61063,
+    61739
+   ],
+   [
+    62323,
+    62983
+   ],
+   [
+    63638,
+    64297
+   ],
+   [
+    64298,
+    65265
+   ],
+   [
+    65266,
+    65860
+   ],
+   [
+    66853,
+    67157
+   ],
+   [
+    67199,
+    67909
+   ],
+   [
+    67939,
+    68426
+   ],
+   [
+    69048,
+    69716
+   ],
+   [
+    69717,
+    70367
+   ],
+   [
+    72936,
+    73574
+   ],
+   [
+    73575,
+    75403
+   ],
+   [
+    75405,
+    76061
+   ],
+   [
+    76062,
+    76711
+   ],
+   [
+    76712,
+    77375
+   ],
+   [
+    77710,
+    78370
+   ],
+   [
+    78371,
+    80501
+   ],
+   [
+    80502,
+    81815
+   ]
+  ],
+  "scanner_raw": 41,
+  "verified_exact": 41,
+  "verified_fuzzy": 0,
+  "rejected_quotes": 0,
+  "merged_duplicates": 2,
+  "rejected_examples": [],
+  "not_assessed": 0,
+  "llm_calls": 2,
+  "llm_cached": 6,
+  "seconds": 69.6
+ },
+ "notice": "This report is generated by AI to help you read the terms. It is not legal advice and may miss or misjudge clauses. Every quote is checked against the document; read the original before deciding.",
+ "document_text": "DISNEY+ CUSTOMER AGREEMENT\n\nUPDATED: September 3, 2026\n\nThe Walt Disney Company (Southeast Asia) Pte Limited, 1 Fusionopolis View, #06-01 Eclipse, Singapore 138577, (\"Disney+\", \"we\", \"us\") welcomes you to the Disney+ Service. \"Disney+ Service\" includes the Disney+ website, applications, video players and related software, and associated content and services.\n\nPlease read this customer agreement (\"Customer Agreement\" or \"Agreement\") carefully before using the Disney+ Services. This Agreement will govern your use of the Disney+ Services. When you create a MyDisney account, you also agree to The Walt Disney Company's Terms of Use, available at www.disneytermsofuse.com, which govern your use of other Disney services.\n\nYou agree to the Disney+ Subscriber Agreement, including any agreements or policies incorporated herein by reference, by clicking “Agree & Continue” or other industry standard mechanism during the Disney+ sign-up process and confirm your agreement when you use any aspect of the Disney+ Services. If you do not agree to this Agreement, you may not use the Disney+ Services.\n\nWe may amend any term of this Agreement or any term relating to your subscription to the Disney+ Services unilaterally and without further notice to you. Any amendment will be effective thirty (30) days following the delivery of notice by either us or our third-party distribution partners to you in accordance with the Notice provisions below. If you do not agree to any change to this Agreement, you must discontinue your use of the Disney+ Services prior\n\nto the expiration of such notice period. Our customer service representatives are not authorized to modify any provision of this Agreement, whether oral or written.\n\n1. USER QUALIFICATIONS AND REGISTRATION\n\na. Eligibility and Age Limits. Only residents of the countries in which we offer the Disney+ Services (collectively, the \"Territory\") are eligible. This Disney+ Customer Agreement governs for residents of Malaysia. You must be over the age of majority (18 years) to purchase the Disney+ Services. The Disney+ Services are provided to individuals for personal, non-commercial use only. Companies, commercial organizations, associations and other groups may not register for a Disney+ account or use the Disney+ Services. Individuals under the age of majority are not eligible for a Disney+ account and are not permitted to provide personal information to Disney+.\n\nb. Registration. Only individuals who have registered for a Disney+ account, provided certain information (e.g., a valid email address) and agreed to the Disney+ Customer Agreement are eligible to use the Disney+ Services. You are solely responsible for maintaining the confidentiality and security of your username and password and for all activities that occur on or through your Disney+ account. However, if you allow others to access the Disney+ Services using your Disney+ account, this Agreement, the Privacy Policy, in addition to any specific consents you may have provided, also apply to such access, use and disclosure of information. You agree to promptly notify Disney+ of any unauthorized access to your Disney+ account. To the fullest extent permitted by law, Disney+ will not be liable for any losses arising from any unauthorized use of your Disney+ account.\n\nc. Notices. Any notices given to you in connection with this Disney+ Subscriber Agreement may be made as follows: (i) by Disney+ or the applicable third-party distribution partner by sending an email to the last email address you provided;\n\n(ii) by posting a notice on the Disney+ Service; or (iii) by the third-party distribution platform through which you subscribe to the Disney+ Service. You agree to provide and maintain accurate, current and complete information, including your contact information for notices and other communications from us.\n\nFor clarity, you consent to receive electronic communications from the Disney+ Service and further agree that any notices, agreements, disclosures or other communications we send to you electronically will satisfy any applicable legal notice or service requirements. You agree not to impersonate or misrepresent your affiliation with any person or entity, including by using another person’s username, password or account information, or the name or likeness of another person, or providing false details for a parent or guardian. You agree that we may take steps to verify the accuracy of the information you provide.\n\n2. SUBSCRIPTION TERMS\n\na. Service Tiers and Other Offerings. When you purchase a subscription to the Disney+ Service, you may be presented with a variety of different plans or options (each a “Service Tier”). Different Service Tiers or other offerings may be subject to different pricing, eligibility, restrictions, features, content and device availability. “Ad-free” or “ad-free” Service Tiers are free of advertising interruptions, but may still contain promotional content, such as trailers and clips of content available or coming to the Disney+ Service and branded content or sponsorship messages. In addition, such Service Tiers may offer live Disney+ Content or special events, (and reruns and additional\n\nviewings thereof) that contain advertising interstitials, in-feed advertising messages, or in-location advertising.\n\nb. Subscription Billing and Automatic Renewal. Your subscription to the Disney+ Service includes enrollment in an ongoing/recurring payment plan. Unless you cancel your subscription before the end of the subscription period, your subscription will automatically renew at the end of your subscription period.\n\nYour “subscription period” is the Disney+ Service subscription period that you have agreed to. Your “billing period” is the time interval between each recurring billing date which may not coincide with the start of each new subscription period. Payment will be charged to your preferred payment method at confirmation of purchase and at the start of each new billing period, unless canceled. Where applicable, charges may be prorated for any unused portion of your subscription when you upgrade to a more premium Service Tier. You acknowledge that billing periods may vary for reasons including (i) if your subscription begins on a day that is not in a given month (e.g., if you have a monthly subscription and become a paying subscriber on January 31, your payment method may be billed on February 28), or (ii) due to free trials and other promotional offers, redemptions of subscription cards, credits applied or changes in your subscription or payment method. We reserve the right to change our prices. In the event of a price change, we or the applicable third-party distribution partner will attempt to notify you no less than thirty (30) days in advance of the change taking effect in accordance with Section 1c. If you do not wish to accept the price change, you must cancel your subscription. If you do not cancel your subscription after the price change takes effect and before the start of your next subscription period, your subscription will renew at the price in effect at the time of renewal, without you having to take any additional action, and you authorize us to charge this amount to your payment method. We will not be able to notify you of any changes in the amount of taxes that may apply. Unless otherwise notified, you are responsible for all third-party charges and taxes arising from your purchase and use of the Disney+ service.\n\nc. Free Trials and Promotions. Your Disney+ Service subscription may begin with a free trial. The availability of a free trial is not guaranteed and, if available, is only available according to the terms of the stated promotion, which is likely to be limited to those who have not previously subscribed to the Disney+ Service. Your first payment will be charged to your preferred payment method once the free trial ends, unless canceled first. You may cancel your subscription at any time before your free trial ends. We provide notice of the free trial when you sign up and you will not receive separate notice that your free trial is about to end or has ended, or that your paid subscription has begun. We may also offer, in our sole discretion, promotions (e.g., promotional pricing or eligibility, bundled subscriptions, device or partner-specific offers or subscription cards) subject to the terms of the promotion disclosed at the time of your sign-up or in other materials provided to you. Unless otherwise disclosed, we will begin billing your payment method on file for your subscription according to the promotional billing interval for that promotion, and then at the current non-promotional price after your promotion ends, unless you cancel before the end of your promotional offer period.\n\nd. Disney+ Subscription Card. We may make available Disney+ Subscription Cards that are redeemable for eligible Service Tiers. Purchase and redemption of Disney+ Subscription Cards are subject to the Terms and Conditions for Disney+\n\nSubscription Cards.\n\ne. Cancellation and Refund Policy. You may cancel your subscription at any time prior to the end of your subscription period, free trial period or promotional offer. Unless otherwise disclosed, cancellation will be effective at the end of your subscription period, free trial period or promotional offer period, and you will still be able to access the Disney+ Services until that time. You may cancel your Disney+ service subscription through your Disney+ settings or by visiting www.disneyplus.com/account/cancel-subscription. If you subscribed through a third party, please visit our Help Center for instructions on how to cancel. We will not issue you a refund or credit for any unused portion of your subscription period. Canceling your Disney+ Service subscription will not also cancel your MyDisney account. For instructions on how to cancel your MyDisney account, please visit our Help Center.\n\nf. Payment Details. We will keep your detailed payment information, such as credit/debit card number and expiration date, on file with us. We may share your payment information within The Walt Disney Company (e.g., ESPN, Hulu, Marvel, Pixar, etc.), if you consent to such sharing during the purchase process. You are responsible for keeping your payment details up to date. When your details change or are about to expire, we may obtain or receive from your payment provider updated payment details including card number, expiration date and CVV (or equivalent). This allows us to continue to provide you with access to the Disney+ Services. You authorize us to continue charging your card using the updated information. If an attempt to charge your payment method fails (e.g., if your payment method has expired), we reserve the right to retry billing your payment method. If the payment is unsuccessful due to expiration, insufficient funds or any other reason, we may suspend or terminate your subscription. To the fullest extent permitted by applicable law, you also agree that we may charge your payment method on file with us if you decide to renew your Disney+ subscription.\n\ng. Subscriptions Obtained Through Third Parties. If you obtain a subscription to the Disney+ Services through a third party (e.g., an app store), such subscription is also subject to that third party’s terms, and the provisions of this Disney+ Customer Agreement regarding subscription purchase, billing, cancellation/refunds and payments do not apply to such subscription to the extent this Disney+ Customer Agreement conflicts with the third party’s terms relating to subscription purchase, billing, cancellation/refunds and payments.\n\nFor subscriptions obtained through a third party, your billing relationship is directly with the relevant third party. Any fees charged for your Disney+ Services subscription will be billed by the relevant third party using the payment information you have provided to that third party. To cancel a Disney+ Services subscription obtained through a third party, please follow the cancellation instructions set forth by the relevant third party. You can visit our Help Center for instructions on how to cancel a Disney+ Services subscription obtained through a third party.\n\nh. Bundled Subscription Options. We may offer subscriptions to the Disney+ Service that are bundled with other subscription services, including subscriptions to third-party products and services. A notice of the terms of the bundled subscription options will be provided to you when you sign up.\n\nThird-party subscriptions, products and services are governed by the terms of use issued by such third parties.\n\ni. Additional Content. From time to time we may offer the opportunity to view Disney+ Content (as defined below) that is not included in your Service Tier.\n\nFor example, Service Tier customers otherwise limited to on-demand streaming may be able to view certain live Disney+ Content. We offer this additional Disney+ Content on a promotional basis and retain sole discretion regarding the availability of Disney+ Content, eligibility to view such Content, and the requirements for accessing Disney+ Content.\n\nj. Account Sharing. Unless otherwise permitted by your Service Tier, you may not share your subscription outside of your household. “Household” means a group of devices associated with your primary personal residence used by individuals residing therein. Additional usage rules may apply to certain Service Tiers. For more details about our account sharing policies, please visit our Help Center.\n\nWe may, in our sole discretion, analyze your use of your MyDisney account to determine compliance with this Agreement. If we determine, in our sole discretion, that you have violated this Agreement, we may limit, suspend or terminate your access to the Disney+ Service and/or take any other action permitted by this Agreement. You will be responsible for any use of your MyDisney account by your household, including compliance with this section.\n\n3. GRANT AND RESTRICTIONS OF COPYRIGHT LICENSE\n\na. License. Within the Territory and subject to the terms and conditions in this Disney+ Customer Agreement, Disney+ grants you a limited, personal, non-transferable, non-assignable, revocable, non-exclusive, non-sublicensable right to do the following: i. Install and use the Disney+ Service for your personal, non-commercial use; and ii. temporarily stream or download copyrighted material, including but not limited to films, television shows, other entertainment or informational programs, trailers, bonus materials, images and artwork (\"Disney+ Content\") made available to you from the Disney+ Service.\n\nb. This is a license agreement and not an agreement for the sale or assignment of any rights in the Disney+ Content or the Disney+ Services. Purchasing a license to temporarily stream or download Disney+ Content does not create an ownership interest in the Disney+ Content. The Disney+ Content, including the copyrights, trademarks, service marks, trade names, trade dress and other intellectual property rights in the Disney+ Content, is owned by Disney+, its affiliates and/or other licensors, and is protected by copyright laws, including the copyright laws of Malaysia, the United States, and other intellectual property laws and treaties.\n\nc. Restrictions on Your Use of Disney+ Content. You agree that as a condition of your license, you may not and you agree not to: i. circumvent or disable any content protection system or digital rights management technology used in connection with the Disney+ Services to control access to Disney+ Content; ii.\n\ncopy Disney+ Content (except as expressly permitted by this Disney+ Customer Agreement); iii. rebroadcast, transmit or display Disney+ Content available through the Disney+ Services; iv. create derivative works of the Disney+ Content; or v. permit any third party to violate the above restrictions.\n\nd. Restrictions on Your Use of the Disney+ Services. You agree that as a condition of your license, you may not and you agree not to: i. decompile, decompile, reverse engineer, disassemble or otherwise reduce to a human-readable form the Disney+ Services and/or the video player, its underlying technology,\n\nany digital rights management mechanisms, devices or other content protection or access control measures incorporated into the video player; ii. modify the Disney+ Services, including, but not limited to, by removing any identification, copyright or other proprietary notices from the Disney+ Content or the Disney+ Services; iii. access or use the Disney+ Services in a manner that suggests association with our products, services or brands; iv. use the Disney+ Services for any commercial or business-related use or in any commercial premises or area open to the public (e.g., lobbies, bars, restaurants, eateries, stadiums, casinos, clubs, cafes, movie theaters, etc.) or establish a business using the Disney+ Content or the Disney+ Services, whether for profit or not; v. create derivative works of any Disney-owned component of the Disney+ Service, any updates, or any portion thereof, except and only to the extent the foregoing restrictions are prohibited by applicable law; vi. circumvent, modify, thwart, interfere with or bypass any functionality or protections of the Disney+ Service, including using any technology or technique to obscure or disguise your location while you are accessing the Disney+ Service; vii. index, frame, embed or link to the Disney+ Service in a manner that we do not authorize, or collect information about users for the purpose of sending, facilitating or encouraging unsolicited bulk communications or other communications; viii. access, monitor or copy, or allow any other person or entity to access, monitor or copy, any element of the Disney+ Service using robots, spiders, scrapers or other automated means or manual processes without our express written consent; ix.\n\nremove, modify, disable, block, obscure or otherwise impair any advertising related to the Disney+ Service; x. damage, disable, overburden or impair the Disney+ Service, including by introducing viruses or any other computer code, files or programs that interrupt, destroy or limit the functionality of any computer software or hardware or telecommunications equipment; xi. use the Disney+ Service in an unlawful manner, (whether criminal or civil), for any unlawful purpose, or in any manner inconsistent with this Disney+ Customer Agreement, including in a manner that would violate our Privacy Policy and Supplemental Privacy Policy for Malaysia or the rights of any third party or otherwise interfere with anyone else's use and enjoyment of the Disney+ Services; xii. share your login details, including any PIN details, or MyDisney account with a third party, other than as expressly permitted by Section 2j. of this Agreement; xiii. access the Disney+ Services from locations for which we do not have the rights, or which are not offered at your Service Level, or in locations where we do not provide the Disney+ Services; or xiv. otherwise permit or encourage third parties to violate the above restrictions.\n\ne. Infringement. Any attempt to circumvent any of the restrictions listed in Sections 3(b) and 3(c) above is a violation of the rights of Disney+ and the copyright holder.\n\n4. TERMS OF USE\n\na. Disney+ Compatible Devices and Software Use of the Disney+ Services requires compatible devices, and certain software may require periodic updates, and therefore your use of the Disney+ Services may be affected by the performance of these elements. You agree to receive automatic software updates, including any files we automatically send to you (via online delivery, through third-party distributors, or otherwise) to patch, update, or otherwise modify the Disney+ Services. You may access Disney+ Content with virtually any Internet-connected computer or through the Disney+ application available for certain mobile devices or other devices (Internet connection required) (each, a “Compatible Device”).\n\nYou are responsible for understanding and complying with any limitations on use\n\nof Compatible Devices. In addition, certain components of the Disney+ Services or Service Tiers may only be compatible with a subset of Compatible Devices or require the download of certain software, although other aspects of the Disney+ Services may be accessible on any Compatible Device. For specific details about supported devices, operating systems, web browsers, and optimal streaming support, please visit our Help Center.\n\nb. Internet Connection. You must have a high-speed Internet connection to access and use certain aspects of the Disney+ Service.\n\nc. Streaming Disney+ Content Disney+ Content may be streamed through the Disney+ Service using an active Internet connection. The number of simultaneous streams available for use may be subject to limits by Service Tier or type of Disney+ Content, and such limits may change from time to time in our sole discretion. We will provide you with notice of any changes to the number of simultaneous streams in accordance with Section 1c.\n\nd. Downloading Disney+ Content. Disney+ Content may be available for temporary download for viewing on certain Compatible Devices based on your Service Level or the type of Disney+ Content. The number of temporary downloads available to Compatible Devices and the length of time certain temporary downloads remain available to you for offline viewing may be subject to limits set forth in the Service Level, and such limits may change from time to time in our sole discretion. We will provide you with notice of material changes to downloading Disney+ Content in accordance with Section 1c. Please visit our Help Center for more information.\n\ne. Availability of Disney+ Content We reserve the right to add, remove, modify, organize or edit Disney+ Content on the Disney+ Service in our sole discretion, and we are under no obligation to disclose to you the reasons for doing so.\n\nAccess to the Disney+ Service from locations to which we do not have the rights, which are not offered in your Service Tier, or where we do not provide the Disney+ Service is prohibited. Geographic restrictions will be enforced based on the location from which you access the Disney+ Service, and we may use different technologies and methods to verify your geographic location. From time to time, we may offer you the opportunity to watch Disney+ Content that is not included in your Service Tier. For example, customers of a Service Tier otherwise limited to on-demand streaming may be able to watch certain live Disney+ Content. If we offer this additional Disney+ Content on a promotional basis, we retain sole discretion as to the availability of Disney+ Content, your eligibility to watch Disney+ Content, and the requirements for accessing Disney+ Content.\n\nf. Future Unavailability. It is possible that the Disney+ Service and/or some or all of the Disney+ Content may be unavailable for streaming or download at any time including (i) during any maintenance or update period; (ii) any power or server outage; (iii) as a result of war, riot, strike, civil commotion; or (iv) as a result of any other matter beyond our or a third party’s control (“Force Majeure”). Disney+ will use reasonable efforts to provide you with as much notice as possible; however, Disney+ will have no liability to you in such event. There may be times when we need to remove certain features or functionality and/or devices or platforms from accessing Disney+. We will do our best to notify you of any such changes, usage rules and restrictions, but you acknowledge that we may do so in our sole discretion at any time without notice.\n\ng. Disney+ Suspension and Termination You agree that we will not be liable to you or any third party for any modification, restriction, suspension or termination of the Disney+ Service, your Service Level or Disney+ Content. If we do so, we may, in our sole discretion, provide you with a credit, refund, discount or other form of consideration commensurate with the period of suspension or termination of your access or other form of consideration, in accordance with applicable law. However, if we terminate, suspend or terminate your access to the Disney+ Service due to your breach of the Disney+ Customer Agreement, or as a result of a Force Majeure event, then you will not be eligible for any such credit, refund, discount or other form of consideration.\n\nh. Promotional and Trial Features. In our ongoing evaluation of the Disney+ Service, we may from time to time, with respect to any or all of our users, trial or otherwise offer certain features or other elements of the Disney+ Service, including promotional features, user interfaces, plans and pricing.\n\nYour use of any update, modification or replacement version of Disney+ will be governed by this Disney+ Customer Agreement and any additional terms you agree to when you install such update, modification or replacement version. You acknowledge that all of these are offered and implemented at our sole discretion, may be subject to additional terms and may not apply or be available to every customer. With respect to promotional features that are rewards or benefit programs offered in connection with the Disney+ Service, you acknowledge and agree that you have purchased, or otherwise received value (e.g., through a free trial) a subscription to the Disney+ Service only, and have not paid or been promised any specific value in connection with such promotional feature, and you are not, by subscribing to the Disney+ Service, entitled to any benefits or value in connection with such promotional feature, and any benefits or value you may receive are discretionary bonuses only. Except to the extent required by law or as set forth in this Agreement, Disney+ makes no representations or warranties of any kind about the availability, value, frequency, duration, operation, accuracy or form of offers made or the benefits or value offered or received under any such promotional feature.\n\n5. USE AND SHARING OF CERTAIN INFORMATION\n\na. For more information about our collection, use and sharing of your information, please refer to our Privacy Policy and Supplemental Privacy Policy for Malaysia, which are available at www.disneyplus.com/legal/privacy-policy and https://privacy.thewaltdisneycompany.com/ms/dasar-privasi-kami/dasar-privasi-tam bahan-untuk-malaysia/ respectively, and are incorporated herein by this reference. Both documents are always available to you in the Disney+ Legal Center.\n\nb. Disney+ reserves the right to, and you agree that Disney+ may, disclose your details to system administrators on other sites and to law enforcement agencies to assist them in resolving security incidents and violations of the law.\n\n6. SUSPENSION AND TERMINATION\n\na. You agree that Disney+ may, in its sole discretion and without notice or liability to you, restrict, suspend or terminate your access to some or all of the Disney+ Services and to any Disney+ Content if Disney+ believes that you are using or have used the Disney+ Services in violation of the Disney+ Customer Agreement or applicable laws or regulations or in any manner other than for its intended purpose and in accordance with all other applicable guidelines and requirements. Without limiting the foregoing, Disney+ may restrict or suspend your access to your MyDisney or Disney+ account for reasonable cause, including\n\nbut not limited to (a) a request from law enforcement or other government authorities, (b) unforeseen technical issues or problems, or (c) if Disney+ reasonably believes that your MyDisney or Disney+ account has been fraudulently created, your MyDisney or Disney+ account has been fraudulently accessed, or that anyone is using your MyDisney account to commit fraud or for any purpose other than for its intended purpose and in accordance with all applicable requirements. We also reserve the right, upon notice to you, to terminate any Disney+ account that remains inactive for one year (failure to log in to your Disney+ account will be considered inactive for purposes of this Agreement).\n\nb. To the extent permitted by law, you agree that we will not be liable to you or any third party for any restriction, suspension or termination of your Disney+ subscription or your access to your Disney+ account or Disney+ Content.\n\nTo the extent permitted by law, we also reserve the right to take appropriate legal action against you for intellectual property infringement, fraud, or similar grounds for termination. Further, to the extent permitted by law, our decision to delay the exercise or enforcement of any right or remedy under this Agreement will not constitute a waiver of such right or remedy with respect to any party.\n\nc. Upon termination of your Disney+ account, whether by Disney+ or at your request (other than cancellation of your subscription, in which case your subscription will continue until the end of the subscription period), you will immediately lose the right to access Disney+ Content streamed through the Disney+ Service and for a limited period will lose the right to watch Disney+ Content downloaded within the Disney+ Service.\n\n7. ADDITIONAL PROVISIONS\n\na. Informational and Entertainment Purposes. You understand and agree that the Disney+ Content you receive through the Disney+ Service is intended for informational and entertainment purposes only. This Content does not constitute legal, financial, professional, medical or healthcare advice or diagnosis and should not be used for such purposes.\n\nb. Subjectivity of Content. We strive to provide a variety of Disney+ Content for our diverse user base to enjoy. Disney+ Content tends to elicit different reactions from different people. You or your family may encounter Disney+ Content that you find offensive, indecent, explicit or otherwise objectionable.\n\nIn addition, content classifications, types, genres, categories and/or descriptions are provided as suggestions to aid navigation and for informational purposes. We do not guarantee that you or anyone you authorize to view or access the Disney+ Services in accordance with the restrictions in this Agreement will agree to them. You acknowledge this risk and your responsibility to make your own choices about what Disney+ Content is appropriate for you or anyone you authorize to view or access the Disney+ Services in accordance with this Agreement.\n\nc. Photo Sensitivity. Disney+ content may contain some flashing light sequences or patterns that may be disruptive to users who are susceptible to photosensitive epilepsy or other photo sensitivities. Additionally, the 4K Ultra HD version of content allows for higher brightness and color saturation which may also be disruptive to users.\n\nd. Content Quality. We use a variety of technologies to provide you with an\n\noptimal viewing experience. For example, HD and 4K Ultra HD quality are available for certain Disney+ Content. However, the playback quality of Disney+ Content, including resolution, may be affected by the format of the Disney+ Content, your location, the speed, bandwidth and specific terms of your Internet service, and the device and/or equipment used, among other factors. The time it takes you to begin watching Disney+ Content will vary based on a number of factors, including your location, Internet bandwidth, the number of devices simultaneously connected to the same network, the Disney+ Content you have selected, and the configuration of the device you are using. As a result, we cannot make any guarantees about Disney+ Content in this regard.\n\nd. Third Party Services, Content and Devices. The Disney+ Services may be integrated with, or provided in connection with, third party services, content and devices. We do not control such third party services, content and devices.\n\nYou should read the terms of use, agreements, privacy policies and security information applicable to such third party services, content and devices. If you access the Disney+ Services using a third party service or device (for example, an Apple iOS, Android or Microsoft Windows powered device), then Apple Inc., Google, Inc. or Microsoft Corporation, respectively, or such other company that offers the third party service or device, will be third party beneficiaries to this Agreement and will have the right to enforce this Agreement against you as a third party beneficiary. However, such third party beneficiaries are not a party to this Agreement, which is solely between you and Disney+. You agree that your access to the Disney+ Services using such device will also be subject to the terms of use set forth in the applicable third party beneficiary’s terms of service and you must comply with those terms of service, in addition to the terms of this Agreement. Disney+ is solely responsible for the Disney+ Services.\n\nYou acknowledge that the third-party beneficiaries have no obligation to provide any maintenance and support services with respect to the Disney+ Services.\n\ne. Export Controls. Software and applicable technical data transmissions, if any, in connection with the Disney+ Services are subject to export controls. You agree to comply with all applicable laws regarding software and technical data transmissions exported from the United States or the country in which you reside.\n\nf. Mobile Network. When you access the Disney+ Service over a mobile network, rates and fees for messaging, data, etc. from your network or roaming provider will apply. Downloading, installing or using the Disney+ Service may be prohibited or restricted by your network provider and the Disney+ Service may not work with your network provider or device.\n\ng. Submissions and Unsolicited Ideas Policy. Our policy does not permit us to accept or consider unsolicited creative ideas, suggestions or materials. In connection with anything you submit to us, whether solicited or not, you agree that any creative ideas, suggestions or other materials you submit are not made in confidence and that no confidential or fiduciary relationship is intended or created between you and us in any way, and that you have no expectation of review, compensation or consideration of any kind. Disney+ does not claim ownership of any ideas, suggestions or other materials submitted; however, with respect to such materials, you grant us a non-exclusive, sublicensable, irrevocable, royalty-free, worldwide license under all copyrights, trademarks, patents, trade secrets, rights of privacy and publicity, and other intellectual property rights, to use, reproduce, transmit, display, create derivative works\n\nfrom, or otherwise exploit them for any purpose without limitation on time, manner, and frequency of use, without further notice to you, with or without attribution, and without requiring permission from or payment to you or any other person or entity. You also agree not to enforce any moral, ancillary, or similar rights in or to such materials against us, our licensees, or other authorized users, and agree to obtain similar agreements from other parties who may have such rights.\n\nh. General Contact Information. For any matter where specific contact procedures are not provided elsewhere in this Agreement, you may contact Disney+ by visiting our Help Center at https://help.disneyplus.com\n\ni. Disclaimer; limitation of liability. You acknowledge and agree as a matter of principle that the Disney+ Content and the Disney+ Services are provided “as is” and without warranty of any kind. You have certain legal rights with respect to the Disney+ Services and nothing in this Disney+ Customer Agreement shall affect such rights. To the fullest extent permitted by law, Disney+, its affiliates, licensors, agents and service providers (collectively the “Disney+ Parties”) each expressly disclaim all representations, warranties, guarantees and conditions, whether express, implied or statutory, including but not limited to, warranties or conditions of merchantability, fitness for a particular purpose, accuracy, completeness, availability, security, compatibility, satisfactory quality and non-infringement, and the equivalents thereof under the laws of any jurisdiction. You also acknowledge and agree that the Disney+ Parties do not warrant that the Disney+ Content and the Disney+ Services will be free from errors, viruses or other harmful components. The Disney+ Parties do not warrant or otherwise represent that the Disney+ Content and the Disney+ Services will meet your needs or expectations.\n\nj. To the extent not prohibited by applicable law, in no event will the Disney+ Parties be liable for any personal injury, or any indirect, special, incidental or consequential damages of any kind, including lost profits and property damage, even if we have been advised of the possibility of such damages, arising out of the use of, or inability to use, Disney+ Content or the Disney+ Services, regardless of the cause. We will also not be liable for any delay or failure in performance resulting from causes beyond our reasonable control. In no event will our total liability to you for all damages, losses and causes of action exceed the subscription fees you paid. The limitations of liability in this section apply under any legal theory (tort, contract, breach of warranty, strict liability or otherwise) even if the Disney+ Parties have been advised of the possibility of such damages.\n\nk. Dispute Resolution In the event of a dispute, you shall first attempt to resolve the dispute by contacting our customer service hotline. If the dispute is not resolved through the customer support process within sixty (60) days from the date the dispute is referred to customer support, then either you or Disney may submit the dispute to the Singapore International Arbitration Centre (\"SIAC\") for final resolution by arbitration held in Singapore in the English language in accordance with the SIAC arbitration rules in effect on the date of the arbitration, which rules are deemed to be incorporated by reference in this Section. Disney and you shall agree on a sole arbitrator by agreement. If Disney and you cannot agree on an arbitrator within one month of the commencement of the arbitration, a sole arbitrator shall be appointed in accordance with the SIAC Arbitration Rules. The award of the arbitration shall be final and binding\n\non Disney and you. You waive any defense of inconvenient venue or inconvenient forum with respect to any action brought in Singapore.\n\nl. Choice of Law. This Agreement shall be governed by and construed in accordance with the laws of Singapore, without giving effect to any principles of conflicts of law.\n\nm. Severability.y. If any provision of this Agreement is unlawful, invalid or for any reason unenforceable, then that provision will be deemed severable from the Agreement and will not affect the validity and enforceability of any remaining provisions.\n\nn. Survival. The provisions of this Agreement which by their nature should survive termination of this Agreement shall survive such termination.\n\no. Controlling Language. The language of this Agreement and any transactions contemplated by it, such as notices, requests, statements, documents or communications, is in the English language and may also be delivered to you in another language of your choosing. If there is any inconsistency or conflict between the English language version and a translated version, the English language version will prevail and be legally binding and the translated language version will be deemed automatically amended to conform and be consistent with the English language version.\n\np. Contracts (Rights of Third Parties) Act. A party who is not a party to this Disney+ Subscriber Agreement shall have no right under the Contracts (Rights of Third Parties) Act (Section 53B) to enforce any of its terms and the application of the Contracts (Rights of Third Parties) Act (Section 53B) is expressly excluded.\n\nq. Entire Agreement. This Disney+ Customer Agreement, together with any agreements or policies incorporated herein by reference, constitutes the entire agreement between you and Disney+ relating to the subject matter hereof and to the fullest extent permitted by law shall supersede all prior or other arrangements, understandings, negotiations and discussions, whether oral or written. No waiver of any provision of this Disney+ Customer Agreement shall be deemed or constitute a waiver of any other provision hereof (whether similar or not), and no such waiver shall constitute a continuing waiver unless expressly stated.\n\nr. Stamp duty. Any stamp duty payable in connection with this Agreement and penalties for failure to pay (if any) will be borne by you.\n\ns. Contact Us. If you would like to contact us, we strongly recommend that you do so through the Help Center first. You can also contact Disney+ as follows:\n\nby phone at: +601800811372 melalui e-mel di: help@disneyplus.com.my DISNEY+ SUBSCRIBER AGREEMENT UPDATED: 3 September 2026\n\nThe Walt Disney Company (Southeast Asia) Pte Limited, 1 Fusionopolis View, #06-01 Eclipse, Singapore 138577, (\"Disney+\", \"we\", \"us”, \"our\") welcomes you to the Disney+ Service. The \"Disney+ Service\" includes the Disney+ website, application, video player and related software and associated content and services.\n\nPlease read this subscriber agreement (\" Subscriber Agreement\", or \"Agreement\") carefully before using the Disney+ Service. This agreement will govern your use of the Disney+ Service. When you create a MyDisney account, you also agree to The Walt Disney Company’s Terms of Use, available at www.disneytermsofuse.com, which govern your use of other Disney services.\n\nYou agree to the Disney+ Subscriber Agreement, including any agreements or policies incorporated herein by reference, by clicking “Agree & Continue” or other industry standard mechanism during the Disney+ registration process and ratify your agreement when you use any aspect of the Disney+ Service. If you do not agree to the Agreement, you may not use the Disney+ Service.\n\nWe may amend any term of this Agreement or any term that relates to your Disney+ Service subscription unilaterally and without further consideration to you. Any amendment will be effective thirty (30) days following either our or our third-party distribution partners’ dispatch of a notice to you in accordance with the Notice provision below. If you do not agree to any change to this Agreement, you must discontinue using the Disney+ Service before the end of the notice period. Our customer service representatives are not authorised to modify any provision of this Agreement, either verbally or in writing.\n\n1.\n\nUSER ELIGIBILITY AND REGISTRATION\n\na.\n\nEligibility and Age Limitations. Only residents of the countries where we offer the Disney+ Service (collectively, the \"Territory\") are eligible. This Disney+ Subscriber Agreement governs for residents of Malaysia. You must be over the age of majority (18 years of age) to purchase the Disney+ Service. The Disney+ Service is provided to individuals for their personal, non-commercial use only. Companies, commercial establishments, associations and other groups may not register for a Disney+ account or use the Disney+ Service. Individuals below the age of majority are ineligible for a Disney+ account and are not permitted to provide personal information to Disney+.\n\nb.\n\nRegistration. Only individuals that have registered for a Disney+ account, provide certain information (e.g., a valid email address) and agree to the Disney+ Subscriber Agreement are eligible to use the Disney+ Service. You are solely responsible for maintaining the confidentiality and security of your username and password and for all activities that occur on or through your Disney+ account. However, if you allow others to access the Disney+ Service using your Disney+ account, this Agreement, Privacy Policy, as well any specific consents you may have provided, also apply to their access, use and disclosure of information. You agree to immediately notify Disney+ of any unauthorised access to your Disney+ account. To the fullest extent permitted by law, Disney+ will not be responsible for any losses arising from the unauthorised use of your Disney+ account.\n\nc.\n\nNotices. Any notices delivered to you in connection with this Disney+ Subscriber Agreement may be made as follows: (i) by Disney+ or an applicable\n\nthird party distribution partner sending an email to the last email address provided by you; (ii) by posting a notice on the Disney+ Service or (iii) by the third party distribution platform via which you subscribed to the Disney+ Service. You agree to provide and maintain accurate, current and complete information, including your contact information for notices and other communications from us. For clarity, you consent to receive electronic communications from the Disney+ Service and further agree that any notices, agreements, disclosures or other communications that we send to you electronically will satisfy any applicable legal notification or service requirements. You agree not to impersonate or misrepresent your affiliation with any person or entity, including using another person's username, password or other account information, or another person's name or likeness, or provide false details for a parent or guardian. You agree that we may take steps to verify the accuracy of information you provide.\n\n2.\n\nSUBSCRIPTION TERMS\n\na.\n\nService Tier and Other Offerings. When purchasing your subscription(s) to the Disney+ Service, you may be presented with different plans or options (each a “Service Tier”). Different Service Tiers or other offerings may be subject to differences in pricing, eligibility, restrictions, features, content, and device availability. Service Tiers that are “without ads” or “ad- free” are free from commercial interruptions, but may still contain promotional content, such as trailers and clips of content available or coming to the Disney+ Service and branded content or sponsorship messaging. In addition, such Service Tiers may offer live Disney+ Content or special events, (and replays and additional viewings thereof) which contain commercial breaks, commercial messages incorporated in the feed, or in-venue advertising.\n\nb.\n\nSubscription Billing and Auto-Renewal. Your subscription to the Disney+ Service includes enrolment into an ongoing/recurring payment plan. Unless you cancel your subscription before the end of your subscription term, your subscription will automatically renew at the end of your subscription term. Your “subscription term” is the period of your Disney+ Service subscription that you agreed to. Your “billing period” is the interval of time between each recurring billing date which may not coincide with the start of every new subscription term. Payment will be charged to your chosen payment method at confirmation of purchase and at the start of every new billing period, unless cancelled. Where applicable, charges may be prorated for any unused portion of your subscription when you switch to a more premium Service Tier. You acknowledge that your billing period may vary for reasons including (i) if your subscription began on a day not contained in a given month (e.g., if you have a monthly subscription and became a paying subscriber on 31 January, your payment method may be billed next on 28 February), or (ii) due to free trials, and other promotional offers, subscription card redemptions, credits applied or changes in your subscription or payment method. We reserve the right to change our pricing. In the event of a price change, we or an applicable third-party distribution partner will attempt to notify you not less than thirty (30) days in advance of the change in accordance with Section 1c. If you do not wish to accept a price change, you should cancel your subscription. If you do not cancel your subscription after the price change takes effect and prior to the start of your next subscription term, your subscription will be renewed at the price in effect at the time of the renewal, without any additional action by you, and you authorise us to charge your payment method these amounts. We will not be able to notify you of any changes in applicable taxes. Unless we tell you otherwise, you are\n\nresponsible for all third-party charges and taxes arising from your purchase and use of the Disney+ Service.\n\nc.\n\nFree Trials and Promotions. Your Disney+ Service subscription may begin with a free trial. Availability of a free trial is not guaranteed and, if available, is only available on the specified terms of the promotion, likely only to those who have not previously subscribed for the Disney+ Service. Your first payment will be charged to your chosen payment method immediately following the free trial, unless cancelled beforehand. You can cancel your subscription at any time before the end of your free trial. We provide notice of the terms of the free trial at the time you register and you will not receive a separate notice that your free trial is about to end or has ended, or that your paid subscription has begun. We may also offer, in our sole discretion, promotions (e.g. a promotional price or entitlement, bundled subscription, device or partner-specific offer or subscription card) subject to promotional terms disclosed during your sign-up or in other materials provided to you. Unless otherwise disclosed, we will begin billing your payment method we have on-file for your subscription according to the billing intervals of the promotion, and later at the then-current, non-promotional price after your promotion ends unless you cancel prior to the end of your promotional offer period.\n\nd.\n\nDisney+ Subscription Cards. We may make available Disney+ Subscription Cards redeemable for an eligible Service Tier. The purchase and redemption of Disney+ Subscription Cards are subject to the Terms and Conditions for Disney+ Subscription Cards.\n\ne.\n\nCancellation and Refund Policy. You can cancel your subscription at any time before the end of your subscription term, free trial or promotional offer period. Unless otherwise disclosed, cancellation will take effect at the end of your subscription term, free trial or promotional offer period, and you will still be able to access Disney+ Service until then. You can cancel your Disney+ Service subscription in the Disney+ settings or by navigating to www.disneyplus.com/account/cancel-subscription. If you subscribed via a third party, please visit our Help Centre for instructions on how to cancel. We will not refund or credit you for the unused portion of your subscription term.\n\nCancelling your Disney+ Service subscription, does not also cancel your MyDisney account. For instructions on how to cancel your MyDisney account, please visit our Help Centre.\n\nf.\n\nPayment Details. We will keep your detailed payment information, such as credit card/debit card number and expiry date, on file. We may share your payment information within The Walt Disney Company (e.g., ESPN, Hulu, Marvel, Pixar, etc.), if you consent to such sharing during the purchase process. You are responsible for keeping your payment details up to date. Where your details change or are due to expire we may obtain or receive from your payment provider updated payment details including your card number, expiry date and CVV (or equivalent). This enables us to continue to provide you access to the Disney+ Service. You authorise us to continue to charge your card using the updated information. In the event of a failed attempt to charge to your payment method (e.g., if your payment method has expired), we reserve the right to retry billing your payment method. If a payment is not successfully authorised due to expiration, insufficient funds or otherwise, we may suspend or terminate your subscription. To the extent permitted by applicable law, you also agree that we may charge your payment method on file if you decide to restart your Disney+\n\nsubscription.\n\ng.\n\nSubscriptions Obtained Through Third Parties. If you obtain a Disney+ Service subscription via a third party (e.g., an app store), that subscription is also subject to the third party’s terms, and the provisions in this Disney+ Subscriber Agreement concerning subscription purchase, billing, cancellation/refunds and payment do not apply to that subscription to the extent this Disney+ Subscriber Agreement conflicts with the applicable third party’s terms regarding subscription purchase, billing, cancellation/refunds and payments. For subscriptions obtained via a third party, your billing relationship will be directly with the applicable third party. Any fees charged for your Disney+ Service subscription will be billed by the applicable third party using the payment information you have provided to such third party. To cancel a Disney+ Service subscription obtained via a third party, please follow the cancellation instructions set out by the applicable third party. You can visit our Help Centre for instructions on how to cancel a Disney+ Service subscription obtained via a third party.\n\nh.\n\nBundled Subscription Options. We may offer a Disney+ Service subscription bundled with other subscription services, including subscriptions to third-party products and services. Notice of the terms of the bundled subscription options will be provided to you at the time you register.\n\nThird-party subscriptions, products and services are governed by terms of use issued by those third parties.\n\ni.\n\nAdditional Content. From time to time we may offer the opportunity to watch Disney+ Content (as defined below) that is not included in your Service Tier. For example, subscribers to a Service Tier that is otherwise limited to on-demand streaming may be able to watch certain live Disney+ Content. We offer this additional Disney+ Content on a promotional basis and retain sole discretion regarding the availability of the Disney+ Content, eligibility to watch the Content, and requirements to access the Disney+ Content.\n\nj.\n\nAccount Sharing. Unless otherwise permitted by your Service Tier, you may not share your subscription outside of your household. “Household” means the collection of devices associated with your primary personal residence that are used by the individuals who reside therein. Additional usage rules may apply for certain Service Tiers. For more details on our account sharing policy, please visit our Help Centre. We may, in our sole discretion, analyse the use of your MyDisney account to determine compliance with this Agreement. If we determine, in our sole discretion, that you have violated this Agreement, we may limit, suspend or terminate your access to the Disney+ Service and/or take any other steps as permitted by this Agreement. You will be responsible for any use of your MyDisney account by your household, including compliance with this section.\n\n3.\n\nCOPYRIGHT LICENCE GRANT AND RESTRICTIONS\n\na.\n\nLicence. Within the Territory and subject to the terms and conditions in this Disney+ Subscriber Agreement, Disney+ grants you a limited, personal use, non-transferable, non- assignable, revocable, non-exclusive and non-sublicensable right to do the following:\n\ni.\n\nInstall and make non-commercial, personal use of the Disney+ Service;\n\nand\n\nii.\n\nstream or temporarily download copyrighted materials, including but not limited to movies, television shows, other entertainment or informational\n\nprogramming, trailers, bonus materials, images and artwork (the \"Disney+ Content\") that are available to you from the Disney+ Service.\n\nb.\n\nThis is a licence agreement and not an agreement for sale or assignment of any rights in the Disney+ Content or the Disney+ Service. The purchase of a licence to stream or temporarily download any Disney+ Content does not create an ownership interest in the Disney+ Content. Such Disney+ Content, including the copyrights, trademarks, service marks, trade names, trade dress and other intellectual property rights in the Disney+ Content, is owned by Disney+, its affiliates and/or other licensors, and is protected by the copyright laws including those of Malaysia, the United States, as well as other intellectual property laws and treaties.\n\nc.\n\nRestrictions on Your Use of the Disney+ Content. You agree that as a condition of your licence, you may not and agree not to:\n\ni.\n\ncircumvent or disable any content protection system or digital rights management technology used in connection with the Disney+ Service to control access to the Disney+ Content;\n\nii.\n\ncopy the Disney+ Content (except as expressly permitted by this Disney+ Subscriber Agreement);\n\niii.\n\nrebroadcast, transmit or perform the Disney+ Content available via the Disney+ Service;\n\niv.\n\ncreate derivative works of the Disney+ Content; or\n\nv.\n\nallow third parties to violate the above restrictions.\n\nd.\n\nRestrictions on Your Use of the Disney+ Service. You agree that as a condition of your licence, you may not and agree not to:\n\ni.\n\nmove, decompile, reverse-engineer, disassemble or otherwise reduce to human-readable form the Disney+ Service and/or video player, its underlying technology, any digital rights management mechanism, device or other content protection or access control measure incorporated into the video player;\n\nii.\n\nmodify the Disney+ Service, including, but not limited to, by removing identification, copyright or other proprietary notices from the Disney+ Content or the Disney+ Service;\n\niii.\n\naccess or use the Disney+ Service in a manner that suggests an association with our products, services or brands\n\niv.\n\nuse the Disney+ Service for any commercial or business related use or in any commercial establishment or area open to the public (e.g., lobby, bar, restaurant, diner, stadium, casino, club, cafe, theatre, etc.) or build a business utilising the Disney+ Content or Disney+ Service, whether or not for profit;\n\nv.\n\ncreate derivative works of any Disney-owned components of the Disney+ Service, any updates, or any part thereof, except as and only to the extent that any foregoing restriction is prohibited by applicable law;\n\nvi.\n\nbypass, modify, defeat, tamper with or circumvent any of the functions or protections of the Disney+ Service, including using any technology or technique to obscure or disguise your location when you are accessing the Disney+ Service;\n\nvii.\n\nindex, frame, embed or link to the Disney+ Service in a manner not authorised by us, or to collect information about users for the purpose of sending, facilitating, or encouraging unsolicited bulk or other communications;\n\nviii.\n\naccess, monitor or copy, or permit another person or entity to access, monitor or copy, any element of the Disney+ Service using a robot, spider, scraper or other automated means or manual process without our express written\n\npermission;\n\nix.\n\nremove, modify, disable, block, obscure or otherwise impair any advertising in connection with the Disney+ Service;\n\nx.\n\ndamage, disable, overburden or impair the Disney+ Service, including by introducing viruses or any other computer code, files, or programs that interrupt, destroy, or limit the functionality of any computer software or hardware or telecommunications equipment;\n\nxi.\n\nuse the Disney+ Service in any unlawful manner, (whether criminal or civil), for any unlawful purpose, or in any manner inconsistent with this Disney+ Subscriber Agreement, including in a manner that would violate our Privacy Policy and Supplemental Privacy Policy for Malaysia or the rights of any third parties or otherwise interfere with any other person’s use and enjoyment of the Disney+ Service;\n\nxii.\n\nshare your login credentials, including any PIN details, or MyDisney account with third parties, other than as expressly permitted by Section 2j. of this Agreement;\n\nxiii.\n\naccess the Disney+ Service from locations where we do not have rights, or that are not offered on your Service Tier, or where we do not make the Disney+ Service available; or\n\nxiv.\n\notherwise allow or encourage third parties to violate the above restrictions.\n\ne.\n\nViolations. Any attempt to perform any of the restrictions listed in Sections 3(b) and 3(c) above is a violation of the rights of Disney+ and the copyright holder.\n\n4.\n\nUSAGE TERMS\n\na.\n\nDisney + Compatible Devices and Software. Use of the Disney+ Service requires compatible devices, and certain software may require periodic updates, and your use of the Disney+ Service may be affected by the performance of these elements. You agree to receive automatic software updates, including any files that are automatically delivered to you by us (via online transmission, through a third-party distributor, or otherwise) to patch, update, or otherwise modify the Disney+ Service. You can access Disney+ Content with almost any internetconnected computer or through the Disney+ application available for certain mobile or other devices (internet connection required) (each, a \"Compatible Device\"). You are responsible for understanding and complying with any limitations on the use of Compatible Devices. Additionally, certain components of the Disney+ Service or Service Tiers may only be compatible with a subset of Compatible Devices or require download of certain software, even if other aspects of the Disney+ Service can be accessed on any Compatible Device. For specifics concerning supported devices, operating systems, web browsers and optimal streaming support, please visit our Help Centre.\n\nb.\n\nInternet Connection. You must have a high-speed internet connection in order to access and use certain aspects of the Disney+ Service.\n\nc.\n\nStreaming Disney + Content. Disney+ Content can be streamed through the Disney+ Service over an active internet connection. The number of concurrent streams available for use may be subject to limitations by Service Tier or type of Disney+ Content, and such limitations may change from time to time at our discretion. We will give you notice of any change to the number of concurrent streams in accordance with Section 1c.\n\nd.\n\nDownloading Disney + Content. Disney+ Content may be available for temporary download for viewing on certain Compatible Devices based on your Service Tier or type of Disney+ Content. The number of temporary downloads available for Compatible Devices and the length of time that certain temporary downloads remain available to you for offline viewing, may be subject to limitations by Service Tier, and such limitations may change from time to time at our discretion. We will give you notice of key changes to downloading Disney+ Content in accordance with Section 1c. Please visit our Help Centre for more information.\n\ne.\n\nDisney+ Content Availability. We reserve the right to add, remove, modify, curate, or edit the Disney+ Content on the Disney+ Service at our discretion, and we are not obliged to disclose our reason to you for doing so.\n\nAccess to the Disney+ Service from locations where we do not have rights, that are not offered on your Service Tier, or where we do not make the Disney+ Service available is prohibited. Geographic restrictions will be enforced according to the location from which you are accessing the Disney+ Service, and we may use different technologies and methods to verify your geographic location. From time to time, we may offer you the opportunity to watch Disney+ Content that is not included in your Service Tier. For example, subscribers of a Service Tier that are otherwise limited to on-demand streaming may be able to watch certain live Disney+ Content. If we offer this additional Disney+ Content on a promotional basis, we retain sole discretion regarding the availability of the Disney+ Content, your eligibility to watch the Disney+ Content, and the requirements to access the Disney+ Content.\n\nf.\n\nFuture Unavailability. It is possible that the Disney+ Service and/or some or all Disney+ Content may not be available for streaming or downloading at any given time including (i) during any maintenance or update periods; (ii) any power or server outages; (iii) as a result of war, riots, strikes, social unrest; or (iv) as a result of other matters beyond the control of us or third parties (“Force Majeure”). Disney+ will take reasonable efforts to provide you with as much prior notice as possible; however, Disney+ shall have no liability to you in such events. There may be times when we have to remove certain features or functionality and/or devices or platforms from being able to access Disney+. We will do our best to let you know of any of these changes, usage rules and restrictions, but you acknowledge that we may do so in our sole discretion at any time without notice.\n\ng.\n\nSuspension and Discontinuance of Disney+. You agree that we will not be liable to you or any third party for any modification, restriction, suspension or discontinuance of the Disney+ Service, your Service Tier or Disney+ Content.\n\nIf we do so, we may, in our sole discretion, provide you with credit, refund, discount or other form of consideration corresponding to the duration of your suspended or discontinued access or other form of consideration, in accordance with applicable laws. However, if we terminate, suspend or discontinue your access to the Disney+ Service due to your violation of the Disney+ Subscriber Agreement, or as a result of Force Majeure event, then you will not be eligible for any such credit, refund, discount or other consideration.\n\nh.\n\nPromotional and Experimental Features. In our continued assessment of the Disney+ Service, we may from time to time, with respect to any or all of our users, experiment or otherwise offer certain features or other elements of the Disney+ Service, including promotional features, user interfaces, plans and\n\npricing. Your use of any updates, modifications to, or replacement versions of Disney+ shall be governed by this Disney+ Subscriber Agreement and any additional terms you agree to when you install such update, modification or replacement version. You acknowledge that these are offered and implemented in our sole discretion, may be subject to additional terms and may not apply or be available to every subscriber. With respect to a promotional feature which is a rewards or perks program offered in connection with the Disney+ Service, you acknowledge and agree that you have purchased, or otherwise received the value of (e.g., by way of a free trial) a subscription to the Disney+ Service only, and have not paid for or been promised any specific value related to such a promotional feature, and you are not by virtue of subscribing to the Disney+ Service entitled to any benefit or value related to the promotional feature, and any benefit or value you may receive is a discretionary bonus only. Except to the extent required by law or as set out in this Agreement, Disney+ makes no representations or warranties of any kind as to the availability, value, frequency, duration, operation, accuracy or form of offers made or benefits or value offered or received under any such promotional feature.\n\n5.\n\nUSE AND SHARING OF CERTAIN INFORMATION\n\na.\n\nFor more information about our collection, use and sharing of your information please refer to our Privacy Policy and Supplemental Privacy Policy for Malaysia, which can be found at www.disneyplus.com/legal/privacy-policy and https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/supplementalprivacy-policy-for-malaysia/ respectively, are incorporated herein by this reference. Both documents are always available to you in the Disney+ Legal Centre.\n\nb.\n\nDisney+ reserves the right to, and you agree that Disney+ may, release your details to system administrators at other sites and to law enforcement agencies in order to assist them in resolving security incidents and violations of law.\n\n6.\n\nSUSPENSION AND TERMINATION\n\na.\n\nYou agree that Disney+ may, in its sole discretion and without notice or liability to you, restrict, suspend or terminate your access to part or all of the Disney+ Service and to any Disney+ Content if Disney+ believes you are using or have used the Disney+ Service in violation of the Disney+ Subscriber Agreement or applicable law or regulations or in any manner other than for their intended purpose and in accordance with all other guidelines and requirements applicable thereto. Without limiting the foregoing, Disney+ may restrict or suspend your access to your MyDisney or Disney+ account for cause, which cause includes but is not limited to (a) requests from law enforcement or other government authorities, (b) unexpected technical issues or problems, or (c) if Disney+ reasonably believes that your MyDisney or Disney+ account has been created fraudulently, your MyDisney or Disney+ account has been accessed fraudulently, or anyone uses your MyDisney account to commit fraud or for any purpose other than its intended purpose and in accordance with all of the requirements applicable thereto. We also reserve the right, after notice to you, to terminate any Disney+ account that remains inactive for one year (failure to log in to your Disney+ account will constitute inactivity for the purposes of this Agreement).\n\nb.\n\nTo the fullest extent permitted by law, you agree that we will not be liable to you or to any third party for any such restriction, suspension or\n\ntermination of your Disney+ subscription or your access to your Disney+ account or Disney+ Content. To the full extent permitted by law we also reserve the right to take appropriate legal action against you for violating intellectual property rights, fraud, or similar grounds for termination. Further, to the full extent permitted by law, our decision to delay exercising or enforcing any right or remedy under this Agreement will not constitute a waiver of such right or remedy with respect to any party.\n\nc.\n\nUpon termination of your Disney+ account, whether terminated by Disney+ or at your request (other than a cancellation of your subscription, in which case your subscription will continue to the end of the subscription term), you will immediately lose the right to access streamed Disney+ Content through the Disney+ Service and within a limited period lose the right to view Disney+ Content downloaded within the Disney+ Service.\n\n7.\n\nADDITIONAL PROVISIONS\n\na.\n\nInformational and Entertainment Purposes. You understand and agree that the Disney+ Content you receive through the Disney+ Service is intended for informational and entertainment purposes only. The Content does not constitute legal, financial, professional, medical or healthcare advice or diagnosis and cannot be used for such purposes.\n\nb.\n\nContent Subjectivity. We strive to provide a variety of Disney+ Content or our diverse group of users to enjoy. Disney+ Content tends to elicit varying reactions among different people. You or your family may come across Disney+ Content that you find offensive, indecent, explicit or objectionable. Also, content ratings, types, genres, categories and/or descriptions are provided as suggestions to help with navigation and for informational purposes. We do not guarantee that you or anyone else you permit to view or access the Disney+ Service in accordance with the restrictions in this Agreement, will agree with them. You acknowledge these risks and your responsibility for making your own choices regarding what Disney+ Content is appropriate for you or anyone else you permit to view or access the Disney+ Service in accordance with this Agreement.\n\nc.\n\nPhotosensitivities. Disney+ Content may contain some flashing lights sequences or patterns which may affect users who are susceptible to photosensitive epilepsy or other photosensitivities. Additionally, 4K Ultra HD content versions enable greater brightness and colour saturation that may also affect users.\n\nd.\n\nContent Quality. We use various technologies to provide you with an optimal viewing experience. For example, HD and 4K Ultra HD quality are available for certain Disney+ Content. That said, the playback quality of Disney+ Content, including resolution, may be affected by the format of the Disney+ Content, your location, the speed, bandwidth and specific terms of your internet service, and the devices and/or equipment used, among other factors.\n\nThe time it takes you to begin viewing Disney+ Content will vary based on a number of factors, including your location, internet bandwidth, the number of devices simultaneously connecting to the same network, the Disney+ Content you have selected and the configuration of the device you are using. As a result, we are unable to make any warranties about the Disney+ Content in these respects.\n\nd.\n\nThird-Party Services, Content and Devices. The Disney+ Service may\n\nintegrate, be integrated into or be provided in connection with third-party services, content and devices. We do not control those third-party services, content and devices. You should read the terms of use, agreements, privacy policies, and safety information that apply to such third-party services, content and devices. If you access the Disney+ Service using a third-party service or device (for example, an Apple iOS, Android or Microsoft Windows-powered device) then Apple Inc., Google, Inc. or Microsoft Corporation respectively or another such company that offers a third- party service or device, shall be a third-party beneficiary to this Agreement and have the right to enforce this Agreement against you as a third-party beneficiary. However, these third-party beneficiaries are not parties to this Agreement, which is solely between you and Disney+. You agree that your access to the Disney+ Service using these devices also shall be subject to the usage terms set forth in the applicable third-party beneficiary’s terms of service and you must comply with those terms of service, in addition to this Agreement. Disney+ is solely responsible for the Disney+ Service. You acknowledge that the third-party beneficiaries have no obligation whatsoever to furnish any maintenance and support services with respect to the Disney+ Service.\n\ne.\n\nExport Controls. Software and the transmission of applicable technical data, if any, in connection with the Disney+ Service, are subject to export controls. You agree to comply with all applicable laws regarding software and the transmission of technical data exported from the United States or the country in which you reside.\n\nf.\n\nMobile Networks. When you access the Disney+ Service through a mobile network, your network or roaming provider's messaging, data and other rates and fees will apply. Downloading, installing or using the Disney+ Service may be prohibited or restricted by your network provider and the Disney+ Service may not work with your network provider or device.\n\ng.\n\nSubmissions and Unsolicited Ideas Policies. Our policy does not allow us to accept or consider unsolicited creative ideas, suggestions or materials. In connection with anything you submit to us, whether or not solicited by us, you agree that creative ideas, suggestions or other materials you submit are not being made in confidence or trust and that no confidential or fiduciary relationship is intended or created between you and us in any way, and that you have no expectation of review, compensation or consideration of any type.\n\nDisney+ does not claim ownership over any ideas, suggestions or other materials submitted; however, as to such materials, you grant us a non-exclusive, sublicensable, irrevocable and royalty-free worldwide licence under all copyrights, trademarks, patents, trade secrets, privacy and publicity rights and other intellectual property rights, to use, reproduce, transmit, display, create derivative works, or otherwise exploit them for any purpose without limit as to time, manner and frequency of use, without further notice to you, with or without attribution, and without the requirement of permission from or payment to you or any other person or entity. You also agree not to enforce any moral, ancillary or similar rights in or to such materials against us, our licensees or other authorised users, and agree to procure the same agreement from others who may possess such rights.\n\nh.\n\nGeneral Contact Information. For any matters where specific contact procedures are not provided for elsewhere in this Agreement, you may contact Disney+ by visiting our Help Centre at https://help.disneyplus.com\n\ni.\n\nDisclaimers; liability limitation. You acknowledge and agree to the essential condition that the Disney+ Content as well as the Disney+ Service are provided \"as is\" and without warranties of any kind. You have certain legal rights with respect to the Disney+ Service and nothing in this Disney+ Subscriber Agreement affects those rights. To the fullest extent permitted by law, Disney+, its affiliates, licensors, agents, and service providers (collectively “the Disney+ Parties”) each expressly disclaims any promises, guarantees, warranties and conditions, express, implied, or statutory, including but not limited to, warranties or conditions of merchantability, fitness for a particular purpose, accuracy, completeness, availability, security, compatibility, satisfactory quality and non- infringement, and their equivalents under the laws of any jurisdiction. You also acknowledge and agree that the Disney+ Parties do not warrant that the Disney+ Content and the Disney+ Service will be without errors, viruses or other harmful components. The Disney+ Parties do not warrant or otherwise state that the Disney+ Content and the Disney+ Service and will meet your requirements or expectations.\n\nj.\n\nTo the extent not prohibited by applicable law, in no event shall the Disney+ Parties be liable for any personal injury, or any indirect, special, incidental or consequential damages of any kind, including lost profits and property damage, even if we were advised of the possibility of such damages, that result from the use of, or inability to use the Disney+ Content or the Disney+ Service, however caused. Nor shall we be held liable for delay or failure in performance resulting from causes beyond our reasonable control. In no event shall our total liability to you for all damages, losses and causes of action exceed the subscription fee paid by you. The liability limitations in this section apply under any legal theory (tort, contract, breach of warranty, strict liability or otherwise) even if the Disney+ Parties have been advised of the possibility of such damages.\n\nk.\n\nDispute Resolution In the event that a dispute arises, you shall attempt first to resolve such dispute by contacting our customer service hotline. If the dispute is not resolved by following the customer support process within sixty\n\n(60) days from raising the dispute to the customer support then either you or Disney may submit the dispute to the Singapore International Arbitration Centre (\"SIAC\") for final resolution by arbitration seated in Singapore in the English language in accordance with the arbitration rules of the SIAC in effect as of the date of arbitration, which rules are deemed to be incorporated by reference in this Section. Disney and you shall agree on a single arbitrator by agreement.\n\nIn the event Disney and you cannot agree on an arbitrator within one month of commencement of the arbitration, a single arbitrator shall be appointed in accordance with the Arbitration Rules of the SIAC. The arbitral award shall be final and binding on Disney and you. You waive any defence of improper venue or inconvenient forum as to any action brought within Singapore.\n\nl.\n\nChoice of Law. This Agreement is governed by and construed in accordance with the laws of Singapore, without giving effect to any conflict of law principles.\n\nm.\n\nSeverability. If any provision of this Agreement shall be unlawful, void or for any reason unenforceable, then that provision shall be deemed severable from the Agreement and shall not affect the validity and enforceability of any remaining provisions.\n\nn.\n\nSurvival. The provisions of this Agreement which by their nature should survive the termination of this Agreement shall survive such termination.\n\no.\n\nPrevailing language. The language of this Agreement and the transactions envisaged by it, such as notices, requests, statements, documents or communications, are in English and may also be sent to you in a different language selected by you. If there is any inconsistency or conflict between the English language version and the translated version, the English language version shall prevail and be effective in law and the translated language version shall be deemed to be automatically amended to conform with and be consistent with the English language version.\n\np.\n\nContracts (Rights of Third Parties) Act. A party who is not a party to this Disney+ Subscriber Agreement shall have no right under the Contracts (Rights of Third Parties) Act (Cap 53B) to enforce any of its terms and the application of the Contracts (Rights of Third Parties) Act (Cap 53B) is expressly excluded.\n\nq.\n\nEntire Agreement. This Disney+ Subscriber Agreement, along with any agreements or policies that are incorporated herein by reference, constitute the entire agreement between you and Disney+ pertaining to the subject matter hereof and to the fullest extent permitted by law supersedes all prior or other arrangements, understandings, negotiations and discussions, whether oral or written. No waiver of any of the provisions of the Disney+ Subscriber Agreement shall be deemed or shall constitute a waiver of any other provisions hereof (whether or not similar), nor shall such waiver constitute a continuing waiver unless otherwise expressly provided.\n\nr.\n\nStamp duty. Any stamp duty payable in respect of this Agreement and penalties for the non-payment thereof (if any) shall be borne by you.\n\ns.\n\nContact Us. If you want to contact us, we highly recommeTnd you do so via the Help Centre first. You may also contact Disney+ as follows:\n\nby phone at: +601800811372 by email at: help@disneyplus.com.my Disney+ Logo Privacy Policy Disney Terms of Use Subscriber Agreement Supplemental Privacy Policy for Malaysia Help Supported Devices About Us Interest-based Ads\n\n© 2026 Disney and its related entities. All Rights Reserved.\n\nDisney+\n\nLegal\n\nPrivacy Policy\n\nDisney Terms of Use\n\nSubscriber Agreement"
+}

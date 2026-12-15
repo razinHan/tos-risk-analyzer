@@ -1,0 +1,1822 @@
+{
+ "doc_id": "icloud_terms",
+ "title": "icloud_terms",
+ "source": "data\\tos_samples\\icloud_terms.txt",
+ "analysed_at": "2026-12-12 19:17",
+ "settings": {
+  "model": "gemini-3.8-flash",
+  "agents": 3,
+  "retrieval": "hybrid(lexical+gemini), top 10 per category",
+  "chunk_tokens": 150,
+  "overlap": 0.15,
+  "thinking": "default"
+ },
+ "grade": "D",
+ "grade_reason": "The terms are uneven, with important issues. Based on 3 high-risk areas (Content removal, Jurisdiction, Unilateral termination) and 5 medium-risk areas (Choice of law, Contract by using, Limitation of liability, Privacy included, Unilateral change).",
+ "points": 20,
+ "category_levels": {
+  "use": "Medium",
+  "ter": "High",
+  "ch": "Medium",
+  "ltd": "Medium",
+  "cr": "High",
+  "content_license": "Low",
+  "law": "Medium",
+  "j": "High",
+  "pinc": "Medium"
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By using such features without an Account, you agree to the terms and conditions set forth in this Agreement.",
+   "start": 2922,
+   "end": 3031,
+   "page": 2,
+   "section": "I. REQUIREMENTS FOR USE OF THE SERVICE",
+   "chunk_id": "icloud_terms::c0005",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple binds users of accountless features to the terms through use.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The clause states that by using features without an account, you agree to the terms and conditions, making mere use of the service count as acceptance.",
+   "precedents": [
+    {
+     "id": "E391",
+     "text": "By using the Services, you agree to the Terms.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E51",
+     "text": "BY USING EA SERVICES, YOU AGREE TO THESE TERMS.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E226",
+     "text": "When you use our Services you agree to all of these terms.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "You are bound by Apple's rules simply by using their features, even without creating an account.",
+   "what_it_means": "If you use any part of the service, Apple treats it as if you signed and accepted all their legal terms, even if you never registered a profile.",
+   "what_you_can_do": "Read the service terms before using any Apple online features, or choose not to use them if you disagree."
+  },
+  {
+   "id": "F2",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "If your use of the Service or other behavior intentionally or unintentionally threatens Apple’s ability to provide the Service or other systems, Apple shall be entitled to take all reasonable steps to protect the Service and Apple’s systems, which may include suspension of your access to the Service.",
+   "start": 4091,
+   "end": 4392,
+   "page": 2,
+   "section": "I. REQUIREMENTS FOR USE OF THE SERVICE",
+   "chunk_id": "icloud_terms::c0007",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple may suspend access to the service to protect its systems.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "Suspension of access is tied to a specific reason: user behavior that intentionally or unintentionally threatens Apple's ability to provide the Service or systems.",
+   "precedents": [
+    {
+     "id": "E31",
+     "text": "We won’t provide notice before termination where: (a) you’re in material breach of these Terms, (b) doing so would cause us legal liability or compromise our ability to provide the Services to our other users, or (c) we're prohibited from doing so by law.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "Apple can block your access if your actions harm or overload their computer systems, even by accident.",
+   "what_it_means": "If how you use the service causes technical problems or security risks for Apple's servers, Apple can temporarily freeze your account to protect itself.",
+   "what_you_can_do": "Follow standard usage guidelines and avoid running automated tools or sharing files that could overload the system."
+  },
+  {
+   "id": "F3",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Repeated violations of the limitations may result in termination of your Account.",
+   "start": 4393,
+   "end": 4474,
+   "page": 2,
+   "section": "I. REQUIREMENTS FOR USE OF THE SERVICE",
+   "chunk_id": "icloud_terms::c0007",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple may terminate the account for repeated violations.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "Termination of the account is tied to a specific reason, namely 'Repeated violations of the limitations'.",
+   "precedents": [
+    {
+     "id": "E423",
+     "text": "You acknowledge and agree that posting any such User Content may result in immediate termination or suspension of your Spotify account.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E480",
+     "text": "The Company may investigate and take any available legal action in response to illegal and/ or unauthorized uses of the Service, including termination of your account.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E176",
+     "text": "Any violation of the Guidelines or this Agreement by Your User Content, as determined by Grindr, may result in Your User Account being banned and may lead to the termination of Your access to the Grindr Services.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Apple can permanently shut down your account if you keep breaking their usage limits.",
+   "what_it_means": "If you repeatedly ignore rules like storage caps or bandwidth limits, Apple can close your account completely.",
+   "what_you_can_do": "Keep track of your storage and account limits in your device settings to make sure you stay within the rules."
+  },
+  {
+   "id": "F4",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "Apple reserves the right at any time to modify this Agreement and to impose new or additional terms or conditions on your use of the Service, provided that Apple will give you 30 days’ advance notice of any material adverse change to the Service or this Agreement, unless it would not be reasonable to do so due to circumstances arising from legal, regulatory, or governmental action; to address user security, user privacy, or technical integrity concerns; to avoid service disruptions to other users; or due to a natural disaster, catastrophic event, war, or other similar occurrence outside of Apple’s reasonable control.",
+   "start": 5436,
+   "end": 6060,
+   "page": 2,
+   "section": "I. REQUIREMENTS FOR USE OF THE SERVICE",
+   "chunk_id": "icloud_terms::c0010",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple reserves the right to modify the agreement and impose new terms.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "Apple reserves the right to modify the agreement and impose new terms at any time, subject to certain advance notice exceptions.",
+   "precedents": [
+    {
+     "id": "E501",
+     "text": "We may change or otherwise modify the Agreement in the future in accordance with the Terms and Conditions herein, and you understand and agree that your continued access or use of this Website after such change signifies your acceptance of the updated or modified Agreement.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E473",
+     "text": "We may make changes to this Agreement and to the Service from time to time.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Apple can change the rules of the service, sometimes giving 30 days' notice and sometimes immediately during emergencies.",
+   "what_it_means": "Apple can rewrite these terms at any time. They normally give a month's notice for major bad changes, but can change things instantly for security or legal reasons.",
+   "what_you_can_do": "Pay attention to update emails from Apple, and stop using the service if you dislike the new rules."
+  },
+  {
+   "id": "F5",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Apple shall not be liable to you for any modifications to the Service or this Agreement made in accordance with this Section I.E.",
+   "start": 6958,
+   "end": 7087,
+   "page": 3,
+   "section": "I. REQUIREMENTS FOR USE OF THE SERVICE",
+   "chunk_id": "icloud_terms::c0012",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple excludes liability for modifying the service or agreement.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Apple excludes liability for any modifications made to the Service or the Agreement.",
+   "precedents": [
+    {
+     "id": "E98",
+     "text": "You agree that we shall not be liable to you or to any third party for any modification, suspension or discontinuance of any part of the Service.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E274",
+     "text": "We're not liable for various things.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "You cannot ask Apple for money or help if their changes to the service or rules disrupt your life.",
+   "what_it_means": "If Apple modifies or removes a feature or rewrites the contract and it causes you trouble, you cannot hold them legally or financially responsible.",
+   "what_you_can_do": "Do not rely solely on iCloud for vital daily tasks, and keep local copies of essential files."
+  },
+  {
+   "id": "F6",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Apple shall use reasonable skill and due care in providing the Service, but, TO THE GREATEST EXTENT PERMISSIBLE BY APPLICABLE LAW, APPLE DOES NOT GUARANTEE OR WARRANT THAT ANY CONTENT YOU MAY STORE OR ACCESS THROUGH THE SERVICE WILL NOT BE SUBJECT TO INADVERTENT DAMAGE, CORRUPTION, LOSS, OR REMOVAL IN ACCORDANCE WITH THE TERMS OF THIS AGREEMENT, AND APPLE SHALL NOT BE RESPONSIBLE SHOULD SUCH DAMAGE, CORRUPTION, LOSS, OR REMOVAL OCCUR.",
+   "start": 25839,
+   "end": 26277,
+   "page": 8,
+   "section": "O. Backup",
+   "chunk_id": "icloud_terms::c0047",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple disclaims liability for damage, loss, or corruption of stored content.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Apple disclaims liability for inadvertent damage, corruption, loss, or removal of stored content to the greatest extent permissible by applicable law.",
+   "precedents": [
+    {
+     "id": "E268",
+     "text": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, PINTEREST SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM (A) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE; (B) ANY CONDUCT OR CONTENT OF ANY THIRD PARTY ON THE SERVICE, INCLUDING WITHOUT LIMITATION, ANY DEFAMATORY, OFFENSIVE OR ILLEGAL CONDUCT OF OTHER USERS OR THIRD PARTIES; OR (C) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR TRANSMISSIONS OR CONTENT.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E493",
+     "text": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL TINDER, ITS AFFILIATES, EMPLOYEES, LICENSORS OR SERVICE PROVIDERS BE LIABLE FOR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES, INCLUDING, WITHOUT LIMITATION, LOSS OF PROFITS, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM: (I) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE, (II) THE CONDUCT OR CONTENT OF OTHER MEMBERS OR THIRD PARTIES ON, THROUGH, OR FOLLOWING USE OF THE SERVICE; OR (III) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR CONTENT, EVEN IF TINDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E431",
+     "text": "TO THE FULLEST EXTENT PERMITTED BY LAW, IN NO EVENT WILL SPOTIFY, ITS OFFICERS, SHAREHOLDERS, EMPLOYEES, AGENTS, DIRECTORS, SUBSIDIARIES, AFFILIATES, SUCCESSORS, ASSIGNS, SUPPLIERS, OR LICENSORS BE LIABLE FOR (1) ANY INDIRECT, SPECIAL, INCIDENTAL, PUNITIVE, EXEMPLARY, OR CONSEQUENTIAL DAMAGES; (2) ANY LOSS OF USE, DATA, BUSINESS, OR PROFITS (WHETHER DIRECT OR INDIRECT), IN ALL CASES ARISING OUT OF THE USE OR INABILITY TO USE THE SPOTIFY SERVICE, THIRD PARTY APPLICATIONS, OR THIRD PARTY APPLICATION CONTENT, REGARDLESS OF LEGAL THEORY, WITHOUT REGARD TO WHETHER SPOTIFY HAS BEEN WARNED OF THE POSSIBILITY OF THOSE DAMAGES, AND EVEN IF A REMEDY FAILS OF ITS ESSENTIAL PURPOSE; OR (3) AGGREGATE LIABILITY FOR ALL CLAIMS RELATING TO THE SPOTIFY SERVICE, THIRD PARTY APPLICATIONS, OR THIRD PARTY APPLICATION CONTENT MORE THAN THE AMOUNTS PAID BY YOU TO SPOTIFY DURING THE PRIOR TWELVE MONTHS IN QUESTION, TO THE EXTENT PERMISSIBLE BY APPLICABLE LAW.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "If your saved photos or files get corrupted, lost, or deleted on iCloud, Apple will not pay for the damage.",
+   "what_it_means": "Apple tries to run the service carefully, but legally promises nothing. If your files disappear by accident, Apple takes no responsibility.",
+   "what_you_can_do": "Regularly back up your most important photos and documents to a physical hard drive or another cloud provider."
+  },
+  {
+   "id": "F7",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "It is your responsibility to maintain appropriate alternate backup of your information and data.",
+   "start": 26278,
+   "end": 26374,
+   "page": 8,
+   "section": "O. Backup",
+   "chunk_id": "icloud_terms::c0047",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple shifts the responsibility of maintaining data backups entirely to the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Placing sole responsibility on the user to maintain backups functions as a broad limitation of liability for data loss.",
+   "precedents": [
+    {
+     "id": "E393",
+     "text": "So we cannot—and do not—take responsibility for any content that others provide through the Services.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E347",
+     "text": "(c) any damage to or corruption of data (whether direct or indirect);",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "If you lose your files, Apple will blame you for not keeping a separate backup somewhere else.",
+   "what_it_means": "Apple makes it your own job to keep copies of your files. You cannot complain to them if your only copy gets lost.",
+   "what_you_can_do": "Set up an external hard drive or a secondary cloud drive to save duplicate copies of your data."
+  },
+  {
+   "id": "F8",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "If Apple is unable to successfully charge your credit card or payment account for fees due, Apple reserves the right to revoke or restrict access to your stored Content, delete your stored Content, or terminate your Account.",
+   "start": 27982,
+   "end": 28206,
+   "page": 9,
+   "section": "A. Payment",
+   "chunk_id": "icloud_terms::c0051",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple may delete stored content if payment cannot be processed.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "Restricting access to or deleting stored content is contingent on a specific condition: failure to successfully charge for fees due.",
+   "precedents": [
+    {
+     "id": "E324",
+     "text": "Further, Skype may in its sole discretion remove such content and/or terminate these Terms and your User Account if you use any content that is in breach of these Terms.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E122",
+     "text": "We also can remove or restrict access to your content, services or information if we determine that doing so is reasonably necessary to avoid or mitigate adverse legal or regulatory impacts to Facebook.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    }
+   ],
+   "plain_warning": "If your payment fails, Apple can erase your stored photos, documents, and other files.",
+   "what_it_means": "When Apple cannot charge your payment method for paid storage or features, they have the right to block access or delete your saved files.",
+   "what_you_can_do": "Keep your billing info and payment cards up to date in your Apple ID account settings."
+  },
+  {
+   "id": "F9",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "If Apple is unable to successfully charge your credit card or payment account for fees due, Apple reserves the right to revoke or restrict access to your stored Content, delete your stored Content, or terminate your Account.",
+   "start": 27982,
+   "end": 28206,
+   "page": 9,
+   "section": "A. Payment",
+   "chunk_id": "icloud_terms::c0051",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple may restrict access or terminate the account for unpaid fees.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "Termination of the account is grounded in a specific cause, namely being unable to charge for fees due.",
+   "precedents": [
+    {
+     "id": "E324",
+     "text": "Further, Skype may in its sole discretion remove such content and/or terminate these Terms and your User Account if you use any content that is in breach of these Terms.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E238",
+     "text": "LinkedIn reserves the right to restrict, suspend, or terminate your account if you breach this Contract or the law or are misusing the Services (e.g., violating any of the Dos and Don’ts or Professional Community Policies).",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "Apple can completely close your account if your subscription payment does not go through.",
+   "what_it_means": "If your credit card expires or a payment fails, Apple can close your account and lock you out.",
+   "what_you_can_do": "Check your payment methods in your Apple ID settings regularly to prevent missed payments."
+  },
+  {
+   "id": "F10",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Provided we have exercised reasonable skill and due care, Apple shall not be responsible for any losses arising out of the unauthorized use of your Account resulting from you not following these rules.",
+   "start": 30936,
+   "end": 31137,
+   "page": 10,
+   "section": "A. Your Account",
+   "chunk_id": "icloud_terms::c0057",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple disclaims liability for unauthorized account use.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Apple excludes liability for losses resulting from unauthorized account use when rules are not followed, provided it exercised reasonable skill and due care.",
+   "precedents": [
+    {
+     "id": "E34",
+     "text": "IN COUNTRIES WHERE THE FOLLOWING TYPES OF EXCLUSIONS AREN’T ALLOWED, WE'RE RESPONSIBLE TO YOU ONLY FOR LOSSES AND DAMAGES THAT ARE A REASONABLY FORESEEABLE RESULT OF OUR FAILURE TO USE REASONABLE CARE AND SKILL OR OUR BREACH OF OUR CONTRACT WITH YOU.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E3",
+     "text": "Although we will use reasonable skill and care in performing our Trip Service, we will not verify if, and cannot guarantee that, all information is accurate, complete or correct, nor can we be held responsible for any errors (including manifest and typographical errors), any interruptions (whether due to any (temporary and/or partial) breakdown, repair, upgrade or maintenance of our Platform or otherwise), inaccurate, misleading or untrue information or non-delivery of information.",
+     "expert_level": "Medium",
+     "company": "Booking"
+    }
+   ],
+   "plain_warning": "If someone hacks your account because you broke security rules, Apple will not cover your losses.",
+   "what_it_means": "As long as Apple took reasonable care, you cannot blame them if an unauthorized person gets into your account after you failed to follow security guidelines.",
+   "what_you_can_do": "Use a strong, unique password and turn on two-factor authentication on your Apple account."
+  },
+  {
+   "id": "F11",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Failure to provide accurate, current and complete Service Registration Data may result in the suspension and/or termination of your Account.",
+   "start": 31472,
+   "end": 31612,
+   "page": 10,
+   "section": "A. Your Account",
+   "chunk_id": "icloud_terms::c0057",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple may suspend or terminate accounts that lack accurate registration data.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "Account suspension or termination is tied to a specific violation: failure to provide accurate, current, and complete registration data.",
+   "precedents": [
+    {
+     "id": "E423",
+     "text": "You acknowledge and agree that posting any such User Content may result in immediate termination or suspension of your Spotify account.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E480",
+     "text": "The Company may investigate and take any available legal action in response to illegal and/ or unauthorized uses of the Service, including termination of your account.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E483",
+     "text": "Tinder reserves the right to investigate and/ or terminate your account without a refund of any purchases if you have violated this Agreement, misused the Service or behaved in a way that Tinder regards as inappropriate or unlawful, including actions or communications that occur on or off the Service.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Apple can suspend or delete your account if you provide fake, outdated, or incomplete personal details.",
+   "what_it_means": "When you sign up, you must give true and current information. If you use fake names or wrong info, Apple can shut your account down.",
+   "what_you_can_do": "Check your Apple ID profile and make sure your name, email, and contact details are accurate."
+  },
+  {
+   "id": "F12",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "Upon receipt of a copy of a death certificate your Account may be terminated and all Content within your Account deleted.",
+   "start": 32738,
+   "end": 32859,
+   "page": 11,
+   "section": "D. No Right of Survivorship",
+   "chunk_id": "icloud_terms::c0060",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple may delete all account content upon receiving a death certificate.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "Content deletion is tied to a specific trigger and condition: receipt of a copy of a death certificate.",
+   "precedents": [
+    {
+     "id": "E94",
+     "text": "If we find that any shared Content in your account violates our Terms of Service (including by violating another person’s intellectual property or privacy rights), we reserve the right to un-share or take down such content.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E324",
+     "text": "Further, Skype may in its sole discretion remove such content and/or terminate these Terms and your User Account if you use any content that is in breach of these Terms.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "If you pass away, Apple may permanently delete all your files and memories once they receive proof of death.",
+   "what_it_means": "When someone sends Apple a death certificate for an account holder, Apple can wipe out all the photos and data stored inside.",
+   "what_you_can_do": "Set up an Apple Legacy Contact in your device settings so a trusted friend or family member can access your data."
+  },
+  {
+   "id": "F13",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Upon receipt of a copy of a death certificate your Account may be terminated and all Content within your Account deleted.",
+   "start": 32738,
+   "end": 32859,
+   "page": 11,
+   "section": "D. No Right of Survivorship",
+   "chunk_id": "icloud_terms::c0060",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple may terminate the account upon the user's death.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "Termination of the account is based on a specific event and proof: receipt of a copy of a death certificate.",
+   "precedents": [
+    {
+     "id": "E324",
+     "text": "Further, Skype may in its sole discretion remove such content and/or terminate these Terms and your User Account if you use any content that is in breach of these Terms.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E53",
+     "text": "Your EA Account may be suspended or terminated if someone else uses it to engage in activity that violates this Agreement.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "Apple can permanently shut down your account when they receive a copy of your death certificate.",
+   "what_it_means": "Apple does not pass your account on to family members automatically. Once they get proof of death, they close the account permanently.",
+   "what_you_can_do": "Designate a Legacy Contact in your Apple ID settings so someone you trust can manage your files if needed."
+  },
+  {
+   "id": "F14",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You understand and agree that your use of the Service and any Content is solely at your own risk.",
+   "start": 34173,
+   "end": 34270,
+   "page": 11,
+   "section": "A. Content",
+   "chunk_id": "icloud_terms::c0062",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple places all risk of using the service and content on the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause states that use of the service and content is 'solely at your own risk', broadly disclaiming liability for associated harms.",
+   "precedents": [
+    {
+     "id": "E491",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS ACCESSED AT YOUR OWN DISCRETION AND RISK.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E103",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS DONE AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER OR OTHER DEVICE OR LOSS OF DATA RESULTING FROM THE DOWNLOAD OR USE OF ANY SUCH MATERIAL.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "You use iCloud entirely at your own risk, meaning Apple will not pay if something goes wrong.",
+   "what_it_means": "Apple tells you upfront that using their tools or content is your gamble. If anything breaks or causes harm, you cannot ask Apple to fix it financially.",
+   "what_you_can_do": "Always keep local copies of essential files and do not store anything irreplaceable without an extra backup."
+  },
+  {
+   "id": "F15",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Although Apple has developed these safeguards, you acknowledge that, except as expressly described in this Agreement or as specifically required by applicable law, Apple is not responsible or liable to you in any way for any Content provided by others and has no duty to screen such Content.",
+   "start": 37800,
+   "end": 38091,
+   "page": 12,
+   "section": "C. Removal of Content",
+   "chunk_id": "icloud_terms::c0069",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple excludes liability for third-party content and disclaims any duty to screen it.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause disclaims responsibility and liability for broad causes, specifically third-party content provided by others on the service.",
+   "precedents": [
+    {
+     "id": "E140",
+     "text": "Some Content on the Garmin Sites may be provided by third parties and Garmin will not be held responsible for any such Content provided by third parties.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E102",
+     "text": "We may have little or no control over such sites or developers and, accordingly, you acknowledge and agree that (i) we are not responsible for the availability of such external sites, content or applications; (ii) we are not responsible or liable for any content or other materials or performance available from such sites or applications and (iii) we shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any such content, materials or applications.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "If another user shares offensive, harmful, or illegal content with you, Apple is not legally responsible for it.",
+   "what_it_means": "Apple does not promise to check what other people upload. Unless the law says otherwise, Apple is not responsible if someone else's shared content causes you problems.",
+   "what_you_can_do": "Be careful when accepting shared folders or files from strangers, and report any abusive content to Apple directly."
+  },
+  {
+   "id": "F16",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "However, Apple reserves the right at all times to determine whether Content is legal, appropriate and in compliance with this Agreement, and may screen, move, refuse, modify and/or remove Content at any time, without prior notice and in its sole discretion, if such Content is found to be in violation of applicable law, this Agreement or is otherwise\n\nobjectionable.",
+   "start": 38092,
+   "end": 38459,
+   "page": 12,
+   "section": "C. Removal of Content",
+   "chunk_id": "icloud_terms::c0070",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple reserves the right to screen, modify, or remove user content at its discretion.",
+   "risk_level": "High",
+   "rule_id": "cr.high",
+   "rule_text": "Content can be removed at the provider's full discretion, or at any time for any or no reason, or without notice or a chance to retrieve it.",
+   "reason": "Apple reserves the right to screen, refuse, modify, or remove content 'at any time, without prior notice and in its sole discretion'.",
+   "precedents": [
+    {
+     "id": "E504",
+     "text": "TripAdvisor nevertheless reserves the right for any reason in its sole discretion to remove without notice any User Messages and/or Site Content.",
+     "expert_level": "High",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "Apple can delete, change, or block your files at any time without warning if it dislikes them.",
+   "what_it_means": "Apple decides what is acceptable on iCloud. If they believe your files break the law, violate rules, or are simply objectionable, they can remove or alter them without telling you first.",
+   "what_you_can_do": "Always keep an offline backup of important files on a hard drive or personal computer."
+  },
+  {
+   "id": "F17",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You are responsible for backing up, to your own computer or other device, any important documents, images or other Content that you store or access via the Service.",
+   "start": 38486,
+   "end": 38650,
+   "page": 13,
+   "section": "D. Back up Your Content",
+   "chunk_id": "icloud_terms::c0071",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple shifts the obligation of backing up content to the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "By making the user solely responsible for backing up content, the clause shifts liability for potential data loss away from the provider.",
+   "precedents": [
+    {
+     "id": "E103",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS DONE AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER OR OTHER DEVICE OR LOSS OF DATA RESULTING FROM THE DOWNLOAD OR USE OF ANY SUCH MATERIAL.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E493",
+     "text": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL TINDER, ITS AFFILIATES, EMPLOYEES, LICENSORS OR SERVICE PROVIDERS BE LIABLE FOR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES, INCLUDING, WITHOUT LIMITATION, LOSS OF PROFITS, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM: (I) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICE, (II) THE CONDUCT OR CONTENT OF OTHER MEMBERS OR THIRD PARTIES ON, THROUGH, OR FOLLOWING USE OF THE SERVICE; OR (III) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR CONTENT, EVEN IF TINDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "If iCloud loses your files, Apple will not take the blame or pay for your loss.",
+   "what_it_means": "You must make your own copies of your photos, documents, and other files. Storing them on iCloud is not treated as a guaranteed backup.",
+   "what_you_can_do": "Regularly copy your most important photos and coursework onto a physical hard drive, USB stick, or another storage service."
+  },
+  {
+   "id": "F18",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You acknowledge that Apple is not responsible or liable in any way for any Content provided by others and has no duty to screen such Content except as specifically required under applicable law.",
+   "start": 40220,
+   "end": 40414,
+   "page": 13,
+   "section": "E. Access to Account and Content",
+   "chunk_id": "icloud_terms::c0074",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple excludes liability for content provided by third parties.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes Apple's liability for content provided by third parties, subject only to specific legal duties.",
+   "precedents": [
+    {
+     "id": "E140",
+     "text": "Some Content on the Garmin Sites may be provided by third parties and Garmin will not be held responsible for any such Content provided by third parties.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E102",
+     "text": "We may have little or no control over such sites or developers and, accordingly, you acknowledge and agree that (i) we are not responsible for the availability of such external sites, content or applications; (ii) we are not responsible or liable for any content or other materials or performance available from such sites or applications and (iii) we shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any such content, materials or applications.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "Apple will not protect you or pay damages if other users post harmful or upsetting material.",
+   "what_it_means": "Apple has no duty to inspect what other people share on iCloud. Unless a specific law forces them to act, they are not responsible for third-party uploads.",
+   "what_you_can_do": "Avoid opening shared links or files from people you do not know and trust."
+  },
+  {
+   "id": "F19",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "However, consistent with Apple's privacy policy, Apple reserves the right at all times to determine whether Content is legal, appropriate and in compliance with this Agreement, and may screen, move, refuse, modify and/or remove Content at any time, without prior notice and in its sole discretion, if such Content is found to be illegal, in violation of this Agreement, harmful to children or is otherwise objectionable.",
+   "start": 40415,
+   "end": 40835,
+   "page": 13,
+   "section": "E. Access to Account and Content",
+   "chunk_id": "icloud_terms::c0075",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple can screen, modify, or remove user content at any time in its sole discretion.",
+   "risk_level": "High",
+   "rule_id": "cr.high",
+   "rule_text": "Content can be removed at the provider's full discretion, or at any time for any or no reason, or without notice or a chance to retrieve it.",
+   "reason": "Apple can screen, modify, or remove content 'at any time, without prior notice and in its sole discretion', leaving users without notice.",
+   "precedents": [
+    {
+     "id": "E504",
+     "text": "TripAdvisor nevertheless reserves the right for any reason in its sole discretion to remove without notice any User Messages and/or Site Content.",
+     "expert_level": "High",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E292",
+     "text": "We also may remove or refuse to publish Your Content, in whole or part, at any time.",
+     "expert_level": "High",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "Apple can secretly scan, change, or erase your files at any moment without warning you.",
+   "what_it_means": "Apple reserves the right to check your content to see if it violates their rules, harms children, or breaks laws. They can delete or modify it immediately without giving you notice.",
+   "what_you_can_do": "Keep private, original copies of all personal work on your own computer or an external drive."
+  },
+  {
+   "id": "F20",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Apple may, in its sole discretion, suspend and/or terminate Accounts of users that are found to be repeat infringers.",
+   "start": 41115,
+   "end": 41232,
+   "page": 13,
+   "section": "F. Copyright Notice - DMCA",
+   "chunk_id": "icloud_terms::c0076",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple may suspend or terminate user accounts for copyright infringement.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause specifies a clear condition for account suspension or termination, namely being a repeat copyright infringer.",
+   "precedents": [
+    {
+     "id": "E489",
+     "text": "Tinder will terminate the accounts of repeat infringers.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E211",
+     "text": "Grindr will promptly terminate without notice the accounts of Users that are determined by Grindr to be “repeat infringers.”",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E26",
+     "text": "We reserve the right to delete or disable content alleged to be infringing and terminate accounts of repeat infringers.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "You could lose your account completely if you repeatedly share copyrighted material without permission.",
+   "what_it_means": "If you keep uploading or sharing music, videos, or files that belong to someone else, Apple can suspend or permanently close your account.",
+   "what_you_can_do": "Only upload and share media or documents that you created yourself or have full permission to use."
+  },
+  {
+   "id": "F21",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "However, by submitting or posting such Content on areas of the Service that are accessible by the public or other users with whom you consent to share such Content, you grant Apple a worldwide, royalty-free, non-exclusive license to use, distribute, reproduce, modify, adapt, publish, translate, publicly perform and publicly display such Content on the Service solely for the purpose for which such Content was submitted or made available, without any compensation or obligation to you.",
+   "start": 41744,
+   "end": 42231,
+   "page": 14,
+   "section": "G. Violations of this Agreement",
+   "chunk_id": "icloud_terms::c0078",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user grants Apple a broad royalty-free licence to use and distribute their content.",
+   "risk_level": "Low",
+   "rule_id": "content_license.low",
+   "rule_text": "A licence limited to running the service.",
+   "reason": "The license is limited strictly to operating the service, applying 'solely for the purpose for which such Content was submitted or made available'.",
+   "precedents": [],
+   "plain_warning": "Apple can use and display files you post in public or shared spaces to make the service work.",
+   "what_it_means": "When you share photos or files publicly or with friends, Apple has permission to host, adjust, and display them so the sharing feature functions properly. They cannot sell them.",
+   "what_you_can_do": "Check your sharing settings to ensure you only share folders and files with trusted people."
+  },
+  {
+   "id": "F22",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You expressly acknowledge and agree that all use of the Beta Features is at your sole risk.",
+   "start": 47055,
+   "end": 47146,
+   "page": 15,
+   "section": "VI. Software",
+   "chunk_id": "icloud_terms::c0087",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider shifts all risk of using beta features entirely onto the user.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Stipulating that all use of beta features is at the user's 'sole risk' excludes liability for broad potential damages and losses.",
+   "precedents": [
+    {
+     "id": "E491",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS ACCESSED AT YOUR OWN DISCRETION AND RISK.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E344",
+     "text": "12.4 No Liability: YOU ACKNOWLEDGE AND AGREE THAT SKYPE WILL HAVE NO LIABILITY WHATSOEVER, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE) OR ANY OTHER THEORY OF LIABILITY, AND WHETHER OR NOT THE POSSIBILITY OF SUCH DAMAGES OR LOSSES HAS BEEN NOTIFIED TO SKYPE, IN CONNECTION WITH OR ARISING FROM YOUR USE OF SKYPE WEBSITES, OR THE INTERNET COMMUNICATIONS SOFTWARE OR OTHER SOFTWARE THAT IS PROVIDED FREE OF CHARGE.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "If you test unfinished experimental features, you alone deal with any glitches, crashes, or lost files.",
+   "what_it_means": "Beta features are experimental tools still being tested. If they cause errors, crash your device, or erase your data, Apple will not compensate you.",
+   "what_you_can_do": "Do not turn on beta or test features for schoolwork or other files you cannot afford to lose."
+  },
+  {
+   "id": "F23",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Apple may at any time, under certain circumstances and without prior notice, immediately terminate or suspend all or a portion of your Account and/or access to the Service.",
+   "start": 51257,
+   "end": 51429,
+   "page": 16,
+   "section": "B. Termination by Apple",
+   "chunk_id": "icloud_terms::c0095",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple can suspend or terminate user accounts or access without prior notice.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The clause allows Apple to suspend or terminate accounts 'at any time' and 'without prior notice'.",
+   "precedents": [
+    {
+     "id": "E388",
+     "text": "Skyscanner may in its absolute discretion immediately terminate any agreement with you under these Terms at any time upon notice to you and/or, if you have a log-in account, by cancelling your membership and your access to your account and removing any User Content you have uploaded to our Services or Platforms.",
+     "expert_level": "High",
+     "company": "Skyscanner"
+    }
+   ],
+   "plain_warning": "Apple can suddenly lock or delete your account at any time without warning you first.",
+   "what_it_means": "Under certain conditions, Apple can instantly cut off your access to iCloud and everything stored in it without sending an advance notice.",
+   "what_you_can_do": "Keep secondary backups of your contacts, emails, and essential files outside of iCloud."
+  },
+  {
+   "id": "F24",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Any such termination or suspension shall be made by Apple in its sole discretion and Apple will not be responsible to you or any third party for any damages that may result or arise out of such termination or suspension of your Account and/or access to the Service.",
+   "start": 52203,
+   "end": 52468,
+   "page": 17,
+   "section": "B. Termination by Apple",
+   "chunk_id": "icloud_terms::c0097",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple excludes liability for any damages resulting from account termination or suspension.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Apple excludes liability for any damages resulting from or arising out of terminating or suspending user accounts.",
+   "precedents": [
+    {
+     "id": "E98",
+     "text": "You agree that we shall not be liable to you or to any third party for any modification, suspension or discontinuance of any part of the Service.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E185",
+     "text": "You agree that any termination of Your access to the Grindr Services or any User Account You may have or portion thereof may be effected without prior notice (except as provided in Section 11.4 below), and You agree that Grindr will not be liable to You or any third party for any such termination and refunds will only be given where expressly provided in this Agreement (including Section 11.5 below).",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "If Apple closes your account and you suffer losses or missed deadlines, Apple will not compensate you.",
+   "what_it_means": "Apple makes all account suspension decisions on its own. Even if shutting down your account costs you money or damages your work, they are not responsible.",
+   "what_you_can_do": "Never rely solely on iCloud for files you need for work, university, or daily life."
+  },
+  {
+   "id": "F25",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "In addition, Apple may terminate your Account upon 30 days’ prior notice via email to the address associated with your Account if (a) your Account has been inactive for one (1) year; or (b) there is a general discontinuance of the Service or any part thereof.",
+   "start": 52469,
+   "end": 52728,
+   "page": 17,
+   "section": "B. Termination by Apple",
+   "chunk_id": "icloud_terms::c0097",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple may terminate an account after 30 days notice for inactivity or discontinuance.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause requires 30 days' prior notice and states specific reasons for termination, such as one year of inactivity or service discontinuance.",
+   "precedents": [
+    {
+     "id": "E188",
+     "text": "If you have paid for a Premium Service, Grindr will give you at least 30 days’ notice of termination of Your access to the Grindr Services or any User Account unless Your profile content or Your conduct within the Grindr Services violates Our Terms of Service or You have otherwise breached this Agreement, in which case Grindr may suspend or terminate Your access to the Grindr Services or any User Account immediately.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E8",
+     "text": "Without notice to you, Booking.com also reserves the right to “unregister\" or otherwise disable an account that is inactive.",
+     "expert_level": "Medium",
+     "company": "Booking"
+    }
+   ],
+   "plain_warning": "Apple can shut down your account if you leave it unused for a year or if the service ends.",
+   "what_it_means": "Apple will send an email giving you 30 days' notice before deleting your account if you have not logged in for a full year or if they cancel the service.",
+   "what_you_can_do": "Make sure your contact email is up to date and log in at least once a year."
+  },
+  {
+   "id": "F26",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Apple shall not be liable to you for any modifications to the Service or terms of service in accordance with this Section VII.B.",
+   "start": 53305,
+   "end": 53433,
+   "page": 17,
+   "section": "B. Termination by Apple",
+   "chunk_id": "icloud_terms::c0098",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple disclaims liability for any modifications to the service or terms.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for broad categories of loss arising from modifications to the service or its terms.",
+   "precedents": [
+    {
+     "id": "E98",
+     "text": "You agree that we shall not be liable to you or to any third party for any modification, suspension or discontinuance of any part of the Service.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "If Apple changes or removes features from the service, you cannot hold them responsible for any inconvenience.",
+   "what_it_means": "Apple can alter the rules or modify how iCloud functions at any time without paying for any disruption it causes you.",
+   "what_you_can_do": "Keep an eye on service update announcements so you are not caught off guard by sudden changes."
+  },
+  {
+   "id": "F27",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Because Apple may have no control over such third-party sites and/or materials, you acknowledge and agree that Apple is not responsible for the availability of such sites or resources, and does not endorse or warrant the accuracy of any such sites or resources, and shall in no way be liable or responsible for any Content, advertising, products or materials on or available from such sites or resources.",
+   "start": 54176,
+   "end": 54580,
+   "page": 17,
+   "section": "VIII. Links and Other Third-Party Materials",
+   "chunk_id": "icloud_terms::c0100",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple disclaims liability for third-party websites, materials, and content.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Apple excludes liability for third-party materials, sites, and resources outside its control.",
+   "precedents": [
+    {
+     "id": "E102",
+     "text": "We may have little or no control over such sites or developers and, accordingly, you acknowledge and agree that (i) we are not responsible for the availability of such external sites, content or applications; (ii) we are not responsible or liable for any content or other materials or performance available from such sites or applications and (iii) we shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any such content, materials or applications.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E358",
+     "text": "Skype is not responsible for such third party websites or the availability of such websites and does not endorse any content or material on such third party websites.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E420",
+     "text": "You understand and agree that Spotify does not endorse and is not responsible or liable for the behavior, features, or content of any Third Party Application or for any transaction you may enter into with the provider of any such Third Party Applications.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    }
+   ],
+   "plain_warning": "Apple is not responsible if a third-party website linked through iCloud fails, is inaccurate, or causes harm.",
+   "what_it_means": "Apple does not run external websites or services you might access through iCloud. They do not check if these external sites are safe, accurate, or working properly.",
+   "what_you_can_do": "Double-check the security and terms of external websites before entering passwords or buying products."
+  },
+  {
+   "id": "F28",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You further acknowledge and agree that Apple shall not be responsible or liable in any way for any damages you incur or allege to have incurred, either directly or indirectly, as a result of your use and/or reliance upon any such Content, advertising, products or materials on or available from such sites or resources.",
+   "start": 54581,
+   "end": 54900,
+   "page": 17,
+   "section": "VIII. Links and Other Third-Party Materials",
+   "chunk_id": "icloud_terms::c0101",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple excludes liability for any damages resulting from relying on third-party content or materials.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for any direct or indirect damages incurred as a result of using or relying on third-party content.",
+   "precedents": [
+    {
+     "id": "E101",
+     "text": "Some advertising or other messaging content we provide will be based upon information provided by third parties, and we shall not be responsible or liable for any loss or damage of any sort incurred by you as a result of any advertisements or other messages.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E102",
+     "text": "We may have little or no control over such sites or developers and, accordingly, you acknowledge and agree that (i) we are not responsible for the availability of such external sites, content or applications; (ii) we are not responsible or liable for any content or other materials or performance available from such sites or applications and (iii) we shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any such content, materials or applications.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E193",
+     "text": "You agree that Grindr will not be responsible or liable for any loss or damage of any sort incurred as the result of any such dealings or as the result of the presence of such advertisers on the Grindr Services.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "You cannot sue Apple for losses caused by trusting ads, links, or content from outside websites.",
+   "what_it_means": "If you buy something or rely on advice from an outside company reached through iCloud, Apple will not pay for any resulting harm or financial loss.",
+   "what_you_can_do": "Research external companies and their products independently before buying things or trusting their claims."
+  },
+  {
+   "id": "F29",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "APPLE DOES NOT GUARANTEE, REPRESENT, OR WARRANT THAT YOUR USE OF THE SERVICE WILL BE UNINTERRUPTED OR ERROR-FREE, AND YOU AGREE THAT FROM TIME TO TIME APPLE MAY REMOVE THE SERVICE FOR INDEFINITE PERIODS OF TIME, OR CANCEL THE SERVICE IN ACCORDANCE WITH THE TERMS OF THIS AGREEMENT.",
+   "start": 55515,
+   "end": 55796,
+   "page": 18,
+   "section": "VIII. Links and Other Third-Party Materials",
+   "chunk_id": "icloud_terms::c0102",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple reserves the right to remove the service for indefinite periods of time.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "The clause states that Apple may 'remove the Service for indefinite periods of time', permitting it to unilaterally change or suspend the service without restriction.",
+   "precedents": [
+    {
+     "id": "E473",
+     "text": "We may make changes to this Agreement and to the Service from time to time.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E316",
+     "text": "3.1 Skype may make changes to these Terms from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E80",
+     "text": "EA may modify this Agreement from time to time, so please review it frequently.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "Apple may take iCloud down at any time for as long as it wants without promising it will work reliably.",
+   "what_it_means": "Apple does not promise iCloud will run without errors or interruptions. The company can temporarily take the service away for any length of time whenever it chooses.",
+   "what_you_can_do": "Always keep offline copies of important files, contacts, and photos on an external drive or your computer so you do not lose access."
+  },
+  {
+   "id": "F30",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "APPLE DOES NOT GUARANTEE, REPRESENT, OR WARRANT THAT YOUR USE OF THE SERVICE WILL BE UNINTERRUPTED OR ERROR-FREE, AND YOU AGREE THAT FROM TIME TO TIME APPLE MAY REMOVE THE SERVICE FOR INDEFINITE PERIODS OF TIME, OR CANCEL THE SERVICE IN ACCORDANCE WITH THE TERMS OF THIS AGREEMENT.",
+   "start": 55515,
+   "end": 55796,
+   "page": 18,
+   "section": "VIII. Links and Other Third-Party Materials",
+   "chunk_id": "icloud_terms::c0102",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple reserves the right to cancel the service.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The agreement allows Apple 'from time to time' to 'remove the Service for indefinite periods of time, or cancel the Service', enabling suspension or termination at any time.",
+   "precedents": [
+    {
+     "id": "E244",
+     "text": "Both you and LinkedIn may terminate this Contract at any time with notice to the other.",
+     "expert_level": "High",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E429",
+     "text": "Spotify may terminate the Agreements or suspend your access to the Spotify Service at any time, including in the event of your actual or suspected unauthorised use of the Spotify Service and/or Content, or non-compliance with the Agreements.",
+     "expert_level": "High",
+     "company": "Spotify"
+    },
+    {
+     "id": "E99",
+     "text": "Evernote may act to temporarily limit your use of the Service, suspend access to your account, or close your account, with or without notice according to these Terms.",
+     "expert_level": "High",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "Apple can completely shut down your iCloud service or cancel it at any time without warning.",
+   "what_it_means": "Apple reserves the right to stop running iCloud or cancel your access indefinitely. If they cancel the service, you could lose access to everything stored there.",
+   "what_you_can_do": "Regularly back up all your iCloud data to a physical drive or another cloud provider so you never rely on just Apple."
+  },
+  {
+   "id": "F31",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "APPLE DOES NOT REPRESENT OR GUARANTEE THAT THE SERVICE WILL BE FREE FROM LOSS, CORRUPTION, ATTACK, VIRUSES, INTERFERENCE, HACKING, OR OTHER SECURITY INTRUSION, AND APPLE DISCLAIMS ANY LIABILITY RELATING THERETO.",
+   "start": 56677,
+   "end": 56888,
+   "page": 18,
+   "section": "VIII. Links and Other Third-Party Materials",
+   "chunk_id": "icloud_terms::c0104",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple disclaims liability for security intrusions, viruses, hacking, and data corruption.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Apple broadly disclaims 'any liability' relating to service interruptions, loss, corruption, attacks, viruses, or other security intrusions.",
+   "precedents": [
+    {
+     "id": "E9",
+     "text": "Booking.com disclaims any liability or responsibility for any communication by or with the Trip Provider on or through its platform.",
+     "expert_level": "Medium",
+     "company": "Booking"
+    },
+    {
+     "id": "E505",
+     "text": "TripAdvisor takes no responsibility and assumes no liability for any Content posted, stored or uploaded by you or any third party, or for any loss or damage thereto, nor is TripAdvisor liable for any mistakes, defamation, slander, libel, omissions, falsehoods, obscenity, pornography or profanity you may encounter.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    },
+    {
+     "id": "E494",
+     "text": "IN NO EVENT WILL TINDER’S AGGREGATE LIABILITY TO YOU FOR ALL CLAIMS RELATING TO THE SERVICE EXCEED THE GREATER OF THE AMOUNT PAID, IF ANY, BY YOU TO TINDER FOR THE SERVICE AND USD100 WHILE YOU HAVE AN ACCOUNT.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "If your data is hacked, corrupted, or lost through iCloud, Apple will not take responsibility or pay for any damages.",
+   "what_it_means": "Apple does not promise that iCloud is completely safe from viruses, hackers, or data loss. If a security problem happens and harms your files, Apple will not pay for the damage.",
+   "what_you_can_do": "Turn on two-factor authentication and keep separate local backups of sensitive or irreplaceable documents."
+  },
+  {
+   "id": "F32",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS ACCESSED AT YOUR OWN DISCRETION AND RISK, AND YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR DEVICE, COMPUTER, OR LOSS OF DATA THAT RESULTS FROM THE DOWNLOAD OF ANY SUCH MATERIAL.",
+   "start": 56890,
+   "end": 57156,
+   "page": 18,
+   "section": "VIII. Links and Other Third-Party Materials",
+   "chunk_id": "icloud_terms::c0104",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user assumes sole responsibility and risk for damage to devices or data loss from downloads.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes provider liability by stating that the user is 'solely responsible for any damage to your device, computer, or loss of data' resulting from downloads.",
+   "precedents": [
+    {
+     "id": "E103",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS DONE AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER OR OTHER DEVICE OR LOSS OF DATA RESULTING FROM THE DOWNLOAD OR USE OF ANY SUCH MATERIAL.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E491",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS ACCESSED AT YOUR OWN DISCRETION AND RISK.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E384",
+     "text": "Each individual advertiser is solely responsible for the content of its advertising material and Skyscanner accepts no responsibility for the content of advertising material, including, without limitation, any errors, omissions or inaccuracies.",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    }
+   ],
+   "plain_warning": "You take full blame and financial responsibility if anything you download from iCloud damages your device or deletes your files.",
+   "what_it_means": "When you download material through iCloud, you do so at your own risk. Apple will not pay to fix your phone or computer if a download breaks it or wipes your data.",
+   "what_you_can_do": "Only download files you trust, and maintain a recent backup of your device before downloading large files or updates."
+  },
+  {
+   "id": "F33",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "TO THE EXTENT SUCH EXCLUSIONS OR LIMITATIONS ARE SPECIFICALLY PROHIBITED BY APPLICABLE LAW, SOME OF THE EXCLUSIONS OR LIMITATIONS SET FORTH BELOW MAY NOT APPLY TO YOU.",
+   "start": 57591,
+   "end": 57758,
+   "page": 18,
+   "section": "LIMITATION OF LIABILITY",
+   "chunk_id": "icloud_terms::c0106",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The clause states conditions where limitations of liability may not apply.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Stating that 'some of the exclusions or limitations set forth below may not apply to you' seeks to enforce liability exclusions to the maximum extent permitted by applicable law.",
+   "precedents": [
+    {
+     "id": "E38",
+     "text": "THESE EXCLUSIONS OR LIMITATIONS WILL APPLY REGARDLESS OF WHETHER OR NOT DROPBOX OR ANY OF ITS AFFILIATES HAS BEEN WARNED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E406",
+     "text": "Some jurisdictions do not allow the exclusion or limitation of certain damages, so some or all of the exclusions and limitations in this section may not apply to you.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E495",
+     "text": "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES, SO SOME OR ALL OF THE EXCLUSIONS AND LIMITATIONS IN THIS SECTION MAY NOT APPLY TO YOU.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Apple limits its responsibility as much as possible, though local consumer laws in your area might still protect you.",
+   "what_it_means": "Apple cuts off its liability up to the absolute limit allowed by law. If your local laws forbid some of these liability limits, only those specific protections will remain.",
+   "what_you_can_do": "Check your local consumer protection rights if you suffer severe losses caused by iCloud issues."
+  },
+  {
+   "id": "F34",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "THE FOLLOWING LIMITATIONS DO NOT APPLY IN RESPECT OF LOSS RESULTING FROM (A) APPLE’S FAILURE TO USE REASONABLE SKILL AND DUE CARE; (B) APPLE’S GROSS NEGLIGENCE, WILFUL MISCONDUCT OR FRAUD; OR (C) DEATH OR PERSONAL INJURY.",
+   "start": 57832,
+   "end": 58053,
+   "page": 18,
+   "section": "LIMITATION OF LIABILITY",
+   "chunk_id": "icloud_terms::c0106",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The clause defines situations where liability limitations will not apply.",
+   "risk_level": "Low",
+   "rule_id": "ltd.low",
+   "rule_text": "The clause explicitly keeps the liabilities the law does not allow to be excluded.",
+   "reason": "The clause explicitly preserves non-excludable liabilities, stating limitations do not apply to Apple's gross negligence, wilful misconduct, fraud, or death or personal injury.",
+   "precedents": [
+    {
+     "id": "E75",
+     "text": "EA DOES NOT LIMIT ITS LIABILITY FOR FRAUD, GROSS NEGLIGENCE, WILFUL MISCONDUCT, OR FOR DEATH OR PERSONAL INJURY.",
+     "expert_level": "Low",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E267",
+     "text": "If you're a consumer in the EEA, we don’t exclude or limit any liability for gross negligence, intent, or death or personal injury caused by our negligence or willful misconduct.",
+     "expert_level": "Low",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E343",
+     "text": "12.3 Nothing in these Terms shall exclude or restrict Skype's liability for (a) death or personal injury, (b) loss resulting from Skype's wilful default or gross negligence, (c) fraud or deliberate misrepresentation, or (d) any liability which cannot be limited or excluded by applicable law.",
+     "expert_level": "Low",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "Apple cannot avoid responsibility if its gross carelessness, fraud, or intentional wrongdoing causes you harm or injury.",
+   "what_it_means": "Apple agrees it is still responsible if it fails to use reasonable care, commits fraud, acts with gross negligence, or causes injury or death.",
+   "what_you_can_do": "Keep records and communications if you ever face serious harm or gross negligence involving Apple services."
+  },
+  {
+   "id": "F35",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "Except to the extent expressly provided in the following paragraph, this Agreement and the relationship between you and Apple shall be governed by the laws of the State of California, excluding its conflicts of law provisions.",
+   "start": 62075,
+   "end": 62301,
+   "page": 20,
+   "section": "B. Governing Law",
+   "chunk_id": "icloud_terms::c0113",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The agreement is governed by the laws of California.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "The clause establishes California state law as the governing law, which constitutes foreign law for consumers outside California.",
+   "precedents": [
+    {
+     "id": "E259",
+     "text": "The Communications and these Terms are governed by the laws of the state of California, U.S.A., excluding its conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E278",
+     "text": "These Terms shall be governed by the laws of the State of California, without respect to its conflict of laws principles.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E299",
+     "text": "This Agreement and any action arising out of your use of the Quora Platform will be governed by the laws of the State of California without regard to or application of its conflict of law provisions or your state or country of residence.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "Any legal dispute with Apple will be judged under California law, even if you live in another state or country.",
+   "what_it_means": "Apple uses California state rules for this contract. This means your local laws might not apply to your dispute unless specific exceptions protect you.",
+   "what_you_can_do": "Be aware that California law applies, unless you live in a region like Europe where local consumer laws override this."
+  },
+  {
+   "id": "F36",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "You and Apple agree to submit to the personal and exclusive jurisdiction of the courts located within the county of Santa Clara, California, to resolve any dispute or claim arising from this Agreement.",
+   "start": 62302,
+   "end": 62503,
+   "page": 20,
+   "section": "B. Governing Law",
+   "chunk_id": "icloud_terms::c0113",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disputes must be litigated exclusively in courts located in Santa Clara County, California.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "The clause forces consumers to submit to the 'exclusive jurisdiction of the courts located within the county of Santa Clara, California', requiring litigation far from the user's home.",
+   "precedents": [
+    {
+     "id": "E208",
+     "text": "You and Grindr agree to submit to the exclusive personal jurisdiction of the courts located within Los Angeles County, California for the purpose of litigating all such claims or disputes.",
+     "expert_level": "High",
+     "company": "Grindr"
+    },
+    {
+     "id": "E46",
+     "text": "If the agreement to arbitrate is found not to apply to you or your claim, you agree to the exclusive jurisdiction of the state and federal courts in San Francisco County, California to resolve your claim.",
+     "expert_level": "High",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E111",
+     "text": "You agree to submit to the exclusive personal jurisdiction of the courts located within San Mateo County, California (and, for the avoidance of doubt, to exclude the jurisdiction of any other court) for the purpose of litigating all such claims or disputes.",
+     "expert_level": "High",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "If you sue Apple, you must travel to Santa Clara County, California, and fight your case in their local court.",
+   "what_it_means": "You agree that any legal dispute must be handled exclusively in courts located in Santa Clara County, California. This can be very expensive and inconvenient if you live elsewhere.",
+   "what_you_can_do": "Check if small claims court or your local consumer rights group offers other ways to resolve complaints closer to home."
+  },
+  {
+   "id": "F37",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "If you are a citizen of any European Union country or the United Kingdom, Switzerland, Norway or Iceland, the governing law and forum shall be the laws and courts of your usual place of residence.",
+   "start": 63035,
+   "end": 63231,
+   "page": 20,
+   "section": "B. Governing Law",
+   "chunk_id": "icloud_terms::c0115",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disputes are designated to the courts of the user's usual place of residence for certain European countries.",
+   "risk_level": "Low",
+   "rule_id": "j.low",
+   "rule_text": "Users can bring court cases where they live.",
+   "reason": "The clause allows citizens of the European Union, the UK, Switzerland, Norway, or Iceland to bring court actions in the courts of their usual place of residence.",
+   "precedents": [
+    {
+     "id": "E44",
+     "text": "If you reside in a country (for example, European Union member states) with laws that give consumers the right to bring disputes in their local courts, this paragraph doesn’t affect those requirements.",
+     "expert_level": "Low",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E76",
+     "text": "If you live in the EEA, Switzerland, Brazil, Hong Kong, Mexico or Russia, (i) this Agreement is between you and EA Swiss SÃ rl, a company registered in the Geneva Companies Registry with company registration number: CH-660-2328005-8 and with offices at 8 Place du Molard, 1204 Geneva, Switzerland; (ii) the laws of your country of residence govern this Agreement and your use of EA Services; and (iii) you expressly agree that exclusive jurisdiction for any claim or action arising out of or relating to this Agreement or EA Services shall be the courts of your country of residence.",
+     "expert_level": "Low",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "You can sue Apple in your own local courts if you live in the EU, UK, Switzerland, Norway, or Iceland.",
+   "what_it_means": "If you live in one of these European countries, you do not have to travel to the United States for a dispute. You can use courts near your home.",
+   "what_you_can_do": "If you ever have a legal dispute, you can contact your local consumer protection agency or local court for assistance."
+  },
+  {
+   "id": "F38",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "If you are a citizen of any European Union country or the United Kingdom, Switzerland, Norway or Iceland, the governing law and forum shall be the laws and courts of your usual place of residence.",
+   "start": 63035,
+   "end": 63231,
+   "page": 20,
+   "section": "B. Governing Law",
+   "chunk_id": "icloud_terms::c0115",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The contract designates the laws of the user's usual place of residence for certain European countries.",
+   "risk_level": "Low",
+   "rule_id": "law.low",
+   "rule_text": "The law of the user's country of residence applies.",
+   "reason": "The clause provides that the governing law will be the laws of the user's usual place of residence for citizens of the EU, UK, Switzerland, Norway, or Iceland.",
+   "precedents": [
+    {
+     "id": "E48",
+     "text": "However, some countries (including those in the European Union) have laws that require agreements to be governed by the local laws of the consumer's country.",
+     "expert_level": "Low",
+     "company": "Dropbox"
+    }
+   ],
+   "plain_warning": "The laws of your home country will apply to disputes if you reside in the EU, UK, Switzerland, Norway, or Iceland.",
+   "what_it_means": "Instead of California law, your contract is governed by the laws of where you live if you are in the European Union, UK, or specified European nations.",
+   "what_you_can_do": "You can rely on the consumer protection laws in your home country when using iCloud."
+  },
+  {
+   "id": "F39",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "If you are a citizen of Japan, the governing law shall be Japanese law and the forum shall be Tokyo, Japan.",
+   "start": 63233,
+   "end": 63340,
+   "page": 20,
+   "section": "B. Governing Law",
+   "chunk_id": "icloud_terms::c0115",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Disputes must be submitted to courts in Tokyo, Japan for citizens of Japan.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "Specifying Tokyo as the exclusive forum forces Japanese citizens residing in other cities or prefectures to litigate away from where they live.",
+   "precedents": [
+    {
+     "id": "E147",
+     "text": "If (a) you are not a U.S. citizen; (b) you do not reside in the U.S.; (c) you are not accessing the Garmin Site from the U.S.; and (d) you are a citizen of one of the countries identified below, you hereby agree that any dispute or claim arising from this Terms of Use will be governed by the applicable law set forth below, without regard to any conflict of law provisions, and you hereby irrevocably submit to the jurisdiction of the courts located in the state, province or country identified below whose law governs:",
+     "expert_level": "High",
+     "company": "Garmin"
+    },
+    {
+     "id": "E309",
+     "text": "that any such party submits to the sole and exclusive jurisdiction of the Courts of the Republic of Ireland and to the application of the law in that jurisdiction (except as otherwise provided by mandatory consumer law provisions), including any party accessing such information or facilities on their own behalf or on behalf of others.",
+     "expert_level": "High",
+     "company": "Ryanair"
+    },
+    {
+     "id": "E464",
+     "text": "Applicable law Any ticket sold or arrangement entered into on behalf of the passenger is on the condition that the laws of England shall apply to the contract arising and to the determination of the rights and liabilities of the respective parties and that no action or other proceedings shall be brought by either party in relation to the contract or for damages independent of such contract except in a court of competent jurisdiction in England.",
+     "expert_level": "High",
+     "company": "Terravision"
+    }
+   ],
+   "plain_warning": "If you live in Japan, you must travel to Tokyo to take Apple to court, even if you live far away.",
+   "what_it_means": "All court cases for Japanese users must take place in Tokyo. If you live elsewhere in Japan, you will have to spend time and money traveling to Tokyo.",
+   "what_you_can_do": "Try resolving issues first through Apple Support or Japanese consumer affairs centers before thinking about court in Tokyo."
+  },
+  {
+   "id": "F40",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "If you are a citizen of Japan, the governing law shall be Japanese law and the forum shall be Tokyo, Japan.",
+   "start": 63233,
+   "end": 63340,
+   "page": 20,
+   "section": "B. Governing Law",
+   "chunk_id": "icloud_terms::c0115",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The agreement designates Japanese law for citizens of Japan.",
+   "risk_level": "Low",
+   "rule_id": "law.low",
+   "rule_text": "The law of the user's country of residence applies.",
+   "reason": "The clause applies Japanese domestic law to Japanese citizens, respecting the law of the user's country.",
+   "precedents": [
+    {
+     "id": "E108",
+     "text": "If you reside in Brazil, these Terms and the relationship between you and Evernote (including any dispute) shall be governed in all respects by the laws of Brazil and shall be considered to have been made and accepted in Brazil, without regard to conflict of law provisions.",
+     "expert_level": "Low",
+     "company": "Evernote"
+    },
+    {
+     "id": "E246",
+     "text": "This section shall not deprive you of any mandatory consumer protections under the law of the country to which we direct Services to you, where you have your habitual residence.",
+     "expert_level": "Low",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "Japanese law governs your iCloud agreement if you are a Japanese citizen.",
+   "what_it_means": "If you are a citizen of Japan, your dispute will be handled under standard Japanese law rather than foreign American law.",
+   "what_you_can_do": "Check Japan's Consumer Affairs Agency resources if you have questions about your rights under Japanese law."
+  },
+  {
+   "id": "F41",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "You acknowledge and agree that if you do not provide all required account information, Apple shall have the right to terminate your account.",
+   "start": 68061,
+   "end": 68201,
+   "page": 22,
+   "section": "(b) Brazil",
+   "chunk_id": "icloud_terms::c0124",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Apple can terminate the user account if required account information is not provided.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause defines a specific reason for termination ('if you do not provide all required account information') rather than permitting termination at will for any reason.",
+   "precedents": [
+    {
+     "id": "E223",
+     "text": "Grindr may only terminate Your account if You breach this Agreement or violate the law.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E423",
+     "text": "You acknowledge and agree that posting any such User Content may result in immediate termination or suspension of your Spotify account.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E478",
+     "text": "Tinder may terminate your account at any time without notice if it believes that you have violated this Agreement.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Apple can close your account and delete your access if you fail to provide all required personal information.",
+   "what_it_means": "Apple requires complete account information to keep your service active. If you leave out required details or provide incomplete data, Apple can terminate your account.",
+   "what_you_can_do": "Go to your Apple ID settings and ensure your name, billing address, and contact details are accurate and up to date."
+  },
+  {
+   "id": "F42",
+   "category": "pinc",
+   "category_name": "Privacy included",
+   "quote": "Your use of the Service is subject to Apple’s Privacy Policy, which is available at https://www.apple.com/legal/privacy/.",
+   "start": 70228,
+   "end": 70349,
+   "page": 22,
+   "section": "G. Privacy",
+   "chunk_id": "icloud_terms::c0128",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Using the service makes the user subject to Apple's privacy policy.",
+   "risk_level": "Medium",
+   "rule_id": "pinc.medium",
+   "rule_text": "Accepting the terms also counts as accepting the privacy policy.",
+   "reason": "The clause provides that use of the service is subject to Apple's Privacy Policy, binding the user to the privacy terms via the agreement.",
+   "precedents": [
+    {
+     "id": "E170",
+     "text": "You consent to the collection, retention, use, and sharing of this information as set forth in Our Privacy Policy.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E61",
+     "text": "Your use of EA Services is subject to EA's Privacy and Cookie Policy at privacy.ea.com, which is incorporated by reference into this Agreement.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E286",
+     "text": "When you use the Quora platform, you also agree to our Terms of Service, acknowledge our Privacy Policy, and agree to follow our Acceptable Use Policy, Copyright Policy, and Trademark Policy.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "By using iCloud, you automatically agree to Apple’s Privacy Policy, allowing Apple to collect and handle your personal data.",
+   "what_it_means": "This clause ties your iCloud use directly to Apple’s Privacy Policy. Whatever rules Apple has written in that separate privacy document will apply to your personal data.",
+   "what_you_can_do": "Read Apple’s Privacy Policy at apple.com/legal/privacy and review your device’s privacy settings to control what information you share."
+  }
+ ],
+ "stats": {
+  "words": 11248,
+  "pages": 22,
+  "chunks": 129,
+  "passages_scanned": 65,
+  "coverage": 0.484,
+  "read_spans": [
+   [
+    910,
+    1442
+   ],
+   [
+    1443,
+    2107
+   ],
+   [
+    2685,
+    3393
+   ],
+   [
+    4091,
+    6103
+   ],
+   [
+    6597,
+    7087
+   ],
+   [
+    10796,
+    12104
+   ],
+   [
+    13293,
+    13890
+   ],
+   [
+    21236,
+    21701
+   ],
+   [
+    21702,
+    22078
+   ],
+   [
+    22080,
+    22697
+   ],
+   [
+    22698,
+    23347
+   ],
+   [
+    23361,
+    24022
+   ],
+   [
+    24602,
+    25019
+   ],
+   [
+    25839,
+    26374
+   ],
+   [
+    26948,
+    27453
+   ],
+   [
+    27982,
+    28539
+   ],
+   [
+    30375,
+    30935
+   ],
+   [
+    30936,
+    31612
+   ],
+   [
+    32278,
+    32488
+   ],
+   [
+    32519,
+    32942
+   ],
+   [
+    32969,
+    33652
+   ],
+   [
+    33653,
+    34270
+   ],
+   [
+    34981,
+    35378
+   ],
+   [
+    35894,
+    36454
+   ],
+   [
+    37010,
+    37568
+   ],
+   [
+    37593,
+    38091
+   ],
+   [
+    38092,
+    38459
+   ],
+   [
+    38486,
+    38886
+   ],
+   [
+    38922,
+    39084
+   ],
+   [
+    39829,
+    40414
+   ],
+   [
+    40415,
+    40835
+   ],
+   [
+    40865,
+    41232
+   ],
+   [
+    41267,
+    41743
+   ],
+   [
+    41744,
+    42231
+   ],
+   [
+    42232,
+    42805
+   ],
+   [
+    44457,
+    45008
+   ],
+   [
+    46622,
+    47146
+   ],
+   [
+    49016,
+    49522
+   ],
+   [
+    50160,
+    50916
+   ],
+   [
+    51257,
+    51655
+   ],
+   [
+    52195,
+    52728
+   ],
+   [
+    52729,
+    53433
+   ],
+   [
+    53462,
+    53972
+   ],
+   [
+    54019,
+    54580
+   ],
+   [
+    54581,
+    55182
+   ],
+   [
+    55183,
+    55796
+   ],
+   [
+    55798,
+    56573
+   ],
+   [
+    56575,
+    57156
+   ],
+   [
+    57157,
+    57469
+   ],
+   [
+    57496,
+    58053
+   ],
+   [
+    58055,
+    58793
+   ],
+   [
+    60577,
+    61185
+   ],
+   [
+    61851,
+    63033
+   ],
+   [
+    63035,
+    63485
+   ],
+   [
+    64139,
+    64418
+   ],
+   [
+    64454,
+    65646
+   ],
+   [
+    65675,
+    66310
+   ],
+   [
+    67973,
+    68201
+   ],
+   [
+    70228,
+    70383
+   ]
+  ],
+  "scanner_raw": 43,
+  "verified_exact": 43,
+  "verified_fuzzy": 0,
+  "rejected_quotes": 0,
+  "merged_duplicates": 1,
+  "rejected_examples": [],
+  "not_assessed": 0,
+  "llm_calls": 0,
+  "llm_cached": 8,
+  "seconds": 1.8
+ },
+ "notice": "This report is generated by AI to help you read the terms. It is not legal advice and may miss or misjudge clauses. Every quote is checked against the document; read the original before deciding.",
+ "document_text": "Apple is the provider of the Service, which permits you to utilize certain Internet services, including storing your personal Content (defined below) and making it accessible on your compatible devices and computers, and certain location-based services, only under the terms and conditions set forth in this Agreement. iCloud is automatically enabled when you are running devices on iOS 9 or later and sign in with your Apple Account (“Account,” previously referred to as “Apple ID”) during device setup, unless you are upgrading the device and have previously chosen not to enable iCloud. You can disable iCloud in Settings. When iCloud is enabled, your Content will be automatically stored by Apple on Apple's or third-party providers' servers, so you can later access that Content or have Content wirelessly pushed to your other iCloud-enabled devices or computers.\n\nI. REQUIREMENTS FOR USE OF THE SERVICE\n\nA. Age. The Service is only available to individuals aged 13 years or older (or equivalent minimum age in the relevant jurisdiction), unless you are under 13 years old and your Account was provided to you as a result of a request by an approved educational institution or established as part of the Family Sharing feature by your parent or guardian. We do not knowingly collect, use or disclose personal information from children under 13, or equivalent minimum age in the relevant jurisdiction, without verifiable parental consent. Parents and guardians should ensure children under their care properly use the Service by informing them of their rights, requirements, and obligations under this Agreement and by providing informed consent on their behalf. Parents and guardians should also remind children that conversing with strangers on the Internet can be dangerous and take appropriate precautions to protect children, including monitoring their use of the Service.\n\nTo use the Service, you cannot be a person barred from receiving the Service under the laws of the United States or other applicable jurisdictions, including the country in which you reside or from where you use the Service. Where permitted by applicable law, restrictions may apply when you try to change the Country or Region of your Account. By accepting this Agreement, you represent that you understand and agree to the foregoing.\n\nB. Devices and Accounts. Use of the Service may require compatible devices, Internet access, and certain software (fees may apply); may require periodic updates; and may be affected by the performance of these factors. Apple reserves\n\nthe right to limit the number of Accounts that may be created from a device and the number of devices associated with an Account. The latest version of required software may be required for certain transactions or features. You agree that meeting these requirements is your responsibility. Certain limited features of the Service may be available without an Account. By using such features without an Account, you agree to the terms and conditions set forth in this Agreement.\n\nTerms and conditions found in this Agreement relating to features not available without an Account will not be applicable to you.\n\nC. Limitations on Use. You agree to use the Service only for purposes permitted by this Agreement, and only to the extent permitted by any applicable law, regulation, or generally accepted practice in the applicable jurisdiction. Your Account is allocated 5GB of iCloud storage capacity (or 1GB for web-only accounts) as described in the iCloud feature pages at https://support.apple.com/guide/icloud/introduction-to-icloud-mm74e822f6de/iclou\n\nd. Additional storage is available for purchase, as described below. Exceeding any applicable or reasonable limitation of bandwidth, or storage capacity (for example, with photos, backup or email) is prohibited and may prevent you from backing up to iCloud, adding documents, or receiving new email sent to your iCloud email address. You agree that when you are over your iCloud storage limit, Apple may, upon 30 days’ notice, delete any stored data that exceeds your storage limit. If your use of the Service or other behavior intentionally or unintentionally threatens Apple’s ability to provide the Service or other systems, Apple shall be entitled to take all reasonable steps to protect the Service and Apple’s systems, which may include suspension of your access to the Service. Repeated violations of the limitations may result in termination of your Account.\n\nIf you are a covered entity, business associate or representative of a covered entity or business associate (as those terms are defined at 45 C.F.R § 160.103), You agree that you will not use any component, function or other facility of the Service to create, receive, maintain or transmit any “protected health information” (as such term is defined at 45 C.F.R § 160.103) or use the Service in any manner that would make Apple (or any Apple Subsidiary) your or any third party’s business associate.\n\nD. Availability of the Service. The Service, or any feature or part thereof, may not be available in all languages or in all countries and Apple makes no representation that the Service, or any feature or part thereof, is appropriate or available for use in any particular location. To the extent you choose to access and use the Service, you do so at your own initiative and are responsible for compliance with any applicable laws.\n\nE. Changing the Service. Apple reserves the right at any time to modify this Agreement and to impose new or additional terms or conditions on your use of the Service, provided that Apple will give you 30 days’ advance notice of any material adverse change to the Service or this Agreement, unless it would not be reasonable to do so due to circumstances arising from legal, regulatory, or governmental action; to address user security, user privacy, or technical integrity concerns; to avoid service disruptions to other users; or due to a natural disaster, catastrophic event, war, or other similar occurrence outside of Apple’s reasonable control. With respect to paid iCloud services, e.g.\n\niCloud+ as defined below, Apple will not make any material adverse change to the Service before the end of your current paid term, unless a change is reasonably\n\nnecessary to address legal, regulatory, or governmental action; to address user security, user privacy, or technical integrity concerns; to avoid service disruptions to other users; or to avoid issues resulting from a natural disaster, a catastrophic event, war, or other similar occurrence outside of Apple’s reasonable control. In the event that Apple does make material adverse changes to the Service or this Agreement, you will have the right to terminate this Agreement and your Service, in which case Apple will provide you with a pro rata refund of any pre-payment for your then-current paid term. If you do not agree to updates to this Agreement, you may lose access to the Service. Apple shall not be liable to you for any modifications to the Service or this Agreement made in accordance with this Section I.E.\n\nII. FEATURES AND SERVICES\n\nA. Photos\n\n1. iCloud Photos. When you enable iCloud Photos, your photos, videos, metadata and any edits that you make in the Photos App on your iOS device, macOS computer, or Windows PC will be automatically uploaded and stored in iCloud, and then pushed to all of your other iCloud Photos-enabled devices and computers.\n\nThe photo and video resolution may vary depending on your device settings and available storage. You may download full resolution photos and videos at any time.\n\n2. Shared Albums. When you use Shared Albums, Apple stores any photos and videos you share until deleted. You can access your shared photos and videos from a device that has access to Shared Albums. People you invite to Shared Albums may view, save, copy, and share these photos and videos, as well as contribute photos and videos, and comments. If you choose to use Shared Albums to share photos via a web link, these photos will be publicly available to anyone who has been provided or has access to the web link. If you want to stop sharing individual photos, videos, comments or entire Shared Albums, you may delete them at any time. However, any Content previously copied from a Shared Album to another device or computer will not be deleted. Users who are under 13 (or equivalent minimum age in the relevant jurisdiction) with an Account established by a parent or guardian can only participate in a Shared Album with other Family Sharing members.\n\n3. Shared Photo Library. If you have iCloud Photos enabled, you can create or join one Shared Library with up to five other people. When you contribute photos and videos to a Shared Photo Library, they move out of your Personal Library and into the Shared Library. All participants have equal permissions to add, edit, and delete Content in the Shared Library. The participants in the Shared Library all have access to the Shared Library Content but the Shared Library Content only counts against the iCloud Storage quota of the person who created the Shared Library. If the library owner runs out of iCloud storage, Content can no longer be added to the Shared Library and changes such as edits, favorites, and metadata adjustments no longer sync. Users who are under 13 (or equivalent minimum age in the relevant jurisdiction) with an Account established by a parent or guardian can only participate in a Shared Photo Library with other Family Sharing members.\n\nB. Folder and File Sharing. When you use iCloud Folder and File Sharing, Apple stores any files you share until deleted. You can access your shared files from\n\nany of your Apple devices with iCloud Drive enabled. You may give access to people to view, save, copy or edit these files. You have the option to give people the right to edit the files or to only view them. If you use iCloud Folder and File Sharing to share files via a web link, these files will be publicly accessible to anyone who has been provided the web link. You can stop sharing files at any time. If you stop sharing, files will be removed from iCloud Drive on everyone’s devices. However, any file previously copied to another device or computer will not be deleted.\n\nC. Mail Drop. If you are logged in to iCloud and you use the macOS Mail app or iCloud Mail on the web to send emails with large attachments, you will have the option of using Mail Drop. With Mail Drop, your large attachments will be temporarily stored on iCloud servers in order to facilitate their delivery.\n\nApple will either send a link or a preview of the attachment to recipients, depending on your recipient’s email client application. Temporary storage of large email attachments will not count towards your iCloud storage quota. For more information about Mail Drop, please go to https://support.apple.com/HT203093.\n\nD. Third-Party Apps. If you sign in to certain third-party apps with your Account, you agree to allow those apps to store data in iCloud and for Apple to collect, store and process such data on behalf of the relevant third-party app developer in association with your use of the Service and such apps. The data that those apps store in iCloud will count towards your storage limit. Such data may be shared with another app that you download from the same app developer.\n\nE. Family Sharing. With Family Sharing, you can share certain purchased Content such as Store purchases and Apple subscriptions with members of your family. You may also share certain Content such as photos, calendars, location, and screen time information depending on what your family chooses to share. You may also share certain subscriptions and in-app purchases from third parties. For more information regarding sharing your Content purchases, please see the Apple Media Services Terms and Conditions at https://www.apple.com/legal/internet-services/itunes/ww/. For more information about sharing Content, device usage and location information with family members, please see https://www.apple.com/family-sharing/.\n\nF. iCloud Web-Only Account. If you sign up for the Service with a web-only account on a non-Apple-branded device or computer, you will have access to only a limited set of Service functionality. You will receive 1 GB of free storage and you will not be able to increase this amount with a web-only account. As a condition to accessing the Service with a web-only account, you agree to all relevant terms and conditions found in this Agreement, including, without limitation, all requirements for use of the Service, limitations on use, availability, public beta, disclaimers of warranties, rules regarding your Content and conduct, and termination. Terms and conditions found in this Agreement relating to features not available for web-only users will not apply to you. These include, for example, use of location-based services and payment of fees for iCloud storage upgrades. You further agree that if you subsequently access your web-only account from an Apple-branded device or Apple-branded computer, whether or not you own such device or computer, Apple may automatically upgrade your web-only account and provide all available functionality of the Service to you, including increased free storage capacity.\n\nIf you choose to access your web-only account from an Apple-branded device or\n\nApple-branded computer and you are subsequently upgraded to full functionality of the Service, you agree that all of the terms and conditions contained herein apply to your use of the Service. If you do not want to upgrade your web-only account, do not sign in to your web-only account from an Apple-branded device or computer.\n\nG. iCloud+. “iCloud+” is a premium iCloud Subscription that includes access to additional storage and certain premium features. The subscription plans for iCloud+ are iCloud+ Subscriptions. Depending on the requirements of your location, you can obtain some or all of the following iCloud+ features if you have an iCloud+ Subscription or someone in your Family Sharing group has an iCloud+ Subscription and shares it with you:\n\n1. Private Relay. Private Relay allows you to connect to and browse the web more privately and securely by encrypting your internet traffic and sending it through at least two internet relays. When using Private Relay some websites may not behave as expected, for example by showing content for the wrong region or requiring extra steps to sign in. You can enable or disable Private Relay from iCloud Settings at any time. Additionally, Private Relay may impact your internet provider’s ability to exempt your data usage from data caps and may result in additional charges from your internet provider.\n\n2. Hide My Email. Hide My Email allows you to generate unique, random email addresses that will forward onto an email address of your choosing. Apple reserves the right to limit the number of email addresses available under this feature, or to terminate the use of an alias if the use violates the terms and conditions as set forth herein.\n\n3. HomeKit Secure Video. HomeKit Secure Video in iCloud+ allows you to store video from compatible home security cameras in iCloud and view your footage remotely. HomeKit Secure Video requires a supported iCloud+ plan, compatible HomeKit-enabled security camera, and HomePod, Apple TV, or iPad running as a home hub. Certain iCloud+ plans may limit the number of cameras or video streams available to you.\n\n4. Custom Email Domains. You can personalize your iCloud Mail address with a custom domain name (when available) and invite members of your family to use the same domain with their iCloud Mail accounts. Each person may have at least three email addresses per domain. Mail stored in iCloud counts toward your iCloud storage. If you run out of iCloud storage space, you will not be able to receive new messages at your custom email addresses until you make more storage space available. Apple reserves the right to refuse to personalize your iCloud Mail address with a custom domain name that is unlawful, harassing, threatening, harmful, tortious, defamatory, libelous, abusive, violent, obscene, vulgar, invasive of another’s privacy, hateful, racially or ethnically offensive, or otherwise objectionable.\n\n5. Apple Invites. Apple Invites allows you to create, send, and manage event invitations. You must be 13 or older (or equivalent minimum age in the relevant jurisdiction) to host an event with Apple Invites. You can create a Shared Album or Shared Playlist for the event which guests who join the event can access and contribute to provided they have an Account and, for Shared Playlists, an Apple Music subscription.\n\n6. Apple Intelligence. Apple Intelligence brings personal context understanding, app actions, and on-screen awareness across supported devices. Certain Apple Intelligence features and services, including Siri AI, intelligent features across apps, and capabilities powered by Apple Foundation Models may be subject to usage limits.\n\nSome iCloud+ features are not available in all countries or regions.\n\nH. Two-Factor Authentication and Autodialed Calls/Texts. If Two-Factor Authentication for your Account is enabled, you consent to (a) provide Apple at least one telephone number; and (b) receive autodialed or prerecorded calls and text messages from Apple at any of the telephone numbers provided. We may place such calls or texts to (i) help keep your Account secure when signing in; (ii) help you access your Account when you’ve forgotten your password; or (iii) as otherwise necessary to service your Account or enforce this Agreement, our policies, applicable law, or any other agreement we may have with you.\n\nI. Help with Account Recovery. You can add one or more people as a recovery contact who can use their device to generate a code that can help you regain access to your Account and data. The recovery contact must be over 13 years old (or equivalent minimum age in the relevant jurisdiction), have an Account, two factor authentication, and an Apple device with device passcode enabled. They will not be able to get direct access to your Account. It is your responsibility to keep your recovery contacts up to date.\n\nJ. Advanced Data Protection. With Advanced Data Protection, you can enable the use of end-to-end encryption to further protect additional categories of your data in iCloud, including your iCloud Backup, Photos, Notes, and files stored in iCloud Drive. To enable Advanced Data Protection, you must have two-factor authentication enabled for your Account and a trusted device (devices on which you have signed into your Account using two-factor authentication) for that Account with passcode or password enabled. In addition, you will also be required to generate a recovery key or designate at least one Account recovery contact to help you regain access to your Account and data in the event you forget your Account password, do not have access to any of your trusted devices, and you have forgotten your device passcodes or passwords. You can change your recovery contacts at any time, but they must be over 13 years old (or equivalent minimum age where the recovery contact resides), have an Account with two-factor authentication enabled, and have an Apple device set with a passcode or a password. Apple will not be able to help you recover data protected using Advanced Data Protection once it has been enabled, so it is your responsibility to keep your recovery key safe and/or your recovery contacts up to date. Apple shall bear no responsibility for your inability to access your Account or data related to a failure to safeguard your recovery key or if your recovery contact is unable or unwilling to help you regain access to your Account and data.\n\nManaged Accounts and Child Accounts are ineligible for Advanced Data Protection.\n\nYou may turn off Advanced Data Protection at any time.\n\nK. Security Keys. Security Keys allows you to require a physical security key to be used to sign in with your Account. Security Keys requires that you have two-factor authentication enabled for your Account, and that you use a FIDO certified third party security key as one of your two factors. Security Keys allows you to use a trusted device to add a new key or turn off Security Keys altogether to preserve access to your Account. However, if you have lost all of\n\nyour security keys as well as your trusted devices, you will lose access to your Account permanently, and Apple will not be able to help you regain access to your Account or data. Apple shall bear no responsibility for your inability to access your Account or data related to a failure to safeguard your physical security keys or if your physical security keys malfunction. Managed Apple Accounts and Child Accounts are ineligible for Security Keys.\n\nL. Digital Legacy. With Digital Legacy, you can choose to add one or more Legacy Contacts to access and download certain data in your Account after your death.\n\nIf your designated Legacy Contacts provide proof of death to Apple and have the required key, they will automatically obtain access to that certain Account data and activation lock will be removed from all your devices. Thus, it is your responsibility to keep your Legacy Contacts up to date. You can learn more about Digital Legacy at http://support.apple.com/HT212360 and http://support.apple.com/HT212361.\n\nM. Use of Location-Based Services\n\nApple and its partners and licensors may provide certain features or services that rely upon device-based location information using GPS (or similar technology, where available) and crowdsourced Wi-Fi access points and cell tower locations. To provide such features or services, where available, Apple and its partners and licensors must collect, use, transmit, process and maintain your location data, including but not limited to the geographic location of your device and information related to your Account and any devices registered thereunder, including but not limited to your device ID, name, and device type.\n\nYou may withdraw consent to Apple and its partners’ and licensors’ collection, use, transmission, processing and maintenance of location data at any time by not using the location-based features and turning off Find My (including the predecessor apps Find My iPhone and Find My Friends, collectively referred to as “Find My”), or Location Services in Settings (as applicable) on your device.\n\nWhen using third-party services that use or provide location data as part of the Service, you are subject to and should review such third party’s terms and privacy policy on use of location data by such third-party services. Any location data provided by the Service is not intended to be relied upon in situations where precise location information is needed or where erroneous, inaccurate, time-delayed or incomplete location data may lead to death, personal injury, property or environmental damage. Apple shall use reasonable skill and due care in providing the Service, but neither Apple nor any of its service and/or content providers guarantees the availability, accuracy, completeness, reliability, or timeliness of location data or any other data displayed by the Service. LOCATION-BASED SERVICES ARE NOT INTENDED OR SUITABLE FOR USE AS AN EMERGENCY LOCATOR SYSTEM.\n\nN. Find My\n\nWhen you enable iCloud and Location Services on a device running iOS 13, iPad OS or macOS Catalina or later, Find My (Find My iPhone for devices running iOS 8 through iOS 12) will be enabled automatically on that device and any Apple accessories paired with it. Once enabled, your device will be automatically linked to your Account and your Account password will be required before anyone (including you) can turn off Find My, sign out of iCloud, erase or activate the device. Apple and its authorized agents may not perform hardware or software\n\nsupport services, including services under Apple’s limited warranty, unless you disable Find My prior to service. Apple shall bear no responsibility for your failure to protect your iOS device with a passcode, enable Lost Mode, and/or receive or respond to notices and communications. Apple shall also bear no responsibility for returning your iOS device to you or for any loss of data on your iOS device.\n\nFind My Network is a crowdsourcing feature that can help you and others locate missing devices when those devices are not connected to the internet. If Find My Network is enabled on a device, it can detect the presence of nearby offline devices via Bluetooth (or similar technologies). If a device detects a missing offline device, it will use Wi-Fi or cellular connections to securely report the approximate location of the device back to the Account associated with the device so the owner can view its location in the Find My app. Location reporting is end-to-end encrypted, and Apple cannot see the location of the reporting device or any offline device. You can disable Find My Network in Settings.\n\nO. Backup\n\niCloud Backup periodically creates automatic backups for iOS devices, when the device is screen locked, connected to a power source, and connected to the Internet via a Wi-Fi network. If a device has not backed up to iCloud for a period of one hundred and eighty (180) days, Apple reserves the right to delete any backups associated with that device. Backup may include device settings, device characteristics, photos and videos, documents, your messages, ringtones, Health app data and other app data. For additional information, please go to https://support.apple.com/HT207428. The following content is not included in your iCloud backup: content purchased from the iTunes Store, App Store, or Apple Books, media synced from your computer, and your photo library if you have enabled iCloud Photo Library. Apple shall use reasonable skill and due care in providing the Service, but, TO THE GREATEST EXTENT PERMISSIBLE BY APPLICABLE LAW, APPLE DOES NOT GUARANTEE OR WARRANT THAT ANY CONTENT YOU MAY STORE OR ACCESS THROUGH THE SERVICE WILL NOT BE SUBJECT TO INADVERTENT DAMAGE, CORRUPTION, LOSS, OR REMOVAL IN ACCORDANCE WITH THE TERMS OF THIS AGREEMENT, AND APPLE SHALL NOT BE RESPONSIBLE SHOULD SUCH DAMAGE, CORRUPTION, LOSS, OR REMOVAL OCCUR. It is your responsibility to maintain appropriate alternate backup of your information and data.\n\nIII. SUBSCRIPTION UPGRADES\n\nThe iCloud+ Subscription plans are available for purchase on a subscription basis.\n\nA. Payment\n\nBy you upgrading to the iCloud+ Subscription service for more storage and additional features, Apple will automatically charge on a recurring basis the fee for the plan you choose, including any applicable taxes and levies, to the payment method associated with your Account (e.g., the payment method you use to shop on the iTunes Store, App Store, or Apple Books, if available) or the payment method associated with your Family Sharing organizer. For details about plans and pricing, please visit https://support.apple.com/HT201238. If you are a Family Sharing organizer, you agree to have Apple charge your payment method on a recurring basis for members of your Family Sharing who upgrade their plan.\n\nApple may also obtain preapproval for an amount up to the amount of the transaction and contact you periodically by email to the email address associated with your Account for billing reminders and other subscription account-related communications.\n\nYou can change your subscription by upgrading or downgrading your plan under the iCloud section of Settings on your device, or under the iCloud pane of System Preferences on your Mac or iCloud for Windows on your PC.\n\nThe applicable fee for an upgraded plan will take effect immediately; downgrades to your plan will take effect on the next annual or monthly billing date. YOU ARE RESPONSIBLE FOR THE TIMELY PAYMENT OF ALL FEES AND FOR PROVIDING APPLE WITH VALID CREDIT CARD OR PAYMENT ACCOUNT DETAILS FOR PAYMENT OF ALL FEES. If Apple is unable to successfully charge your credit card or payment account for fees due, Apple reserves the right to revoke or restrict access to your stored Content, delete your stored Content, or terminate your Account. If you want to designate a different credit card or payment account or if there is a change in your credit card or payment account status, you must change your information online in the Account Information section of iCloud; this may temporarily disrupt your access to the Services while Apple verifies your new payment information. We may contact you via email regarding your Account, for reasons including, without limitation, reaching or exceeding your storage limit of your selected plan.\n\nIf you reside in a country or region that subjects any iCloud storage to taxes and/or levies, we may pass through those costs to you.\n\nB. Right of Withdrawal\n\nIf you choose to cancel your subscription following its initial purchase or, if you are on an annual payment plan, following the commencement of any renewal term, you may do so by informing Apple with a clear statement (see applicable address details in section “General” below) within 14 days from when you received your e-mail confirmation by contacting Customer Support. You do not need to provide a reason for cancellation.\n\nTo meet the cancellation deadline, you must send your communication of cancellation before the 14-day period has expired.\n\nCustomers in the EU and Norway also have the right to inform us using the model cancellation form below:\n\nTo: Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Republic of Ireland:\n\nI hereby give notice that I withdraw from my contract for the following:\n\n[SUBSCRIPTION PLAN AND PERIOD, e.g., 200 GB MONTHLY iCLOUD+ SUBSCRIPTION PLAN UPGRADE] Ordered on [INSERT DATE] Name of consumer\n\nAddress of consumer\n\nDate\n\nEffects of cancellation\n\nWe will reduce your storage back to 5GB and reimburse you no later than 14 days from the day on which we receive your cancellation notice. If you have used more than 5GB of storage during this period, you may not be able to create any more iCloud backups or use certain features until you have reduced your storage. We will use the same means of payment as you used for the transaction, and you will not incur any fees for such reimbursement.\n\nIV. Your Use of the Service\n\nA. Your Account\n\nAs a registered user of the Service, you must establish an Account. Don’t reveal your Account information to anyone else. You are solely responsible for maintaining the confidentiality and security of your Account and for all activities that occur on or through your Account, and you agree to immediately notify Apple of any security breach of your Account. You further acknowledge and agree that the Service is designed and intended for personal use on an individual basis and you should not share your Account and/or password details with another individual. Provided we have exercised reasonable skill and due care, Apple shall not be responsible for any losses arising out of the unauthorized use of your Account resulting from you not following these rules.\n\nIn order to use the Service, you must enter your email address and password to authenticate your Account. You agree to provide accurate and complete information when you register with, and as you use, the Service (“Service Registration Data”), and you agree to update your Service Registration Data to keep it accurate and complete. Failure to provide accurate, current and complete Service Registration Data may result in the suspension and/or termination of your Account. You agree that Apple may store and use the Service Registration Data you provide for use in maintaining and billing fees to your Account.\n\nB. Use of Other Apple Products and Services\n\nParticular components or features of the Service provided by Apple and/or its licensors, including but not limited to the ability to download previous purchases and iTunes Match, Apple Music, and Sync Library (additional fees apply), require separate software or other license agreements or terms of use.\n\nYou must read, accept, and agree to be bound by any such separate agreement as a condition of using these particular components or features of the Service.\n\nC. No Conveyance\n\nNothing in this Agreement shall be construed to convey to you any interest, title, or license in an Account, email address, domain name, iChat ID, or similar resource used by you in connection with the Service.\n\nD. No Right of Survivorship\n\nExcept as allowed under Digital Legacy and unless otherwise required by law, you agree that your Account is non-transferable and that any rights to your Account or Content within your Account terminate upon your death. Upon receipt of a copy of a death certificate your Account may be terminated and all Content within your Account deleted. Contact iCloud Support at https://support.apple.com/icloud for further assistance.\n\nE. No Resale of Service\n\nYou agree that you will not reproduce, copy, duplicate, sell, resell, rent or trade the Service (or any part thereof) for any purpose.\n\nV. Content and Your Conduct\n\nA. Content\n\n“Content” means any information that may be generated or encountered through use of the Service, such as contacts, calendars, photos, notes, reminders, documents, app data, emails, data files, device characteristics, written text, software, music, graphics, photographs, images, sounds, videos, messages and any other like materials. You understand that all Content, whether publicly posted or privately transmitted on the Service is the sole responsibility of the person from whom such Content originated. This means that you, and not Apple, are solely responsible for any Content you upload, download, post, email, transmit, store or otherwise make available through your use of the Service. You understand that by using the Service you may encounter Content that you may find offensive, indecent, or objectionable, and that you may expose others to Content that they may find objectionable. Apple does not control the Content posted via the Service, nor does it guarantee the accuracy, integrity or quality of such Content. You understand and agree that your use of the Service and any Content is solely at your own risk.\n\nB. Your Conduct\n\nYou agree that you will NOT use the Service to:\n\n1. upload, download, post, email, transmit, store, share, import or otherwise make available any Content that is unlawful, harassing, threatening, harmful, tortious, defamatory, libelous, abusive, violent, obscene, vulgar, invasive of another’s privacy, hateful, racially or ethnically offensive, or otherwise objectionable;\n\n2. stalk, harass, threaten or harm another;\n\n3. engage in any activity that exploits, harms or threatens children in any way, including without limitation producing, sharing, uploading or storing Child Sexual Abuse Material (CSAM), Child Sexual Exploitation Material (CSEM) or any other content harmful to children;\n\n4. if you are an adult, request personal or other information from a minor (any person under the age of 18 or such other age as local law defines as a minor) who is not personally known to you, including but not limited to any of the following: full name or last name, home address, zip/postal code, telephone number, picture, or the names of the minor’s school, church, athletic team or\n\nfriends;\n\n5. pretend to be anyone, or any entity, you are not — you may not impersonate or misrepresent yourself as another person (including celebrities), entity, another iCloud user, an Apple employee, or a civic or government leader, or otherwise misrepresent your affiliation with a person or entity (Apple reserves the right to reject or block any Account or email address which could be deemed to be an impersonation or misrepresentation of your identity, or a misappropriation of another person’s name or identity);\n\n6. engage in any copyright infringement or other intellectual property infringement (including uploading any Content to which you do not have the right to upload), or disclose any trade secret or confidential information in violation of a confidentiality, employment, or nondisclosure agreement;\n\n7. post, send, transmit or otherwise make available any unsolicited or unauthorized email, messages, advertising, promotional materials, junk mail, spam, or chain letters, including, without limitation, bulk commercial advertising and informational announcements;\n\n8. forge any TCP-IP packet header or any part of the header information in an email or a news group posting, or otherwise putting information in a header designed to mislead recipients as to the origin of any Content transmitted through the Service (“spoofing”);\n\n9. upload, post, email, transmit, store or otherwise make available any material that contains viruses or any other computer code, files or programs designed to harm, interfere or limit the normal operation of the Service (or any part thereof), or any other computer software or hardware;\n\n10. interfere with or disrupt the Service (including accessing the Service through any automated means, like scripts or web crawlers), or any servers or networks connected to the Service, or any policies, requirements or regulations of networks connected to the Service (including any unauthorized access to, use or monitoring of data or traffic thereon);\n\n11. plan or engage in any illegal activity; and/or\n\n12. gather and store personal information on any other users of the Service to be used in connection with any of the foregoing prohibited activities.\n\nC. Removal of Content\n\nApple uses proportionate systems and processes designed as described below in Section E to swiftly remove access to illegal Content upon being alerted to or becoming aware of illegal Content on the Service. Although Apple has developed these safeguards, you acknowledge that, except as expressly described in this Agreement or as specifically required by applicable law, Apple is not responsible or liable to you in any way for any Content provided by others and has no duty to screen such Content. However, Apple reserves the right at all times to determine whether Content is legal, appropriate and in compliance with this Agreement, and may screen, move, refuse, modify and/or remove Content at any time, without prior notice and in its sole discretion, if such Content is found to be in violation of applicable law, this Agreement or is otherwise\n\nobjectionable.\n\nD. Back up Your Content\n\nYou are responsible for backing up, to your own computer or other device, any important documents, images or other Content that you store or access via the Service. Apple shall use reasonable skill and due care in providing the Service, but Apple does not guarantee or warrant that any Content you may store or access through the Service will not be subject to inadvertent damage, corruption or loss.\n\nE. Access to Account and Content\n\nApple reserves the right to take steps Apple believes are reasonably necessary or appropriate to enforce and/or verify compliance with any part of this Agreement. You acknowledge and agree that Apple may, without liability to you, access, use, preserve and/or disclose your Account information and any Content to law enforcement authorities, government officials, and/or a third party, as Apple believes is reasonably necessary or appropriate, if legally required to do so or if Apple has a good faith belief that such access, use, disclosure, or preservation is reasonably necessary to: (a) comply with legal process or request; (b) enforce this Agreement, including investigation of any potential violation thereof; (c) detect, prevent or otherwise address security, fraud or technical issues; or (d) protect the rights, property or safety of Apple, its users, a third party, or the public as required or permitted by law. Apple has developed systems and processes designed to protect users from illegal content which Apple may apply to the Service. Such processes might include blocking functions and controls on sharing Content between users which are designed to minimize the time serious illegal content, including child sexual exploitation and abuse content, may be present on the Service.\n\nYou acknowledge that Apple is not responsible or liable in any way for any Content provided by others and has no duty to screen such Content except as specifically required under applicable law. However, consistent with Apple's privacy policy, Apple reserves the right at all times to determine whether Content is legal, appropriate and in compliance with this Agreement, and may screen, move, refuse, modify and/or remove Content at any time, without prior notice and in its sole discretion, if such Content is found to be illegal, in violation of this Agreement, harmful to children or is otherwise objectionable.\n\nF. Copyright Notice - DMCA\n\nIf you believe that any Content in which you claim copyright has been infringed by anyone using the Service, please contact Apple’s Copyright Agent as described in our Copyright Policy at https://www.apple.com/legal/trademark/claimsofcopyright.html. Apple may, in its sole discretion, suspend and/or terminate Accounts of users that are found to be repeat infringers.\n\nG. Violations of this Agreement\n\nIf while using the Service, you encounter Content you find inappropriate, or consider to be illegal or harmful to children, or otherwise believe to be a violation of this Agreement, you may report it by sending an email to\n\nabuse@iCloud.com.\n\nH. Content Submitted or Made Available by You on the Service\n\n1. License from You. Except for material we may license to you, Apple does not claim ownership of the materials and/or Content you submit or make available on the Service. However, by submitting or posting such Content on areas of the Service that are accessible by the public or other users with whom you consent to share such Content, you grant Apple a worldwide, royalty-free, non-exclusive license to use, distribute, reproduce, modify, adapt, publish, translate, publicly perform and publicly display such Content on the Service solely for the purpose for which such Content was submitted or made available, without any compensation or obligation to you. You agree that any Content submitted or posted by you shall be your sole responsibility, shall not infringe or violate the rights of any other party or violate any laws, contribute to or encourage infringing or otherwise unlawful conduct, or otherwise be obscene, objectionable, or in poor taste. By submitting or posting such Content on areas of the Service that are accessible by the public or other users, you are representing that you are the owner of such material and/or have all necessary rights, licenses, and authorization to distribute it.\n\n2. Changes to Content. You understand that in order to provide the Service and make your Content available thereon, Apple may transmit your Content across various public networks, in various media, and modify or change your Content to comply with technical requirements of connecting networks or devices or computers. You agree that the license herein permits Apple to take any such actions.\n\n3. Trademark Information. Apple, the Apple logo, iCloud, the iCloud logo and other Apple trademarks, service marks, graphics, and logos used in connection with the Service are trademarks or registered trademarks of Apple Inc. in the US and/or other countries. A list of Apple’s trademarks can be found here https://www.apple.com/legal/trademark/appletmlist.html. Other trademarks, service marks, graphics, and logos used in connection with the Service may be the trademarks of their respective owners. You are granted no right or license in any of the aforesaid trademarks, and further agree that you shall not remove, obscure, or alter any proprietary notices (including trademark and copyright notices) that may be affixed to or contained within the Service.\n\nVI. Software\n\nA. Apple’s Proprietary Rights. You acknowledge and agree that Apple and/or its licensors own all legal right, title and interest in and to the Service, including but not limited to graphics, user interface, the scripts and software used to implement the Service, and any software provided to you as a part of and/or in connection with the Service (the “Software”), including any and all intellectual property rights that exist therein, whether registered or not, and wherever in the world they may exist. You further agree that the Service (including the Software, or any other part thereof) contains proprietary and confidential information that is protected by applicable intellectual property and other laws, including but not limited to copyright. You agree that you will not use such proprietary information or materials in any way whatsoever except for use of the Service in compliance with this Agreement. No portion of the Service may be reproduced in any form or by any means, except as expressly\n\npermitted in these terms.\n\nB. License From Apple. THE USE OF THE SOFTWARE OR ANY PART OF THE SERVICE, EXCEPT FOR USE OF THE SERVICE AS PERMITTED IN THIS AGREEMENT, IS STRICTLY PROHIBITED AND INFRINGES ON THE INTELLECTUAL PROPERTY RIGHTS OF OTHERS AND MAY SUBJECT YOU TO CIVIL AND CRIMINAL PENALTIES, INCLUDING POSSIBLE MONETARY DAMAGES, FOR COPYRIGHT INFRINGEMENT.\n\nC. Public Beta. From time to time, Apple may choose to offer new and/or updated features of the Service (the “Beta Features”) as part of a Public Beta Program (the “Program”) for the purpose of providing Apple with feedback on the quality and usability of the Beta Features. You understand and agree that your participation in the Program is voluntary and does not create a legal partnership, agency, or employment relationship between you and Apple, and that Apple is not obligated to provide you with any Beta Features. Apple may make such Beta Features available to Program participants by online registration or enrollment via the Service. You understand and agree that Apple may collect and use information from your Account, devices and peripherals in order to enroll you in a Program and/or determine your eligibility to participate. You understand that once you enroll in a Program you may be unable to revert to the earlier non-beta version of a given Beta Feature. In the event such reversion is possible, you may not be able to migrate data created within the Beta Feature back to the earlier non-beta version. Your use of the Beta Features and participation in the Program is governed by this Agreement and any additional license terms that may separately accompany the Beta Features. The Beta Features are provided on an “AS IS” and “AS AVAILABLE” basis and may contain errors or inaccuracies that could cause failures, corruption or loss of data and/or information from your device and from peripherals (including, without limitation, servers and computers) connected thereto. Apple strongly encourages you to backup all data and information on your device and any peripherals prior to participating in any Program. You expressly acknowledge and agree that all use of the Beta Features is at your sole risk. YOU ASSUME ALL RISKS AND ALL COSTS ASSOCIATED WITH YOUR PARTICIPATION IN ANY PROGRAM, INCLUDING, WITHOUT LIMITATION, ANY INTERNET ACCESS FEES, BACKUP EXPENSES, COSTS INCURRED FOR THE USE OF YOUR DEVICE AND PERIPHERALS, AND ANY DAMAGE TO ANY EQUIPMENT, SOFTWARE, INFORMATION OR DATA. Apple may or may not provide you with technical and/or other support for the Beta Features. If support is provided it will be in addition to your normal support coverage for the Service and only available through the Program. You agree to abide by any support rules or policies that Apple provides to you in order to receive any such support. Apple reserves the right to modify the terms, conditions or policies of the Program (including ceasing the Program) at any time with or without notice, and may revoke your participation in the Program at any time. You acknowledge that Apple has no obligation to provide a commercial version of the Beta Features, and that should such a commercial version be made available, it may have features or functionality different than that contained in the Beta Features. As part of the Program, Apple will provide you with the opportunity to submit comments, suggestions, or other feedback regarding your use of the Beta Features. You agree that in the absence of a separate written agreement to the contrary, Apple will be free to use any feedback you provide for any purpose.\n\nD. Export Control. Use of the Service and Software, including transferring, posting, or uploading data, software or other Content via the Service, may be subject to the export and import laws of the United States and other countries.\n\nYou agree to comply with all applicable export and import laws and regulations.\n\nIn particular, but without limitation, the Software may not be exported or re-exported (a) into any U.S. embargoed countries or (b) to anyone on the U.S.\n\nTreasury Department’s list of Specially Designated Nationals or the U.S.\n\nDepartment of Commerce Denied Person’s List or Entity List. By using the Software or Service, you represent and warrant that you are not located in any such country or on any such list. You also agree that you will not use the Software or Service for any purposes prohibited by United States law, including, without limitation, the development, design, manufacture or production of missiles, nuclear, chemical or biological weapons. You further agree not to upload to your Account any data or software that is: (a) subject to International Traffic in Arms Regulations; or (b) that cannot be exported without prior written government authorization, including, but not limited to, certain types of encryption software and source code, without first obtaining that authorization. This assurance and commitment shall survive termination of this Agreement.\n\nE. Updates. From time to time, Apple may update the Software used by the Service. In order to continue your use of the Service, such updates may be automatically downloaded and installed onto your device or computer. These updates may include bug fixes, feature enhancements or improvements, or entirely new versions of the Software.\n\nVII. Termination\n\nA. Voluntary Termination by You\n\nYou may terminate your Account and/or stop using the Service at any time. If you wish to stop using iCloud on your device, you may disable iCloud from a device by opening Settings on your device, tapping iCloud, and tapping “Sign Out”. To terminate your Account and delete your Content stored in iCloud, follow the directions at https://support.apple.com/en-us/102559. If you terminate your Account and delete your Content stored in iCloud, you will not have access to other Apple or third-party products and services that you set up with that Account. This action may be non-reversible. Any fees paid by you prior to your termination are nonrefundable (except as expressly permitted otherwise by this Agreement), including any fees paid in advance for the billing year during which you terminate. Termination of your Account shall not relieve you of any obligation to pay any accrued fees or charges.\n\nB. Termination by Apple\n\nApple may at any time, under certain circumstances and without prior notice, immediately terminate or suspend all or a portion of your Account and/or access to the Service. Cause for such termination shall include: (a) violations of this Agreement or any other policies or guidelines that are referenced herein and/or posted on the Service; (b) a request by you to cancel or terminate your Account;\n\n(c) a request and/or order from law enforcement, a judicial body, or other government agency; (d) where provision of the Service to you is or may become unlawful; (e) unexpected technical or security issues or problems; (f) your participation in fraudulent or illegal activities; or (g) failure to pay any fees owed by you in relation to the Service, provided that in the case of non-material breach, Apple will be permitted to terminate only after giving you 30 days’ notice and only if you have not cured the breach within such 30-day\n\nperiod. Any such termination or suspension shall be made by Apple in its sole discretion and Apple will not be responsible to you or any third party for any damages that may result or arise out of such termination or suspension of your Account and/or access to the Service. In addition, Apple may terminate your Account upon 30 days’ prior notice via email to the address associated with your Account if (a) your Account has been inactive for one (1) year; or (b) there is a general discontinuance of the Service or any part thereof. Notice of general discontinuance of service will be provided as set forth herein, unless it would not be reasonable to do so due to circumstances arising from legal, regulatory, or governmental action; to address user security, user privacy, or technical integrity concerns; to avoid service disruptions to other users; or due to a natural disaster, a catastrophic event, war, or other similar occurrence outside of Apple’s reasonable control. In the event of such termination, Apple will provide you with a pro rata refund of any pre-payment for your then-current paid term. Apple shall not be liable to you for any modifications to the Service or terms of service in accordance with this Section VII.B.\n\nC. Effects of Termination\n\nUpon termination of your Account you may lose all access to the Service and any portions thereof, including, but not limited to, your Account, your data stored in iCloud, iCloud email addresses, and other Content. In addition, after a period of time, Apple will delete information and data stored in or as a part of your Account. Any individual components of the Service that you may have used subject to separate software license agreements will also be terminated in accordance with those license agreements.\n\nVIII. Links and Other Third-Party Materials\n\nCertain Content, components or features of the Service may include materials from third parties and/or hyperlinks to other web sites, resources or Content.\n\nBecause Apple may have no control over such third-party sites and/or materials, you acknowledge and agree that Apple is not responsible for the availability of such sites or resources, and does not endorse or warrant the accuracy of any such sites or resources, and shall in no way be liable or responsible for any Content, advertising, products or materials on or available from such sites or resources. You further acknowledge and agree that Apple shall not be responsible or liable in any way for any damages you incur or allege to have incurred, either directly or indirectly, as a result of your use and/or reliance upon any such Content, advertising, products or materials on or available from such sites or resources.\n\nIX. DISCLAIMER OF WARRANTIES; LIMITATION OF LIABILITY; INDEMNITY SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF CERTAIN WARRANTIES, AS SUCH, TO THE EXTENT SUCH EXCLUSIONS ARE SPECIFICALLY PROHIBITED BY APPLICABLE LAW, SOME OF THE EXCLUSIONS SET FORTH BELOW MAY NOT APPLY TO YOU. FOR EXAMPLE, FOR CONSUMERS IN AUSTRALIA, NOTHING IN THIS LICENSE AFFECTS, NOR IS INTENDED TO AFFECT, YOUR STATUTORY RIGHTS UNDER THE AUSTRALIAN CONSUMER LAW (INCLUDING THE CONSUMER GUARANTEES).\n\nAPPLE SHALL USE REASONABLE SKILL AND DUE CARE IN PROVIDING THE SERVICE. THE FOLLOWING DISCLAIMERS ARE SUBJECT TO THIS EXPRESS WARRANTY.\n\nAPPLE DOES NOT GUARANTEE, REPRESENT, OR WARRANT THAT YOUR USE OF THE SERVICE WILL BE UNINTERRUPTED OR ERROR-FREE, AND YOU AGREE THAT FROM TIME TO TIME APPLE MAY REMOVE THE SERVICE FOR INDEFINITE PERIODS OF TIME, OR CANCEL THE SERVICE IN ACCORDANCE WITH THE TERMS OF THIS AGREEMENT.\n\nYOU EXPRESSLY UNDERSTAND AND AGREE THAT THE SERVICE IS PROVIDED ON AN “AS IS” AND “AS AVAILABLE” BASIS. APPLE AND ITS AFFILIATES, SUBSIDIARIES, OFFICERS, DIRECTORS, EMPLOYEES, AGENTS, PARTNERS AND LICENSORS EXPRESSLY DISCLAIM ALL WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN PARTICULAR, APPLE AND ITS AFFILIATES, SUBSIDIARIES, OFFICERS, DIRECTORS, EMPLOYEES, AGENTS, PARTNERS AND LICENSORS MAKE NO WARRANTY THAT (I) THE SERVICE WILL MEET YOUR REQUIREMENTS; (II) YOUR USE OF THE SERVICE WILL BE TIMELY, UNINTERRUPTED, SECURE OR ERROR-FREE; (III) ANY INFORMATION OBTAINED BY YOU AS A RESULT OF THE SERVICE WILL BE ACCURATE OR RELIABLE; AND\n\n(IV) ANY DEFECTS OR ERRORS IN THE SOFTWARE PROVIDED TO YOU AS PART OF THE SERVICE WILL BE CORRECTED.\n\nAPPLE DOES NOT REPRESENT OR GUARANTEE THAT THE SERVICE WILL BE FREE FROM LOSS, CORRUPTION, ATTACK, VIRUSES, INTERFERENCE, HACKING, OR OTHER SECURITY INTRUSION, AND APPLE DISCLAIMS ANY LIABILITY RELATING THERETO.\n\nANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS ACCESSED AT YOUR OWN DISCRETION AND RISK, AND YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR DEVICE, COMPUTER, OR LOSS OF DATA THAT RESULTS FROM THE DOWNLOAD OF ANY SUCH MATERIAL. YOU FURTHER ACKNOWLEDGE THAT THE SERVICE IS NOT INTENDED OR SUITABLE FOR USE IN SITUATIONS OR ENVIRONMENTS WHERE THE FAILURE OR TIME DELAYS OF, OR ERRORS OR INACCURACIES IN, THE CONTENT, DATA OR INFORMATION PROVIDED BY THE SERVICE COULD LEAD TO DEATH, PERSONAL INJURY, OR SEVERE PHYSICAL OR ENVIRONMENTAL DAMAGE.\n\nLIMITATION OF LIABILITY\n\nSOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF LIABILITY BY SERVICE PROVIDERS. TO THE EXTENT SUCH EXCLUSIONS OR LIMITATIONS ARE SPECIFICALLY PROHIBITED BY APPLICABLE LAW, SOME OF THE EXCLUSIONS OR LIMITATIONS SET FORTH BELOW MAY NOT APPLY TO YOU.\n\nAPPLE SHALL USE REASONABLE SKILL AND DUE CARE IN PROVIDING THE SERVICE. THE FOLLOWING LIMITATIONS DO NOT APPLY IN RESPECT OF LOSS RESULTING FROM (A) APPLE’S FAILURE TO USE REASONABLE SKILL AND DUE CARE; (B) APPLE’S GROSS NEGLIGENCE, WILFUL MISCONDUCT OR FRAUD; OR (C) DEATH OR PERSONAL INJURY.\n\nYOU EXPRESSLY UNDERSTAND AND AGREE THAT APPLE AND ITS AFFILIATES, SUBSIDIARIES, OFFICERS, DIRECTORS, EMPLOYEES, AGENTS, PARTNERS AND LICENSORS SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING, BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, COST OF PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES, OR OTHER INTANGIBLE LOSSES (EVEN IF APPLE HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES), RESULTING FROM: (I) THE USE OR INABILITY TO USE THE SERVICE (II) ANY CHANGES MADE TO THE SERVICE OR ANY TEMPORARY OR PERMANENT CESSATION OF THE SERVICE OR ANY PART THEREOF; (III) THE UNAUTHORIZED ACCESS TO OR ALTERATION OF YOUR TRANSMISSIONS OR DATA; (IV) THE DELETION OF, CORRUPTION OF, OR FAILURE TO\n\nSTORE AND/OR SEND OR RECEIVE YOUR TRANSMISSIONS OR DATA ON OR THROUGH THE SERVICE; (V) STATEMENTS OR CONDUCT OF ANY THIRD PARTY ON THE SERVICE; AND (VI) ANY OTHER MATTER RELATING TO THE SERVICE.\n\nNOTWITHSTANDING ANY OTHER TERMS IN THIS AGREEMENT, IF THE CONSUMER CONTRACT ACT OF JAPAN APPLIES, TERMS THAT LIMIT APPLE’S LIABILITY FOR DAMAGES ARISING FROM BREACH OF CONTRACT OR TORT COMMITTED BY APPLE SHALL NOT APPLY IF SUCH DAMAGE IS DUE TO APPLE’S INTENTIONAL MISCONDUCT OR GROSS NEGLIGENCE.\n\nINDEMNIFICATION\n\nTo the extent not prohibited by law, you agree to defend, indemnify and hold Apple, its affiliates, subsidiaries, directors, officers, employees, agents, partners, contractors, and licensors harmless from any claim or demand, including reasonable attorneys’ fees, made by a third party, relating to or arising from: (a) any Content you submit, post, transmit, or otherwise make available through the Service; (b) your use of the Service; (c) any violation by you of this Agreement; (d) any action taken by Apple, acting reasonably, as part of its investigation of a suspected violation of this Agreement or as a result of its finding or decision that a violation of this Agreement has occurred; or\n\n(e) your violation of any rights of another. This means that you cannot sue Apple, its affiliates, subsidiaries, directors, officers, employees, agents, partners, contractors, and licensors as a result of its decision, acting reasonably, to remove or refuse to process any information or Content, to warn you, to suspend or terminate your access to the Service, or to take any other action during the investigation of a suspected violation or as a result of Apple’s conclusion that a violation of this Agreement has occurred. This waiver and indemnity provision applies to all violations described in or contemplated by this Agreement. This obligation shall survive the termination or expiration of this Agreement and/or your use of the Service. You acknowledge that you are responsible for all use of the Service using your Account, and that this Agreement applies to any and all usage of your Account. You agree to comply with this Agreement and to defend, indemnify and hold harmless Apple from and against any and all claims and demands arising from usage of your Account, whether or not such usage is expressly authorized by you.\n\nX. GENERAL\n\nA. Notices\n\nApple may provide you with notices regarding the Service, including changes to this Agreement, by email to your iCloud email address (and/or other alternate email address associated with your Account if provided), iMessage or SMS, by regular mail, or by postings on our website and/or the Service.\n\nIf you are located in India, pursuant to “The Information Technology (Guidelines for Intermediaries) Rules, 2021”, please refer your grievance/complaint to the following grievance officer:\n\nFor matters relevant under \"Intermediary Guidelines”:\n\nGrievance Officer: Nikhil Pai\n\nWebform: Apple.co/IndiaGrievanceIntermediaries\n\nImportant Note:\n\nPlease note that only the grievances falling within the Information Technology (Intermediary Guidelines) Rules, 2021, pertaining to iCloud will be addressed via the links to the grievance officer webform.\n\nB. Governing Law\n\nExcept to the extent expressly provided in the following paragraph, this Agreement and the relationship between you and Apple shall be governed by the laws of the State of California, excluding its conflicts of law provisions. You and Apple agree to submit to the personal and exclusive jurisdiction of the courts located within the county of Santa Clara, California, to resolve any dispute or claim arising from this Agreement. If (a) you are not a U.S. citizen;\n\n(b) you do not reside in the U.S.; (c) you are not accessing the Service from the U.S.; and (d) you are a citizen of one of the countries identified below, you hereby agree that any dispute or claim arising from this Agreement shall be governed by the applicable law set forth below, without regard to any conflict of law provisions, and you hereby irrevocably submit to the non-exclusive jurisdiction of the courts located in the state, province or country identified below whose law governs:\n\nIf you are a citizen of any European Union country or the United Kingdom, Switzerland, Norway or Iceland, the governing law and forum shall be the laws and courts of your usual place of residence.\n\nIf you are a citizen of Japan, the governing law shall be Japanese law and the forum shall be Tokyo, Japan.\n\nSpecifically excluded from application to this Agreement is that law known as the United Nations Convention on the International Sale of Goods.\n\nC. Entire Agreement\n\nThis Agreement constitutes the entire agreement between you and Apple, governs your use of the Service and completely replaces any prior agreements between you and Apple in relation to the Service. You may also be subject to additional terms and conditions that may apply when you use affiliate services, third-party content, or third-party software. If any part of this Agreement is held invalid or unenforceable, that portion shall be construed in a manner consistent with applicable law to reflect, as nearly as possible, the original intentions of the parties, and the remaining portions shall remain in full force and effect. The failure of Apple to exercise or enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision. You agree that, except as otherwise expressly provided in this Agreement, there shall be no third-party beneficiaries to this agreement.\n\nD. “Apple” as used herein means:\n\n• Apple Inc., located at One Apple Park Way, Cupertino, California 95014, for users in the United States, including Puerto Rico;\n\n• Apple Canada Inc., located at 120 Bremner Blvd., Suite 1600, Toronto ON M5J\n\n0A8, Canada for users in Canada;\n\n• Apple Services LATAM LLC, located at 2811 Ponce de Leon Boulevard, Floor 12, Coral Gables, Florida 33134, for users in Mexico, Central or South America, or any Caribbean country or territory (excluding Puerto Rico);\n\n• Apple Services Pte. Ltd., located at 7 Ang Mo Kio Street 64, Singapore 569086, for users in Bhutan, Brunei, Cambodia, Fiji, Laos, Macau, Maldives, Micronesia, Mongolia, Myanmar, Nauru, Nepal, Palau, Papua New Guinea, South Korea, Solomon Islands, Sri Lanka, Tonga, and Vanuatu;\n\n• iTunes K.K., located at Roppongi Hills, 6-10-1 Roppongi, Minato-ku, Tokyo 106-6140, Tokyo for users in Japan;\n\n• Apple Pty Limited, located at Level 3, 20 Martin Place, Sydney NSW 2000, Australia, for users in Australia or New Zealand, including in any of their territories or affiliated jurisdictions; and\n\n• Apple Distribution International Ltd., located at Hollyhill Industrial Estate, Hollyhill, Cork, Republic of Ireland, for all other users.\n\nE. ELECTRONIC CONTRACTING\n\nYour use of the Service includes the ability to enter into agreements and/or to make transactions electronically. YOU ACKNOWLEDGE THAT YOUR ELECTRONIC SUBMISSIONS CONSTITUTE YOUR AGREEMENT AND INTENT TO BE BOUND BY AND TO PAY FOR SUCH AGREEMENTS AND TRANSACTIONS. YOUR AGREEMENT AND INTENT TO BE BOUND BY ELECTRONIC SUBMISSIONS APPLIES TO ALL RECORDS RELATING TO ALL TRANSACTIONS YOU ENTER INTO ON THIS SERVICE, INCLUDING NOTICES OF CANCELLATION, POLICIES, CONTRACTS, AND APPLICATIONS. In order to access and retain your electronic records, you may be required to have certain hardware and software, which are your sole responsibility.\n\nF. Additional Terms\n\nThe following additional terms apply for the regions listed below:\n\n(a) Austria; Germany\n\nYou will be notified if the price of your subscription increases and, if required, your consent will be required to continue. In the event the costs associated with technical infrastructure costs (including hosting, cloud services, data storage, data center costs and IT maintenance), labor and facilities or other overhead costs related to the operation and support of the Service, applicable taxes, levies, or regulatory charges imposed by authorities, currency exchange rate fluctuations, changes in the Service (such as new or improved features or the redesign of our offerings), costs resulting from our compliance with legal or regulatory obligations, transactional fees (including credit card fees), or other objectively verifiable increases in the costs of providing the Service, we may increase the subscription price proportionately, taking into account any offsetting decrease to the other cost elements in providing the subscription. Apple is not responsible for any price increases for third-party app subscriptions.\n\n(b) Brazil\n\nNotwithstanding anything herein to the contrary: for any charges made by Apple to you, Apple may use an affiliated company to perform activities of collection and remittances to charge any amounts owed by you in connection with your iCloud account. In addition, your total price will include the price of the upgrade plus any applicable credit card fees. You are responsible for any taxes applicable to you except for any applicable withholding taxes which shall be collected by Apple’s affiliated company. You must provide all account information required by Apple to enable such transactions. You acknowledge and agree that if you do not provide all required account information, Apple shall have the right to terminate your account.\n\n(c) Korea\n\nYou will be notified if the price of your subscription increases and, if required, your consent will be required to continue.\n\n(d) Poland\n\nYou will be notified by email and notifications on your device at least 30 days in advance, if the price of your subscription is increasing. The subscription will be renewed only if You express an explicit and direct consent to the price change. Any changes in prices will take effect on the date stated in the email notice and the notification on the device. If you do not consent, your Subscription will be automatically cancelled on the last day before the price change would enter into effect. The subscription price might increase as a result of with technical infrastructure costs (including hosting, cloud services, data storage, data center costs, energy and utility costs, IT maintenance); labor and overhead costs related to the operation and support of iCloud; applicable taxes, levies, or regulatory charges imposed by authorities;\n\ncurrency exchange rate fluctuations; changes in our Service (such as new or improved features or the redesigning of our offerings); costs resulting from our compliance with legal or regulatory obligations; transactional fees (including credit card fees); computational processing, network, and data transfer costs, or other objectively verifiable increases in the costs of providing the Service.\n\nUnless your subscription has been cancelled, you will be charged no more than twenty-four (24) hours prior to the start of the latest subscription period. If we cannot charge your payment method for any reason (such as expiration or insufficient funds), and the subscription has not been cancelled, you remain responsible for any uncollected amounts, and we will attempt to charge the payment method as you may update your payment method information. This may result in a change to the start of your next subscription period and may change the date on which you are billed for each period, as displayed on your receipt.\n\nG. Privacy\n\nYour use of the Service is subject to Apple’s Privacy Policy, which is available at https://www.apple.com/legal/privacy/.\n\nLast revised: September 14, 2026"
+}

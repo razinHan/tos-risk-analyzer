@@ -1,0 +1,1514 @@
+{
+ "doc_id": "canva_terms",
+ "title": "canva_terms",
+ "source": "data\\tos_samples\\canva_terms.txt",
+ "analysed_at": "2026-12-12 19:17",
+ "settings": {
+  "model": "gemini-3.8-flash",
+  "agents": 3,
+  "retrieval": "hybrid(lexical+gemini), top 10 per category",
+  "chunk_tokens": 150,
+  "overlap": 0.15,
+  "thinking": "default"
+ },
+ "grade": "D",
+ "grade_reason": "The terms are uneven, with important issues. Based on 3 high-risk areas (Broad licence to your content, Jurisdiction, Unilateral termination) and 6 medium-risk areas (Arbitration, Choice of law, Content removal, Contract by using, Limitation of liability, Unilateral change).",
+ "points": 21,
+ "category_levels": {
+  "use": "Medium",
+  "cr": "Medium",
+  "ter": "High",
+  "content_license": "High",
+  "ltd": "Medium",
+  "ch": "Medium",
+  "law": "Medium",
+  "a": "Medium",
+  "j": "High"
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By using the Service, you agree that these terms will become a legally binding agreement between you and the Canva Contracting Entity identified in these Terms (“Canva”).",
+   "start": 312,
+   "end": 482,
+   "page": 1,
+   "section": "Terms of Use",
+   "chunk_id": "canva_terms::c0000",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user is bound by the terms simply by using the service.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The clause states that 'By using the Service, you agree that these terms will become a legally binding agreement', making use count as acceptance.",
+   "precedents": [
+    {
+     "id": "E391",
+     "text": "By using the Services, you agree to the Terms.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    },
+    {
+     "id": "E51",
+     "text": "BY USING EA SERVICES, YOU AGREE TO THESE TERMS.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E226",
+     "text": "When you use our Services you agree to all of these terms.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "Just using Canva legally binds you to all of their rules, even without signing anything.",
+   "what_it_means": "The moment you start using Canva, you agree to follow all their rules and terms. You do not have to sign a paper or click a box for their rules to apply to you.",
+   "what_you_can_do": "Skim Canva's main rules before using their website. If you do not agree with them, stop using Canva."
+  },
+  {
+   "id": "F2",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "If you fail to comply with any provision of Canva's Acceptable Use Policy, or any other terms, policies or guidelines Canva makes available to you for use of the Service, Canva may delete or otherwise restrict the violating User Content and/or Designs or suspend or terminate your account with immediate effect.",
+   "start": 6090,
+   "end": 6401,
+   "page": 3,
+   "section": "Terms of Use > 2. Using the Service",
+   "chunk_id": "canva_terms::c0011",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Canva can delete or restrict user content and designs that violate its policies.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "The clause defines specific conditions for deleting or restricting content, specifically when the user fails to comply with Canva's Acceptable Use Policy or other terms.",
+   "precedents": [
+    {
+     "id": "E263",
+     "text": "This includes User Content that we believe violates these Terms, our Community Guidelines, or any other policies.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E324",
+     "text": "Further, Skype may in its sole discretion remove such content and/or terminate these Terms and your User Account if you use any content that is in breach of these Terms.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "Canva can delete your designs immediately if they think you broke their rules.",
+   "what_it_means": "If you break any rule in Canva's acceptable use policy or guidelines, Canva can delete your images or take down your designs right away.",
+   "what_you_can_do": "Always save copies of your important designs on your own computer or cloud drive."
+  },
+  {
+   "id": "F3",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "If you fail to comply with any provision of Canva's Acceptable Use Policy, or any other terms, policies or guidelines Canva makes available to you for use of the Service, Canva may delete or otherwise restrict the violating User Content and/or Designs or suspend or terminate your account with immediate effect.",
+   "start": 6090,
+   "end": 6401,
+   "page": 3,
+   "section": "Terms of Use > 2. Using the Service",
+   "chunk_id": "canva_terms::c0011",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Canva can suspend or terminate user accounts immediately for failure to comply with its terms.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "The clause specifies grounds for account suspension or termination, namely failure to comply with Canva's Acceptable Use Policy or other terms.",
+   "precedents": [
+    {
+     "id": "E139",
+     "text": "We may suspend or terminate your account and your ability to use any Garmin Site or portion thereof for failure to comply with these Terms of Use or any special terms related to a particular service.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E324",
+     "text": "Further, Skype may in its sole discretion remove such content and/or terminate these Terms and your User Account if you use any content that is in breach of these Terms.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "Canva can close or suspend your account right away if you violate their rules.",
+   "what_it_means": "If you do not follow Canva's rules or policies, they can suspend or permanently close your account immediately.",
+   "what_you_can_do": "Review Canva's Acceptable Use Policy to make sure your work and uploads follow their guidelines."
+  },
+  {
+   "id": "F4",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "You grant Canva a royalty-free and sublicensable license to display, host, copy, store and use your User Content to provide the Service to you, including to keep the Service safe and secure, and to enforce our Acceptable Use Policy and these terms.",
+   "start": 10946,
+   "end": 11194,
+   "page": 4,
+   "section": "If you > 4. Content and Designs",
+   "chunk_id": "canva_terms::c0019",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user grants Canva a license to display, host, copy, store, and use their content.",
+   "risk_level": "Low",
+   "rule_id": "content_license.low",
+   "rule_text": "A licence limited to running the service.",
+   "reason": "The licence is expressly limited to operational purposes, namely 'to provide the Service to you', keep it safe, and enforce terms.",
+   "precedents": [],
+   "plain_warning": "Canva gets permission to store and copy your files so they can run their service for you.",
+   "what_it_means": "Canva needs basic permission to host and display your uploads so the tool works properly, stays secure, and follows company rules.",
+   "what_you_can_do": "You do not need to take any action. This is normal permission needed to run an online design tool."
+  },
+  {
+   "id": "F5",
+   "category": "content_license",
+   "category_name": "Broad licence to your content",
+   "quote": "To the extent you include User Content in a Design that you’ve shared with others, you grant Canva a perpetual, royalty-free, sublicensable, license to display, host, copy, store and use your User Content to the extent necessary to continue to make that Design available.",
+   "start": 11309,
+   "end": 11580,
+   "page": 4,
+   "section": "If you > 4. Content and Designs",
+   "chunk_id": "canva_terms::c0020",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The user grants Canva a perpetual and sublicensable license to content used in shared designs.",
+   "risk_level": "High",
+   "rule_id": "content_license.high",
+   "rule_text": "Users grant a perpetual, irrevocable or sublicensable licence that survives deletion, or lets their content be used in ads without pay.",
+   "reason": "The clause requires users to grant a 'perpetual, royalty-free, sublicensable, license' for content in shared designs, surviving beyond account deletion.",
+   "precedents": [],
+   "plain_warning": "If you share a design, Canva can keep and use your uploaded files forever, even if you delete your account.",
+   "what_it_means": "When you share a design with others, you give Canva permanent permission to keep, copy, and show your uploaded files so the design keeps working for them.",
+   "what_you_can_do": "Only share designs if you are comfortable with Canva keeping your files permanently. Keep private content unshared."
+  },
+  {
+   "id": "F6",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Canva will not be liable for a domain name being unavailable or canceled for any reason.",
+   "start": 19759,
+   "end": 19847,
+   "page": 7,
+   "section": "If you > 5. Using Canva to Publish a Website",
+   "chunk_id": "canva_terms::c0035",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Canva excludes liability for domain name cancellations or unavailability.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for a broad kind of service problem ('a domain name being unavailable or canceled for any reason').",
+   "precedents": [
+    {
+     "id": "E274",
+     "text": "We're not liable for various things.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E195",
+     "text": "You agree that Grindr will not be liable to You for any such upgrades.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Canva will not compensate you if your custom website domain stops working or gets canceled.",
+   "what_it_means": "If you set up a website address through Canva and it goes down, fails, or gets canceled, Canva is not responsible for any lost business or trouble.",
+   "what_you_can_do": "If having a reliable web address is critical, consider registering your domain directly through a dedicated domain company."
+  },
+  {
+   "id": "F7",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Canva is not responsible for any actions taken by Team Owners or Administrators.",
+   "start": 23709,
+   "end": 23789,
+   "page": 8,
+   "section": "If you > 8. Teams Administration",
+   "chunk_id": "canva_terms::c0042",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Canva disclaims responsibility for actions taken by team owners or administrators.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Canva disclaims liability for third parties by stating it is 'not responsible for any actions taken by Team Owners or Administrators'.",
+   "precedents": [
+    {
+     "id": "E492",
+     "text": "Tinder is not responsible or liable for such third parties' terms or actions.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E235",
+     "text": "You agree that we are not responsible for others’ (including other Members’) content or information.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "Canva is not responsible if your team manager deletes your designs or removes you from the team.",
+   "what_it_means": "If you join a Canva team, the team owner controls the space. If they delete your work or take away your access, Canva will not step in.",
+   "what_you_can_do": "Keep personal copies of your projects in your own private account rather than leaving them only in shared team spaces."
+  },
+  {
+   "id": "F8",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "Canva reserves the right to change its prices and plans at any time.",
+   "start": 27563,
+   "end": 27631,
+   "page": 10,
+   "section": "If you > 9. Billing",
+   "chunk_id": "canva_terms::c0049",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Canva can change its prices and subscription plans at any time.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "Canva unilaterally reserves the right to 'change its prices and plans at any time'.",
+   "precedents": [
+    {
+     "id": "E367",
+     "text": "Skype reserves the right to change the fair usage policy at any time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E369",
+     "text": "Skype reserves the right to change the fair usage policy at any time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "Canva can raise subscription prices or change what paid plans include whenever they want.",
+   "what_it_means": "Canva has the right to change plan costs or change available features at any time without asking first.",
+   "what_you_can_do": "Check your billing emails and account page regularly so you can cancel your subscription if prices go up."
+  },
+  {
+   "id": "F9",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "You understand that use of the Service necessarily involves transmission of your data over networks that Canva does not own, operate, or control, and that Canva is not responsible for any of your data lost, altered, intercepted or stored across such networks.",
+   "start": 29514,
+   "end": 29773,
+   "page": 10,
+   "section": "If you > 11. Warranty Disclaimer",
+   "chunk_id": "canva_terms::c0054",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider disclaims responsibility for data lost or intercepted across networks outside its control.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause excludes liability for broad categories of losses, specifically data lost, altered, or intercepted across third-party networks.",
+   "precedents": [
+    {
+     "id": "E103",
+     "text": "ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SERVICE IS DONE AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER OR OTHER DEVICE OR LOSS OF DATA RESULTING FROM THE DOWNLOAD OR USE OF ANY SUCH MATERIAL.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E104",
+     "text": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT EVERNOTE, ITS SUBSIDIARIES, AFFILIATES, SERVICE PROVIDERS, AND LICENSORS, AND OUR AND THEIR RESPECTIVE OFFICERS, EMPLOYEES, AGENTS AND SUCCESSORS SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, COVER OR OTHER INTANGIBLE LOSSES (EVEN IF EVERNOTE HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES) RESULTING FROM: (i) THE USE OR THE INABILITY TO USE THE SERVICE OR TO USE PROMOTIONAL CODES OR EVERNOTE POINTS; (ii) THE COST OF PROCUREMENT OF SUBSTITUTE SERVICES RESULTING FROM ANY DATA, INFORMATION OR SERVICE PURCHASED OR OBTAINED OR MESSAGES RECEIVED OR TRANSACTIONS ENTERED INTO THROUGH OR FROM THE SERVICE; (iii) UNAUTHORIZED ACCESS TO OR THE LOSS, CORRUPTION OR ALTERATION OF YOUR TRANSMISSIONS, CONTENT OR DATA; (iv) STATEMENTS OR CONDUCT OF ANY THIRD PARTY ON OR USING THE SERVICE, OR PROVIDING ANY SERVICES RELATED TO THE OPERATION OF THE SERVICE; (v) EVERNOTE’S ACTIONS OR OMISSIONS IN RELIANCE UPON YOUR BASIC SUBSCRIBER INFORMATION AND ANY CHANGES THERETO OR NOTICES RECEIVED THEREFROM; (vi) YOUR FAILURE TO PROTECT THE CONFIDENTIALITY OF ANY PASSWORDS OR ACCESS RIGHTS TO YOUR ACCOUNT; (vii) THE ACTS OR OMISSIONS OF ANY THIRD PARTY USING OR INTEGRATING WITH THE SERVICE; (viii) ANY ADVERTISING CONTENT OR YOUR PURCHASE OR USE OF ANY ADVERTISED OR OTHER THIRD-PARTY PRODUCT OR SERVICE; (ix) THE TERMINATION OF YOUR ACCOUNT IN ACCORDANCE WITH THE TERMS OF THESE TERMS OF SERVICE; OR (x) ANY OTHER MATTER RELATING TO THE SERVICE.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "Canva is not responsible if your data gets lost, changed, or intercepted across outside internet networks.",
+   "what_it_means": "When your data travels across the wider internet, Canva does not control those networks. If your files get intercepted, stolen, or damaged along the way, Canva will not take the blame.",
+   "what_you_can_do": "Avoid uploading sensitive personal data, and always use a secure internet connection rather than unknown public Wi-Fi."
+  },
+  {
+   "id": "F10",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Canva will not be liable for delays, interruptions, service failures, or other problems inherent in use of the internet and electronic communications or other systems outside Canva’s reasonable control.",
+   "start": 29775,
+   "end": 29977,
+   "page": 10,
+   "section": "If you > 11. Warranty Disclaimer",
+   "chunk_id": "canva_terms::c0054",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider limits its liability for service failures and communication delays.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Liability is excluded for service interruptions, delays, and failures inherent to internet use or outside Canva's reasonable control.",
+   "precedents": [
+    {
+     "id": "E447",
+     "text": "Terravision is not liable for circumstances beyond their reasonable control.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E440",
+     "text": "Terravision is not liable for circumstances beyond its reasonable control such as heavy traffic or traffic accidents.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    },
+    {
+     "id": "E467",
+     "text": "The carrier does not take responsibility for delays or cancelled rides due to circumstances beyond their reasonable control such as strikes and weather conditions.",
+     "expert_level": "Medium",
+     "company": "Terravision"
+    }
+   ],
+   "plain_warning": "Canva is not responsible if outside internet crashes or outages interrupt your work.",
+   "what_it_means": "If internet breakdowns, power cuts, or outside technical problems cause delays or make the website crash, Canva is not legally responsible for any problems this causes you.",
+   "what_you_can_do": "Finish important projects ahead of time so unexpected website crashes or internet delays do not make you miss deadlines."
+  },
+  {
+   "id": "F11",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "We offer the Service as-is and can’t be responsible for things outside of our control.",
+   "start": 29979,
+   "end": 30065,
+   "page": 10,
+   "section": "If you > 11. Warranty Disclaimer",
+   "chunk_id": "canva_terms::c0054",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes responsibility for events beyond its control.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause provides the service 'as-is' and states Canva 'can't be responsible for things outside of our control'.",
+   "precedents": [
+    {
+     "id": "E274",
+     "text": "We're not liable for various things.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "Canva provides its website with no guarantees and will not take the blame for outside problems.",
+   "what_it_means": "Canva provides its tools as they are, without promises that everything will run smoothly. They are not responsible for problems beyond their control.",
+   "what_you_can_do": "Regularly download your work so you do not rely on Canva as your only backup."
+  },
+  {
+   "id": "F12",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Canva makes no representations or warranties in relation to Third Party Services and, to the extent permitted by law, expressly disclaims all liability arising from your use of Third Party Services.",
+   "start": 31148,
+   "end": 31346,
+   "page": 11,
+   "section": "If you > 12. Third Party Services",
+   "chunk_id": "canva_terms::c0056",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider disclaims all liability arising from third-party services.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Canva disclaims all liability arising from third-party services 'to the extent permitted by law'.",
+   "precedents": [
+    {
+     "id": "E157",
+     "text": "To the extent permitted by law, the total liability of Google and its suppliers and distributors for any claims under these terms, including for any implied warranties, is limited to the amount that you paid us to use the Services (or, if we choose, to supplying you with the Services again).",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E386",
+     "text": "Subject to these Terms and to the extent permitted by law, our maximum aggregate liability to you arising out of or in connection with these Terms or your access to, use of, or inability to access or use, our Services or Platforms shall be limited to the sum of £100 (one hundred pounds sterling).",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    },
+    {
+     "id": "E135",
+     "text": "IF ANY OF THE ABOVE PROVISIONS ARE VOID UNDER APPLICABLE LAW, GARMIN'S LIABILITY SHALL BE LIMITED TO THE FULL EXTENT PERMITTED BY LAW.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    }
+   ],
+   "plain_warning": "Canva will not take responsibility if third-party apps or add-ons you use inside Canva break or cause harm.",
+   "what_it_means": "If you connect outside apps or tools to your Canva account, Canva does not promise they work safely and will not be liable for any problems they cause.",
+   "what_you_can_do": "Read the permissions and reviews of any third-party app before connecting it to your Canva account."
+  },
+  {
+   "id": "F13",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Canva is not responsible for Third Party Services or for your information once it has been provided to them.",
+   "start": 31347,
+   "end": 31455,
+   "page": 11,
+   "section": "If you > 12. Third Party Services",
+   "chunk_id": "canva_terms::c0056",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes responsibility for user information once shared with third parties.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "The clause completely excludes Canva's responsibility for third-party services and user information passed to them.",
+   "precedents": [
+    {
+     "id": "E358",
+     "text": "Skype is not responsible for such third party websites or the availability of such websites and does not endorse any content or material on such third party websites.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E101",
+     "text": "Some advertising or other messaging content we provide will be based upon information provided by third parties, and we shall not be responsible or liable for any loss or damage of any sort incurred by you as a result of any advertisements or other messages.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E235",
+     "text": "You agree that we are not responsible for others’ (including other Members’) content or information.",
+     "expert_level": "Medium",
+     "company": "Linkedin"
+    }
+   ],
+   "plain_warning": "If an outside app misuses your information, Canva will not help you or take the blame.",
+   "what_it_means": "Canva lets you connect other tools or services. Once you share your details with these outside companies, Canva is no longer responsible for how they treat your data or if anything goes wrong.",
+   "what_you_can_do": "Read the privacy rules of any outside app before connecting it to your Canva account."
+  },
+  {
+   "id": "F14",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Those services might have their own set of terms that apply to you and, because the services were created by third parties, we are not responsible for them.",
+   "start": 31529,
+   "end": 31685,
+   "page": 11,
+   "section": "If you > 12. Third Party Services",
+   "chunk_id": "canva_terms::c0057",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes liability for third-party services.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Canva disclaims all responsibility for services created by third parties, limiting liability for third-party actions.",
+   "precedents": [
+    {
+     "id": "E492",
+     "text": "Tinder is not responsible or liable for such third parties' terms or actions.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "You must follow other companies' rules when using add-on tools, and Canva will not fix their mistakes.",
+   "what_it_means": "Other companies create some tools on Canva. These companies have their own rules. Canva is not responsible for what those outside tools do or how they treat you.",
+   "what_you_can_do": "Check the terms of any third-party app inside Canva before using it for your projects."
+  },
+  {
+   "id": "F15",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "In no event will either party’s aggregate cumulative liability (whether in contract, tort, negligence, strict liability in tort or by statute or otherwise) exceed the greater of (i) $100 USD or (ii) the subscription fees paid by you to Canva during the twelve-month period preceding the event or occurrence giving rise to such liability.",
+   "start": 32370,
+   "end": 32707,
+   "page": 11,
+   "section": "If you > 14. Limitation of Liability",
+   "chunk_id": "canva_terms::c0059",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider caps its total liability to $100 or fees paid in the prior twelve months.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Aggregate liability is capped at the greater of $100 USD or subscription fees paid in the preceding 12 months.",
+   "precedents": [
+    {
+     "id": "E356",
+     "text": "12.6 Subject to paragraphs 12.3 - 12.5 above, Skype’s total liability to you under or in connection with these Terms (whether in contract, tort (including negligence) or any other theory of liability)) SHALL NOT EXCEED IN AGGREGATE THE AMOUNT PAID BY YOU FOR THE PRODUCTS IN THE 12 MONTH PERIOD IMMEDIATELY PRIOR TO THE DATE OF THE EVENT GIVING RISE TO THE RELEVANT CLAIM, SUBJECT TO A MAXIMUM OF FIVE THOUSAND EUROS IN ALL CASES.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E72",
+     "text": "THIS LIMITATION APPLIES TO ANY CLAIM ARISING OUT OF OR RELATED TO THIS LICENSE OR EA SERVICE, WHETHER BASED IN CONTRACT, TORT, STATUTE, STRICT LIABILITY OR OTHERWISE.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E494",
+     "text": "IN NO EVENT WILL TINDER’S AGGREGATE LIABILITY TO YOU FOR ALL CLAIMS RELATING TO THE SERVICE EXCEED THE GREATER OF THE AMOUNT PAID, IF ANY, BY YOU TO TINDER FOR THE SERVICE AND USD100 WHILE YOU HAVE AN ACCOUNT.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "If Canva harms your work or causes you losses, they will only pay you up to 100 dollars or your yearly fee.",
+   "what_it_means": "Even if Canva makes a serious error that costs you money, the most you can get back is 100 dollars or what you paid them in the past year.",
+   "what_you_can_do": "Keep backups of critical files outside Canva so you do not lose important work or money."
+  },
+  {
+   "id": "F16",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "These limitations will not apply to liabilities arising out of your indemnification obligations or your breach of the section entitled ‘restrictions on use of the service.’",
+   "start": 32708,
+   "end": 32880,
+   "page": 11,
+   "section": "If you > 14. Limitation of Liability",
+   "chunk_id": "canva_terms::c0059",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Specifies situations where the limitation of liability does not apply.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Carves out the user's indemnity and breach of restrictions from liability caps, maintaining asymmetrical liability protections.",
+   "precedents": [
+    {
+     "id": "E495",
+     "text": "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES, SO SOME OR ALL OF THE EXCLUSIONS AND LIMITATIONS IN THIS SECTION MAY NOT APPLY TO YOU.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E406",
+     "text": "Some jurisdictions do not allow the exclusion or limitation of certain damages, so some or all of the exclusions and limitations in this section may not apply to you.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "While Canva limits how much it can owe you, you could owe unlimited money if you break their rules.",
+   "what_it_means": "The money cap protects Canva, but not you. If you break the service rules or get Canva sued, you may have to pay all the costs without any dollar limit.",
+   "what_you_can_do": "Read Canva's rules on how to use the site carefully and avoid using Canva for prohibited activities."
+  },
+  {
+   "id": "F17",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "In no event will either party be liable for any consequential, incidental, indirect, special, exemplary or punitive damages, losses, or expenses (including but not limited to business interruption, lost business or lost profits) even if it has been advised of their possible existence and notwithstanding the failure of essential purpose of any remedy.",
+   "start": 32881,
+   "end": 33233,
+   "page": 11,
+   "section": "If you > 14. Limitation of Liability",
+   "chunk_id": "canva_terms::c0060",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider excludes liability for indirect, consequential, and punitive damages.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Excludes broad categories of damages, including consequential, incidental, indirect, punitive damages, and lost profits.",
+   "precedents": [
+    {
+     "id": "E142",
+     "text": "IN NO EVENT WILL GARMIN OR ANY THIRD PARTIES MENTIONED AT THE GARMIN SITES BE LIABLE FOR ANY DAMAGES WHATSOEVER (INCLUDING, BUT NOT LIMITED TO, INCIDENTAL, EXEMPLARY, AND CONSEQUENTIAL DAMAGES, LOST PROFITS, OR DAMAGES RESULTING FROM LOST DATA OR BUSINESS INTERRUPTION) RESULTING FROM THE USE OR INABILITY TO USE THE GARMIN SITES AND THE CONTENT, WHETHER BASED ON WARRANTY, CONTRACT, TORT, OR ANY OTHER LEGAL THEORY, AND WHETHER OR NOT GARMIN IS ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E156",
+     "text": "When permitted by law, Google and Google’s suppliers and distributors will not be responsible for lost profits, revenues or data, financial losses or indirect, special, consequential, exemplary or punitive damages.",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E345",
+     "text": "(a) any indirect, special, incidental or consequential damages; or",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "You cannot recover lost profits, extra costs, or missed business opportunities if Canva goes down or fails.",
+   "what_it_means": "If Canva crashes and you lose a job, a client, or money, Canva will not pay for those indirect losses, even if they knew it could happen.",
+   "what_you_can_do": "Never rely solely on Canva for urgent deadlines; keep alternative tools and offline copies ready."
+  },
+  {
+   "id": "F18",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "These limitations will not apply to liabilities arising out of your indemnification obligations or your breach of the section entitled ‘Restrictions on Use of the Service.’",
+   "start": 33234,
+   "end": 33406,
+   "page": 11,
+   "section": "If you > 14. Limitation of Liability",
+   "chunk_id": "canva_terms::c0060",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Specifies exceptions where liability limitations do not apply.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Exempts the user's indemnity obligations and breach of restrictions from liability limits, creating unbalanced liability terms.",
+   "precedents": [
+    {
+     "id": "E495",
+     "text": "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES, SO SOME OR ALL OF THE EXCLUSIONS AND LIMITATIONS IN THIS SECTION MAY NOT APPLY TO YOU.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E406",
+     "text": "Some jurisdictions do not allow the exclusion or limitation of certain damages, so some or all of the exclusions and limitations in this section may not apply to you.",
+     "expert_level": "Medium",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "You can still be held fully responsible for indirect damages if you break the platform rules.",
+   "what_it_means": "The rule preventing extra damage claims does not apply to you if you break the rules or must cover Canva's legal fees. You could face full financial blame.",
+   "what_you_can_do": "Make sure you understand Canva's usage rules so you do not accidentally do something that causes legal issues."
+  },
+  {
+   "id": "F19",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "Canva is not responsible for, and assumes no liability for, the contents of User Content.",
+   "start": 33407,
+   "end": 33496,
+   "page": 11,
+   "section": "If you > 14. Limitation of Liability",
+   "chunk_id": "canva_terms::c0060",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider disclaims liability for any user-generated content.",
+   "risk_level": "Medium",
+   "rule_id": "ltd.medium",
+   "rule_text": "Liability is excluded or limited for broad kinds of losses or causes (data loss, service interruptions, indirect damages, third parties), often 'to the fullest extent permitted by law'.",
+   "reason": "Canva explicitly disclaims all responsibility and liability for the contents of user-submitted content.",
+   "precedents": [
+    {
+     "id": "E422",
+     "text": "Spotify is not responsible for User Content nor does it endorse any opinion contained in any User Content.",
+     "expert_level": "Medium",
+     "company": "Spotify"
+    },
+    {
+     "id": "E266",
+     "text": "Pinterest takes no responsibility and assumes no liability for any User Content that you or any other person or third party posts or sends using our Service.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E191",
+     "text": "If at any time Grindr chooses, in its sole discretion, to monitor User Content, Grindr nonetheless assumes no responsibility for the content of the User Content, no obligation to modify or remove any inappropriate User Content, and no responsibility for the conduct of the User submitting User Content.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Canva is not responsible if someone posts offensive, harmful, or stolen material on the platform.",
+   "what_it_means": "People upload their own pictures and words to Canva. Canva does not take responsibility for what other users post or any harm it might cause you.",
+   "what_you_can_do": "Report any offensive, illegal, or copyright-infringing content directly to Canva support."
+  },
+  {
+   "id": "F20",
+   "category": "ltd",
+   "category_name": "Limitation of liability",
+   "quote": "These terms do not affect consumer rights that cannot by law be waived or limited.",
+   "start": 33498,
+   "end": 33580,
+   "page": 11,
+   "section": "If you > 14. Limitation of Liability",
+   "chunk_id": "canva_terms::c0060",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "States that statutory non-excludable consumer rights are not limited.",
+   "risk_level": "Low",
+   "rule_id": "ltd.low",
+   "rule_text": "The clause explicitly keeps the liabilities the law does not allow to be excluded.",
+   "reason": "The clause explicitly states that it does not affect non-waivable statutory consumer rights.",
+   "precedents": [
+    {
+     "id": "E35",
+     "text": "THIS PARAGRAPH DOESN’T AFFECT CONSUMER RIGHTS THAT CAN'T BE WAIVED OR LIMITED BY ANY CONTRACT OR AGREEMENT.",
+     "expert_level": "Low",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E159",
+     "text": "If you are using the Services for a personal purpose, then nothing in these terms or any additional terms limits any consumers’ legal rights which may not be waived by contract.",
+     "expert_level": "Low",
+     "company": "Google"
+    }
+   ],
+   "plain_warning": "Canva cannot take away basic legal rights that your local laws protect.",
+   "what_it_means": "Some local laws protect shoppers and users automatically. If Canva's agreement conflicts with your non-negotiable legal rights as a consumer, your local legal rights stay safe.",
+   "what_you_can_do": "Keep this clause in mind if Canva refuses a refund or claim protected by your local laws."
+  },
+  {
+   "id": "F21",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "These Terms will take effect the first time you access the Service and will continue in full force and effect until your account is deleted or terminated.",
+   "start": 33741,
+   "end": 33895,
+   "page": 12,
+   "section": "If you > 15. Term and Termination",
+   "chunk_id": "canva_terms::c0062",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Users become bound by the terms merely by accessing the service.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "'take effect the first time you access the Service' binds the user to the terms merely by accessing the service.",
+   "precedents": [
+    {
+     "id": "E124",
+     "text": "Once any updated Terms are in effect, you will be bound by them if you continue to use our Products.",
+     "expert_level": "Medium",
+     "company": "Facebook"
+    },
+    {
+     "id": "E50",
+     "text": "By continuing to use or access the Services after the updates come into effect, you agree to be bound by the revised Terms.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E92",
+     "text": "If we do update these Terms, you are free to decide whether to accept the updated terms or to stop using our Service (see “How is My Account Closed” below); your continued use of the Service after the effectiveness of that update will be deemed to represent your agreement with, and consent to be bound by, the new Terms.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "Just opening or visiting Canva means you agree to all of their legal terms.",
+   "what_it_means": "You do not need to sign a contract or even click an agree button. The moment you use Canva, you are bound by their rules until your account is closed.",
+   "what_you_can_do": "Skim the rules before using Canva, and delete your account if you do not agree with them."
+  },
+  {
+   "id": "F22",
+   "category": "cr",
+   "category_name": "Content removal",
+   "quote": "If you break the rules, we have the right to remove you and everything in your account from the Service.",
+   "start": 34755,
+   "end": 34859,
+   "page": 12,
+   "section": "If you > 15. Term and Termination",
+   "chunk_id": "canva_terms::c0063",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider reserves the right to remove user content upon a rule breach.",
+   "risk_level": "Medium",
+   "rule_id": "cr.medium",
+   "rule_text": "The clause states conditions for removing content (for example breaking the law or the rules).",
+   "reason": "'If you break the rules' specifies a condition for removing content from the service.",
+   "precedents": [
+    {
+     "id": "E94",
+     "text": "If we find that any shared Content in your account violates our Terms of Service (including by violating another person’s intellectual property or privacy rights), we reserve the right to un-share or take down such content.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    }
+   ],
+   "plain_warning": "If you violate Canva's rules, Canva can delete your account and all your saved designs instantly.",
+   "what_it_means": "Canva has the authority to ban you and erase your content if you do not follow their terms. You could lose all the work you made.",
+   "what_you_can_do": "Download and save copies of your important designs to your computer or cloud drive regularly."
+  },
+  {
+   "id": "F23",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "If you break the rules, we have the right to remove you and everything in your account from the Service.",
+   "start": 34755,
+   "end": 34859,
+   "page": 12,
+   "section": "If you > 15. Term and Termination",
+   "chunk_id": "canva_terms::c0063",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can terminate and delete the user's account if rules are broken.",
+   "risk_level": "Medium",
+   "rule_id": "ter.medium",
+   "rule_text": "The clause states specific reasons for ending the account (for example breaking the terms), with notice.",
+   "reason": "Termination of the account is conditioned on specific grounds ('If you break the rules').",
+   "precedents": [
+    {
+     "id": "E483",
+     "text": "Tinder reserves the right to investigate and/ or terminate your account without a refund of any purchases if you have violated this Agreement, misused the Service or behaved in a way that Tinder regards as inappropriate or unlawful, including actions or communications that occur on or off the Service.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    },
+    {
+     "id": "E67",
+     "text": "Instead of termination and prior to any termination, EA may issue you a warning, suspend or alter your access to a particular EA Service or your EA Account, remove or revoke Entitlements at an EA Account or device level, remove or delete any content which is in violation with this Agreement, or ban your device or machine from accessing specific EA Services.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    }
+   ],
+   "plain_warning": "Canva can shut down your account if they decide you broke any of their rules.",
+   "what_it_means": "Canva can end your access to the platform if you do something against their terms. When that happens, your account stops working.",
+   "what_you_can_do": "Follow Canva's community guidelines, and keep your own copies of your work in case your account is closed."
+  },
+  {
+   "id": "F24",
+   "category": "law",
+   "category_name": "Choice of law",
+   "quote": "These Terms will be governed by and construed in accordance with the laws of the State of California, USA, without regard to any conflict of laws provisions.",
+   "start": 36720,
+   "end": 36877,
+   "page": 13,
+   "section": "If you > 16. Miscellaneous",
+   "chunk_id": "canva_terms::c0067",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Specifies that the laws of California govern the agreement.",
+   "risk_level": "Medium",
+   "rule_id": "law.medium",
+   "rule_text": "Any law other than the user's own country's law applies (the usual case).",
+   "reason": "Specifies the laws of the State of California, USA, which is a foreign jurisdiction for consumers elsewhere.",
+   "precedents": [
+    {
+     "id": "E259",
+     "text": "The Communications and these Terms are governed by the laws of the state of California, U.S.A., excluding its conflict of law provisions.",
+     "expert_level": "Medium",
+     "company": "Mozilla"
+    },
+    {
+     "id": "E278",
+     "text": "These Terms shall be governed by the laws of the State of California, without respect to its conflict of laws principles.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E202",
+     "text": "You and We agree that United States federal law including the Federal Arbitration Act, and (to the extent not inconsistent with or pre-empted by federal law) the laws of the State of California, USA, without regard to conflict of laws principles, will govern all Covered Dispute Matters, except as may be expressly provided in the Special Terms.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    }
+   ],
+   "plain_warning": "Any legal dispute will use California law, which may be unfamiliar and far from where you live.",
+   "what_it_means": "If you have a formal legal fight with Canva, the rules of California will decide who is right, even if you live in another country or state.",
+   "what_you_can_do": "Check your local consumer protection laws if you have a serious dispute with Canva."
+  },
+  {
+   "id": "F25",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "These laws or regulations may prohibit Canva from providing you the Service or require that we discontinue making it available to you without notice.",
+   "start": 37023,
+   "end": 37172,
+   "page": 13,
+   "section": "If you > 16. Miscellaneous",
+   "chunk_id": "canva_terms::c0068",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider may discontinue service to users without notice due to legal or trade restrictions.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "The clause states that trade compliance laws may require Canva to discontinue making the Service available to you 'without notice.'",
+   "precedents": [
+    {
+     "id": "E425",
+     "text": "To the extent permissible under applicable law, Spotify reserves the right, periodically and at any time, to modify or discontinue, temporarily or permanently, functions and features of the Spotify Service, with or without notice, all without liability to you, except where prohibited by law, for any interruption, modification, or discontinuation of the Spotify Service or any function or feature thereof.",
+     "expert_level": "High",
+     "company": "Spotify"
+    },
+    {
+     "id": "E522",
+     "text": "TripAdvisor may also impose limits on certain features and services or restrict your access to all or parts of the Website or any other TripAdvisor web site without notice or liability for technical or security reasons, to prevent against unauthorised access, loss of, or destruction of data or where we consider in our sole discretion that you are in breach of any provision of these Terms and Conditions or of any law or regulation and where it decides to discontinue providing a service.",
+     "expert_level": "Medium",
+     "company": "Tripadvisor"
+    }
+   ],
+   "plain_warning": "Canva can cut off your access instantly and without warning if trade or export laws require them to do so.",
+   "what_it_means": "If international trade or sanction rules change, Canva may be forced by law to block your account immediately. They do not have to give you any advance notice or time to save your work.",
+   "what_you_can_do": "Regularly download and back up your designs to your own computer or cloud drive so you never lose important files."
+  },
+  {
+   "id": "F26",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By using the Service you agree to comply with all trade sanctions, export and import laws, and regulations and warrant that (i) your use of the Service is compliant with all applicable trade compliance laws and regulations, and (ii) you will not make the Service available to anyone who is unable to comply with all applicable trade compliance laws and regulations in their use of the Service.",
+   "start": 37173,
+   "end": 37566,
+   "page": 13,
+   "section": "If you > 16. Miscellaneous",
+   "chunk_id": "canva_terms::c0068",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Using the service binds the user to specific trade and export compliance obligations.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The phrase 'By using the Service you agree' creates a binding agreement solely through the user's continued access or use.",
+   "precedents": [
+    {
+     "id": "E89",
+     "text": "In exchange for being enabled to use the Service, you agree to abide by these Terms.",
+     "expert_level": "Medium",
+     "company": "Evernote"
+    },
+    {
+     "id": "E359",
+     "text": "If you use any such software development kit or API (as applicable) you agree that you have read and will comply with the applicable licensing terms, which are available on http://developer.skype.com/.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E475",
+     "text": "If you continue to use the Service after the changes become effective, then you agree to the revised Agreement.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Simply opening or using Canva binds you to strict international trade and export laws.",
+   "what_it_means": "Just by using the platform, you promise that you follow all trade laws and sanctions. You also promise you will not let anyone use your account who is barred by these international rules.",
+   "what_you_can_do": "Make sure you do not share your login with anyone living in heavily sanctioned countries or regions."
+  },
+  {
+   "id": "F27",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "In the event that we’re unable to resolve a dispute directly, you and Canva each agree to resolve any claim, dispute, or controversy (excluding any Canva claims for injunctive or other equitable relief) arising out of or in connection with these Terms and/or the Service (collectively, “Claims”), by binding arbitration by the American Arbitration Association (“AAA”) under the Consumer Arbitration Rules then in effect for the AAA, except as provided in these terms.",
+   "start": 37722,
+   "end": 38189,
+   "page": 13,
+   "section": "If you > 16. Miscellaneous",
+   "chunk_id": "canva_terms::c0069",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Mandates binding arbitration through the AAA for resolving disputes.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause mandates binding arbitration through the AAA, conducted via videoconference or at an agreed reasonably convenient location.",
+   "precedents": [
+    {
+     "id": "E204",
+     "text": "Any Covered Dispute Matter must be asserted individually in binding arbitration administered by the American Arbitration Association (“AAA”) in accordance with its Consumer Arbitration Rules (including utilizing desk, phone or video conference proceedings where appropriate and permitted to mitigate costs of travel).",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E275",
+     "text": "If Pinterest hasn’t been able to resolve the dispute with you informally, we each agree to resolve any claim, dispute, or controversy (excluding claims for injunctive or other equitable relief) arising out of or in connection with or relating to these Terms through binding arbitration or (for qualifying claims) in small claims court.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E301",
+     "text": "For any claim (excluding claims for injunctive or other equitable relief) under this Agreement where the total amount of the award sought is less than $10,000 USD, the party requesting relief may elect to resolve the dispute through binding non-appearance-based arbitration.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "You give up your right to take Canva to a regular court if you have a legal problem.",
+   "what_it_means": "If you and Canva have a fight you cannot settle, you must use a private dispute process called arbitration. A hired referee decides the outcome instead of a judge in an open court.",
+   "what_you_can_do": "If you have a problem, try contacting Canva support first to resolve the issue directly without formal legal steps."
+  },
+  {
+   "id": "F28",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "All Claims must be brought in the parties’ individual capacity, and not as a plaintiff or class member in any purported class or representative proceeding.",
+   "start": 38996,
+   "end": 39151,
+   "page": 13,
+   "section": "If you > 16. Miscellaneous",
+   "chunk_id": "canva_terms::c0071",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Requires disputes to be pursued individually and prohibits class actions.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "Disputes must be brought in an 'individual capacity, and not as a plaintiff or class member,' imposing a class action waiver alongside arbitration.",
+   "precedents": [
+    {
+     "id": "E52",
+     "text": "FOR RESIDENTS OF CERTAIN COUNTRIES, YOU AGREE TO THE ARBITRATION AGREEMENT AND CLASS ACTION WAIVER DESCRIBED IN SECTION 15 TO RESOLVE ANY DISPUTES WITH EA.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E82",
+     "text": "All disputes, claims or controversies arising out of or relating to this Agreement, any EA Service and its marketing, or the relationship between you and EA (\"Disputes\") shall be determined exclusively by binding arbitration.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E314",
+     "text": "ARBITRATION CLAUSE AND CLASS ACTION WAIVER: If you live in the USA and select Pay by Mobile (see paragraph 20), a binding arbitration clause and class action waiver affects your rights to resolve a dispute with Skype, its corporate affiliates, or other third parties including mobile phone carriers.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "You cannot join a group lawsuit against Canva, even if many other users face the exact same problem.",
+   "what_it_means": "You must fight any legal battle completely on your own. You are not allowed to team up with other people who were harmed in the same way to share costs and resources.",
+   "what_you_can_do": "Keep personal records of all receipts and communications in case you ever need to handle a dispute entirely by yourself."
+  },
+  {
+   "id": "F29",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "Unless we agree otherwise, the arbitrator or a court may not consolidate more than one person’s claims.",
+   "start": 39152,
+   "end": 39255,
+   "page": 13,
+   "section": "If you > 16. Miscellaneous",
+   "chunk_id": "canva_terms::c0071",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Prohibits consolidation of multiple claimants' disputes.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "The clause restricts dispute resolution by stating the arbitrator or court 'may not consolidate more than one person's claims.'",
+   "precedents": [
+    {
+     "id": "E206",
+     "text": "You and We agree that the arbitrator’s award shall be final and binding, and judgment on the award rendered by the arbitrator may be entered in any court having jurisdiction thereof.",
+     "expert_level": "Medium",
+     "company": "Grindr"
+    },
+    {
+     "id": "E275",
+     "text": "If Pinterest hasn’t been able to resolve the dispute with you informally, we each agree to resolve any claim, dispute, or controversy (excluding claims for injunctive or other equitable relief) arising out of or in connection with or relating to these Terms through binding arbitration or (for qualifying claims) in small claims court.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "You cannot combine your legal claim with anyone else's, forcing you to handle disputes completely alone.",
+   "what_it_means": "Even if thousands of users have the exact same problem with Canva, a referee or court cannot hear your cases together. Everyone has to file and argue their case on their own.",
+   "what_you_can_do": "Save all copies of your account records and design history so you can support your own individual claim if needed."
+  },
+  {
+   "id": "F30",
+   "category": "a",
+   "category_name": "Arbitration",
+   "quote": "You agree that, by entering into this agreement, you and Canva are each waiving the right to a trial by jury or to participate in a class action.",
+   "start": 39256,
+   "end": 39401,
+   "page": 13,
+   "section": "If you > 16. Miscellaneous",
+   "chunk_id": "canva_terms::c0071",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Waives the user's rights to a jury trial and class action proceedings.",
+   "risk_level": "Medium",
+   "rule_id": "a.medium",
+   "rule_text": "Disputes go to arbitration, held where the user lives and decided by law (for example binding arbitration with a class-action waiver).",
+   "reason": "Users are required to waive their rights to a jury trial and participation in class actions.",
+   "precedents": [
+    {
+     "id": "E52",
+     "text": "FOR RESIDENTS OF CERTAIN COUNTRIES, YOU AGREE TO THE ARBITRATION AGREEMENT AND CLASS ACTION WAIVER DESCRIBED IN SECTION 15 TO RESOLVE ANY DISPUTES WITH EA.",
+     "expert_level": "Medium",
+     "company": "Electronic_Arts"
+    },
+    {
+     "id": "E276",
+     "text": "You agree that, by agreeing to these Terms of Service, the U.S. Federal Arbitration Act governs the interpretation and enforcement of this provision, and that you and Pinterest are each waiving the right to a trial by jury or to participate in a class action.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E314",
+     "text": "ARBITRATION CLAUSE AND CLASS ACTION WAIVER: If you live in the USA and select Pay by Mobile (see paragraph 20), a binding arbitration clause and class action waiver affects your rights to resolve a dispute with Skype, its corporate affiliates, or other third parties including mobile phone carriers.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    }
+   ],
+   "plain_warning": "You give up your right to a jury trial and your right to join a group lawsuit.",
+   "what_it_means": "By agreeing to these terms, you lose two major legal protections: you cannot have a jury of regular people hear your case, and you cannot join a class action with other affected users.",
+   "what_you_can_do": "Be aware of these legal limits before using the service for critical or high-stakes business projects."
+  },
+  {
+   "id": "F31",
+   "category": "j",
+   "category_name": "Jurisdiction",
+   "quote": "You and Canva each agree that any Claim filed with a court in the United States for any reason will be filed in the United States District Court for the Northern District of California or the state courts of California in the County of Santa Clara.",
+   "start": 39402,
+   "end": 39650,
+   "page": 13,
+   "section": "If you > 16. Miscellaneous",
+   "chunk_id": "canva_terms::c0072",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Designates specific California courts as the exclusive venue for US lawsuits.",
+   "risk_level": "High",
+   "rule_id": "j.high",
+   "rule_text": "Court cases must be held away from where the user lives (another city or country).",
+   "reason": "The clause requires any U.S. court claim to be filed exclusively in the Northern District of California or Santa Clara County, forcing users to litigate away from home.",
+   "precedents": [
+    {
+     "id": "E110",
+     "text": "Except where our dispute is being resolved pursuant to an arbitration (as provided below), if you are a resident of the United States or Canada, you agree that any claim or dispute you may have against Evernote must be resolved exclusively by a state or federal court located in San Mateo County, California.",
+     "expert_level": "High",
+     "company": "Evernote"
+    },
+    {
+     "id": "E146",
+     "text": "By using a Garmin Site, you agree that the exclusive forum for any claims or causes of action arising out of your use of the Garmin Site is the United States District Court for the District of Kansas, or any Kansas State court sitting in Johnson County.",
+     "expert_level": "High",
+     "company": "Garmin"
+    },
+    {
+     "id": "E279",
+     "text": "If you are not a consumer in the EEA, the exclusive place of jurisdiction for all disputes arising from or in connection with this agreement is San Francisco County, California, or the United States District Court for the Northern District of California and our dispute will be determined under California law.",
+     "expert_level": "High",
+     "company": "Pinterest"
+    }
+   ],
+   "plain_warning": "If you sue Canva in court, you must travel to California, which can be very expensive.",
+   "what_it_means": "Any court case against Canva must happen in Santa Clara County or a federal court in Northern California. You cannot sue them in your local home court, no matter where you live.",
+   "what_you_can_do": "Keep this travel cost in mind, and always try to solve billing or account disputes directly with Canva customer service."
+  },
+  {
+   "id": "F32",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "We may modify these Terms (and any policies or agreements referenced in these Terms) at any time.",
+   "start": 43322,
+   "end": 43419,
+   "page": 15,
+   "section": "Attn: Legal",
+   "chunk_id": "canva_terms::c0079",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider reserves the right to modify the terms at any time.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "Canva reserves the right to modify the terms and referenced policies 'at any time.'",
+   "precedents": [
+    {
+     "id": "E133",
+     "text": "Garmin may modify these Terms of Use at any time by updating this posting.",
+     "expert_level": "Medium",
+     "company": "Garmin"
+    },
+    {
+     "id": "E316",
+     "text": "3.1 Skype may make changes to these Terms from time to time.",
+     "expert_level": "Medium",
+     "company": "Skype"
+    },
+    {
+     "id": "E377",
+     "text": "We may amend these Terms at any time at our discretion.",
+     "expert_level": "Medium",
+     "company": "Skyscanner"
+    }
+   ],
+   "plain_warning": "Canva can rewrite its rules, policies, or prices at any time without asking you first.",
+   "what_it_means": "Canva reserves the right to alter this agreement and any related rules whenever they want. You might suddenly be subject to different rules than the ones you originally accepted.",
+   "what_you_can_do": "Check the terms page occasionally, especially when you notice updates or receive emails about service changes."
+  },
+  {
+   "id": "F33",
+   "category": "use",
+   "category_name": "Contract by using",
+   "quote": "By continuing to use the Service after any revised Terms become effective, you agree to be bound by the new Terms.",
+   "start": 43786,
+   "end": 43900,
+   "page": 15,
+   "section": "Attn: Legal",
+   "chunk_id": "canva_terms::c0080",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "Continued use after updates binds the user to revised terms.",
+   "risk_level": "Medium",
+   "rule_id": "use.medium",
+   "rule_text": "Using or accessing the service counts as accepting the terms.",
+   "reason": "The clause deems that 'continuing to use the Service' constitutes acceptance of revised terms.",
+   "precedents": [
+    {
+     "id": "E50",
+     "text": "By continuing to use or access the Services after the updates come into effect, you agree to be bound by the revised Terms.",
+     "expert_level": "Medium",
+     "company": "Dropbox"
+    },
+    {
+     "id": "E283",
+     "text": "By continuing to access or use Pinterest after revisions become effective, you agree to be bound by the new Terms.",
+     "expert_level": "Medium",
+     "company": "Pinterest"
+    },
+    {
+     "id": "E475",
+     "text": "If you continue to use the Service after the changes become effective, then you agree to the revised Agreement.",
+     "expert_level": "Medium",
+     "company": "Tinder"
+    }
+   ],
+   "plain_warning": "Using Canva after an update means you automatically accept all the new rules, even without reading them.",
+   "what_it_means": "Canva does not need your signature or a button click for new terms. If they update the rules and you keep logging in or designing, the law considers that you agreed to everything.",
+   "what_you_can_do": "Watch for notices about updated terms. If you do not like the changes, stop using the service and close your account."
+  },
+  {
+   "id": "F34",
+   "category": "ch",
+   "category_name": "Unilateral change",
+   "quote": "Canva may add, change or remove features or functionality to the Service; modify or introduce limitations to storage or other features (which may vary by plan type); or discontinue the Service altogether at any time.",
+   "start": 43929,
+   "end": 44145,
+   "page": 15,
+   "section": "Attn: Legal",
+   "chunk_id": "canva_terms::c0081",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can unilaterally change or remove features and limitations of the service.",
+   "risk_level": "Medium",
+   "rule_id": "ch.medium",
+   "rule_text": "The provider can change the terms or the service on its own, with or without notice.",
+   "reason": "Canva reserves the right to add, change, remove, or limit features and functionality of the Service at any time.",
+   "precedents": [
+    {
+     "id": "E154",
+     "text": "We may add or remove functionalities or features and we may suspend or stop a Service altogether.",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E289",
+     "text": "We may need to add or change features and may do so without notice to you.",
+     "expert_level": "Medium",
+     "company": "Quora"
+    }
+   ],
+   "plain_warning": "Canva can delete tools you rely on, shrink your storage space, or alter features without warning.",
+   "what_it_means": "Canva can change how the site works whenever it wants. It can remove your favorite tools, add storage limits to your account, or alter what your plan includes without asking you.",
+   "what_you_can_do": "Keep local copies of your key files so you do not lose access if storage rules change or features disappear."
+  },
+  {
+   "id": "F35",
+   "category": "ter",
+   "category_name": "Unilateral termination",
+   "quote": "Canva may add, change or remove features or functionality to the Service; modify or introduce limitations to storage or other features (which may vary by plan type); or discontinue the Service altogether at any time.",
+   "start": 43929,
+   "end": 44145,
+   "page": 15,
+   "section": "Attn: Legal",
+   "chunk_id": "canva_terms::c0081",
+   "verification": "exact",
+   "similarity": 1.0,
+   "scanner_note": "The provider can discontinue the entire service at any time.",
+   "risk_level": "High",
+   "rule_id": "ter.high",
+   "rule_text": "The account or service can be suspended or ended at any time, or for any or no reason, or without notice.",
+   "reason": "Canva permits itself to 'discontinue the Service altogether at any time,' allowing termination of the service without limitation.",
+   "precedents": [
+    {
+     "id": "E154",
+     "text": "We may add or remove functionalities or features and we may suspend or stop a Service altogether.",
+     "expert_level": "Medium",
+     "company": "Google"
+    },
+    {
+     "id": "E232",
+     "text": "We may change or end any Service or modify our prices prospectively.",
+     "expert_level": "High",
+     "company": "Linkedin"
+    },
+    {
+     "id": "E398",
+     "text": "That means we may add or remove features, products, or functionalities, and we may also suspend or stop the Services altogether.",
+     "expert_level": "High",
+     "company": "Snap"
+    }
+   ],
+   "plain_warning": "Canva can shut down its entire service at any time, which could lock you out of your work forever.",
+   "what_it_means": "Canva has the right to pull the plug and turn off the entire platform whenever they decide. They do not promise to keep running or give you time to retrieve your projects.",
+   "what_you_can_do": "Never use Canva as your only storage location; always download finished graphics and important source images to your own device."
+  }
+ ],
+ "stats": {
+  "words": 7661,
+  "pages": 18,
+  "chunks": 88,
+  "passages_scanned": 56,
+  "coverage": 0.638,
+  "read_spans": [
+   [
+    28,
+    666
+   ],
+   [
+    681,
+    1328
+   ],
+   [
+    1329,
+    2290
+   ],
+   [
+    3390,
+    4004
+   ],
+   [
+    4400,
+    4978
+   ],
+   [
+    4979,
+    5655
+   ],
+   [
+    5656,
+    6089
+   ],
+   [
+    6090,
+    6736
+   ],
+   [
+    6738,
+    7105
+   ],
+   [
+    7847,
+    8496
+   ],
+   [
+    8528,
+    9148
+   ],
+   [
+    9150,
+    10240
+   ],
+   [
+    10250,
+    10514
+   ],
+   [
+    10540,
+    11194
+   ],
+   [
+    11195,
+    11830
+   ],
+   [
+    11832,
+    12877
+   ],
+   [
+    12878,
+    13876
+   ],
+   [
+    16779,
+    17417
+   ],
+   [
+    19709,
+    20310
+   ],
+   [
+    23501,
+    24014
+   ],
+   [
+    26203,
+    26905
+   ],
+   [
+    26907,
+    27428
+   ],
+   [
+    27430,
+    27915
+   ],
+   [
+    28623,
+    28827
+   ],
+   [
+    28854,
+    29513
+   ],
+   [
+    29514,
+    30065
+   ],
+   [
+    30093,
+    30803
+   ],
+   [
+    30804,
+    31455
+   ],
+   [
+    31457,
+    31685
+   ],
+   [
+    31719,
+    32339
+   ],
+   [
+    32370,
+    32880
+   ],
+   [
+    32881,
+    33704
+   ],
+   [
+    33732,
+    34429
+   ],
+   [
+    34431,
+    34886
+   ],
+   [
+    35361,
+    35942
+   ],
+   [
+    36362,
+    37022
+   ],
+   [
+    37023,
+    38189
+   ],
+   [
+    38190,
+    38699
+   ],
+   [
+    38700,
+    39401
+   ],
+   [
+    39402,
+    40265
+   ],
+   [
+    40274,
+    40499
+   ],
+   [
+    41076,
+    41688
+   ],
+   [
+    42306,
+    45068
+   ],
+   [
+    45226,
+    45472
+   ],
+   [
+    45647,
+    46237
+   ]
+  ],
+  "scanner_raw": 36,
+  "verified_exact": 36,
+  "verified_fuzzy": 0,
+  "rejected_quotes": 0,
+  "merged_duplicates": 1,
+  "rejected_examples": [],
+  "not_assessed": 0,
+  "llm_calls": 0,
+  "llm_cached": 8,
+  "seconds": 1.7
+ },
+ "notice": "This report is generated by AI to help you read the terms. It is not legal advice and may miss or misjudge clauses. Every quote is checked against the document; read the original before deciding.",
+ "document_text": "Terms of Use\n\nTerms of Use\n\nThese Terms of Use are effective as of 30 November 2026. See previous versions of the Terms of Use and other policies in our Policy Archives.\n\nWelcome to Canva! These Terms of Use (“Terms”) apply to your (“you” or “your”) use of Canva’s visual communication platform (the “Service”). By using the Service, you agree that these terms will become a legally binding agreement between you and the Canva Contracting Entity identified in these Terms (“Canva”).\n\nAt Canva, we like to Make Complex Things Simple! You’ll find simple explanations of our Terms in these boxes, but keep in mind only the Terms outside these boxes are legally binding.\n\n1. Overview\n\na. Using Canva. Canva is a visual communications platform that empowers people to design and collaborate on virtually anything, including logos, posters and presentations, videos, documents, whiteboards, websites and other materials (each a “Design”). When you use the Service, you’ll have access to a variety of content provided by Canva and other content providers to use in your designs (“Licensed Content”). Your use of the Licensed Content is subject to the Content License Agreement. You also have the option to upload your own content (“User Content”), such as videos, images, and files, which you have full control and responsibility over. You can use Licensed Content, your User Content, and tools available in Canva to create your Designs.\n\nThe Service is made available on Canva websites (such as Canva.com and affinity.studio), Canva mobile apps, Canva desktop applications, through certain Third Party Services (such as AI assistants), and in other forms provided or made available by Canva. Your use of the Service is subject to these Terms and Canva’s Acceptable Use Policy. Canva’s Privacy Policy explains how we treat your personal data and protect your privacy when you use the Service.\n\nIf you're using Canva Education, the Canva Education Additional Terms also\n\napply.\n\nYou may use the Service only if you're legally able to form a binding contract with Canva. By using the Service, you represent and warrant that you have the full right, power and authority to agree to and be bound by these Terms and to fully perform all of your obligations.\n\nb. Signing up with a Managed Email Address. If you sign up for the Service using an email address associated with your employer or another organization (“Admin Entity”), (i) you represent and warrant that you have the authority to bind the Admin Entity to these Terms; (ii) your use of the Service will bind your employer or the organization to these Terms; and (iii) “you” and “your” in these Terms will refer to both you and the Admin Entity. The Canva account you create using an email address associated with an Admin Entity will be an “Administered Account”.\n\nIf you’ve signed up for the Service using an Administered Account, at the Admin Entity’s request, Canva may:\n\nshare your email address, name and account information with your Admin Entity;\n\nand give control of the Administered Account to the Admin Entity.\n\nIf your Administered Account is controlled by an Admin Entity, the Admin Entity’s admin may be able to access, transfer and control your Administered Account and all content and designs associated with it, as well as:\n\nmake changes to the Administered Account settings, such as billing settings and privacy preferences;\n\nmake changes to the folder permissions; and delete the Administered Account.\n\nWhere an Admin Entity has requested control of an existing Administered Account, Canva will make reasonable efforts to provide you with advance notice so that you can transfer your content and designs to a personal Canva account (subject to you providing us with a valid email address) before your Admin Entity receives control over the Administered Account.\n\nCompanies or organizations may choose to bring everyone that uses Canva with an email address they manage onto one centrally-managed Canva account.\n\nc. Using Canva with a Team. Some of our plans are able to be used by teams, businesses and organizations of all sizes who want to work and design together.\n\nIf you create a team on behalf of an organization or employer, you're binding them to these Terms and all of the obligations set out in them. If they haven’t authorized you to do this, you’ll need someone who is authorized to create the team.\n\n2. Using the Service\n\na. Age Requirement. Children may not access or use the Service, other than through Canva Education. For purposes of these Terms, a child is a person under the age of 13 (or the minimum legal age required to provide consent for processing of personal data in the country where the child is located). For children using Canva Education please refer to the Canva Education Additional Terms.\n\nWhen you use your Canva account to access other services, such as Third Party Services, different age or service restrictions may apply to those services, as set by those service providers. Our free Canva Education plan for students has been certified compliant with the Children’s Online Privacy Protection Act (COPPA) and the Family Educational Rights and Privacy Act (FERPA) by iKeepSafe.\n\nYou can learn more about Canva Education here.\n\nThere are legal restrictions on making certain services available to children.\n\nOur free Canva Education plan for students has been certified compliant with COPPA You can learn more about Canva Education here.\n\nb. Access to the Service. Subject to your compliance with these Terms, you're granted a non-exclusive, limited, non-transferable, freely revocable license to access and use the Service for business or personal use. Canva reserves all rights not expressly granted under these Terms. Each person must have a unique account and you're responsible for any activity conducted on your account. You may not allow any other party to access or use the Service with your unique username, password, or other security code.\n\nc. Acceptable Use Policy. Your use of the Service, your User Content, and your Designs, must comply with Canva’s Acceptable Use Policy. If you fail to comply with any provision of Canva's Acceptable Use Policy, or any other terms, policies or guidelines Canva makes available to you for use of the Service, Canva may delete or otherwise restrict the violating User Content and/or Designs or suspend or terminate your account with immediate effect. For more details on our content moderation processes and complaints procedures, see our Trust Centre.\n\nd. Anti-discrimination. Canva doesn't support and won't tolerate the Service being used to discriminate against others, especially when based on race, religion, sex, sexual orientation, age, disability, ancestry or national origin.\n\nYou're not permitted to use the Service in a manner which would or would likely incite, promote or support such discrimination and you must not use the Service to incite or promote hostility or violence.\n\nWe believe in Being a Force for Good in the world and that means we don’t tolerate Canva being used in inappropriate ways.\n\ne. Restrictions on Use of the Service. You will not yourself or through any third party (i) rent, lease, sell, distribute, offer in a service bureau, sublicense, or otherwise make available the Service or the Licensed Content to any third party (except as permitted under these Terms); (ii) copy, replicate, decompile, reverse-engineer, attempt to derive the source code of, modify, or create derivative works of the Service, or any part thereof; (iii) access the Service for purposes of performance benchmarking; (iv) access the Service for purposes of building or marketing a competitive product; (v) use the Service to create, store or transmit a virus or malicious code; (vi) use a virtual private network (VPN) to circumvent geographic-based pricing or content access; (vii) use the Service to transmit unsolicited emails or engage in spamming or phishing; (viii) use any form of data mining, extraction, or scraping on the Service and/or the content available in it for any purpose (including but not limited to AI, machine learning, and data science purposes); or (ix) bypass the measures we may use to prevent or restrict access to the Service, including without limitation features that prevent or restrict use or copying of any\n\ncontent or enforce limitations on use of the Service or the Licensed Content.\n\nWe work hard to make Canva available to everyone, so we can’t allow you to bring harm to Canva or the platform.\n\n3. Security and Data Privacy\n\na. Information Security. Canva implements and maintains physical, technical and administrative security measures designed to protect your information from unauthorized access, destruction, use, modification or disclosure. You can learn more about how Canva protects the Service and your information at Canva’s Trust Center.\n\nb. Data Privacy. Canva’s Privacy Policyapplies to the personal data that Canva collects, uses, transfers, discloses and stores about your accounts, use of the Service, User Content and Designs (except for personal data that Canva processes on your behalf as a data processor as described below).\n\nIf you are part of a subscription that enables you to create a Team, or you’re a Canva Pro user collecting personal data subject to Applicable Privacy Laws (as defined in the Data Processing Addendum) through a Canva Site or other Design type where the primary functionality of the Design type is to collect information from end users, then Canva collects, uses, transfers, discloses and stores certain personal data on your behalf as a data processor in connection with your use of the Service. In those cases, our Data Processing Addendum applies and is incorporated into these Terms. Our Data Processing Addendum sets out the personal data Canva collects and processing operations Canva performs on your behalf as a data processor. In the event of any conflict between these Terms and the Data Processing Addendum, the Data Processing Addendum will prevail. Any categories of personal data or processing operations that are not set out in our Data Processing Addendum will be processed and protected by Canva as a data controller subject to and in accordance with Canva’s Privacy Policy.\n\nIf you\n\nhave a subscription that enables you to have multiple seats; or if you're a Canva Pro user, to the extent that you're collecting personal data about others through certain Design types, we act as a \"Data Processor\" as per the terms of our Data Processing Addendum.\n\n4. Content and Designs\n\na. User Content. You represent and warrant that you own all rights, title, and interest in and to your User Content or that you have otherwise secured all necessary rights and permissions in your User Content as may be necessary to permit the access, use and distribution thereof as contemplated by these Terms.\n\nAs between you and Canva, you own all right, title and interest in and to your User Content. You grant Canva a royalty-free and sublicensable license to display, host, copy, store and use your User Content to provide the Service to you, including to keep the Service safe and secure, and to enforce our Acceptable Use Policy and these terms. These protections apply at all times to protect our community and are an essential part of providing the Service. To the extent you include User Content in a Design that you’ve shared with others, you grant Canva a perpetual, royalty-free, sublicensable, license to display, host, copy, store and use your User Content to the extent necessary to continue to make that Design available.\n\nWhen you upload content to the Services, you’re guaranteeing that you have the rights to it. We never obtain any ownership over your content, but we do need you to give us certain rights to store it and have it ready for you to use in your designs.\n\nYour Privacy Settings allow you to control whether your general usage data and/or User Content can improve AI-powered features. Canva and its trusted partners may use this to develop and improve AI-powered features if this is consistent with your Privacy Settings, which you can review and update at any time. We will not use User Content of Canva Education for AI training. Your privacy and choice are important to us and you’re always in control of your settings. Learn more here.\n\nWhen you upload content to Canva, you’re guaranteeing that you have the rights to it. We never obtain any ownership over your content, but we do need you to give us certain rights to store it and have it ready for you to use in your designs.\n\nb. Licensed Content. You may use Licensed Content in connection with the Service. The use of Licensed Content is subject to additional license rights and restrictions set out in the Content License Agreement. The applicable license rights and restrictions vary depending on the type and source of the Licensed Content. You can determine which Content License Terms apply by hovering over the item of Licensed Content and clicking on the info icon.\n\nWe make a variety of content available for you to use in your designs. Certain restrictions apply to how you can use that content and what you can do with the designs you include that content in. The restrictions vary based on the type and source of the content. You can learn more here: Canva's Licensing Explained.\n\nc. Designs. Your Designs may include a combination of User Content and Licensed Content. While you retain ownership of your User Content, any use of Designs containing Licensed Content are subject to the applicable terms of the Content License Agreement.\n\nWe never own your designs, but there may be certain restrictions depending on the types of Canva-provided content you’ve included in your designs.\n\nd. Sharing and Publishing Your Designs. You may publish or share Designs with others within the Service, via a Third Party Service, or via a link. Canva maintains no responsibility in relation to such sharing of Designs and Canva’s enablement of such activity or the Service’s performance of actions to publicly share Designs at your instruction will not be considered a violation of any of Canva’s obligations under these Terms.\n\nThere are a number of ways to share your designs with the world. You’re responsible for who you share them with and how you do it.\n\ne. Printing your Designs. You can use the Service to print your Designs (only available in certain locations). Print orders may be subject to additional fees and taxes as specified when you place a print order. Print products may be sold by Canva or in some countries, a third-party seller identified at checkout (\"Marketplace Seller\"). By purchasing a print product from a Marketplace Seller,\n\nyou’re entering into a separate sale contract with that Marketplace Seller, governed by the Print Marketplace Seller Terms (the \"Marketplace Seller Terms\"), in addition to these Terms. Print products sold by Canva are provided by third-party print partners who are responsible for completing and delivering print orders. You can choose to have print orders sold by Canva delivered to you or to pick it up at one of our partners’ locations (subject to availability in your area). Print orders may be affected by circumstances outside of Canva’s control. Delivery times are only estimates which Canva cannot guarantee.\n\nUnfortunately, we’re unable to provide refunds for errors made by you or if you just change your mind about a print order. Your order may be accepted or rejected by Canva or a print partner for any reason, for example, including if the product is unavailable or there is an error. If your order is rejected after payment has been made, the amount paid will be refunded. If you have an issue with a print order, reach out to Canva Support. If you submit a review for a Canva Print product, our Canva Print Review Policy applies.\n\nYou can bring your designs to life on everything from greeting cards and t-shirts to coffee mugs and journals. Printing is done through our print partners or by a third-party seller and can be delivered to you, or picked up at a partner/ seller’s location (where available). You can learn more here: Canva\n\n5. Using Canva to Publish a Website\n\nYou can use the Service to design and publish a website (“Canva Site”). Users of Canva’s free offering may publish up to five (5) Canva Sites using a free my.canva.site URL. If you're on a paid subscription, you can publish unlimited Canva Sites using a free my.canva.site URL. You can purchase an unlimited number of domains, and if you're on a paid subscription connect up to five (5) of your own existing domains. Canva Education and Nonprofit subscribers can create unlimited Canva Sites connect up to one (1) existing domain. Each Team is allotted one free sub-domain on the my.canva.site URL.\n\na. Free URLs provided by Canva. If you use a free my.canva.site URL provided by Canva, your website will include a tool to report Canva Sites that do not comply with these Terms and a badge that states “Designed with Canva” (or similar wording) that links to canva.com. Canva may, at its reasonable discretion, reject or remove any domain names that it deems inappropriate (for example, if the domain name does not comply with Canva’s Acceptable Use Policy.\n\nYou can use a url provided by Canva to publish your website. We want others to know they can design websites on Canva, so we let them know that you designed your website on Canva. Since our name will be in the url and on the website, we put a few extra measures in place to make sure websites are appropriate.\n\nb. Purchasing a Domain Name Through Canva. When you purchase, renew or transfer a domain name through Canva, Canva Pty Ltd acts as a reseller for domain name registration services through our third-party registrar, Tucows, Inc.\n\n(“Tucows”). If you purchase a domain name through Canva, you agree to and are subject to the Tucows Master Registration Agreement (the “Tucows Terms”). A breach of the Tucows Terms is a breach of these Terms.\n\nYour use of our domain services is subject to the policies of Internet Corporation for Assigned Names and Numbers (https://icann.org) (“ICANN”). You agree to comply with ICANN’s requirements, standards, policies, procedures and practices. Your rights and responsibilities as a domain name registrant under ICANN’s 2009 Registrar Accreditation Agreement are summarized here. You can learn more about domain name registration in general here.\n\nYou agree that by submitting an application or registering or renewing your domain name, you represent and warrant that: (i) all information provided to Canva or Tucows is true, complete and correct and is not misleading in any way and the application is made in good faith; and (ii) you have not previously submitted an application for the domain name and been rejected.\n\nYou must provide Canva with such cooperation and support as Canva may reasonably request to provide the Service as it relates to your Canva Site, including by\n\n(i) responding promptly to Canva’s communications; (ii) providing accurate and prompt responses to our requests for any information or documentation reasonably required, including to meet ICANN’s verification requirements; (iii) agreeing to your information being shared with ICANN and Tucows; and (iv) obtaining any and all necessary intellectual property rights clearances and/or other consents and authorisations in respect of your proposed domain name.\n\nRegistration of a domain name does not create a proprietary right and will not be construed as evidence of ownership. The registration can be subsequently challenged by third parties or canceled if any of the above warranties are found to be untrue, incomplete, incorrect or misleading.\n\nYou're responsible for renewing your domain name. Canva will not be liable for a domain name being unavailable or canceled for any reason.\n\nYou must not present a misleading endorsement or affiliation with Canva on a Canva Site, including (but not limited to), by attempting to register a domain name or subdomain name that includes the word ‘CANVA’ or any other Canva brand or trademark of Canva or its affiliates. Canva may include or require certain terms to be included on a Canva Site at any time for any reason.\n\nYou can purchase a domain from us via a third party or bring your own domain name. There are rules that apply to everyone’s use of domain services and certain responsibilities you have in relation to your domain.\n\n6. Use of Specific Features and AI Products\n\nSome Canva products and features have their own additional terms. Your use of these products and features is subject to the Feature Specific Terms, in addition to these Terms.\n\nCanva may also make AI-powered features and functionality available on the Service from time to time (collectively, \"AI Products\"). Your use of AI Products is subject to the obligations and restrictions in the AI Product Terms, in addition to these Terms.\n\nIf these Terms conflict with the Feature-Specific Terms or AI Product Terms (as\n\napplicable), the Feature-Specific Terms or AI Product Terms will apply in relation to the relevant product or feature.\n\nSome features, including our AI-powered features, come with extra terms. If you choose to use them, those extra terms apply alongside these Terms.\n\n7. Use of Canva Desktop Applications\n\na. Use of Affinity Software. Where made available to you by Canva, you may download and use the Affinity Software (as defined in the Affinity Terms) by logging in to the Affinity Software with your Canva account. Your use of the Affinity Software is subject to these Terms and the additional obligations and restrictions set out in the Affinity Terms.\n\nWhere you download and use the Affinity Software pursuant to this section, he Affinity Software forms part of the Services under these Terms, and the Sections of these Terms titled “Printing your designs” and “Using Canva to Publish a Website” do not apply to your use of the Affinity Software.\n\nb. Use of Cavalry Software. Where made available to you by Canva, you may download and use the Cavalry Software (as defined in the Cavalry Terms) by logging in to the Cavalry Software with your Canva account. Your use of the Cavalry Software is subject to these Terms and the additional obligations and restrictions set out in the Cavalry Terms.\n\nWhere you download and use the Cavalry Software pursuant to this section, the Cavalry Software forms part of the Services under these Terms, [and the Sections of these Terms titled \"Printing your designs\" and \"Using Canva to Publish a Website\" do not apply to your use of the Cavalry Software].\n\n8. Teams Administration\n\nYou can create or join a “Team” on Canva that allows you to collaborate with others. The creator of the Team is the “Team Owner.” Each Team may have one or more people identified as administrators (each, an “Administrator”) by the Team Owner or another Administrator. Both the Team Owners and Administrators can (i) add, modify or remove people or seats from the Team as well as manage permissions and access to User Content and Designs. Only the Team Owner may assign a new Team Owner. If you add a person to a seat in a Team, you represent and warrant that you or your organization have obtained all necessary consents from that person to be added. If you enable account management services which allow you to manage the Teams and Users using Canva at your organization, you represent and warrant that you're authorized to do so on behalf of your Team and/or organization.\n\nIf you're on a Team, the Team Owner or Administrator may control access to, delete, or re-assign ownership to the User Content you upload and Designs you create on the account you access as part of the Team. Canva is not responsible for any actions taken by Team Owners or Administrators. It is your responsibility to not upload User Content or create Designs on an account associated with a Team if you do not want to potentially transfer ownership or disclose such User Content or Designs to others on the Team.\n\nIf you’re on a Team, make sure you’re aware of the privacy settings and only upload content and create designs you’re comfortable with others on the Team having access to and control over. Administrators can transfer designs between\n\npeople on the Team. Keep your personal content and designs to yourself by creating a personal account.\n\n9. Billing\n\nCanva offers free and paid Services. You can learn more about Canva’s various subscription offerings here. Canva may also offer additional paid features or functionality that can be purchased on top of your paid plan (\"Add-Ons\") and form part of your subscription as either a one-time payment or a recurring charge. Pricing may vary by location and will be based on the billing information you provide us at the time of purchase. If you're on a Team, the Team Owner will be billed for and is responsible for payment of subscription fees.\n\na. Subscriptions and Renewals. If you're subscribing to a paid plan your subscription (excluding any one-time payments) will automatically renew each billing cycle, for example, on a monthly or annual basis as applicable. We'll notify you before auto-renewal of your subscription. You can cancel your subscription at any time, subject to section (d) below.\n\nb. Pricing for Additional Seats on your Team. If you’re on a plan that enables you to create a Team, your subscription fees are based on the number of seats in your Team. The Team Owner can add seats to your Team, and authorises Canva to charge the payment method nominated for your Team for any seats they add. A seat is added when a Team Owner invites a person to your Team or adds a seat, whether or not the invitation has been accepted.\n\nWhen a seat is added part-way through a billing period, we’ll charge you for it at the time it’s added. The charge is prorated so you only pay for the remainder of your current billing period: (i) if you’re on a monthly subscription, until your next monthly renewal; (ii) if you’re on an annual subscription, until your next renewal.\n\nc. Taxes. Your subscription fees are inclusive of all taxes unless otherwise specified in an agreement with Canva, within the Service or on an applicable invoice. Tax rates are calculated based on the billing information you provide and the applicable tax rate at the time of your subscription charge. You represent and warrant that information you provide to Canva about your billing address will be current and accurate.\n\nd. Cancellation. You can stop using the Service and/or cancel your subscription and/or Add-Ons at any time via your account settings. If you cancel your subscription and/or Add-Ons, your subscription and/or Add-Ons will be cancelled at the end of your then-current billing cycle and you will not be entitled to a refund of any fees already paid (except where required by law) and any outstanding fees will become immediately due and payable.\n\ne. Free Trials and Pilots. Canva may offer you a free trial or pilot to allow you to try our Service. Canva reserves the right to set eligibility requirements and the duration for free trials and pilots.\n\nAt the end of your free trial, Canva will charge the relevant subscription fee for the next billing cycle to your nominated payment method, unless you cancel your subscription prior to the end of the free trial. If you have access to a free trial or pilot, your access to features made available as part of that free\n\ntrial or pilot will cease if you do not enter into a paid subscription prior to the end of the pilot period.\n\nf. Changes to Pricing. Canva reserves the right to change its prices and plans at any time. If you're on a subscription plan and we increase your price, any increase in price will not apply until your next renewal or thirty (30) days after notice, whichever is later. If you do not wish to pay the increased price, you may cancel your subscription.\n\ng.Billing Communications. You agree that Canva may contact you at any time by email, push notifications, or other method with information relevant to your subscription, billing, and use of the Service.\n\n10. Canva’s Intellectual Property\n\nExcept as expressly set out in these Terms, all intellectual property rights in and to the Service and Licensed Content remain the sole property of Canva and its licensors. You assign to Canva any suggestions, ideas, enhancement requests, or other feedback you provide to Canva relating to the Service or Canva’s products. Canva owns all content, data, software, inventions, ideas and other technology and intellectual property that it develops in connection with the Service and its products.\n\nWe get great ideas about how to improve Canva from our users. If you share feedback or ideas with us, you’re letting us use that information to improve Canva, and we own any of those improvements we make.\n\n11. Warranty Disclaimer\n\nThe Service is provided on an “as-is” and “as-available” basis. To the maximum extent permitted by applicable law and subject to any non-excludable rights and remedies you may have under applicable law, Canva, its licensors, and its suppliers, expressly disclaim any and all warranties of any kind, whether express or implied, including, but not limited to, warranties of merchantability, fitness for a particular purpose, or non-infringement. Canva does not warrant that your use of the Service will be uninterrupted or error-free. Canva does not warrant that it will review your data for accuracy or that it will preserve or maintain your data without loss. You understand that use of the Service necessarily involves transmission of your data over networks that Canva does not own, operate, or control, and that Canva is not responsible for any of your data lost, altered, intercepted or stored across such networks.\n\nCanva will not be liable for delays, interruptions, service failures, or other problems inherent in use of the internet and electronic communications or other systems outside Canva’s reasonable control.\n\nWe offer the Service as-is and can’t be responsible for things outside of our control.\n\n12. Third Party Services\n\nYou may choose to use the Service in connection with third-party services, websites, platforms, apps or integrations (“Third Party Services”), as well as services, websites, platforms, apps or integrations owned by our affiliates (“Affiliate Services”). This includes Third Party Services that are made available to you through the Service (including those available at canva.com/apps) and using the Service through Third Party Services (such as AI assistants).\n\nYou may direct or instruct us to take certain actions in connection with Third Party Services or Affiliate Services, such as sharing or publishing your Designs on a Third Party Service or responding to a request made through a Third Party Service. You authorise us to access, retrieve, use and share your information, including your Designs, with or from those services as necessary to carry out your instructions.\n\nYour use of a Third Party Service or Affiliate Service is also subject to the terms and conditions applicable to that Third Party Service or Affiliate Service (as applicable). Canva makes no representations or warranties in relation to Third Party Services and, to the extent permitted by law, expressly disclaims all liability arising from your use of Third Party Services. Canva is not responsible for Third Party Services or for your information once it has been provided to them.\n\nYou can use services created by third parties in connection with Canva. Those services might have their own set of terms that apply to you and, because the services were created by third parties, we are not responsible for them.\n\n13. Your Indemnity Obligations\n\nYou agree, to the extent permitted by law, to defend, indemnify and hold harmless Canva and its affiliates, officers, directors, agents, licensors and employees from and against any and all claims, costs, damages, losses, liabilities and expenses (including reasonable attorneys’ fees and costs) resulting from or related to (i) your violation of these Terms or (ii) your User Content.\n\nIf Canva suffers harm due to your content or your violation of these Terms, or if someone tries to hold Canva responsible for your content or your violations, you’ll be responsible for any costs incurred by Canva and defending Canva.\n\n14. Limitation of Liability\n\nIn no event will either party’s aggregate cumulative liability (whether in contract, tort, negligence, strict liability in tort or by statute or otherwise) exceed the greater of (i) $100 USD or (ii) the subscription fees paid by you to Canva during the twelve-month period preceding the event or occurrence giving rise to such liability. These limitations will not apply to liabilities arising out of your indemnification obligations or your breach of the section entitled ‘restrictions on use of the service.’ In no event will either party be liable for any consequential, incidental, indirect, special, exemplary or punitive damages, losses, or expenses (including but not limited to business interruption, lost business or lost profits) even if it has been advised of their possible existence and notwithstanding the failure of essential purpose of any remedy. These limitations will not apply to liabilities arising out of your indemnification obligations or your breach of the section entitled ‘Restrictions on Use of the Service.’ Canva is not responsible for, and assumes no liability for, the contents of User Content.\n\nThese terms do not affect consumer rights that cannot by law be waived or limited. These terms do not exclude or limit liability arising out of either\n\nparty’s gross negligence, fraud or willful misconduct.\n\n15. Term and Termination\n\na. Term. These Terms will take effect the first time you access the Service and will continue in full force and effect until your account is deleted or terminated.\n\nb. Violations. If Canva, in its reasonable discretion, determines that you or your use of the Service, your User Content, or your Designs violate these Terms, including but not limited to, Canva’s Acceptable Use Policy, the Section entitled ‘Restrictions on Use of the Service', the Section entitled 'Anti-discrimination', (any of which is considered a “Violation”) Canva may take one or more of the following actions: (i) delete or otherwise restrict the prohibited User Content or Designs; (ii) suspend your access to the Service;\n\n(iii) terminate and delete your account along with all Designs and User Content associated with that account (iv) permanently ban you from using the Service;\n\nand/or (v) disclose the prohibited User Content or Designs and related information to appropriate third parties, such as government authorities or law enforcement.\n\nIf you break the rules, we have the right to remove you and everything in your account from the Service.\n\nc. Effect of Termination. In the event of termination of your subscription for cause due to default by Canva, Canva will refund, on a prorated basis, any prepaid fees for the Service for the period beginning on the effective date of termination through the end of your then-current subscription. In the event of a termination of your subscription due to a Violation by you, you will not receive any refund and will immediately pay any outstanding fees for the remaining period of your subscription.\n\nUpon termination, you must cease using the Service. You will lose access to your Designs, User Content, and any other information uploaded to the Service (and we may delete all such data unless legally prohibited) after termination. User Content included in any shared Design will continue to available within that Design even after the expiration of Your Subscription. Unless your account was terminated due to a Violation, you can download or export your User Content and Designs using the functionality of the Service prior to the expiration or termination of your subscription. If your account has been terminated due to a Violation, you may not create a new account on any Canva Service unless you receive Canva’s written permission.\n\nd. Survival of Terms. Sections titled “Term and Termination,” “Billing,” “Canva’s Intellectual Property,” “Limitation of Liability,” “Indemnification,”and “Miscellaneous” inclusive, will survive any expiration or termination of these Terms.\n\n16. Miscellaneous\n\na. Compliance with Applicable Law. You agree to abide by all applicable local, state, national and foreign laws, treaties and regulations, in connection with your use of the Service. Canva agrees to abide by all applicable local, state, national and foreign laws, treaties and regulations, in connection with its provision of the Service.\n\nb. Governing Law. These Terms will be governed by and construed in accordance with the laws of the State of California, USA, without regard to any conflict of laws provisions.\n\nc. Export Restrictions. The Service is subject to trade compliance laws and regulations that govern the import, export, and use of the Service. These laws or regulations may prohibit Canva from providing you the Service or require that we discontinue making it available to you without notice. By using the Service you agree to comply with all trade sanctions, export and import laws, and regulations and warrant that (i) your use of the Service is compliant with all applicable trade compliance laws and regulations, and (ii) you will not make the Service available to anyone who is unable to comply with all applicable trade compliance laws and regulations in their use of the Service.\n\nd. Dispute Resolution. If you have a dispute arising out of these Terms, contact us here first and we’ll attempt to work with you to resolve the dispute. In the event that we’re unable to resolve a dispute directly, you and Canva each agree to resolve any claim, dispute, or controversy (excluding any Canva claims for injunctive or other equitable relief) arising out of or in connection with these Terms and/or the Service (collectively, “Claims”), by binding arbitration by the American Arbitration Association (“AAA”) under the Consumer Arbitration Rules then in effect for the AAA, except as provided in these terms. The arbitration will be conducted through videoconferencing or at an agreed location reasonably convenient to both parties. Each party will be responsible for paying any AAA filing, administrative and arbitrator fees in accordance with AAA rules. The award rendered by the arbitrator may include costs of arbitration, reasonable attorneys’ fees and reasonable costs for expert and other witnesses, and any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. Nothing in this Section prevents either party from seeking injunctive or other equitable relief from the courts as necessary to prevent the actual or threatened infringement, misappropriation, or violation of that party’s data security, Intellectual Property Rights, or other proprietary rights. All Claims must be brought in the parties’ individual capacity, and not as a plaintiff or class member in any purported class or representative proceeding. Unless we agree otherwise, the arbitrator or a court may not consolidate more than one person’s claims. You agree that, by entering into this agreement, you and Canva are each waiving the right to a trial by jury or to participate in a class action. You and Canva each agree that any Claim filed with a court in the United States for any reason will be filed in the United States District Court for the Northern District of California or the state courts of California in the County of Santa Clara.\n\ne. Canva Contracting Entity. The Canva entity contracting with you under these Terms and the address to which you should send legal notices is based on your billing address.\n\nIf your billing address is in the United States:\n\nThe Canva entity entering into these Terms is Canva US, Inc Legal notices should be sent to 3212 E. Cesar Chavez Street, Building 1, Suite 1300, Austin, TX 78702, United States of America. Attn: Legal If your billing address is in the UK:\n\nThe Canva entity entering into these Terms is Canva UK Operations Ltd\n\nLegal notices should be sent to 33-35 Hoxton Square, London N1 6NN, UK. Attn:\n\nLegal\n\nIf your billing address is in any country except for the United States or the UK:\n\nThe Canva entity entering into these Terms is Canva Pty Ltd.\n\nLegal notices should be sent to 110 Kippax St, Surry Hills, NSW 2010, Australia.\n\nAttn: Legal\n\nf. Purchasing through a Reseller. IIf You purchase the Service through an authorized distributor or reseller (“Reseller”) Canva’s Indirect Master Services Agreement applies to your use of the Service unless you have entered into a separate agreement with Canva for such use. Resellers are not authorized to make any representations or commitments on Canva’s behalf and, unless otherwise agreed via a mutually executed agreement between You and Canva, Canva is not bound to any obligations other than those set out in Canva’s Indirect Master Services Agreement.\n\ng. Assignment. You may not assign these Terms or any of your rights under these Terms without Canva’s written consent except to any successor by way of a merger, acquisition, or change of control. Canva may transfer or assign any of its rights and obligations under these Terms, in whole or in part, at any time with or without notice.\n\nh. Marketing Communications & Consent. By creating a Canva account, you consent to receiving offers, updates and other marketing communications from Canva. We may send these messages to the email address, phone number, or other contact details you use to create your account. Please keep this information current so you don’t miss important notices. You can withdraw or adjust your marketing preferences at any time, via your Message Preferences settings or the unsubscribe link in any marketing message we send you, without any cost to you.\n\nYou will continue to receive essential service-related and legally required communications even if you opt out of marketing messages.\n\ni. Headings and Explanations. Headings used in these Terms and the explanatory boxes are provided for convenience only and will not in any way affect the meaning or interpretation of the Terms or any part of them.\n\nj. Severability. If a particular provision of these Terms is found to be invalid or unenforceable, it will not affect the validity or enforceability of other provisions and the Terms shall be construed in all respects as if that invalid or unenforceable provision had been limited or omitted to the minimum extent necessary.\n\nk. Waiver. Canva’s express waiver or failure to enforce any provision of these Terms shall in no way be construed to be a present or future waiver of such provision nor affect Canva’s ability to enforce any provision thereafter.\n\nl. Notices. All required notices to you will be sent to the email address associated with your account or through other legally permissible means.\n\nm. DMCA. We respect the intellectual property rights of artists and content owners. We will respond to notices of alleged copyright infringement that comply with the Digital Millennium Copyright Act of 1998 (“DMCA”). For more information please read our Intellectual Property Policy.\n\nn. Changes to these Terms. We may modify these Terms (and any policies or agreements referenced in these Terms) at any time. We will post the most current version of these Terms on Canva.com. We will provide you with reasonable advance notice of any change to the Terms that, in our reasonable determination, materially adversely affect your rights or your use of the Service. We may provide you this notice via the Service and/or by email to the email address associated with your account. By continuing to use the Service after any revised Terms become effective, you agree to be bound by the new Terms.\n\no. Changes to the Service. Canva may add, change or remove features or functionality to the Service; modify or introduce limitations to storage or other features (which may vary by plan type); or discontinue the Service altogether at any time. If you're on a paid subscription and Canva discontinues the Service you're using during your subscription, Canva will migrate or make available to you a substantially similar service provided by Canva (if available) and if it’s unable to do so, Canva will provide you a pro-rata refund of fees prepaid for the remaining period of your subscription.\n\np. Entire Agreement. These Terms and the terms and policies referenced in these terms constitute the entire agreement between you and Canva with respect to the Service. These Terms supersede any prior representations, agreements, or understandings between you and Canva, whether written or oral, with respect to the Service including previous versions of the Terms. All terms, conditions or provisions on a purchase order will be of no force and effect notwithstanding any acceptance of such purchase order. The English version of these Terms will control.\n\nOther policies\n\nCanva’s Electronic Signature Feature Terms\n\nPrint Marketplace Seller Terms\n\nCanva Manual Domain Attestation\n\nIndirect Master Services Agreement\n\nSMS Terms\n\nChildren under 13 using Canva Education (U.S. COPPA) – data retention Cavalry Terms Fontsmith Collection End User License Agreement Feature-Specific Terms Canva Master Services Agreement Canva AI Beta Program Terms Affinity Terms AI Product Terms\n\nCanva Education Additional Terms\n\nCanva's Content License Agreement\n\nData Processing Addendum\n\nContributor Agreement\n\nCookies Policy\n\nAcceptable Use Policy\n\nPrivacy Policy\n\nSkip to end of footer\n\nDownload Canva for free\n\nWindows\n\nMac\n\nProduct\n\nLatest launches\n\nVisual Suite\n\nCanva AI\n\nBrand management\n\nSocial media\n\nFeatures\n\nApps Marketplace\n\nAffinity\n\nPlans\n\nPricing\n\nPro\n\nBusiness\n\nEnterprise\n\nEducation\n\nHigher education\n\nNonprofits\n\nContact Sales\n\nAbout\n\nAbout Canva\n\nNewsroom\n\nEvents\n\nCanva Originals\n\nCareers\n\nSocial impact\n\nSustainability\n\nCase studies\n\nCommunity\n\nCanva Communities\n\nCreators\n\nAffiliates\n\nCanva Represents Fund\n\nContent partners\n\nBusiness partner directory\n\nCanva Developers\n\nInspiration\n\nDesign Trends\n\nAI creativity podcast\n\nLearn blog\n\nTemplates Marketplace\n\nFont pairing\n\nColor wheel\n\nColors\n\nColor palette generator\n\nHelp\n\nHelp Center\n\nSecurity\n\nTrust Center\n\nCanva Safe AI\n\nAccessibility\n\nEnterprise services\n\nDesign School\n\nSitemap\n\nTools\n\nQR code generator\n\nAI logo generator\n\nSignature generator\n\nBusiness name generator\n\nPDF converter\n\nPDF to JPG converter\n\nJPG to PDF converter\n\nGraph maker\n\nEnglish (US)\n\n(opens in a new tab or window)\n\n(opens in a new tab or window)\n\n(opens in a new tab or window)\n\n(opens in a new tab or window)\n\n(opens in a new tab or window)\n\n(opens in a new tab or window)\n\n(opens in a new tab or window)\n\nPrivacy\n\nTerms\n\n© 2026 All Rights Reserved\n\nSkip to start of footer\n\nLoading finished\n\nCanva home\n\nDesign\n\nProduct\n\nPlans\n\nBusiness\n\nEducation\n\nHelp\n\nHome\n\nTrust"
+}

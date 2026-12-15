@@ -1,0 +1,25 @@
+﻿raw_file,site,terms_title,terms_page,terms_words,privacy_title,privacy_page,privacy_words,other_documents,next_step
+Alibaba.pdf,alibaba,PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY!,1,25962,13.CHANGES TO THIS PRIVACY POLICY,49,355,,privacy very short: check the title it picked in data\split_log.csv
+Amazon AWS.pdf,aws,,,,Privacy Notice,100,3028,,"terms not found: run  python scripts\split_document.py ""data\raw\Amazon AWS.pdf"" --list-headings"
+Canva.pdf,canva,Terms of Use,1,7661,Privacy Policy,18,10202,,OK
+Disney+.pdf,disneyplus,DISNEY+ CUSTOMER AGREEMENT,6,12822,Supplemental Privacy Policy for Malaysia,30,4247,,OK
+Facebook.pdf,facebook,Terms of Service,1,5663,The Privacy Policy also lets you know your rights,12,18932,,OK
+GitHub.pdf,github,GitHub Terms of Service,1,7500,GitHub General Privacy Statement,18,6100,,OK
+Google.pdf,google,,,,This Privacy Policy doesn’t apply to:,21,359,,terms not found: run  python scripts\split_document.py data\raw\Google.pdf --list-headings | privacy very short: check the title it picked in data\split_log.csv
+iCloud.pdf,icloud,,,,Apple Privacy Policy,24,421,,terms not found: run  python scripts\split_document.py data\raw\iCloud.pdf --list-headings | privacy very short: check the title it picked in data\split_log.csv
+Instagram.pdf,instagram,Terms of Use,1,3653,Privacy Policy,7,5682,,OK
+LinkedIn.pdf,linkedin,User Agreement,1,5333,Privacy Policy,12,6693,,OK
+Microsoft Store.pdf,microsoft_store,,,,Microsoft Privacy Statement,3,2354,,"terms not found: run  python scripts\split_document.py ""data\raw\Microsoft Store.pdf"" --list-headings"
+Netflix.pdf,netflix,Netflix Terms of Use,1,9980,Changes to this Privacy Statement,20,1485,,OK
+OpenAI.pdf,openai,Terms of Use,1,3543,Privacy policy,10,3791,,OK
+PayPal.pdf,paypal,PAYPAL USER AGREEMENT,8,3158,Your refund policy and privacy policy,14,32495,,OK
+Reddit.pdf,reddit,Reddit User Agreement,1,5754,Reddit Privacy Policy,17,8074,,OK
+ResearchGate.pdf,researchgate,Terms of Service,1,7196,Privacy Policy,20,9785,,OK
+Shopify.pdf,shopify,Terms of Service,1,13412,United States Regional Privacy Notice,27,3632,,OK
+Spotify.pdf,spotify,,,,Privacy Policy,18,6745,,terms not found: run  python scripts\split_document.py data\raw\Spotify.pdf --list-headings
+TikTok.pdf,tiktok,Terms of Service,1,8140,Privacy Policy,17,8327,,OK
+Twitch.pdf,twitch,See prior versions of Terms of Service,1,8816,See prior versions of Privacy Notice,18,4411,,OK
+wikiHow.pdf,wikihow,wikiHow:Terms of Use,1,8609,wikiHow:Privacy Policy,18,8543,,OK
+X (Twitter).pdf,x,Terms of Service,1,8552,Privacy Policy,21,5155,,OK
+YouTube.pdf,youtube,TERMS OF SERVICE,1,8193,This Privacy Policy doesn’t apply to:,20,359,,privacy very short: check the title it picked in data\split_log.csv
+Zoom.pdf,zoom,Terms Of Service,1,14332,Changes to This Privacy Statement,29,8073,,OK
